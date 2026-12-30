@@ -1,0 +1,12 @@
+[
+{"id":"7g6ac2u21f","cat":"music","text":"Who composed the opera “La bohème”?","answers":["Benjamin Britten","Andrew Lloyd Webber","Ruggero Leoncavallo","Giacomo Puccini"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"i1u9rzp0ty","cat":"maths","text":"What is 14 × 11?","answers":["168","143","164","154"],"correct":3,"source":"sums","difficulty":1},
+{"id":"wgrnxi6462","cat":"geography","text":"In which country would you find Dettifoss?","answers":["Australia","Ethiopia","Iceland","Norway"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1sm1wgjuh67","cat":"film","text":"Who directed the film “I Am Legend”?","answers":["Sofia Coppola","Alexander Payne","Darren Lynn Bousman","Francis Lawrence"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"c3ghaf8a90","cat":"science","text":"Which element has the symbol Am?","answers":["Neptunium","Americium","Iodine","Astatine"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"7wvy4ioo7p","cat":"flags","text":"Which country flies this flag?","answers":["Barbados","Trinidad and Tobago","Saint Vincent and the Grenadines","Cuba"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/bb.svg","fact":"Barbados is in Caribbean. Its capital is Bridgetown."},
+{"id":"10kf856swmt","cat":"games","text":"In what year did the video game “RuneScape” first come out?","answers":["2001","1996","2005","2003"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"7905bqivxy","cat":"books","text":"Which of these was written by Simone de Beauvoir?","answers":["Candide","The Good Soldier Švejk","The Second Sex","A Study in Scarlet"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"hksxe83w3f","cat":"art","text":"Who painted “Christ Carrying the Cross”?","answers":["Pablo Picasso","Jean-Auguste-Dominique Ingres","Hieronymus Bosch","Frederic Leighton"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"xnj49rpgc9","cat":"stage","text":"Who wrote the music for the musical “The Last Five Years”?","answers":["Jason Robert Brown","David Yazbek","Andrew Lippa","Cy Coleman"],"correct":0,"source":"wikidata","difficulty":3}
+]

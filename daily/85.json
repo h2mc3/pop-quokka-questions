@@ -1,0 +1,12 @@
+[
+{"id":"2gbet2lyv25","cat":"sports","text":"What is the home ground of Newcastle United F.C.?","answers":["Monumental Stadium, Buenos Aires","Ammochostos Epistrofi Stadium","Volksparkstadion","St James’ Park"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"2550x16ovga","cat":"science","text":"Which element has the symbol Rn?","answers":["Oganesson","Radon","Neon","Barium"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"2bqnhw6xinr","cat":"music","text":"Whose album is “When We All Fall Asleep, Where Do We Go?”?","answers":["Queen","Avril Lavigne","Bob Dylan","Billie Eillish"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1a5f84lnzk5","cat":"games","text":"Which studio developed the video game “The Witcher 2: Assassins of Kings”?","answers":["CD Projekt RED","Kiloo","Taito","NetherRealm Studios"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2bg61192umt","cat":"stage","text":"Who wrote the play “Medea”?","answers":["Edward Albee","Euripides","Johann Wolfgang von Goethe","John Gay"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"26mt18nrimr","cat":"film","text":"Who directed the film “The Hangover”?","answers":["John Glen","Sofia Coppola","George Miller","Todd Phillips"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"24p9joab75h","cat":"flags","text":"Which country flies this flag?","answers":["Tuvalu","Vanuatu","Kiribati","Nauru"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/tv.svg","fact":"Tuvalu is in Polynesia. Its capital is Funafuti."},
+{"id":"2f6nwu6qpua","cat":"geography","text":"In which country would you find Horsetail Fall?","answers":["China","Estonia","Venezuela","United States"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"20gfet1ihj5","cat":"books","text":"Who wrote “The Adventures of Sherlock Holmes”?","answers":["Nizami Ganjavi","Anne Frank","Arthur Conan Doyle","Louisa May Alcott"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1c3nizudqi2","cat":"space","text":"Which country is the space traveller Harrison Schmitt from?","answers":["South Korea","Hungary","Russia","United States"],"correct":3,"source":"wikidata","difficulty":3}
+]

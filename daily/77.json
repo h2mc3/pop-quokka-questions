@@ -1,0 +1,12 @@
+[
+{"id":"1p5zddqfn7f","cat":"maths","text":"What comes next? 6, 8, 10, 12, …","answers":["11","17","14","5"],"correct":2,"source":"sums","difficulty":1},
+{"id":"1fcsvipivod","cat":"music","text":"Whose album is “Atom Heart Mother”?","answers":["Miles Davis","Bob Dylan","The Clash","Pink Floyd"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1ipoqn5lhb7","cat":"geography","text":"In which country would you find Dyavolski most?","answers":["Kosovo","Bulgaria","Singapore","Czech Republic"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"cobi6dq36u","cat":"film","text":"Who directed the film “Midnight Cowboy”?","answers":["Marc Forster","James Wan","John Schlesinger","Joseph L. Mankiewicz"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"25pkdct758j","cat":"games","text":"Which studio developed the video game “The Legend of Zelda: Breath of the Wild”?","answers":["TaleWorlds","Monolith Soft Inc.","Sulake Corporation","Slightly Mad Studios"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"icygxqh8ib","cat":"books","text":"Which of these was written by Victor Hugo?","answers":["Bhagavad Gita","Uncle Tom's Cabin","The Old Man and the Sea","The Hunchback of Notre Dame"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"pf5ct7fwn6","cat":"stage","text":"Who wrote the music for the musical “Guys and Dolls”?","answers":["Robert B. Sherman","Peter Allen","Frank Loesser","Cy Coleman"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"ouk4y7m8dw","cat":"science","text":"What is the chemical symbol for rhenium?","answers":["P","Re","Nh","Ar"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"236iu47zy30","cat":"flags","text":"Which country flies this flag?","answers":["Croatia","Montenegro","Serbia","Bulgaria"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/me.svg","fact":"Montenegro is in Southeast Europe. Its capital is Podgorica."},
+{"id":"m4qhxki6wq","cat":"art","text":"Who painted “The Hay Wain”?","answers":["Ivan Kramskoi","J. M. W. Turner","John Constable","Hans Holbein the Younger"],"correct":2,"source":"wikidata","difficulty":3}
+]

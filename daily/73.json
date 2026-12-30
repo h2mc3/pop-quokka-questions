@@ -1,0 +1,12 @@
+[
+{"id":"1mg6czgr5m7","cat":"film","text":"Who directed the film “The Social Network”?","answers":["Martin Campbell","Marc Forster","David Fincher","Alexander Payne"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1olozdyyoww","cat":"games","text":"Which studio developed the video game “Minecraft: Story Mode”?","answers":["Telltale Games","Running with Scissors","Playdead","Ubisoft Toronto"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1rhvgq8d4dl","cat":"science","text":"Which element has the symbol Ir?","answers":["Manganese","Gallium","Nitrogen","Iridium"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"pitchnavgx","cat":"geography","text":"In which country would you find 30 St Mary Axe?","answers":["Taiwan","United Kingdom","France","Japan"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"178utzwf1sp","cat":"music","text":"Who composed the opera “Semiramide”?","answers":["Gioachino Rossini","Richard Strauss","George Frideric Handel","Charles Gounod"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"ye8kz97pwo","cat":"art","text":"Who painted “The Night Watch”?","answers":["Michelangelo","Frederic Leighton","Pieter Bruegel the Elder","Rembrandt"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"10kxfk37wr5","cat":"flags","text":"Which country flies this flag?","answers":["Mauritania","Ivory Coast","Cape Verde","Sierra Leone"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/cv.svg","fact":"Cape Verde is in Western Africa. Its capital is Praia."},
+{"id":"9vlj7v6t7x","cat":"books","text":"Who wrote “New Moon”?","answers":["Joseph Heller","Stephenie Meyer","Hesiod","Marcel Proust"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"dq1nsm880m","cat":"stage","text":"Who wrote the play “Woe from Wit”?","answers":["George Bernard Shaw","Alfred Jarry","Gotthold Ephraim Lessing","Alexander Griboyedov"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"25jb2d1dc0w","cat":"space","text":"Which world does the moon Philophrosyne orbit?","answers":["Jupiter","Haumea","Earth","Saturn"],"correct":0,"source":"wikidata","difficulty":3}
+]

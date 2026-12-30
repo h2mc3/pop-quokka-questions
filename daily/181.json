@@ -1,0 +1,12 @@
+[
+{"id":"2atm1burl7e","cat":"games","text":"In what year did the video game “The Sims” first come out?","answers":["1999","1996","2000","2003"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1770z4bbl60","cat":"music","text":"Whose album is “Seventh Son of a Seventh Son”?","answers":["Ariana Grande","Taylor Swift","The Clash","Iron Maiden"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"117en34kd20","cat":"film","text":"Who directed the film “Midnight in Paris”?","answers":["Woody Allen","Michael Curtiz","Guy Hamilton","James McTeigue"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"unqmk4ave0","cat":"books","text":"Who wrote “Of Mice and Men”?","answers":["Marcel Proust","Umberto Eco","Walter Scott","John Steinbeck"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1e9k0k21262","cat":"geography","text":"In which country would you find Konopiště Castle?","answers":["Czech Republic","Iran","Slovenia","Estonia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"17fgs3e8rky","cat":"science","text":"What is the chemical symbol for technetium?","answers":["Tl","C","Tc","Na"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"17r46odq7mt","cat":"motors","text":"Which company made the LADA Kalina?","answers":["AvtoVAZ","Subaru","Volvo Cars","Dacia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1t95hb0sleu","cat":"art","text":"Who painted “Madonna Litta”?","answers":["Andy Warhol","Paul Gauguin","Ilya Repin","Leonardo da Vinci"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"5n1q3yqbqz","cat":"comics","text":"Who created the comics character Boba Fett?","answers":["Naoto Ohshima","George Lucas","Carl Barks","Charles Addams"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"7dinsav2ec","cat":"space","text":"Which world does the moon Miranda orbit?","answers":["Saturn","Uranus","Earth","Makemake"],"correct":1,"source":"wikidata","difficulty":3}
+]

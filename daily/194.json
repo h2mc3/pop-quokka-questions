@@ -1,0 +1,12 @@
+[
+{"id":"22cy5tkq08f","cat":"sports","text":"Which football club plays home games at Estádio do Dragão?","answers":["FK Kauno Žalgiris","Bologna F.C. 1909","Schalke 04","FC Porto"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"14d2310i3sq","cat":"games","text":"Which studio developed the video game “Command & Conquer: Red Alert 2”?","answers":["EA Vancouver","Capcom","Westwood Studios","Bioware"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"15jrrq59zgx","cat":"film","text":"Which of these films was directed by Guillermo del Toro?","answers":["Spider-Man 3","Pan's Labyrinth","Jaws","Public Enemies"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1oae9d62mu6","cat":"music","text":"Whose album is “…Baby One More Time”?","answers":["Kiss","Britney Spears","Taylor Swift","Bob Dylan"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1v11bkw7t6w","cat":"flags","text":"Which country flies this flag?","answers":["Palau","Nauru","Solomon Islands","Samoa"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/ws.svg","fact":"Samoa is in Polynesia. Its capital is Apia."},
+{"id":"jpwj31klum","cat":"science","text":"Which element has the symbol No?","answers":["Copernicium","Lawrencium","Berkelium","Nobelium"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"kpb57tlptu","cat":"geography","text":"In which country would you find Circle Bridge?","answers":["Spain","Denmark","France","India"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1zldd66u3j7","cat":"books","text":"Who wrote “Les Fleurs du mal”?","answers":["C. S. Lewis","Hitler","Charles Baudelaire","Anne Frank"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1ci3n0o2wst","cat":"stage","text":"Who wrote the play “Henry IV, Part 1”?","answers":["Octave Mirbeau","William Shakespeare","Anton Chekhov","Euripides"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"xdrozajmbc","cat":"space","text":"Which world does the moon Perdita orbit?","answers":["Saturn","Makemake","Uranus","Eris"],"correct":2,"source":"wikidata","difficulty":3}
+]

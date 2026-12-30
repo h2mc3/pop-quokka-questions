@@ -1,0 +1,12 @@
+[
+{"id":"au1g742477","cat":"music","text":"Who composed the opera “Madama Butterfly”?","answers":["Sergei Prokofiev","Giacomo Puccini","Jacques Offenbach","Pyotr Ilyich Tchaikovsky"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1rb216ah8v","cat":"maths","text":"What is 12 × 12?","answers":["132","156","144","154"],"correct":2,"source":"sums","difficulty":1},
+{"id":"2bk271skzzb","cat":"games","text":"Which of these games was developed by Digital Extremes?","answers":["Warframe","Super Smash Bros. Ultimate","God of War: Ghost of Sparta","The Elder Scrolls Online"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1o1itaxtka","cat":"film","text":"Which of these films was directed by Franklin J. Schaffner?","answers":["The Twilight Saga: Eclipse","Planet of the Apes","Taken","The Lost Weekend"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"11uqgbyy9a2","cat":"flags","text":"Which country flies this flag?","answers":["Saint Kitts and Nevis","Antigua and Barbuda","Cuba","Bahamas"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/cu.svg","fact":"Cuba is in Caribbean. Its capital is Havana."},
+{"id":"1p2thiuzt3h","cat":"geography","text":"In which country would you find Avaz Twist Tower?","answers":["Vietnam","Bosnia and Herzegovina","France","Kuwait"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"p1y3l9qenv","cat":"books","text":"Who wrote “Quotations from Chairman Mao Tse-tung”?","answers":["Dante Alighieri","Mario Puzo","James Joyce","Mao Zedong"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"yqpz8rae72","cat":"stage","text":"Who wrote the play “Orestes”?","answers":["Luigi Pirandello","Jean-Paul Sartre","Euripides","Christopher Marlowe"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"sg9ihke7up","cat":"art","text":"Who painted “Woman in Blue Reading a Letter”?","answers":["Diego Velázquez","Artemisia Gentileschi","Johannes Vermeer","Édouard Manet"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"3ymiz2t7ho","cat":"space","text":"Which country is the space traveller Gus Grissom from?","answers":["Hungary","United States","South Korea","Israel"],"correct":1,"source":"wikidata","difficulty":3}
+]

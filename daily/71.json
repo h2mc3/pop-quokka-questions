@@ -1,0 +1,12 @@
+[
+{"id":"23lyek578tn","cat":"science","text":"Which element has the symbol Ba?","answers":["Terbium","Barium","Molybdenum","Hafnium"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1t57p0cn3l7","cat":"books","text":"Who wrote “Charlotte's Web”?","answers":["Roald Dahl","E. B. White","Charlotte Brontë","Julius Caesar"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"21w0az15xfa","cat":"games","text":"Which studio developed the video game “Half-Life 2: Episode Two”?","answers":["MicroProse","Valve Corporation","KnowWonder","Treyarch"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"11yiy5kinn5","cat":"film","text":"Who directed the film “On Her Majesty's Secret Service”?","answers":["George Lucas","Jan de Bont","Peter R. Hunt","Bryan Singer"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"izlw124dr5","cat":"music","text":"Whose album is “Presence”?","answers":["Eminem","Led Zeppelin","The Doors","Queen"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"4c6uy5sw7n","cat":"flags","text":"Which country flies this flag?","answers":["Mozambique","Zambia","Zimbabwe","Malawi"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/mz.svg","fact":"Mozambique is in Eastern Africa. Its capital is Maputo."},
+{"id":"1erykuhfbyb","cat":"stage","text":"Who wrote the play “Death of a Salesman”?","answers":["Edmond Rostand","Nikolai Gogol","Edward Albee","Arthur Miller"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"18hjer0um6x","cat":"geography","text":"In which country would you find Alamut Castle?","answers":["Austria","France","Iran","Ukraine"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"qx24266fh0","cat":"maths","text":"What number is LXIV in Roman numerals?","answers":["34","64","39","91"],"correct":1,"source":"sums","difficulty":2},
+{"id":"1zham0bijig","cat":"space","text":"Which world does the moon Thelxinoe orbit?","answers":["Jupiter","Uranus","Saturn","Haumea"],"correct":0,"source":"wikidata","difficulty":3}
+]

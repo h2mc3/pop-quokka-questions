@@ -1,0 +1,12 @@
+[
+{"id":"195u52mwvpv","cat":"books","text":"Who wrote “Ramayana”?","answers":["Valmiki","J. D. Salinger","Mark the Evangelist","H. G. Wells"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1l45kigf546","cat":"maths","text":"What is 9 × 8?","answers":["82","72","81","64"],"correct":1,"source":"sums","difficulty":1},
+{"id":"27lpk6giaa4","cat":"music","text":"Which of these albums is by Rammstein?","answers":["The Book of Souls","Sehnsucht","Positions","Dangerous"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1f88xn944qn","cat":"games","text":"Which of these games was developed by Westwood Studios?","answers":["Silent Hill 4: The Room","Fable","Command & Conquer","Final Fantasy XIII"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"ouyj0l8uec","cat":"film","text":"Which of these films was directed by Alexander Witt?","answers":["I, Robot","The Seventh Seal","Resident Evil: Apocalypse","Into the Wild"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"75028vch2c","cat":"geography","text":"In which country would you find Chiemsee?","answers":["Ethiopia","Italy","Canada","Germany"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"17ile9v7j10","cat":"science","text":"Which element has the symbol Os?","answers":["Meitnerium","Moscovium","Osmium","Antimony"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"tor9x3ajwd","cat":"stage","text":"Who wrote the play “Timon of Athens”?","answers":["Sophocles","Arthur Miller","Tom Stoppard","William Shakespeare"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"p0y3vx68ul","cat":"flags","text":"Which country flies this flag?","answers":["Guyana","Brazil","Paraguay","Venezuela"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/gy.svg","fact":"Guyana is in South America. Its capital is Georgetown."},
+{"id":"137d35pe15n","cat":"art","text":"Who painted “The Garden of Earthly Delights”?","answers":["Hieronymus Bosch","Ivan Aivazovsky","Caravaggio","El Greco"],"correct":0,"source":"wikidata","difficulty":2}
+]

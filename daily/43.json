@@ -1,0 +1,12 @@
+[
+{"id":"dgm9s1hg0w","cat":"sports","text":"What is the home ground of Galatasaray S.K.?","answers":["MHPArena","Aukštaitija Stadium","Metropolitano Stadium","Rams Park"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"21cv2z4gds3","cat":"geography","text":"In which country would you find Kazarma Mycenaean Bridge?","answers":["Argentina","Sweden","Greece","Poland"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1yt7g2epltn","cat":"music","text":"Which of these albums is by U2?","answers":["Black Sabbath","No Line on the Horizon","Once","Dangerous Woman"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"3gznmj4mth","cat":"games","text":"Which studio developed the video game “Crysis 3”?","answers":["Crytek UK","Blizzard Entertainment","4A Games","Ubisoft Sofia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1ttekyiv9pu","cat":"film","text":"Who directed the film “The Bourne Identity”?","answers":["John Huston","George Miller","Doug Liman","Jean-Jacques Annaud"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"25kf5ozpi2r","cat":"books","text":"Who wrote “Strange Case of Dr Jekyll and Mr Hyde”?","answers":["Ernest Hemingway","Robert Louis Stevenson","Mark Twain","Charlotte Brontë"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"13jmfgicc2e","cat":"science","text":"What is the chemical symbol for flerovium?","answers":["He","Fr","Fl","Rb"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1xejt9nezv1","cat":"maths","text":"What number is MCDLXXX in Roman numerals?","answers":["1537","1480","1454","1538"],"correct":1,"source":"sums","difficulty":2},
+{"id":"25f7dyfbcuf","cat":"stage","text":"Who wrote the music for the musical “Sister Act”?","answers":["Alan Menken","Jerry Herman","Richard O'Brien","Dove Attia"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1u8o6qb1qzd","cat":"art","text":"Who painted “Skull of a Skeleton with Burning Cigarette”?","answers":["René Magritte","Frederic Leighton","Vincent van Gogh","Bronzino"],"correct":2,"source":"wikidata","difficulty":3}
+]

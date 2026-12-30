@@ -1,0 +1,12 @@
+[
+{"id":"25987z8j5jp","cat":"games","text":"Which studio developed the video game “Team Fortress 2”?","answers":["Valve Corporation","Ubisoft Quebec","GSC Game World","Gearbox Software"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1da5ia85qhs","cat":"maths","text":"What comes next? 1, 9, 17, 25, …","answers":["34","26","38","33"],"correct":3,"source":"sums","difficulty":1},
+{"id":"20ryc6ox03k","cat":"science","text":"What is the chemical symbol for scandium?","answers":["Sc","Fm","Mt","Pu"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"luaj1in27m","cat":"sports","text":"What is the home ground of Coritiba F.C.?","answers":["Stadio Friuli","Estádio Couto Pereira","Parc Olympique Lyonnais","Estadio de la Cerámica"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1jm716qlwhe","cat":"music","text":"Who composed the opera “The Tales of Hoffmann”?","answers":["Amilcare Ponchielli","Jacques Offenbach","Uzeyir Hajibeyov","Léo Delibes"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"150typz433q","cat":"film","text":"Who directed the film “When Harry Met Sally”?","answers":["Paul W. S. Anderson","Phyllida Lloyd","Wolfgang Becker","Rob Reiner"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1hokpn15sl","cat":"books","text":"Which of these was written by Snorri Sturluson?","answers":["Suda","The Gambler","Anne of Green Gables","Prose Edda"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1mept738q68","cat":"geography","text":"What is the capital of North Korea?","answers":["Pyongyang","Beijing","Seoul","Tokyo"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"mskz82lyuq","cat":"flags","text":"Which country flies this flag?","answers":["Niger","Mali","Ghana","Sierra Leone"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/sl.svg","fact":"Sierra Leone is in Western Africa. Its capital is Freetown."},
+{"id":"1iiq3o6t49z","cat":"stage","text":"Who wrote the play “Le Bourgeois gentilhomme”?","answers":["Molière","Voltaire","Pierre Corneille","Alfred Jarry"],"correct":0,"source":"wikidata","difficulty":3}
+]

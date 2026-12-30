@@ -1,0 +1,12 @@
+[
+{"id":"1s0oa5753o7","cat":"music","text":"Whose album is “Bleach”?","answers":["Joy Division","Adele","Nirvana","The Beach Boys"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"u90n0kw6nk","cat":"science","text":"What is the chemical symbol for hydrogen?","answers":["Ne","W","Po","H"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"13ak00zhhh5","cat":"film","text":"Who directed the film “The Hours”?","answers":["Stephen Daldry","George Lucas","Robert Benton","Martin Campbell"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"u19i2ydu2s","cat":"games","text":"Which studio developed the video game “Tekken 3”?","answers":["GSC Game World","Namco","Arkane Studios","NetherRealm Studios"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"27eq1w5txa2","cat":"stage","text":"Who wrote the play “Titus Andronicus”?","answers":["Octave Mirbeau","Christopher Marlowe","William Shakespeare","Fernando de Rojas"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"i7ufxhi3hh","cat":"geography","text":"In which country would you find Hofburg Palace?","answers":["Estonia","Portugal","Czech Republic","Austria"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"puzccla5ca","cat":"flags","text":"Which country flies this flag?","answers":["Palau","Samoa","Australia","Tonga"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/au.svg","fact":"Australia is in Australia and New Zealand. Its capital is Canberra."},
+{"id":"13umbil64ms","cat":"books","text":"Who wrote “Works and Days”?","answers":["Herman Melville","Hesiod","Cao Xueqin","Edgar Allan Poe"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"15pgp3q3hun","cat":"space","text":"Which country is the space traveller Laurel Clark from?","answers":["United States","India","Germany","Poland"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"2fmxm8yezid","cat":"art","text":"Who painted “Dante and Virgil in Hell”?","answers":["Andrea Mantegna","Pierre-Auguste Renoir","Giorgione","William-Adolphe Bouguereau"],"correct":3,"source":"wikidata","difficulty":3}
+]

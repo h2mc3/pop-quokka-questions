@@ -1,0 +1,12 @@
+[
+{"id":"1b7c6xu6cz5","cat":"maths","text":"What is 30% of 80?","answers":["12","22","11","24"],"correct":3,"source":"sums","difficulty":1},
+{"id":"myhce3nnny","cat":"film","text":"Which of these films was directed by Marc Forster?","answers":["Quantum of Solace","Scream","Close Encounters of the Third Kind","The Smurfs"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1yziku9uopb","cat":"music","text":"Which of these albums is by Tony Bennett?","answers":["The Doors","Soundtrack From The Film “More”","Cheek to Cheek","...And Justice for All"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1c1lqw25cee","cat":"geography","text":"In which country would you find The Shard?","answers":["United Kingdom","Russia","South Korea","Saudi Arabia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"cmclb38l3y","cat":"games","text":"Which studio developed the video game “Tekken 7”?","answers":["Ready at Dawn","Bandai Namco Entertainment","Warner Bros. Games","Gearbox Software"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1fviodg6ulj","cat":"stage","text":"Who wrote the music for the musical “Love Never Dies”?","answers":["Franz Schubert","Andrew Lloyd Webber","Imogen Heap","Mitch Leigh"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2aouse9domq","cat":"flags","text":"Which country flies this flag?","answers":["Uganda","Zambia","Burundi","Somalia"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/bi.svg","fact":"Burundi is in Eastern Africa. Its capital is Gitega."},
+{"id":"1ppogie0zql","cat":"books","text":"Who wrote “Layla and Majnun”?","answers":["Paul the Apostle","Luo Guanzhong","Nizami Ganjavi","Hesiod"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1olv5wq26tx","cat":"space","text":"Which world does the moon Fornjot orbit?","answers":["Saturn","Earth","Neptune","Eris"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"kap91nj91t","cat":"art","text":"Who painted “The Yellow Christ”?","answers":["Rogier van der Weyden","Paul Gauguin","Pierre-Auguste Renoir","John Everett Millais"],"correct":1,"source":"wikidata","difficulty":3}
+]

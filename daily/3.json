@@ -1,0 +1,12 @@
+[
+{"id":"1atc341a0kp","cat":"film","text":"Who directed the film “Casablanca”?","answers":["Pedro Almodóvar","Michael Curtiz","Alexander Payne","Jonathan Demme"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"24qjrl61bdc","cat":"maths","text":"What is 15% of 180?","answers":["34","27","33","23"],"correct":1,"source":"sums","difficulty":1},
+{"id":"m9fm8u7b0l","cat":"books","text":"Who wrote “Kama Sutra”?","answers":["L. Frank Baum","Vātsyāyana","Leo Tolstoy","Mark the Evangelist"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"28n9wpyuncq","cat":"science","text":"Which element has the symbol Sg?","answers":["Seaborgium","Fluorine","Technetium","Selenium"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"x9k6ctr6s9","cat":"games","text":"Which of these games was developed by Crystal Dynamics?","answers":["Final Fantasy X","Tomb Raider","Half-Life 2: Episode One","Final Fantasy X-2"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"229x33tbhrm","cat":"music","text":"Whose album is “Century Child”?","answers":["Christina Aguilera","Taylor Swift","Nightwish","Led Zeppelin"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"12pxa32ddl6","cat":"stage","text":"Who wrote the play “Tartuffe”?","answers":["Euripides","Eugène Ionesco","Octave Mirbeau","Molière"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"96qp7lh0q5","cat":"geography","text":"In which country would you find Trump World Tower?","answers":["Australia","Kuwait","France","United States"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"dihgo0i6dr","cat":"art","text":"Who painted “The Wounded Angel”?","answers":["Hugo Simberg","Paul Gauguin","Vincent van Gogh","Pablo Picasso"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1e2tinkr85o","cat":"space","text":"Which world does the moon Aitne orbit?","answers":["Eris","Saturn","Jupiter","Earth"],"correct":2,"source":"wikidata","difficulty":3}
+]

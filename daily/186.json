@@ -1,0 +1,12 @@
+[
+{"id":"aiato3qn57","cat":"games","text":"Which of these games was developed by Kiloo?","answers":["Civilization II","FIFA 16","Subway Surfers","Batman: Arkham Asylum"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"6qryk8or8b","cat":"music","text":"Who composed the opera “La Cenerentola”?","answers":["Francesco Cilea","George Gershwin","Gioachino Rossini","Alexander Borodin"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1elxwxbei8p","cat":"film","text":"Which of these films was directed by Stephen Daldry?","answers":["Dune","Breathless","The Reader","Schindler's List"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"n5unuhnhds","cat":"books","text":"Which of these was written by Ben Sira?","answers":["Adventures of Huckleberry Finn","Sirach","Bluebeard","Dead Souls"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"18oe5vlofno","cat":"flags","text":"Which country flies this flag?","answers":["Haiti","Grenada","Trinidad and Tobago","Dominican Republic"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/tt.svg","fact":"Trinidad and Tobago is in Caribbean. Its capital is Port of Spain."},
+{"id":"i3aorji2o8","cat":"maths","text":"What number is MDXLII in Roman numerals?","answers":["1556","1542","1567","1498"],"correct":1,"source":"sums","difficulty":2},
+{"id":"2d9ct1pfrha","cat":"brands","text":"In which country is Mercedes-Benz Group based?","answers":["United States","United Kingdom","Germany","Russia"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"15uzjfohiw2","cat":"motors","text":"Which company made the BMW X4?","answers":["Subaru","Jaguar Cars","Fiat","BMW"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"5yr02f7q2d","cat":"geography","text":"In which country would you find The STRAT Hotel, Casino & SkyPod?","answers":["Sweden","Russia","Brazil","United States"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1to76wwimwi","cat":"stage","text":"Who wrote the music for the musical “Mozart, l'opéra rock”?","answers":["Imogen Heap","Dove Attia","Elton John","Warren Casey"],"correct":1,"source":"wikidata","difficulty":3}
+]

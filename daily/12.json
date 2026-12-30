@@ -1,0 +1,12 @@
+[
+{"id":"735xw2wsaj","cat":"music","text":"Who composed the opera “The Bartered Bride”?","answers":["Bedřich Smetana","Wolfgang Amadeus Mozart","Modest Petrovich Mussorgsky","George Frideric Handel"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"upw7c806cu","cat":"games","text":"Which studio developed the video game “Wii Sports”?","answers":["Nintendo Entertainment Analysis & Development","Gearbox Software","Bandai Namco Entertainment","Treyarch"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2ahre63cuy","cat":"books","text":"Who wrote “The Name of the Rose”?","answers":["Khaled Hosseini","Boris Pasternak","Umberto Eco","Mark Twain"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"17bzo7ohh57","cat":"maths","text":"What number is DCCXIX in Roman numerals?","answers":["768","744","719","710"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1pxphgttojh","cat":"film","text":"Who directed the film “Metropolis”?","answers":["Todd Phillips","Andrew Adamson","Rob Cohen","Fritz Lang"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1xqmrrvi7ig","cat":"geography","text":"Which of these countries shares a land border with Djibouti?","answers":["Somalia","Rwanda","Malawi","Uganda"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"sjhccjugj1","cat":"science","text":"Which element has the symbol Ce?","answers":["Cerium","Vanadium","Erbium","Chromium"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"gxbdp99il9","cat":"stage","text":"Who wrote the play “The Master Builder”?","answers":["Agatha Christie","Alfred Jarry","Henrik Ibsen","Jean-Paul Sartre"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"k78sifex4v","cat":"space","text":"Which world does the moon Metis orbit?","answers":["Earth","Saturn","Eris","Jupiter"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"21gimwveadj","cat":"art","text":"Who painted “The Battle of Anghiari”?","answers":["Leonardo da Vinci","Hans Memling","El Greco","Ilya Repin"],"correct":0,"source":"wikidata","difficulty":3}
+]

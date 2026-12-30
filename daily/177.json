@@ -1,0 +1,12 @@
+[
+{"id":"33drdbnmu6","cat":"music","text":"Whose album is “Femme Fatale”?","answers":["Linkin Park","Britney Spears","The Jimi Hendrix Experience","Green Day"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"zzgdptcnow","cat":"stage","text":"Who wrote the music for the musical “Wicked”?","answers":["Sylvester Levay","Michel Berger","Cyndi Lauper","Stephen Schwartz"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"2a5d5vecsrw","cat":"maths","text":"How many minutes are there in 2 hours and 10 minutes?","answers":["120","140","210","130"],"correct":3,"source":"sums","difficulty":1},
+{"id":"bfsgepcmyv","cat":"film","text":"Who directed the film “For a Few Dollars More”?","answers":["F. W. Murnau","J. J. Abrams","Sergio Leone","Billy Wilder"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1wl8xnjbns3","cat":"games","text":"Which studio developed the video game “The Walking Dead: Season One”?","answers":["Telltale Games","4A Games","Supercell","KnowWonder"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2amihad9jw0","cat":"geography","text":"In which country would you find Terich Mir?","answers":["Slovakia","Italy","Pakistan","Egypt"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"w5oo5ghxth","cat":"books","text":"Which of these was written by Margaret Mitchell?","answers":["The Stranger","Gone with the Wind","First Epistle to Timothy","Heidi"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"21aw6ym295c","cat":"flags","text":"Which country flies this flag?","answers":["Algeria","Libya","Egypt","Tunisia"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/ly.svg","fact":"Libya is in Northern Africa. Its capital is Tripoli."},
+{"id":"w8wk409jln","cat":"space","text":"Which world does the moon Tethys orbit?","answers":["Mars","Neptune","Saturn","Jupiter"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"xj62jubazc","cat":"comics","text":"Who created the comics character Captain Haddock?","answers":["Peyo","Alex Raymond","Hergé","Charles M. Schulz"],"correct":2,"source":"wikidata","difficulty":3}
+]

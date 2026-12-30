@@ -1,0 +1,12 @@
+[
+{"id":"1b740fv3389","cat":"books","text":"Who wrote “The Little Mermaid”?","answers":["anonymous","Edgar Allan Poe","Hans Christian Andersen","Joseph Heller"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"29wprwm54vn","cat":"maths","text":"What is 60% of 340?","answers":["192","200","205","204"],"correct":3,"source":"sums","difficulty":1},
+{"id":"20qtfhmiele","cat":"games","text":"Which of these games was developed by Gameforge?","answers":["Mario Kart Wii","OGame","Valorant","FarmVille"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"28iob9hnx9k","cat":"music","text":"Whose album is “72 Seasons”?","answers":["Metallica","The Doors","U2","Green Day"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"16hu5tvprec","cat":"film","text":"Who directed the film “Lost in Translation”?","answers":["Jon Favreau","Joe Wright","Sofia Coppola","Woody Allen"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"28pnil23axc","cat":"science","text":"Which element has the symbol Lu?","answers":["Lutetium","Sodium","Cadmium","Fluorine"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"r2a69ctwp2","cat":"flags","text":"Which country flies this flag?","answers":["Ecuador","Suriname","Uruguay","Brazil"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/uy.svg","fact":"Uruguay is in South America. Its capital is Montevideo."},
+{"id":"2fdkc90llj0","cat":"stage","text":"Who wrote the play “Phèdre”?","answers":["Octave Mirbeau","Oscar Wilde","Plautus","Jean Racine"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"bnqp9qtd22","cat":"geography","text":"In which country would you find Dudhsagar Falls?","answers":["India","Austria","Guyana","South Africa"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"24ozvvoq4oh","cat":"space","text":"Which world does the moon Janus orbit?","answers":["Jupiter","Mars","Earth","Saturn"],"correct":3,"source":"wikidata","difficulty":3}
+]

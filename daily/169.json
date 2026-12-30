@@ -1,0 +1,12 @@
+[
+{"id":"y1o65qc5y0","cat":"books","text":"Which of these was written by http://www.wikidata.org/.well-known/genid/e2bf450cf2cb0042c5f8242e0ad699cf?","answers":["Twilight","The Ugly Duckling","Second Epistle to Timothy","Harry Potter and the Order of the Phoenix"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1tymc5m4gcg","cat":"science","text":"What is the chemical symbol for gold?","answers":["Au","Ac","Ds","Pa"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"2g12x2l015o","cat":"sports","text":"Which football club plays home games at Maracanã Stadium?","answers":["Clube de Regatas do Flamengo","Swansea City A.F.C.","Athletic Club","Olympique Lyonnais"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"dcl3sgr48q","cat":"music","text":"Who composed the opera “Der Freischütz”?","answers":["Giacomo Meyerbeer","Carl Maria von Weber","Gioachino Rossini","Alban Berg"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"m8kbrckipp","cat":"film","text":"Who directed the film “The Mission”?","answers":["Sergio Leone","Roland Joffé","George Cukor","Ingmar Bergman"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1tyqoplvsi9","cat":"games","text":"Which studio developed the video game “Spacewar!”?","answers":["Insomniac Games","Bungie","Steve Russell","Blizzard North"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"8dpaml7l7c","cat":"geography","text":"In which country would you find Hohensalzburg Fortress?","answers":["Czech Republic","Finland","Austria","Republic of Ireland"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"201kwhxqf22","cat":"maths","text":"What number is DCLXXVII in Roman numerals?","answers":["665","623","737","677"],"correct":3,"source":"sums","difficulty":2},
+{"id":"xmf9d4nh74","cat":"brands","text":"In which country is Škoda Auto based?","answers":["Netherlands","Czech Republic","Finland","Mexico"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1vckuvvws9l","cat":"flags","text":"Which country flies this flag?","answers":["El Salvador","Panama","Honduras","Nicaragua"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/ni.svg","fact":"Nicaragua is in Central America. Its capital is Managua."}
+]

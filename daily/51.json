@@ -1,0 +1,12 @@
+[
+{"id":"2kphzb2dti","cat":"sports","text":"Which football club plays home games at Stade Vélodrome?","answers":["Athletic Club","Wolverhampton Wanderers F.C.","Olympique de Marseille","Nottingham Forest F.C."],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"293zddlgtc4","cat":"science","text":"What is the chemical symbol for phosphorus?","answers":["Lr","Ta","Cd","P"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"11wv9bxxgj8","cat":"books","text":"Which of these was written by Jonathan Swift?","answers":["The Tale of Igor's Campaign","New Moon","Crito","Gulliver's Travels"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2earbdeb44j","cat":"geography","text":"In which country would you find Lake Zurich?","answers":["Switzerland","Kyrgyzstan","Ethiopia","Australia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"665fbodvja","cat":"film","text":"Which of these films was directed by Robert Wise?","answers":["Downfall","The Sound of Music","The Hangover","Scream"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"ibs9v5qg8b","cat":"music","text":"Whose album is “Highway to Hell”?","answers":["Iron Maiden","AC/DC","Britney Spears","One Direction"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1r1cmqw0f43","cat":"games","text":"Which studio developed the video game “The Witcher”?","answers":["CD Projekt RED","Halfbrick Studios","Sulake Corporation","Lionhead Studios"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2792pvlfjnh","cat":"flags","text":"Which country flies this flag?","answers":["Tunisia","Egypt","Morocco","Algeria"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/ma.svg","fact":"Morocco is in Northern Africa. Its capital is Rabat."},
+{"id":"259ep6evife","cat":"stage","text":"Who wrote the music for the musical “Candide”?","answers":["Stephen Schwartz","Sara Bareilles","Marguerite Monnot","Leonard Bernstein"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1ssbss21rjq","cat":"space","text":"Which world does the moon Francisco orbit?","answers":["Earth","Mars","Uranus","Saturn"],"correct":2,"source":"wikidata","difficulty":3}
+]

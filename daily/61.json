@@ -1,0 +1,12 @@
+[
+{"id":"t2gbj1b3w1","cat":"stage","text":"Who wrote the music for the musical “The Sound of Music”?","answers":["Marguerite Monnot","Cyndi Lauper","Richard Rodgers","Jeanine Tesori"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"22ysskkuknr","cat":"maths","text":"What is 15 × 11?","answers":["180","165","175","154"],"correct":1,"source":"sums","difficulty":1},
+{"id":"12om47k40lx","cat":"music","text":"Which of these operas is by Vincenzo Bellini?","answers":["Norma","Don Carlos","Bastien und Bastienne","Semiramide"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"19wzdsnaupq","cat":"film","text":"Who directed the film “Superman Returns”?","answers":["Gabriele Muccino","James Mangold","Peter R. Hunt","Bryan Singer"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"wsw7bf5o00","cat":"games","text":"Which studio developed the video game “New Super Mario Bros. Wii”?","answers":["Obsidian Entertainment","MicroProse","Nintendo Entertainment Analysis & Development","Quantic Dream"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"osieu4c3o6","cat":"books","text":"Who wrote “Almagest”?","answers":["Roald Dahl","Ptolemy","Snorri Sturluson","Hesiod"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"x6tv8sbn3m","cat":"geography","text":"In which country would you find Kalmar Castle?","answers":["Spain","Hungary","Romania","Sweden"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"19ltpab50uj","cat":"flags","text":"Which country flies this flag?","answers":["Seychelles","Rwanda","Mauritius","Mozambique"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/mu.svg","fact":"Mauritius is in Eastern Africa. Its capital is Port Louis."},
+{"id":"v63tziiwna","cat":"science","text":"Which element has the symbol Md?","answers":["Chromium","Meitnerium","Germanium","Mendelevium"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"ipuy0tb5x2","cat":"space","text":"Which country is the space traveller Jack Swigert from?","answers":["Poland","United States","Russia","Canada"],"correct":1,"source":"wikidata","difficulty":3}
+]

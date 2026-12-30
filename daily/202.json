@@ -1,0 +1,12 @@
+[
+{"id":"2f0jyi2hlum","cat":"maths","text":"What comes next? 8, 12, 16, 20, …","answers":["24","33","25","17"],"correct":0,"source":"sums","difficulty":1},
+{"id":"z9vqwdbwup","cat":"film","text":"Who directed the film “The Piano”?","answers":["Lars von Trier","Martin Campbell","Jane Campion","Phyllida Lloyd"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1cn3ndaki2u","cat":"games","text":"Which studio developed the video game “Civilization”?","answers":["Gravity Corporation","MicroProse","Blizzard Entertainment","CD Projekt RED"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2b77bn80rt5","cat":"music","text":"Whose album is “Parachutes”?","answers":["Coldplay","Nirvana","Basshunter","One Direction"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1rzi907f9dm","cat":"books","text":"Who wrote “The Hunchback of Notre Dame”?","answers":["Charles Baudelaire","Victor Hugo","Homer","Christopher Paolini"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"20lye85wpnn","cat":"geography","text":"In which country would you find Abraj Al Bait?","answers":["South Korea","Germany","Saudi Arabia","Russia"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"g5ru3ffesw","cat":"sports","text":"What is the home ground of Udinese Calcio?","answers":["Stadio Friuli","Anfield","San Mamés Stadium","VEB Arena"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"jicb0tiqv4","cat":"flags","text":"Which country flies this flag?","answers":["Comoros","Uganda","Seychelles","Madagascar"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/km.svg","fact":"Comoros is in Eastern Africa. Its capital is Moroni."},
+{"id":"1bru6irv3a2","cat":"motors","text":"Which company made the Chrysler PT Cruiser?","answers":["Stellantis North America","Porsche","DeLorean Motor Company","AvtoVAZ"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2d0xomtju5d","cat":"art","text":"Who painted “Transfiguration”?","answers":["Henry Fuseli","Raphael","Ivan Kramskoi","Pierre-Auguste Renoir"],"correct":1,"source":"wikidata","difficulty":3}
+]

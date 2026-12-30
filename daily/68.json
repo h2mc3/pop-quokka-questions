@@ -1,0 +1,12 @@
+[
+{"id":"1bevzwo46jd","cat":"games","text":"Which studio developed the video game “Super Mario Bros.”?","answers":["CD Projekt RED","Maxis","Nintendo Entertainment Analysis & Development","Rocksteady Studios"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1br9oudfvdp","cat":"film","text":"Which of these films was directed by Doug Liman?","answers":["The Devil Wears Prada","A Streetcar Named Desire","Charlie and the Chocolate Factory","The Bourne Identity"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"z1tqq4sill","cat":"music","text":"Who composed the opera “Gianni Schicchi”?","answers":["Pietro Mascagni","Giacomo Puccini","Alban Berg","Dmitri Shostakovich"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"w0clnn786b","cat":"geography","text":"What is the capital of the Central African Republic?","answers":["Yaoundé","Bangui","N'Djamena","Malabo"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"odolp0f5y","cat":"books","text":"Who wrote “The Adventures of Tom Sawyer”?","answers":["Mark Twain","Jaroslav Hašek","James Joyce","Dante Alighieri"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1mz1r16td7z","cat":"science","text":"Which element has the symbol Tm?","answers":["Flerovium","Thulium","Protactinium","Rubidium"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1bum3uoufam","cat":"flags","text":"Which country flies this flag?","answers":["Slovenia","Austria","Czechia","Hungary"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/hu.svg","fact":"Hungary is in Central Europe. Its capital is Budapest."},
+{"id":"13bsj5w5385","cat":"art","text":"Who painted “Olympia”?","answers":["Jean-François Millet","Paul Gauguin","Édouard Manet","Grant Wood"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"27vpzgnk19g","cat":"space","text":"Which world does the moon Bergelmir orbit?","answers":["Makemake","Mars","Saturn","Neptune"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1zd6z9i2hxf","cat":"stage","text":"Who wrote the play “The Mandrake”?","answers":["Edward Albee","Johann Wolfgang von Goethe","Anton Chekhov","Niccolò Machiavelli"],"correct":3,"source":"wikidata","difficulty":3}
+]

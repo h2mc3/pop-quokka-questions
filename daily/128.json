@@ -1,0 +1,12 @@
+[
+{"id":"jj7z34699l","cat":"maths","text":"How many minutes are there in 1 hour and 25 minutes?","answers":["95","85","125","75"],"correct":1,"source":"sums","difficulty":1},
+{"id":"1b80catv9x0","cat":"games","text":"Which studio developed the video game “Pro Evolution Soccer 2011”?","answers":["Spicy Horse","Hidden Path Entertainment","Namco","Konami"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"s3liw9vgms","cat":"film","text":"Who directed the film “Planet of the Apes”?","answers":["Francis Lawrence","Carol Reed","Tim Burton","Ridley Scott"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1j2ogkelizb","cat":"music","text":"Who composed the opera “The Merry Widow”?","answers":["Sergei Prokofiev","Franz Lehár","Béla Bartók","Gioachino Rossini"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"178mfwnh55c","cat":"science","text":"What is the chemical symbol for gadolinium?","answers":["Sc","P","Ge","Gd"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"l2gk79o5az","cat":"geography","text":"Skopje is the capital of which country?","answers":["Croatia","North Macedonia","Serbia","Bosnia and Herzegovina"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"q5ovtxhk2g","cat":"books","text":"Which of these was written by Mao Zedong?","answers":["The Sun Also Rises","The Metamorphosis","Quotations from Chairman Mao Tse-tung","Eragon"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1hnyvezatjd","cat":"stage","text":"Who wrote the music for the musical “The Boy from Oz”?","answers":["Tom Kitt","Kevin Murphy","Jonathan Larson","Peter Allen"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"d4o9y0sd6v","cat":"space","text":"Which world does the moon S/2003 J 4 orbit?","answers":["Earth","Jupiter","Mars","Haumea"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"19nssrc4wag","cat":"art","text":"Who painted “The Tempest”?","answers":["Hugo Simberg","Giorgione","Paolo Veronese","Andrea Mantegna"],"correct":1,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"2fmjxmet6pr","cat":"film","text":"Which of these films was directed by Guy Hamilton?","answers":["The Lost World: Jurassic Park","The Devil Wears Prada","Indiana Jones and the Last Crusade","Diamonds Are Forever"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"13knu5abcv","cat":"books","text":"Who wrote “The Alchemist”?","answers":["Paulo Coelho","Mario Puzo","L. Frank Baum","Alexandre Dumas"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"avxknxndge","cat":"music","text":"Who composed the opera “Leyli and Majnun”?","answers":["Giacomo Puccini","Franz Lehár","Uzeyir Hajibeyov","Bedřich Smetana"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"13fi5h4src6","cat":"geography","text":"In which country would you find Buda Castle?","answers":["Hungary","Finland","Belarus","United Kingdom"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"17snathjct1","cat":"stage","text":"Who wrote the play “The Miser”?","answers":["Molière","Alexander Pushkin","Aeschylus","Plautus"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"ay73d5bgqq","cat":"science","text":"Which element has the symbol At?","answers":["Lutetium","Astatine","Beryllium","Lawrencium"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1bgfuboxbtx","cat":"flags","text":"Which country flies this flag?","answers":["Canada","El Salvador","Costa Rica","Guyana"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/ca.svg","fact":"Canada is in North America. Its capital is Ottawa."},
+{"id":"ea19f7feo4","cat":"games","text":"Which studio developed the video game “FIFA 17”?","answers":["EA Vancouver","CD Projekt RED","Monolith Soft Inc.","Linden Lab"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1ij1i64y9zj","cat":"art","text":"Who painted “The Night Café”?","answers":["John Constable","Francisco Goya","Titian","Vincent van Gogh"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1ot8bc9vhth","cat":"space","text":"Which world does the moon Neso orbit?","answers":["Uranus","Eris","Saturn","Neptune"],"correct":3,"source":"wikidata","difficulty":3}
+]

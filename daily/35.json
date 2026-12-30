@@ -1,0 +1,12 @@
+[
+{"id":"1900cdzdf96","cat":"music","text":"Who composed the opera “Rigoletto”?","answers":["Béla Bartók","Amilcare Ponchielli","Giuseppe Verdi","Gioachino Rossini"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"2vhomylnif","cat":"film","text":"Which of these films was directed by Bryan Singer?","answers":["Bruce Almighty","Valkyrie","Gran Torino","Twilight"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1lvkmsuhcl8","cat":"geography","text":"In which country would you find Mount Emei?","answers":["China","Pakistan","Ecuador","Cameroon"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"95mk9iuj1","cat":"games","text":"Which studio developed the video game “Assassin's Creed Syndicate”?","answers":["Bioware","Insomniac Games","Stainless Steel Studios","Ubisoft Quebec"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"kr9m2epumq","cat":"flags","text":"Which country flies this flag?","answers":["Belarus","Moldova","Russia","Ukraine"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/ua.svg","fact":"Ukraine is in Eastern Europe. Its capital is Kyiv."},
+{"id":"11uamzxv57b","cat":"science","text":"Which element has the symbol Dy?","answers":["Copernicium","Chromium","Iridium","Dysprosium"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"6jytqe7f4h","cat":"books","text":"Which of these was written by Chanakya?","answers":["Arthashastra","The Romance of the Three Kingdoms","Twilight","The Red and the Black"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"ev8rif3pof","cat":"stage","text":"Who wrote the play “The Two Noble Kinsmen”?","answers":["William Shakespeare","Pierre Corneille","Molière","Alfred Jarry"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"15qyr5d4a5o","cat":"space","text":"Which world does the moon Herse orbit?","answers":["Jupiter","Mars","Neptune","Haumea"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1n07e990xtx","cat":"art","text":"Who painted “The Marriage of the Virgin”?","answers":["Raphael","Andrea Mantegna","J. M. W. Turner","Bronzino"],"correct":0,"source":"wikidata","difficulty":3}
+]

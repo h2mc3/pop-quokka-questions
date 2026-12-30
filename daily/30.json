@@ -1,0 +1,12 @@
+[
+{"id":"9xqec1iuur","cat":"science","text":"What is the chemical symbol for krypton?","answers":["Br","Rb","Pa","Kr"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"11rntl4pr8c","cat":"film","text":"Which of these films was directed by Frank Capra?","answers":["The Godfather","Mission: Impossible 2","It's a Wonderful Life","The Last Samurai"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"ns8wqcsalc","cat":"games","text":"Which of these games was developed by Supercell?","answers":["Pokémon Emerald","Fate/stay night","Hay Day","Valorant"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"su93tl2xsm","cat":"maths","text":"What is the square root of 576?","answers":["28","24","27","20"],"correct":1,"source":"sums","difficulty":2},
+{"id":"29i75ck03y6","cat":"music","text":"Whose album is “Strange Days”?","answers":["Basshunter","Michael Jackson","Katy Perry","The Doors"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"25i7suj6ah7","cat":"flags","text":"Which country flies this flag?","answers":["Venezuela","Bolivia","Peru","Ecuador"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/ve.svg","fact":"Venezuela is in South America. Its capital is Caracas."},
+{"id":"h7cf3nl2jc","cat":"space","text":"Which country is the space traveller Mae Jemison from?","answers":["Hungary","United States","Canada","Japan"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"i11f85vxf5","cat":"stage","text":"Who wrote the play “Herakles”?","answers":["Sophocles","Alfred Jarry","Euripides","Peter Shaffer"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"wjmls9k9zk","cat":"art","text":"Who painted “Judith Beheading Holofernes”?","answers":["Pieter Bruegel the Elder","Frederic Leighton","Pablo Picasso","Caravaggio"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"2dsyqvlknn8","cat":"geography","text":"In which country would you find Písek Stone Bridge?","answers":["Czech Republic","Russia","United Kingdom","Bangladesh"],"correct":0,"source":"wikidata","difficulty":3}
+]

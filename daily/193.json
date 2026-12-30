@@ -1,0 +1,12 @@
+[
+{"id":"nqeot1r6fe","cat":"music","text":"Which of these operas is by Giacomo Puccini?","answers":["Tosca","Bluebeard's Castle","La Cenerentola","Orfeo ed Euridice"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"894qukzifd","cat":"maths","text":"What is 30% of 180?","answers":["41","65","51","54"],"correct":3,"source":"sums","difficulty":1},
+{"id":"1cjn49hewpq","cat":"film","text":"Who directed the film “2012”?","answers":["Stanley Kubrick","Roland Emmerich","George Lucas","F. W. Murnau"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1s440tjx1sd","cat":"books","text":"Who wrote “A Tale of Two Cities”?","answers":["Charles Dickens","Paul the Apostle","Moses","Hitler"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"paqj96ugjz","cat":"games","text":"Which studio developed the video game “Mario Kart: Double Dash”?","answers":["Mojang Studios","Firaxis Games","Nintendo Entertainment Analysis & Development","KnowWonder"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1vgbzz0sane","cat":"geography","text":"In which country would you find Leeds Castle?","answers":["Norway","United Kingdom","Turkey","Spain"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2abxz54u857","cat":"flags","text":"Which country flies this flag?","answers":["Spain","Andorra","Greece","Italy"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/it.svg","fact":"Italy is in Southern Europe. Its capital is Rome."},
+{"id":"tyqcr8m2lw","cat":"motors","text":"Which company made the BMW 3 Series?","answers":["BMW","Hyundai Motor Company","Lamborghini","Toyota"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1e6hlbpkvk0","cat":"stage","text":"Who wrote the play “The Government Inspector”?","answers":["Nikolai Gogol","Molière","Jean Racine","Maxim Gorky"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"qr0pumiej7","cat":"art","text":"Who painted “The Wedding at Cana”?","answers":["Karl Bryullov","John Constable","John Everett Millais","Paolo Veronese"],"correct":3,"source":"wikidata","difficulty":3}
+]

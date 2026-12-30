@@ -1,0 +1,12 @@
+[
+{"id":"27h7x2366pc","cat":"music","text":"Whose album is “Meteora”?","answers":["Linkin Park","Kiss","Adele","Coldplay"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1bbwoihmagr","cat":"science","text":"What is the chemical symbol for barium?","answers":["Ba","Na","Pu","K"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"eoyy5cvyti","cat":"games","text":"Which studio developed the video game “Half-Life: Opposing Force”?","answers":["Nintendo Entertainment Analysis & Development","Quantic Dream","Gearbox Software","Bungie"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"5srxcojs62","cat":"film","text":"Which of these films was directed by Akira Kurosawa?","answers":["Rashomon","Jackie Brown","The Proposal","Sherlock Holmes"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"23p7rxb5iq0","cat":"books","text":"Who wrote “Jane Eyre”?","answers":["Moses","Suzanne Collins","William Shakespeare","Charlotte Brontë"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1za6c91a1zd","cat":"flags","text":"Which country flies this flag?","answers":["Switzerland","Liechtenstein","Germany","Monaco"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/ch.svg","fact":"Switzerland is in Western Europe. Its capital is Bern."},
+{"id":"2aqcodast7","cat":"geography","text":"In which country would you find Aon Center?","answers":["United States","Japan","United Kingdom","Australia"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"2br29r3j4wq","cat":"stage","text":"Who wrote the play “Henry VI, Part 2”?","answers":["Alfred Jarry","Bertolt Brecht","William Shakespeare","Rafeeq Mangalassery"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"g39jaf4e0a","cat":"space","text":"Which world does the moon Callirrhoe orbit?","answers":["Jupiter","Haumea","Neptune","Uranus"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"r0gi3cnd5i","cat":"maths","text":"What is 19 in binary?","answers":["10011","10010","10101","10100"],"correct":0,"source":"sums","difficulty":3}
+]

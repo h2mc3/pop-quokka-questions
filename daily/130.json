@@ -1,0 +1,12 @@
+[
+{"id":"15fp2d2z6h","cat":"maths","text":"What comes next? 7, 9, 11, 13, …","answers":["14","15","11","23"],"correct":1,"source":"sums","difficulty":1},
+{"id":"1xn71ds9j74","cat":"sports","text":"Which football club plays home games at Waldstadion?","answers":["Inter Milan","SS Lazio","SV Werder Bremen","Eintracht Frankfurt"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"12bvrny80v8","cat":"books","text":"Which of these was written by Julius Caesar?","answers":["Didache","Catch-22","Commentarii de Bello Gallico","Bluebeard"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"f13towvjd5","cat":"music","text":"Which of these operas is by Béla Bartók?","answers":["Così fan tutte","Bluebeard's Castle","Iphigénie en Tauride","Manon"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"ffztx1iscn","cat":"games","text":"Which studio developed the video game “Civilization VI”?","answers":["Creative Assembly","Firaxis Games","Sonic Team","Lionhead Studios"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1cwhlkebs7l","cat":"film","text":"Which of these films was directed by Gabriele Muccino?","answers":["Sweeney Todd: The Demon Barber of Fleet Street","Bruce Almighty","The Pursuit of Happyness","Cast Away"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"kcu499if5o","cat":"geography","text":"In which country would you find 23 Marina?","answers":["France","United States","United Arab Emirates","Kuwait"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"qifbnl47zs","cat":"stage","text":"Who wrote the play “Ghosts”?","answers":["August Strindberg","Henrik Ibsen","Peter Shaffer","Fernando de Rojas"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1zlqjnod9iu","cat":"art","text":"Who painted “The Sea of Ice”?","answers":["El Greco","John William Waterhouse","Caspar David Friedrich","Artemisia Gentileschi"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1mstqxmvyn0","cat":"space","text":"Which world does the moon Paaliaq orbit?","answers":["Jupiter","Eris","Uranus","Saturn"],"correct":3,"source":"wikidata","difficulty":3}
+]

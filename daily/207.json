@@ -1,0 +1,12 @@
+[
+{"id":"fdbbda72bk","cat":"science","text":"Which element has the symbol Mg?","answers":["Fermium","Magnesium","Samarium","Iridium"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"fo0zv17zd4","cat":"maths","text":"What is 11 × 8?","answers":["88","99","80","98"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1f2911owp4i","cat":"film","text":"Who directed the film “Amarcord”?","answers":["Wes Craven","Federico Fellini","Fred Zinnemann","Sidney Lumet"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"28juoz1ia3q","cat":"games","text":"Which studio developed the video game “Grim Fandango”?","answers":["SCS Software","Lucasfilm Games","Game Freak","Obsidian Entertainment"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"ohbswuvb5m","cat":"music","text":"Who composed the opera “Der Schauspieldirektor”?","answers":["Giovanni Battista Pergolesi","Johann Christoph Pepusch","Wolfgang Amadeus Mozart","Amilcare Ponchielli"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"14q6pbdr8xb","cat":"books","text":"Who wrote “Snow White”?","answers":["Brothers Grimm","Nestor the Chronicler","Stephen Hawking","F. Scott Fitzgerald"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"14ikc7pmfs","cat":"comics","text":"Who created the comics character Scrooge McDuck?","answers":["Naoto Ohshima","Miguel de Cervantes","Robert Kanigher","Carl Barks"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"cqrun2vnut","cat":"geography","text":"In which country would you find Plaza Hotel?","answers":["Russia","Azerbaijan","United States","Saudi Arabia"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"18mmyhrb8aa","cat":"space","text":"Which world does the moon Kallichore orbit?","answers":["Saturn","Jupiter","Makemake","Uranus"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"blym3d8tcy","cat":"art","text":"Who painted “Where Do We Come From? What Are We? Where Are We Going?”?","answers":["Ilya Repin","Paul Gauguin","El Greco","Pablo Picasso"],"correct":1,"source":"wikidata","difficulty":3}
+]

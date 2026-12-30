@@ -1,0 +1,12 @@
+[
+{"id":"1dvgj6jjc9b","cat":"science","text":"Which element has the symbol Fr?","answers":["Ruthenium","Radon","Sodium","Francium"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1xtkixfe9r6","cat":"film","text":"Who directed the film “The Twilight Saga: Breaking Dawn – Part 1”?","answers":["Justin Lin","Tom Tykwer","Bill Condon","Robert Benton"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1i6ij6jq0l2","cat":"music","text":"Whose album is “Paranoid”?","answers":["One Direction","Linkin Park","Eminem","Black Sabbath"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"29ve60yr8q0","cat":"geography","text":"In which country would you find Kamianets-Podilskyi Castle?","answers":["Estonia","Poland","Spain","Ukraine"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"wymb037dgw","cat":"books","text":"Which of these was written by Charlotte Brontë?","answers":["The Mysterious Island","Gospel of Mark","Jane Eyre","The Unbearable Lightness of Being"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"11i8446xcuj","cat":"stage","text":"Who wrote the music for the musical “Annie”?","answers":["Charles Strouse","Henry Krieger","Marvin Hamlisch","Cyndi Lauper"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2ba7au1ax7g","cat":"sports","text":"What is the home ground of West Bromwich Albion F.C.?","answers":["The Hawthorns","Mestalla Stadium","Bernabéu","Leicester City Stadium"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"ioaegamzn9","cat":"games","text":"In what year did the video game “FIFA 18” first come out?","answers":["2021","2022","2017","2016"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"j8k498eolr","cat":"space","text":"Which world does the moon S/2007 S 2 orbit?","answers":["Haumea","Earth","Makemake","Saturn"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"zye06nfpc1","cat":"art","text":"Who painted “The Oath of the Horatii”?","answers":["Jacques-Louis David","Claude Monet","Giorgione","Joseph Wright of Derby"],"correct":0,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"ktqxlui6qu","cat":"music","text":"Whose album is “Help!”?","answers":["Led Zeppelin","The Beatles","Ariana Grande","Kiss"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"j9fcieohxa","cat":"sports","text":"Which football club plays home games at Anfield?","answers":["Liverpool F.C.","SS Lazio","Aston Villa F.C.","FK Kauno Žalgiris"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1jkhhk0doiz","cat":"science","text":"Who is credited with discovering the element terbium?","answers":["Yuri Oganessian","Carl Gustaf Mosander","Karl Ernst Claus","Humphry Davy"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"zh75bkw572","cat":"film","text":"Who directed the film “Resident Evil: Apocalypse”?","answers":["Cameron Crowe","Martin Scorsese","Alexander Witt","Lewis Gilbert"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"tspf55tjzm","cat":"games","text":"Which of these games was developed by Ubisoft Sofia?","answers":["Assassin's Creed Rogue","Mario Kart 8","Ikariam","Myst"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"19viiwojkoc","cat":"motors","text":"Which company made the Chevrolet Silverado?","answers":["General Motors","Volvo Cars","GAZ","BMW"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"uvcei5p3x7","cat":"stage","text":"Who wrote the music for the musical “Show Boat”?","answers":["Imogen Heap","Jerome Kern","Dove Attia","Tim Minchin"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"112w53jy28x","cat":"art","text":"Who painted “Luncheon on the Grass”?","answers":["El Greco","Sandro Botticelli","Édouard Manet","Parmigianino"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"srjxutccon","cat":"books","text":"Who wrote “Demons”?","answers":["Harriet Beecher Stowe","H. G. Wells","Fyodor Dostoyevsky","Nizami Ganjavi"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"m7gyq9kfox","cat":"geography","text":"In which country would you find Arslanagić Bridge?","answers":["Greece","Japan","Bosnia and Herzegovina","India"],"correct":2,"source":"wikidata","difficulty":3}
+]

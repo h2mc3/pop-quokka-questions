@@ -1,0 +1,12 @@
+[
+{"id":"21cd7hdsvsp","cat":"maths","text":"How many minutes are there in 2 hours and 35 minutes?","answers":["235","155","165","145"],"correct":1,"source":"sums","difficulty":1},
+{"id":"loc8wenuf6","cat":"science","text":"What is the chemical symbol for nickel?","answers":["S","Ni","K","O"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"2g2ddejgcgi","cat":"film","text":"Who directed the film “Resident Evil”?","answers":["Paul W. S. Anderson","Neill Blomkamp","Sergio Leone","Simon West"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"22exeb9gxv6","cat":"games","text":"Which studio developed the video game “OGame”?","answers":["Linden Lab","Supercell","Gameforge","Midway Games"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1gkt7pfotx9","cat":"geography","text":"In which country would you find Shanhai Pass?","answers":["China","Slovenia","Portugal","Norway"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"hxnjske3dm","cat":"music","text":"Which of these operas is by Carl Maria von Weber?","answers":["Alceste","Der Freischütz","Orfeo ed Euridice","Dido and Aeneas"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1et2cc70h0t","cat":"books","text":"Which of these was written by Karl Marx?","answers":["Epistle to the Ephesians","Book of Revelation","The Time Machine","Capital: A Critique of Political Economy"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"182361drg2k","cat":"stage","text":"Who wrote the play “Much Ado About Nothing”?","answers":["William Shakespeare","Arthur Miller","Jean Racine","Karel Čapek"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1z048e32jab","cat":"space","text":"Which country is the space traveller Charles Bolden from?","answers":["United States","Israel","Germany","Russia"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1l90kau37zi","cat":"art","text":"Who painted “The Calling of Saint Matthew”?","answers":["René Magritte","Joseph Wright of Derby","Caravaggio","Hugo Simberg"],"correct":2,"source":"wikidata","difficulty":3}
+]

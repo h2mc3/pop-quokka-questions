@@ -1,0 +1,12 @@
+[
+{"id":"6y19dtmnbe","cat":"science","text":"What is the chemical symbol for carbon?","answers":["Rh","Rb","La","C"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"plpolvjahp","cat":"music","text":"Who composed the opera “A Life for the Tsar”?","answers":["Henry Purcell","Dmitri Shostakovich","Michael Glinka","Amilcare Ponchielli"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"zirzdsyr1l","cat":"books","text":"Who wrote “The Plague”?","answers":["Margaret Mitchell","Roald Dahl","John Milton","Albert Camus"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1zudfauggt9","cat":"games","text":"Which studio developed the video game “Need for Speed: Carbon”?","answers":["EA Vancouver","Rocksteady Studios","Konami","Irrational Games"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2aj9mg422s6","cat":"film","text":"Which of these films was directed by Ang Lee?","answers":["Dune","Crouching Tiger, Hidden Dragon","The Expendables 2","Planet of the Apes"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1y0erhmu0mt","cat":"geography","text":"In which country would you find Aljafería?","answers":["Austria","Spain","Belarus","Lithuania"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"zemfq0k2j9","cat":"sports","text":"What is the home ground of Burnley F.C.?","answers":["The Hawthorns","Johan Cruyff Arena","Turf Moor","Hill Dickinson Stadium"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"10c6rfc1gum","cat":"flags","text":"Which country flies this flag?","answers":["Nigeria","Gambia","Ghana","Guinea"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/ng.svg","fact":"Nigeria is in Western Africa. Its capital is Abuja."},
+{"id":"gjjvc9t6ah","cat":"motors","text":"Which company made the Smart Fortwo?","answers":["Honda","Škoda Auto","Mercedes-Benz Group","Nissan"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2brcxbpupky","cat":"art","text":"Who painted “Portrait of a Young Girl”?","answers":["Hugo Simberg","Petrus Christus","Emanuel Leutze","Rembrandt"],"correct":1,"source":"wikidata","difficulty":3}
+]

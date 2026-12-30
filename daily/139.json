@@ -1,0 +1,12 @@
+[
+{"id":"1sq8p2vlopb","cat":"sports","text":"What is the home ground of Palermo F.C.?","answers":["Liberty Stadium","Volkswagen Arena","Estadio de la Cerámica","Stadio Renzo Barbera"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"126dpock6ve","cat":"games","text":"Which studio developed the video game “Fruit Ninja”?","answers":["Halfbrick Studios","Garena","Disney Online Studios Canada","Clover Studio"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"8izct5k3n3","cat":"music","text":"Which of these operas is by Christoph Willibald von Gluck?","answers":["Iphigénie en Tauride","La clemenza di Tito","La finta giardiniera","The Queen of Spades"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"inn79hikio","cat":"film","text":"Who directed the film “Into the Wild”?","answers":["Todd Phillips","Sean Penn","Cameron Crowe","M. Night Shyamalan"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"8wlad0y0t6","cat":"science","text":"Which element has the symbol Es?","answers":["Niobium","Nobelium","Einsteinium","Terbium"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"m145yn4wep","cat":"geography","text":"In which country would you find Riga Castle?","answers":["Germany","United Kingdom","Latvia","Belarus"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2eqsijph95x","cat":"books","text":"Who wrote “The Little Match Girl”?","answers":["Robert Louis Stevenson","Hans Christian Andersen","William Shakespeare","Mao Zedong"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1f4kv04xopm","cat":"art","text":"Who painted “A Bar at the Folies-Bergère”?","answers":["John William Waterhouse","Francisco Goya","Hans Holbein the Younger","Édouard Manet"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"an8xi5dzpb","cat":"space","text":"Which world does the moon S/2003 J 10 orbit?","answers":["Eris","Earth","Saturn","Jupiter"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1vy9abnr6rl","cat":"stage","text":"Who wrote the play “Miles gloriosus”?","answers":["Tom Stoppard","Alexander Griboyedov","Plautus","Pierre-Augustin de Beaumarchais"],"correct":2,"source":"wikidata","difficulty":3}
+]

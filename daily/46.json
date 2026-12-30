@@ -1,0 +1,12 @@
+[
+{"id":"247nj49ziah","cat":"sports","text":"What is the home ground of AS Roma?","answers":["Stadio Olimpico","Stadio Renato Dall'Ara","Liberty Stadium","Maracanã Stadium"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1ht80am9t0r","cat":"games","text":"Which studio developed the video game “Mass Effect 2”?","answers":["Naughty Dog","Obsidian Entertainment","Creative Assembly","Bioware"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"18hgzvrl9pi","cat":"music","text":"Who composed the opera “Lucia di Lammermoor”?","answers":["Camille Saint-Saëns","Michael Glinka","Franz Lehár","Gaetano Donizetti"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"y75llrrhai","cat":"film","text":"Who directed the film “Stargate”?","answers":["Steven Spielberg","Guy Ritchie","Carol Reed","Roland Emmerich"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"141bwvd34qv","cat":"books","text":"Who wrote “The Lion, the Witch, and the Wardrobe”?","answers":["C. S. Lewis","Anne Frank","Murasaki Shikibu","Franz Kafka"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"s4r9kp92xz","cat":"geography","text":"Basseterre is the capital of which country?","answers":["Haiti","Jamaica","Saint Kitts and Nevis","Antigua and Barbuda"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1bfpnr6rz0t","cat":"maths","text":"What is the square root of 121?","answers":["7","12","15","11"],"correct":3,"source":"sums","difficulty":2},
+{"id":"1ryulqf9p5f","cat":"science","text":"What is the chemical symbol for ytterbium?","answers":["Yb","Tb","Ho","Sg"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1eskhq4xjq8","cat":"stage","text":"Who wrote the play “The Seagull”?","answers":["George Bernard Shaw","John Gay","Anton Chekhov","Euripides"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"175e4vvy7u3","cat":"art","text":"Who painted “The Elevation of the Cross”?","answers":["Peter Paul Rubens","Eugène Delacroix","Georges Seurat","Pablo Picasso"],"correct":0,"source":"wikidata","difficulty":3}
+]

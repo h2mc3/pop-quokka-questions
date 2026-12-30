@@ -1,0 +1,12 @@
+[
+{"id":"o6ccq9nh85","cat":"maths","text":"What is 6 × 13?","answers":["88","65","78","84"],"correct":2,"source":"sums","difficulty":1},
+{"id":"26hkap6on9t","cat":"science","text":"Which element has the symbol He?","answers":["Hafnium","Helium","Meitnerium","Aluminium"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1awt7nb9fsd","cat":"books","text":"Which of these was written by Vladimir Nabokov?","answers":["The Romance of the Three Kingdoms","A Study in Scarlet","Epistle to Titus","Lolita"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"fmh1wltrwe","cat":"music","text":"Whose album is “By the Way”?","answers":["Green Day","Katy Perry","Red Hot Chili Peppers","System of a Down"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"c5b7qca99b","cat":"film","text":"Who directed the film “Scarface”?","answers":["Brian De Palma","John Hughes","Paul Verhoeven","Paul Greengrass"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"18ngf10e74a","cat":"games","text":"Which of these games was developed by Criterion Games?","answers":["Half-Life 2: Episode Two","Harry Potter and the Philosopher's Stone","Ikariam","Need for Speed: Most Wanted"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"gwwsmv0o4h","cat":"geography","text":"In which country would you find Mount Tai?","answers":["Kenya","Greece","United Kingdom","China"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"4xj6q7xosh","cat":"flags","text":"Which country flies this flag?","answers":["Cyprus","Andorra","San Marino","Malta"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/ad.svg","fact":"Andorra is in Southern Europe. Its capital is Andorra la Vella."},
+{"id":"20cvsw07nxk","cat":"stage","text":"Who wrote the play “Les Précieuses ridicules”?","answers":["Edmond Rostand","Menander","Molière","Shudraka"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1v2r2e1a3h8","cat":"art","text":"Who painted “Bal du moulin de la Galette”?","answers":["Caspar David Friedrich","Grant Wood","Henri Rousseau","Pierre-Auguste Renoir"],"correct":3,"source":"wikidata","difficulty":3}
+]

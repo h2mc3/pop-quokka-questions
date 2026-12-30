@@ -1,0 +1,12 @@
+[
+{"id":"c2cqhw23m1","cat":"books","text":"Which of these was written by Virgil?","answers":["Frankenstein; or, The Modern Prometheus","Aeneid","Siddhartha","Ivanhoe"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"14fvvtlrltm","cat":"science","text":"Which element has the symbol Ne?","answers":["Niobium","Lanthanum","Astatine","Neon"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"17jkhiui1jl","cat":"music","text":"Who composed the opera “La finta semplice”?","answers":["Giacomo Puccini","Giovanni Battista Pergolesi","Christoph Willibald von Gluck","Wolfgang Amadeus Mozart"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"6eu0b3cfa6","cat":"geography","text":"In which country would you find Castle of Saint George?","answers":["Finland","Greece","Portugal","Turkey"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1wjo4q9ffo0","cat":"film","text":"Who directed the film “The Descendants”?","answers":["Dennis Hopper","Alexander Payne","Sean Penn","Werner Herzog"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"28225zw8j44","cat":"art","text":"Who painted “The Anatomy Lesson of Dr. Nicolaes Tulp”?","answers":["Rembrandt","Paul Gauguin","Titian","Vincent van Gogh"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"zex355u7au","cat":"maths","text":"What is the square root of 625?","answers":["27","22","21","25"],"correct":3,"source":"sums","difficulty":2},
+{"id":"ht73j5x3yq","cat":"games","text":"In what year did the video game “God of War II” first come out?","answers":["2012","2003","2007","2009"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1624ngqzo1x","cat":"stage","text":"Who wrote the play “The Caucasian Chalk Circle”?","answers":["Tennessee Williams","Voltaire","Bertolt Brecht","Peter Shaffer"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"20doyvnew2n","cat":"space","text":"Which world does the moon Eurydome orbit?","answers":["Saturn","Earth","Jupiter","Mars"],"correct":2,"source":"wikidata","difficulty":3}
+]

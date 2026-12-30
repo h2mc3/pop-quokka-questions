@@ -1,0 +1,12 @@
+[
+{"id":"1uo6c2ktboa","cat":"film","text":"Who directed the film “Lawrence of Arabia”?","answers":["David Lean","Neill Blomkamp","F. W. Murnau","Fritz Lang"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"29copt3kbt6","cat":"music","text":"Whose album is “Jazz”?","answers":["Amy Winehouse","Nightwish","Sex Pistols","Queen"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"qauggt5ctt","cat":"science","text":"Which element has the symbol Na?","answers":["Titanium","Rhenium","Krypton","Sodium"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"29fbdfdmpa7","cat":"maths","text":"How many minutes are there in 1 hour and 10 minutes?","answers":["80","70","60","110"],"correct":1,"source":"sums","difficulty":1},
+{"id":"zmgcgb3z1f","cat":"games","text":"Which studio developed the video game “Sekiro: Shadows Die Twice”?","answers":["Nintendo Entertainment Analysis & Development","Creative Assembly","FromSoftware","Firaxis Games"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1oaw5u6p78z","cat":"geography","text":"Beijing is the capital of which country?","answers":["South Korea","Mongolia","China","North Korea"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"6u8f5lxhlb","cat":"books","text":"Which of these was written by Laozi?","answers":["The Emperor's New Clothes","Robinson Crusoe","Book of Revelation","Tao Te Ching"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"49bjsh1mr0","cat":"art","text":"Who painted “The Yellow House”?","answers":["Ilya Repin","Vincent van Gogh","Caspar David Friedrich","Peter Paul Rubens"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"7unnx0bft3","cat":"space","text":"Which world does the moon S/2003 J 18 orbit?","answers":["Saturn","Mars","Earth","Jupiter"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"2etl7apxi2n","cat":"stage","text":"Who wrote the play “Plutus”?","answers":["Voltaire","Aristophanes","Eve Ensler","Henrik Ibsen"],"correct":1,"source":"wikidata","difficulty":3}
+]

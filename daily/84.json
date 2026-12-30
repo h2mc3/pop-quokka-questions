@@ -1,0 +1,12 @@
+[
+{"id":"1bj5z40vlvf","cat":"sports","text":"What is the home ground of Nea Salamis Famagusta FC?","answers":["Bernabéu","MHPArena","Monumental Stadium, Buenos Aires","Ammochostos Epistrofi Stadium"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1h0b6iclvof","cat":"geography","text":"In which country would you find Qinghai Lake?","answers":["United States","China","Sweden","Ethiopia"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"112dz4sacoi","cat":"music","text":"Whose album is “Body Language”?","answers":["Kylie Minogue","King Crimson","Linkin Park","The Doors"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1jxyp2m3xsh","cat":"books","text":"Who wrote “The Unbearable Lightness of Being”?","answers":["Friedrich Nietzsche","Aesop","Milan Kundera","Patanjali"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"266vm6or36a","cat":"games","text":"Which of these games was developed by 5pb. Inc.?","answers":["New Super Mario Bros. Wii","No Man's Sky","Steins;Gate","Postal 2"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"mk80yt9vc9","cat":"science","text":"What is the chemical symbol for dubnium?","answers":["Ni","Ac","Db","Ru"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1y3eedbz4w9","cat":"film","text":"Who directed the film “Apocalypto”?","answers":["Paul W. S. Anderson","Mel Gibson","Jonathan Frakes","Fred Zinnemann"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1e3guaxgdux","cat":"space","text":"Which world does the moon Farbauti orbit?","answers":["Neptune","Jupiter","Saturn","Uranus"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1zimlgmfcbt","cat":"stage","text":"Who wrote the music for the musical “Cinderella”?","answers":["Mitch Leigh","Richard Rodgers","Jerry Bock","Empereur Toshiba"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"23j2k8f6txn","cat":"art","text":"Who painted “Judith I”?","answers":["Gustav Klimt","Joseph Wright of Derby","El Greco","Georges Seurat"],"correct":0,"source":"wikidata","difficulty":3}
+]

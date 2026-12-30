@@ -1,0 +1,12 @@
+[
+{"id":"c7mtjzlhy","cat":"books","text":"Which of these was written by http://www.wikidata.org/.well-known/genid/9101dbdff38a87e332364ac011b0d40a?","answers":["The Trial","Poetic Edda","Mein Kampf","Epistle to Titus"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"di9gwncyfi","cat":"science","text":"Which element has the symbol Ga?","answers":["Gallium","Praseodymium","Lead","Copper"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1u5y7hjjr0b","cat":"sports","text":"What is the home ground of SS Lazio?","answers":["Beşiktaş Stadium","Selhurst Park","Stadio Olimpico","Bernabéu"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"v8tr3eejpx","cat":"music","text":"Whose album is “True Blue”?","answers":["Metallica","Madonna","Eminem","Christina Aguilera"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1dqc1saoap3","cat":"games","text":"Which studio developed the video game “Mario Kart 64”?","answers":["Spicy Horse","Nintendo Entertainment Analysis & Development","Digital Extremes","DICE"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"12g248x23qy","cat":"film","text":"Who directed the film “The French Connection”?","answers":["Ingmar Bergman","David Fincher","Rob Cohen","William Friedkin"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"ol79yv15cc","cat":"geography","text":"In which country would you find Gerlachovský štít?","answers":["Saudi Arabia","Iran","Slovakia","Cameroon"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1szffyi75mt","cat":"motors","text":"Which company made the BMW Z8?","answers":["Mercedes-Benz Group","BMW","Audi AG","Peugeot"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"15ai00yu4zm","cat":"stage","text":"Who wrote the play “An Ideal Husband”?","answers":["Arthur Miller","Oscar Wilde","Menander","Rafeeq Mangalassery"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"per5tiu76q","cat":"art","text":"Who painted “The Woman in the Waves”?","answers":["Karl Bryullov","Hugo Simberg","Pablo Picasso","Gustave Courbet"],"correct":3,"source":"wikidata","difficulty":3}
+]

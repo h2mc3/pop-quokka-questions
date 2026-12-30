@@ -1,0 +1,12 @@
+[
+{"id":"15t2wb5k7u4","cat":"games","text":"Which studio developed the video game “Steins;Gate”?","answers":["Guerrilla Games","Crytek UK","Halfbrick Studios","5pb. Inc."],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"234gl538crc","cat":"film","text":"Who directed the film “Noah”?","answers":["J. J. Abrams","Bryan Singer","Darren Aronofsky","Ridley Scott"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1epdqm2i57l","cat":"music","text":"Who composed the opera “Alcina”?","answers":["Gaetano Donizetti","Alexander Borodin","Johann Strauss II","George Frideric Handel"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"h0ni1o3tts","cat":"books","text":"Which of these was written by Franz Kafka?","answers":["The Da Vinci Code","The Fellowship of the Ring","The Trial","Metamorphoses"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"hlettlxhk8","cat":"sports","text":"Which football club plays home games at Allianz Parque?","answers":["Sociedade Esportiva Palmeiras","Feyenoord Rotterdam","Club Atlético River Plate","West Bromwich Albion F.C."],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2cchxyjdt3j","cat":"brands","text":"In which country is Rotten Tomatoes based?","answers":["Italy","South Korea","United States","Dutch Republic"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"4e16yzbt55","cat":"stage","text":"Who wrote the music for the musical “Gypsy: A Musical Fable”?","answers":["Richard O'Brien","Kevin Murphy","Jule Styne","Cole Porter"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1xjg9y8uh8k","cat":"motors","text":"Which company made the Lexus RX?","answers":["Toyota","Groupe PSA","Suzuki Motor Corporation","Peugeot"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"jk7i5slof1","cat":"science","text":"Which element has the symbol Np?","answers":["Polonium","Tantalum","Neptunium","Einsteinium"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"36mmx87gtr","cat":"geography","text":"In which country would you find Davtashen Bridge?","answers":["Armenia","Israel","Italy","United Kingdom"],"correct":0,"source":"wikidata","difficulty":3}
+]

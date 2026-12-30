@@ -1,0 +1,12 @@
+[
+{"id":"1r0mupqv132","cat":"sports","text":"Which football club plays home games at Estádio da Luz?","answers":["Real Betis Balompié","Everton F.C.","S.L. Benfica","Eintracht Frankfurt"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"2v7aniwznb","cat":"science","text":"Who is credited with discovering the element calcium?","answers":["Joseph Black","Carl Wilhelm Scheele","Humphry Davy","Anders Gustaf Ekeberg"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"4k335s13s6","cat":"maths","text":"What is 15% of 100?","answers":["25","15","27","1"],"correct":1,"source":"sums","difficulty":1},
+{"id":"oajf60kncl","cat":"film","text":"Which of these films was directed by Lars von Trier?","answers":["The Fast and the Furious: Tokyo Drift","Licence to Kill","Dogville","Mulholland Drive"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"16fy9ntkngu","cat":"music","text":"Whose album is “In Through the Out Door”?","answers":["Kylie Minogue","Amy Winehouse","Led Zeppelin","Nightwish"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1t96yf1upx8","cat":"games","text":"Which studio developed the video game “God of War: Chains of Olympus”?","answers":["FromSoftware","Gravity Corporation","Ready at Dawn","Nintendo"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1e1c86w26co","cat":"geography","text":"In which country would you find Chrysler Building?","answers":["China","United States","Brazil","Bosnia and Herzegovina"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1h2h9nw4fsj","cat":"stage","text":"Who wrote the music for the musical “Beauty and the Beast”?","answers":["Galt MacDermot","Warren Casey","Alan Menken","Thomas Baker"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2eqwrgfrwn5","cat":"books","text":"Who wrote “In Praise of Folly”?","answers":["Leo Tolstoy","Erasmus","Stephen Hawking","Karl Marx"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"chida0druq","cat":"art","text":"Who painted “The Harvesters”?","answers":["Johannes Vermeer","Ilya Repin","Pieter Bruegel the Elder","Artemisia Gentileschi"],"correct":2,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"1idem66yv9y","cat":"science","text":"What is the chemical symbol for manganese?","answers":["Na","Ta","Cu","Mn"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1dw1xc01wpm","cat":"maths","text":"What comes next? 6, 12, 24, 48, …","answers":["87","94","96","102"],"correct":2,"source":"sums","difficulty":1},
+{"id":"1fundpus6v3","cat":"film","text":"Which of these films was directed by J. J. Abrams?","answers":["Eyes Wide Shut","Girl, Interrupted","The Beach","Star Trek"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1zxmut6mnlc","cat":"music","text":"Who composed the opera “Bastien und Bastienne”?","answers":["Franz Lehár","Gioachino Rossini","Engelbert Humperdinck","Wolfgang Amadeus Mozart"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2cvd2ptc1ju","cat":"games","text":"Which studio developed the video game “Galaga”?","answers":["Namco","Monolith Soft Inc.","Maxis","Riot Games"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2gegoiq3lk1","cat":"books","text":"Which of these was written by Adam Smith?","answers":["The Three Musketeers","Lolita","The Wealth of Nations","Harry Potter and the Half-Blood Prince"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"zgkq374kuj","cat":"geography","text":"In which country would you find Mount Nemrut?","answers":["Turkey","South Africa","Malaysia","Iran"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1p88fpznp4w","cat":"flags","text":"Which country flies this flag?","answers":["Uruguay","Venezuela","Guyana","Paraguay"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/py.svg","fact":"Paraguay is in South America. Its capital is Asunción."},
+{"id":"1xciux4k8uf","cat":"art","text":"Who painted “Portrait of Adele Bloch-Bauer I”?","answers":["William-Adolphe Bouguereau","Gustav Klimt","Pablo Picasso","Bronzino"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1apda43teng","cat":"stage","text":"Who wrote the play “Uncle Vanya”?","answers":["Pierre Corneille","William Shakespeare","Anton Chekhov","Eve Ensler"],"correct":2,"source":"wikidata","difficulty":3}
+]

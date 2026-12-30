@@ -1,0 +1,12 @@
+[
+{"id":"1teg49ryo7c","cat":"science","text":"What is the chemical symbol for potassium?","answers":["Kr","Ho","K","Hf"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"rl73hz250h","cat":"maths","text":"What comes next? 7, 14, 28, 56, …","answers":["116","104","112","107"],"correct":2,"source":"sums","difficulty":1},
+{"id":"ck898vgq3i","cat":"stage","text":"Who wrote the music for the musical “Rent”?","answers":["Clark Gesner","Marc Shaiman","Darren Criss","Jonathan Larson"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"eniueg8ikj","cat":"games","text":"Which studio developed the video game “Chrono Trigger”?","answers":["Ubisoft Quebec","Square","Bethesda Game Studios","Monolith Soft Inc."],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1t5wo9ib49q","cat":"music","text":"Whose album is “Sweetener”?","answers":["Madonna","Taylor Swift","Metallica","Ariana Grande"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"961mly8ans","cat":"film","text":"Who directed the film “The Beach”?","answers":["James Wan","Danny Boyle","Sylvester Stallone","Jon Favreau"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1sbi5qzzr6a","cat":"flags","text":"Which country flies this flag?","answers":["Suriname","Colombia","Peru","Guyana"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/pe.svg","fact":"Peru is in South America. Its capital is Lima."},
+{"id":"1vdiivd679","cat":"books","text":"Who wrote “Classic of Poetry”?","answers":["Fuxi","Herman Melville","E. B. White","various authors"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"25m7t9pje3p","cat":"art","text":"Who painted “Sunset at Montmajour”?","answers":["Parmigianino","John William Waterhouse","Vincent van Gogh","Leonardo da Vinci"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"2d8tdvlmmcl","cat":"geography","text":"In which country would you find Tour First?","answers":["Australia","France","Taiwan","Kuwait"],"correct":1,"source":"wikidata","difficulty":3}
+]

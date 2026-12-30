@@ -1,0 +1,12 @@
+[
+{"id":"1nyuc5ytggo","cat":"games","text":"Which studio developed the video game “Myst”?","answers":["Square","Cyan Worlds","Radical Entertainment","MicroProse"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1byey96s3gq","cat":"geography","text":"In which country would you find Trump Tower?","answers":["China","France","United Arab Emirates","United States"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"4dk3xd7cu5","cat":"music","text":"Which of these operas is by Giacomo Meyerbeer?","answers":["Rienzi","Les Huguenots","Orfeo ed Euridice","Carmen"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"jp3g4xmidk","cat":"film","text":"Who directed the film “Enemy at the Gates”?","answers":["Brian De Palma","Paul Verhoeven","James L. Brooks","Jean-Jacques Annaud"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"5vrauv4bqj","cat":"flags","text":"Which country flies this flag?","answers":["Thailand","Timor-Leste","Laos","Cambodia"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/kh.svg","fact":"Cambodia is in South-Eastern Asia. Its capital is Phnom Penh."},
+{"id":"1w5dwx2lkpf","cat":"science","text":"What is the chemical symbol for tellurium?","answers":["Gd","Te","Rh","Ce"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"65vy8654rt","cat":"stage","text":"Who wrote the music for the musical “Camelot”?","answers":["Frederick Loewe","Sylvester Levay","Frank Wildhorn","Galt MacDermot"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1n58yghsz3u","cat":"space","text":"Which country is the space traveller Andriyan Nikolayev from?","answers":["South Korea","Canada","Russia","China"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1vpzw0ylfbs","cat":"maths","text":"What is 45 in binary?","answers":["101110","101101","101111","101100"],"correct":1,"source":"sums","difficulty":3},
+{"id":"tx9t2l01g3","cat":"art","text":"Who painted “Les Grandes Baigneuses”?","answers":["Rogier van der Weyden","Jan Matejko","Pierre-Auguste Renoir","Hans Holbein the Younger"],"correct":2,"source":"wikidata","difficulty":3}
+]

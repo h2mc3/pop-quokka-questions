@@ -1,0 +1,12 @@
+[
+{"id":"1wuerrqxrl7","cat":"film","text":"Who directed the film “The Great Dictator”?","answers":["Charlie Chaplin","James L. Brooks","Mel Gibson","Shane Black"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1s33zkb3rbo","cat":"science","text":"Who is credited with discovering the element americium?","answers":["Glenn Theodore Seaborg","Bernard Courtois","Albert Ghiorso","Carl Wilhelm Scheele"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"ud94rxt13y","cat":"sports","text":"Which football club plays home games at Metropolitano Stadium?","answers":["AFC Bournemouth","Olympique de Marseille","Atlético Madrid","FK Žalgiris"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"tgtczl0jf9","cat":"maths","text":"What is 13 × 15?","answers":["195","208","180","205"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1kueigzts1x","cat":"music","text":"Who composed the opera “La Fille du régiment”?","answers":["Ludwig van Beethoven","Franz Lehár","Gaetano Donizetti","Christoph Willibald von Gluck"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"27k48pztyxw","cat":"games","text":"Which of these games was developed by Radical Entertainment?","answers":["Metal Gear Solid 3: Snake Eater","Death Stranding","Prototype","Nintendogs"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1qvaqhr0ysm","cat":"books","text":"Who wrote “Bhagavata Purana”?","answers":["Lewis Carroll","Christopher Paolini","Vyasa","Hesiod"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1j18pcfwntx","cat":"geography","text":"In which country would you find Sanjō Ōhashi Bridge?","answers":["Greece","Japan","Cambodia","Bangladesh"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2geys8z26z7","cat":"art","text":"Who painted “Lady with an Ermine”?","answers":["Hans Holbein the Younger","Jean-Auguste-Dominique Ingres","Hieronymus Bosch","Leonardo da Vinci"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1pzohtzvfrx","cat":"space","text":"Which world does the moon Belinda orbit?","answers":["Eris","Makemake","Uranus","Haumea"],"correct":2,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"1scutb21ug1","cat":"games","text":"Which studio developed the video game “Super Mario Galaxy 2”?","answers":["Don’t Nod","Square","Gearbox Software","Nintendo Entertainment Analysis & Development"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"vpccmsmm2f","cat":"music","text":"Whose album is “Made in Heaven”?","answers":["Bob Dylan","Nirvana","Queen","Adele"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"12mv6cx0pyy","cat":"film","text":"Who directed the film “Dogville”?","answers":["Andrew Adamson","John Hughes","Lars von Trier","Bill Condon"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"9krpfjgxqi","cat":"science","text":"Which element has the symbol Ta?","answers":["Neon","Plutonium","Tantalum","Xenon"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"285hznni6iq","cat":"flags","text":"Which country flies this flag?","answers":["Paraguay","Suriname","Brazil","Bolivia"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/br.svg","fact":"Brazil is in South America. Its capital is Brasília."},
+{"id":"141pqsglby4","cat":"books","text":"Which of these was written by Honoré de Balzac?","answers":["Père Goriot","The Alchemist","A Game of Thrones","Leviticus"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1pn8ph1vy8q","cat":"stage","text":"Who wrote the play “Mary Stuart”?","answers":["Friedrich Schiller","Johann Wolfgang von Goethe","Kalidasa","Bertolt Brecht"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"unnimz0hbg","cat":"geography","text":"In which country would you find Selfoss?","answers":["Uganda","Iceland","Morocco","Ethiopia"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1yrswcpk1zv","cat":"space","text":"Which world does the moon Eirene orbit?","answers":["Uranus","Eris","Jupiter","Neptune"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"15pvuh5kb61","cat":"art","text":"Who painted “Portrait of an Unknown Woman”?","answers":["Ivan Aivazovsky","Leonardo da Vinci","Paul Cézanne","Ivan Kramskoi"],"correct":3,"source":"wikidata","difficulty":3}
+]

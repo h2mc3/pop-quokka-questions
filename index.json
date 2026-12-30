@@ -1,0 +1,361 @@
+{
+ "v": 1,
+ "updated": 1798639172064,
+ "total": 2503,
+ "cats": {
+  "general": {
+   "from": 0,
+   "to": 0,
+   "n": 165
+  },
+  "history": {
+   "from": 0,
+   "to": 0,
+   "n": 92
+  },
+  "science": {
+   "from": 0,
+   "to": 0,
+   "n": 98
+  },
+  "space": {
+   "from": 0,
+   "to": 0,
+   "n": 101
+  },
+  "nature": {
+   "from": 0,
+   "to": 0,
+   "n": 30
+  },
+  "food": {
+   "from": 0,
+   "to": 0,
+   "n": 175
+  },
+  "film": {
+   "from": 0,
+   "to": 0,
+   "n": 98
+  },
+  "tv": {
+   "from": 0,
+   "to": 0,
+   "n": 10
+  },
+  "music": {
+   "from": 0,
+   "to": 0,
+   "n": 124
+  },
+  "books": {
+   "from": 0,
+   "to": 0,
+   "n": 92
+  },
+  "art": {
+   "from": 0,
+   "to": 0,
+   "n": 59
+  },
+  "sports": {
+   "from": 0,
+   "to": 0,
+   "n": 92
+  },
+  "motors": {
+   "from": 0,
+   "to": 0,
+   "n": 51
+  },
+  "games": {
+   "from": 0,
+   "to": 0,
+   "n": 98
+  },
+  "anime": {
+   "from": 0,
+   "to": 0,
+   "n": 7
+  },
+  "pokemon": {
+   "from": 0,
+   "to": 0,
+   "n": 105
+  },
+  "tech": {
+   "from": 0,
+   "to": 0,
+   "n": 83
+  },
+  "myth": {
+   "from": 0,
+   "to": 0,
+   "n": 45
+  },
+  "words": {
+   "from": 0,
+   "to": 0,
+   "n": 102
+  },
+  "politics": {
+   "from": 0,
+   "to": 0,
+   "n": 68
+  },
+  "stage": {
+   "from": 0,
+   "to": 0,
+   "n": 105
+  },
+  "comics": {
+   "from": 0,
+   "to": 0,
+   "n": 54
+  },
+  "brands": {
+   "from": 0,
+   "to": 0,
+   "n": 110
+  },
+  "geography": {
+   "from": 0,
+   "to": 1,
+   "n": 310
+  },
+  "flags": {
+   "from": 0,
+   "to": 0,
+   "n": 108
+  },
+  "maths": {
+   "from": 0,
+   "to": 0,
+   "n": 81
+  },
+  "tunes": {
+   "from": 0,
+   "to": 0,
+   "n": 40
+  }
+ },
+ "sources": [
+  {
+   "id": "atlas",
+   "name": "Pocket Atlas",
+   "site": "github.com/mledoze/countries",
+   "licence": "ODbL, flags MIT",
+   "count": 265,
+   "last": 1798639172064
+  },
+  {
+   "id": "sums",
+   "name": "Number Cruncher",
+   "site": "Made by our own script",
+   "licence": "Original",
+   "count": 78,
+   "last": 1798639172064
+  },
+  {
+   "id": "opentdb",
+   "name": "Open Trivia Database",
+   "site": "opentdb.com",
+   "licence": "CC BY-SA 4.0",
+   "count": 0,
+   "last": 0
+  },
+  {
+   "id": "tta",
+   "name": "The Trivia API",
+   "site": "the-trivia-api.com",
+   "licence": "CC BY-NC 4.0",
+   "count": 548,
+   "last": 1798639172064
+  },
+  {
+   "id": "wikidata",
+   "name": "Wikidata",
+   "site": "wikidata.org",
+   "licence": "CC0",
+   "count": 1173,
+   "last": 1798639172064
+  },
+  {
+   "id": "otd",
+   "name": "Wikipedia: On this day",
+   "site": "en.wikipedia.org",
+   "licence": "CC BY-SA 4.0",
+   "count": 7,
+   "last": 1798639172064
+  },
+  {
+   "id": "trending",
+   "name": "Wikipedia: most read",
+   "site": "en.wikipedia.org",
+   "licence": "CC BY-SA 4.0",
+   "count": 0,
+   "last": 0
+  },
+  {
+   "id": "pokeapi",
+   "name": "PokéAPI",
+   "site": "pokeapi.co",
+   "licence": "Free API",
+   "count": 98,
+   "last": 1798639172064
+  },
+  {
+   "id": "mealdb",
+   "name": "TheMealDB",
+   "site": "themealdb.com",
+   "licence": "Free API",
+   "count": 123,
+   "last": 1798639172064
+  },
+  {
+   "id": "cocktaildb",
+   "name": "TheCocktailDB",
+   "site": "thecocktaildb.com",
+   "licence": "Free API",
+   "count": 0,
+   "last": 1798639172064
+  },
+  {
+   "id": "tvmaze",
+   "name": "TVmaze",
+   "site": "tvmaze.com",
+   "licence": "CC BY-SA 4.0",
+   "count": 0,
+   "last": 0
+  },
+  {
+   "id": "inat",
+   "name": "iNaturalist",
+   "site": "inaturalist.org",
+   "licence": "Photos CC0 or CC BY",
+   "count": 0,
+   "last": 0
+  },
+  {
+   "id": "jikan",
+   "name": "Jikan",
+   "site": "jikan.moe",
+   "licence": "Free API, data from MyAnimeList",
+   "count": 0,
+   "last": 0
+  },
+  {
+   "id": "f1",
+   "name": "Jolpica F1",
+   "site": "jolpi.ca",
+   "licence": "Free API",
+   "count": 0,
+   "last": 0
+  },
+  {
+   "id": "met",
+   "name": "The Met",
+   "site": "metmuseum.org",
+   "licence": "CC0",
+   "count": 0,
+   "last": 0
+  },
+  {
+   "id": "artic",
+   "name": "Art Institute of Chicago",
+   "site": "artic.edu",
+   "licence": "CC0",
+   "count": 0,
+   "last": 0
+  },
+  {
+   "id": "itunes",
+   "name": "iTunes previews",
+   "site": "itunes.apple.com",
+   "licence": "Previews courtesy of iTunes",
+   "count": 40,
+   "last": 1798639172064
+  },
+  {
+   "id": "dict",
+   "name": "Free Dictionary",
+   "site": "dictionaryapi.dev",
+   "licence": "CC BY-SA 3.0, from Wiktionary",
+   "count": 0,
+   "last": 1798639172064
+  },
+  {
+   "id": "sportsdb",
+   "name": "TheSportsDB",
+   "site": "thesportsdb.com",
+   "licence": "Free API",
+   "count": 0,
+   "last": 0
+  }
+ ],
+ "latest": [
+  {
+   "cat": "food",
+   "source": "mealdb"
+  },
+  {
+   "cat": "food",
+   "source": "mealdb"
+  },
+  {
+   "cat": "food",
+   "source": "mealdb"
+  },
+  {
+   "cat": "food",
+   "source": "mealdb"
+  },
+  {
+   "cat": "food",
+   "source": "mealdb"
+  },
+  {
+   "cat": "food",
+   "source": "mealdb"
+  },
+  {
+   "cat": "food",
+   "source": "mealdb"
+  },
+  {
+   "cat": "food",
+   "source": "mealdb"
+  },
+  {
+   "cat": "food",
+   "source": "mealdb"
+  },
+  {
+   "cat": "food",
+   "source": "mealdb"
+  },
+  {
+   "cat": "food",
+   "source": "mealdb"
+  },
+  {
+   "cat": "food",
+   "source": "mealdb"
+  }
+ ],
+ "log": [
+  [
+   1798637217827,
+   1317
+  ],
+  [
+   1798637259917,
+   578
+  ],
+  [
+   1798639172064,
+   608
+  ]
+ ],
+ "daily": 217
+}

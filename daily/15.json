@@ -1,0 +1,12 @@
+[
+{"id":"1u1nkvlaeri","cat":"film","text":"Who directed the film “Iron Man 2”?","answers":["Jon Favreau","Bryan Singer","Lewis Gilbert","Danny Boyle"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1to3i3rlr4","cat":"maths","text":"What is 13 × 11?","answers":["156","143","153","132"],"correct":1,"source":"sums","difficulty":1},
+{"id":"bwhbpcnx9p","cat":"sports","text":"What is the home ground of Atlético Madrid?","answers":["Stade Vélodrome","Aukštaitija Stadium","Metropolitano Stadium","Estádio do Dragão"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"kexdcd3do","cat":"books","text":"Who wrote “Beatitudes”?","answers":["Vātsyāyana","Jonathan Swift","Jesus Christ","Louisa May Alcott"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2bm9rwu86aw","cat":"games","text":"Which studio developed the video game “Assassin's Creed Rogue”?","answers":["Ubisoft Sofia","Taito","Team Ico","Gaijin Entertainment"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1gsadfhlhwg","cat":"music","text":"Which of these operas is by Leoš Janáček?","answers":["Anna Bolena","The Love for Three Oranges","Jenůfa","La favorite"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2d8sewtvxd5","cat":"geography","text":"Which of these countries shares a land border with Peru?","answers":["Ecuador","Venezuela","Guyana","Suriname"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"17xalcllfcb","cat":"space","text":"Which world does the moon Namaka orbit?","answers":["Neptune","Haumea","Uranus","Jupiter"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"2ctv4ydl1wf","cat":"stage","text":"Who wrote the play “The Lady from the Sea”?","answers":["Henrik Ibsen","Johann Wolfgang von Goethe","Alexander Pushkin","George Bernard Shaw"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"by7ji9n786","cat":"art","text":"Who painted “Crucifixion of Saint Peter”?","answers":["Gustave Courbet","John Everett Millais","Pablo Picasso","Caravaggio"],"correct":3,"source":"wikidata","difficulty":3}
+]

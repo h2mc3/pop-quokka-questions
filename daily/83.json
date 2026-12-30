@@ -1,0 +1,12 @@
+[
+{"id":"1bo1xtlgrml","cat":"games","text":"Which of these games was developed by Linden Lab?","answers":["Second Life","The Witcher 3: Wild Hunt","Baldur's Gate","Pokémon Crystal"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"anr741ml35","cat":"film","text":"Who directed the film “Blade Runner”?","answers":["Michael Bay","Nick Cassavetes","Stephen Daldry","Ridley Scott"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"21xkmp25cbl","cat":"science","text":"What is the chemical symbol for chromium?","answers":["Pt","As","Mo","Cr"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1yxrq6x4tr3","cat":"geography","text":"In which country would you find Dhaulagiri?","answers":["Saudi Arabia","Italy","India","Nepal"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"32ebrn8fr5","cat":"flags","text":"Which country flies this flag?","answers":["Thailand","Myanmar","Timor-Leste","Singapore"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/mm.svg","fact":"Myanmar is in South-Eastern Asia. Its capital is Naypyidaw."},
+{"id":"1fni0m4df7a","cat":"books","text":"Who wrote “A Journey to the Centre of the Earth”?","answers":["Niccolò Machiavelli","Honoré de Balzac","Jules Verne","Margaret Mitchell"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1e28ueb75n3","cat":"music","text":"Who composed the opera “La battaglia di Legnano”?","answers":["Franz Lehár","Giuseppe Verdi","Giacomo Puccini","Engelbert Humperdinck"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"egzxvyr3zc","cat":"maths","text":"What number is MDCXVII in Roman numerals?","answers":["1557","1647","1563","1617"],"correct":3,"source":"sums","difficulty":2},
+{"id":"161g34xte6r","cat":"art","text":"Who painted “Girl with a Pearl Earring”?","answers":["Andrea Mantegna","Jean-François Millet","Paul Cézanne","Johannes Vermeer"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1ty82x70ell","cat":"stage","text":"Who wrote the play “Miss Julie”?","answers":["Eve Ensler","Bertolt Brecht","August Strindberg","Octave Mirbeau"],"correct":2,"source":"wikidata","difficulty":3}
+]

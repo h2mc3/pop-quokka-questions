@@ -1,0 +1,12 @@
+[
+{"id":"2da1v4w8h40","cat":"science","text":"Which element has the symbol Be?","answers":["Beryllium","Curium","Fluorine","Meitnerium"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1q5vlp23n5c","cat":"maths","text":"What is 6 × 12?","answers":["82","60","72","78"],"correct":2,"source":"sums","difficulty":1},
+{"id":"mu8qou3k7l","cat":"books","text":"Who wrote “Tao Te Ching”?","answers":["Chanakya","Christopher Paolini","Fuxi","Laozi"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"18x76ffmqxk","cat":"film","text":"Who directed the film “Diamonds Are Forever”?","answers":["Mel Gibson","Guy Hamilton","Alfred Hitchcock","Bryan Singer"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"wez72tcxaq","cat":"music","text":"Who composed the opera “Ariodante”?","answers":["George Frideric Handel","Gaetano Donizetti","Jules Massenet","Michael Glinka"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1yr7pm6vl1i","cat":"games","text":"Which studio developed the video game “Crash Bandicoot”?","answers":["Naughty Dog","Nintendo","Konami","Gearbox Software"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"29nbgczte39","cat":"geography","text":"In which country would you find Richmond Bridge?","answers":["Bulgaria","Netherlands","Singapore","United Kingdom"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"l4qpjd6zcn","cat":"stage","text":"Who wrote the play “Le Cid”?","answers":["Alexander Griboyedov","Peter Shaffer","Pierre Corneille","Kalidasa"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1qklb5p9sdz","cat":"space","text":"Which country is the space traveller Chiaki Mukai from?","answers":["Israel","Hungary","Japan","Poland"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"24wbeg6e5b4","cat":"art","text":"Who painted “Girls at the Piano”?","answers":["Andrea Mantegna","John William Waterhouse","Paul Cézanne","Pierre-Auguste Renoir"],"correct":3,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"4nfstzg981","cat":"music","text":"Who composed the opera “Nabucco”?","answers":["Johann Strauss II","Leoš Janáček","Giuseppe Verdi","George Gershwin"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"z9rcqhvoxn","cat":"maths","text":"What is 6 × 9?","answers":["45","64","54","60"],"correct":2,"source":"sums","difficulty":1},
+{"id":"1p7xwohf4l9","cat":"games","text":"Which studio developed the video game “Super Mario Kart”?","answers":["Nintendo Entertainment Analysis & Development","8-4","Sonic Team","5pb. Inc."],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"28ypr94baoo","cat":"books","text":"Who wrote “Wuthering Heights”?","answers":["Emily Brontë","Aldous Huxley","Brothers Grimm","Laozi"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"oz1jxgezul","cat":"film","text":"Who directed the film “The Pursuit of Happyness”?","answers":["J. J. Abrams","Alfred Hitchcock","Gabriele Muccino","Stephen Daldry"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1p9ujjejrxv","cat":"geography","text":"In which country would you find Table Mountain?","answers":["Saudi Arabia","Philippines","Japan","South Africa"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"720vd5enaa","cat":"science","text":"Which element has the symbol Tl?","answers":["Iron","Lawrencium","Thallium","Uranium"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"128hqb89mkh","cat":"stage","text":"Who wrote the play “A Doll's House”?","answers":["Luigi Pirandello","Edward Albee","Henrik Ibsen","Molière"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"sc3o1rhp8f","cat":"flags","text":"Which country flies this flag?","answers":["Bulgaria","Romania","North Macedonia","Albania"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/ro.svg","fact":"Romania is in Southeast Europe. Its capital is Bucharest."},
+{"id":"1ggw3455od4","cat":"comics","text":"Who created the comics character Venom?","answers":["David Michelinie","Peyo","Gardner Fox","Miguel de Cervantes"],"correct":0,"source":"wikidata","difficulty":2}
+]

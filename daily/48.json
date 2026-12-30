@@ -1,0 +1,12 @@
+[
+{"id":"1fhbcpqagxr","cat":"maths","text":"What is 19 × 12?","answers":["228","247","238","216"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1lgswqms914","cat":"games","text":"Which studio developed the video game “Kingdom Hearts”?","answers":["Nintendo Entertainment Analysis & Development","Square Enix","Creative Assembly","Square"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"20t68tglvfu","cat":"music","text":"Which of these operas is by George Gershwin?","answers":["Bluebeard's Castle","Porgy and Bess","Rusalka","Macbeth"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"186uy33rye6","cat":"geography","text":"In which country would you find Kyiv Metro Bridge?","answers":["Ukraine","Vietnam","Armenia","Kosovo"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"vms9hbq24c","cat":"film","text":"Who directed the film “Barry Lyndon”?","answers":["Paul Greengrass","Roland Emmerich","Stanley Kubrick","Guy Ritchie"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1g7pm18rbzj","cat":"books","text":"Who wrote “Analects”?","answers":["Cao Xueqin","Marcus Aurelius","anonymous","Joseph Heller"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"ltijd5h7er","cat":"stage","text":"Who wrote the play “Antigone”?","answers":["Christopher Marlowe","Henrik Ibsen","Alexander Pushkin","Sophocles"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"6c52xxebc9","cat":"science","text":"Which element has the symbol Bk?","answers":["Fluorine","Lutetium","Indium","Berkelium"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"14wp4o2v5y","cat":"flags","text":"Which country flies this flag?","answers":["Bahrain","Georgia","Syria","Lebanon"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/ge.svg","fact":"Georgia is in Western Asia. Its capital is Tbilisi."},
+{"id":"afxxp5dsvk","cat":"space","text":"Which world does the moon Thalassa orbit?","answers":["Neptune","Haumea","Jupiter","Makemake"],"correct":0,"source":"wikidata","difficulty":3}
+]

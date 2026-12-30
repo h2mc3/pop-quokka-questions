@@ -1,0 +1,12 @@
+[
+{"id":"5ml9zb4rta","cat":"games","text":"Which studio developed the video game “Command & Conquer”?","answers":["Game Freak","Gearbox Software","Mojang Studios","Westwood Studios"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"27emwdqaql","cat":"film","text":"Which of these films was directed by John Schlesinger?","answers":["Kramer vs. Kramer","Midnight Cowboy","Léon: The Professional","Dirty Harry"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"f0dpqfk3eb","cat":"music","text":"Whose album is “The Division Bell”?","answers":["Red Hot Chili Peppers","King Crimson","Pink Floyd","The Beach Boys"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"17lmsmw89q8","cat":"books","text":"Which of these was written by Stephen Hawking?","answers":["Little Women","Second Epistle to the Corinthians","The Hobbit","A Brief History of Time"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"12hqq9qmpea","cat":"motors","text":"Which company made the Chevrolet Malibu?","answers":["Tesla","General Motors","McLaren Automotive","Porsche"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1b9yiz5mehr","cat":"brands","text":"In which country is East India Company based?","answers":["Italy","Taiwan","Russia","United Kingdom"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"zss8e25zdj","cat":"geography","text":"In which country would you find Pont Aval?","answers":["Japan","Cambodia","France","Vietnam"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1w13n4pg7xa","cat":"comics","text":"Who created the comics character Alonso Quijano?","answers":["Miguel de Cervantes","David Michelinie","Timothy Zahn","Carl Barks"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1oou6sgnyet","cat":"space","text":"Which world does the moon Praxidike orbit?","answers":["Uranus","Jupiter","Makemake","Eris"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"2528fe7r7ut","cat":"stage","text":"Who wrote the play “The Marriage of Figaro”?","answers":["Sophocles","Pierre-Augustin de Beaumarchais","Agatha Christie","Kalidasa"],"correct":1,"source":"wikidata","difficulty":3}
+]

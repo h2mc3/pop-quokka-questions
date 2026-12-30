@@ -1,0 +1,12 @@
+[
+{"id":"2bnrby62p56","cat":"games","text":"Which of these games was developed by GSC Game World?","answers":["Ragnarok Online","S.T.A.L.K.E.R.: Clear Sky","Battlefield 1","Deltarune"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1c96001sbva","cat":"books","text":"Who wrote “The Kite Runner”?","answers":["Paul the Apostle","James Fenimore Cooper","Khaled Hosseini","Edgar Allan Poe"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"25vu2cqoqlj","cat":"music","text":"Which of these operas is by Johann Strauss II?","answers":["Il corsaro","Rigoletto","Die Fledermaus","Apollo et Hyacinthus"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"k2b7lray7r","cat":"film","text":"Which of these films was directed by Werner Herzog?","answers":["Van Helsing","Edward Scissorhands","Aguirre, the Wrath of God","Modern Times"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"10k19gmw14d","cat":"geography","text":"What is the capital of Belize?","answers":["San Salvador","Panama City","Tegucigalpa","Belmopan"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1iw4d0kl86i","cat":"flags","text":"Which country flies this flag?","answers":["Ukraine","Belarus","Moldova","Russia"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/ru.svg","fact":"Russia is in Eastern Europe. Its capital is Moscow."},
+{"id":"288a8yixax6","cat":"science","text":"What is the chemical symbol for mendelevium?","answers":["Lu","Bh","Md","Gd"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"i7cpvtoowa","cat":"stage","text":"Who wrote the play “Rosencrantz and Guildenstern Are Dead”?","answers":["John Gay","Samuel Beckett","Aeschylus","Tom Stoppard"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"uk6kb5j8ax","cat":"art","text":"Who painted “Danaë”?","answers":["René Magritte","Rembrandt","Johannes Vermeer","Hieronymus Bosch"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1hxmksl2kzl","cat":"space","text":"Which world does the moon Dione orbit?","answers":["Haumea","Uranus","Saturn","Eris"],"correct":2,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"16d3pse0h4l","cat":"film","text":"Which of these films was directed by Francis Ford Coppola?","answers":["The Godfather","The Notebook","Midnight Cowboy","Basic Instinct"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"mssmib0he9","cat":"sports","text":"Which football club plays home games at Rams Park?","answers":["West Ham United F.C.","Bologna F.C. 1909","Galatasaray S.K.","S.L. Benfica"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"2a66c0gt5ti","cat":"science","text":"Which element has the symbol Tb?","answers":["Fermium","Berkelium","Cerium","Terbium"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"opkn8b06ad","cat":"music","text":"Who composed the opera “L'elisir d'amore”?","answers":["Pietro Mascagni","Gaetano Donizetti","George Frideric Handel","Dmitri Shostakovich"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1ljhjshfvva","cat":"games","text":"Which studio developed the video game “Baldur's Gate”?","answers":["Arkane Studios","Bungie","Bioware","Insomniac Games"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"evmr85c4xr","cat":"art","text":"Who painted “Guernica”?","answers":["Paul Cézanne","Bronzino","Parmigianino","Pablo Picasso"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"kx2jbzyc6e","cat":"stage","text":"Who wrote the music for the musical “Lord of the Dance”?","answers":["Jerry Bock","Ronan Hardiman","Green Day","Cy Coleman"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"24gbq119o39","cat":"books","text":"Which of these was written by Charles Baudelaire?","answers":["Harry Potter and the Prisoner of Azkaban","Strange Case of Dr Jekyll and Mr Hyde","Les Fleurs du mal","Crime and Punishment"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"2g1r0uetogq","cat":"geography","text":"In which country would you find Marina 101?","answers":["Poland","China","United Arab Emirates","Vietnam"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1um187eofgg","cat":"space","text":"Which world does the moon Tarvos orbit?","answers":["Eris","Makemake","Neptune","Saturn"],"correct":3,"source":"wikidata","difficulty":3}
+]

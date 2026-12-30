@@ -1,0 +1,12 @@
+[
+{"id":"11zztf359vh","cat":"film","text":"Who directed the film “Mission: Impossible 2”?","answers":["Frank Lloyd","John Woo","Joseph L. Mankiewicz","Edward Zwick"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1zzb3frrrqj","cat":"games","text":"Which of these games was developed by FromSoftware?","answers":["Sekiro: Shadows Die Twice","Super Mario Bros. 3","Ragnarok Online","Empire Earth"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"23masxquyun","cat":"science","text":"What is the chemical symbol for moscovium?","answers":["Re","Ti","Mc","Nd"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"289ajk4scsr","cat":"music","text":"Which of these albums is by Miles Davis?","answers":["Atom Heart Mother","Kind of Blue","Music & Me","Circus"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1ffliglqy0e","cat":"stage","text":"Who wrote the music for the musical “Cabaret”?","answers":["Alan Silvestri","Jule Styne","John Kander","Dove Attia"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1x1qy9g3zbh","cat":"maths","text":"What number is CCXXVIII in Roman numerals?","answers":["270","250","255","228"],"correct":3,"source":"sums","difficulty":2},
+{"id":"2p469mx63b","cat":"flags","text":"Which country flies this flag?","answers":["Turkmenistan","Kyrgyzstan","Tajikistan","Uzbekistan"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/tj.svg","fact":"Tajikistan is in Central Asia. Its capital is Dushanbe."},
+{"id":"gkkyjubq0f","cat":"books","text":"Which of these was written by Roald Dahl?","answers":["The Silmarillion","The Little Mermaid","Gospel of Luke","Charlie and the Chocolate Factory"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"9so8qyfkx2","cat":"space","text":"Which world does the moon Aegaeon orbit?","answers":["Mars","Earth","Saturn","Makemake"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"k18um6l5dg","cat":"art","text":"Who painted “The Painter's Studio”?","answers":["Gustave Courbet","John Constable","Vincent van Gogh","John William Waterhouse"],"correct":0,"source":"wikidata","difficulty":3}
+]

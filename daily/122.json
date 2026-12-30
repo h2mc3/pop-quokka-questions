@@ -1,0 +1,12 @@
+[
+{"id":"48i0h3wy5z","cat":"geography","text":"In which country would you find Mauna Kea?","answers":["Japan","Philippines","United States","Brazil"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1j0wvs6c1zz","cat":"music","text":"Who composed the opera “Tannhäuser”?","answers":["George Gershwin","Richard Wagner","Jacques Offenbach","Antonín Dvořák"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"19okfgybmxf","cat":"books","text":"Which of these was written by Ernest Hemingway?","answers":["The Call of the Wild","The Tale of Genji","For Whom the Bell Tolls","The Silmarillion"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"274vcndgjba","cat":"games","text":"Which studio developed the video game “Habbo”?","answers":["Namco","Guerrilla Games","Big Huge Games","Sulake Corporation"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"sdmg0t88v7","cat":"film","text":"Which of these films was directed by F. W. Murnau?","answers":["Amarcord","The Hangover","Nosferatu","The Pianist"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"yc2pdlrdk5","cat":"flags","text":"Which country flies this flag?","answers":["North Korea","Mongolia","South Korea","Japan"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/jp.svg","fact":"Japan is in Eastern Asia. Its capital is Tokyo."},
+{"id":"9snbvrss5j","cat":"stage","text":"Who wrote the music for the musical “Oklahoma!”?","answers":["Dove Attia","Kevin Murphy","Richard Rodgers","Warren Casey"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1w0jt1tdci5","cat":"maths","text":"What is 12 in binary?","answers":["1101","1100","1011","1110"],"correct":1,"source":"sums","difficulty":3},
+{"id":"1onfev4pe8o","cat":"space","text":"Which world does the moon Polydeuces orbit?","answers":["Uranus","Jupiter","Makemake","Saturn"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1xdg9287l8r","cat":"art","text":"Who painted “The Alchemist Discovering Phosphorus”?","answers":["Jan van Eyck","William-Adolphe Bouguereau","Joseph Wright of Derby","Giorgione"],"correct":2,"source":"wikidata","difficulty":3}
+]

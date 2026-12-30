@@ -1,0 +1,12 @@
+[
+{"id":"1t2n1x5asbk","cat":"music","text":"Whose album is “Innuendo”?","answers":["Michael Jackson","Queen","Taylor Swift","The Jimi Hendrix Experience"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"wfjuls08xf","cat":"maths","text":"What is 40% of 220?","answers":["82","99","75","88"],"correct":3,"source":"sums","difficulty":1},
+{"id":"ylzya4vn2l","cat":"sports","text":"Which football club plays home games at Giuseppe Meazza Stadium?","answers":["PSV Eindhoven","Inter Milan","Rangers F.C.","Nea Salamis Famagusta FC"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"245ddnl3hs0","cat":"film","text":"Which of these films was directed by Don Siegel?","answers":["Dirty Harry","Quantum of Solace","Halloween","For a Few Dollars More"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1rofnkl6we3","cat":"games","text":"Which studio developed the video game “Alice: Madness Returns”?","answers":["Radical Entertainment","Warner Bros. Games","Spicy Horse","Linden Lab"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"25yvua48i1a","cat":"stage","text":"Who wrote the play “Ion”?","answers":["Plautus","Eugène Ionesco","Aristophanes","Euripides"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1vdukmfvhzz","cat":"space","text":"Which world does the moon Greip orbit?","answers":["Saturn","Mars","Neptune","Earth"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"39jtxsichm","cat":"geography","text":"In which country would you find Rạch Miễu Bridge?","answers":["Israel","Poland","United States","Vietnam"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"18acexagw24","cat":"books","text":"Which of these was written by Louisa May Alcott?","answers":["Little Women","Harry Potter and the Order of the Phoenix","The Ugly Duckling","All Quiet on the Western Front"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"m1xvxs9lu4","cat":"art","text":"Who painted “La Belle Ferronnière”?","answers":["Jacques-Louis David","Leonardo da Vinci","El Greco","Pablo Picasso"],"correct":1,"source":"wikidata","difficulty":3}
+]

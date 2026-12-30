@@ -1,0 +1,12 @@
+[
+{"id":"yzgan7fmdo","cat":"music","text":"Whose album is “The Wall”?","answers":["Pink Floyd","U2","Suzette Quintanilla","Nirvana"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1y8812i9kd7","cat":"geography","text":"In which country would you find Lake Baikal?","answers":["Russia","Kazakhstan","Finland","Sweden"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1ppn049p14i","cat":"sports","text":"What is the home ground of Valencia CF?","answers":["Gargždai Stadium","BayArena","Estádio do Morumbi","Mestalla Stadium"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1k2ub2ros31","cat":"film","text":"Which of these films was directed by Park Chan-wook?","answers":["Jerry Maguire","Spider-Man 2","Oldboy","Fantastic Four"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"scodwx7avo","cat":"games","text":"Which studio developed the video game “The Legend of Zelda: Skyward Sword”?","answers":["DICE","Radical Entertainment","Nintendo Entertainment Analysis & Development","Wargaming"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"219kvfl6snu","cat":"brands","text":"In which country is Delta Air Lines based?","answers":["United States","China","Mexico","Russia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1cw3x0ci47b","cat":"motors","text":"Which company made the GAZ-M20 Pobeda?","answers":["GAZ","Groupe PSA","Maserati","Ford Motor Company"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1f6l0280ouk","cat":"flags","text":"Which country flies this flag?","answers":["Tonga","New Zealand","Papua New Guinea","Fiji"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/to.svg","fact":"Tonga is in Polynesia. Its capital is Nuku'alofa."},
+{"id":"10149dlkihi","cat":"comics","text":"Who created the comics character Popeye?","answers":["Sana Amanat","George Lucas","E. C. Segar","Miguel de Cervantes"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"16qt55g0t14","cat":"books","text":"Which of these was written by Fyodor Dostoyevsky?","answers":["New Moon","Demons","The Snow Queen","The Alchemist"],"correct":1,"source":"wikidata","difficulty":3}
+]

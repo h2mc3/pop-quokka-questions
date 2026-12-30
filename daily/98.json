@@ -1,0 +1,12 @@
+[
+{"id":"8g1ao1saw5","cat":"film","text":"Which of these films was directed by Cameron Crowe?","answers":["Jerry Maguire","Battleship Potemkin","The Man with the Golden Gun","The Piano"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2uof8w3cjl","cat":"music","text":"Whose album is “One Hot Minute”?","answers":["Red Hot Chili Peppers","Guns N' Roses","Britney Spears","Kylie Minogue"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"18ankovkxtr","cat":"games","text":"Which studio developed the video game “Battlefield 3”?","answers":["Warner Bros. Games","Guerrilla Games","Rockstar London","DICE"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1i57g7j34un","cat":"geography","text":"In which country would you find Liechtenstein Castle?","answers":["Austria","Germany","Turkey","Slovakia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"pvl23vx20m","cat":"science","text":"What is the chemical symbol for niobium?","answers":["Ga","Fr","Eu","Nb"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1ncs2p91mr7","cat":"maths","text":"What is the square root of 169?","answers":["15","10","11","13"],"correct":3,"source":"sums","difficulty":2},
+{"id":"mtp6s1yuvv","cat":"flags","text":"Which country flies this flag?","answers":["Saint Vincent and the Grenadines","Jamaica","Dominican Republic","Dominica"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/jm.svg","fact":"Jamaica is in Caribbean. Its capital is Kingston."},
+{"id":"mrteco45ay","cat":"books","text":"Who wrote “The Call of the Wild”?","answers":["Paulo Coelho","William Golding","Jack London","Aleksandr Solzhenitsyn"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"mf1zquzt2u","cat":"stage","text":"Who wrote the play “The Lower Depths”?","answers":["Maxim Gorky","Karel Čapek","Johann Wolfgang von Goethe","Eugène Ionesco"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"ku8ak5e5j6","cat":"space","text":"Which world does the moon Cyllene orbit?","answers":["Saturn","Earth","Uranus","Jupiter"],"correct":3,"source":"wikidata","difficulty":3}
+]

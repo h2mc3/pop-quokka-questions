@@ -1,0 +1,12 @@
+[
+{"id":"1dvh2g4oeig","cat":"geography","text":"In which country would you find Aconcagua?","answers":["Switzerland","Saudi Arabia","Argentina","India"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"24ihlhkl37x","cat":"music","text":"Who composed the opera “L'Orfeo”?","answers":["Giacomo Puccini","Jacques Offenbach","Vincenzo Bellini","Claudio Monteverdi"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"n75iksm6ag","cat":"film","text":"Who directed the film “Mulholland Drive”?","answers":["John Glen","Oliver Hirschbiegel","David Lynch","Ingmar Bergman"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"29m6kk0nrcs","cat":"games","text":"Which of these games was developed by SCS Software?","answers":["Crysis 3","Ragnarok Online","American Truck Simulator","Tomb Raider"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1l07pm3yq1e","cat":"science","text":"Which element has the symbol Pu?","answers":["Ruthenium","Hydrogen","Plutonium","Samarium"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"6eny22c8dr","cat":"brands","text":"In which country is Nvidia based?","answers":["Italy","Sweden","United States","Mexico"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1n5idod8my8","cat":"books","text":"Which of these was written by John Green?","answers":["Kama Sutra","The Fault in Our Stars","Animal Farm","The Ugly Duckling"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"v723alnsmk","cat":"space","text":"Which world does the moon Kiviuq orbit?","answers":["Saturn","Mars","Uranus","Neptune"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"fridv5sth9","cat":"art","text":"Who painted “The Feast in the House of Levi”?","answers":["William-Adolphe Bouguereau","Paolo Veronese","Titian","Édouard Manet"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"2f4kvztl2dd","cat":"stage","text":"Who wrote the play “Henry VI, Part 1”?","answers":["Karel Čapek","Edmond Rostand","William Shakespeare","Aeschylus"],"correct":2,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"167uxrf5kne","cat":"maths","text":"What comes next? 5, 10, 20, 40, …","answers":["87","73","78","80"],"correct":3,"source":"sums","difficulty":1},
+{"id":"23tqh4ilntk","cat":"science","text":"Which element has the symbol Ge?","answers":["Americium","Sodium","Silver","Germanium"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1iy9q42f2ea","cat":"film","text":"Which of these films was directed by Ridley Scott?","answers":["Shutter Island","Charlotte's Web","Robin Hood","Beetlejuice"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1t032neixb7","cat":"games","text":"Which studio developed the video game “Super Smash Bros. Melee”?","answers":["Square","Telltale Games","HAL Laboratory","Square Enix"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"mhmoe6bejv","cat":"geography","text":"Madrid is the capital of which country?","answers":["Andorra","Cyprus","Greece","Spain"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"3x48zz3ymp","cat":"music","text":"Who composed the opera “Serse”?","answers":["Giovanni Battista Pergolesi","Jacques Offenbach","Richard Wagner","George Frideric Handel"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1gsf9l5074f","cat":"books","text":"Which of these was written by John Steinbeck?","answers":["The Grapes of Wrath","Kama Sutra","Thus Spoke Zarathustra","First Epistle to Timothy"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"b3u9lwkpg8","cat":"sports","text":"Which football club plays home games at Anoeta Stadium?","answers":["Persepolis F.C.","Real Sociedad","Manchester City F.C.","West Ham United F.C."],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"5h741rmtrg","cat":"stage","text":"Who wrote the play “Andromaque”?","answers":["Eugène Ionesco","Jean Racine","Luigi Pirandello","Edmond Rostand"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"150j73yehlj","cat":"space","text":"Which country is the space traveller Christa McAuliffe from?","answers":["Germany","United States","Hungary","Israel"],"correct":1,"source":"wikidata","difficulty":3}
+]

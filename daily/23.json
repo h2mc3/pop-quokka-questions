@@ -1,0 +1,12 @@
+[
+{"id":"kl4lv47jhc","cat":"film","text":"Which of these films was directed by David Fincher?","answers":["Moscow Does Not Believe in Tears","Oldboy","Octopussy","The Social Network"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"232o5knsp09","cat":"geography","text":"In which country would you find Mount Rushmore?","answers":["Australia","Indonesia","United States","Mexico"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"wpqy9s2khz","cat":"sports","text":"Which football club plays home games at Mestalla Stadium?","answers":["Wolverhampton Wanderers F.C.","Sociedade Esportiva Palmeiras","Crystal Palace F.C.","Valencia CF"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"rqm36lb22r","cat":"games","text":"Which of these games was developed by 4A Games?","answers":["Metro: Last Light","Galaga","Candy Crush Saga","Final Fantasy VII"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"64asfuv51z","cat":"music","text":"Which of these albums is by ABBA?","answers":["To Beast or Not to Beast","Voyage","Aphrodite","Reise, Reise"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1rvpfpwjt9e","cat":"science","text":"What is the chemical symbol for einsteinium?","answers":["Be","H","Gd","Es"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"cf3kvxuphq","cat":"books","text":"Who wrote “The Tales of Beedle the Bard”?","answers":["Snorri Sturluson","James Joyce","J. K. Rowling","Franz Kafka"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1vtqj3hqtxk","cat":"art","text":"Who painted “Madonna with the Long Neck”?","answers":["Jacques-Louis David","Ivan Kramskoi","Parmigianino","René Magritte"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1h9rchqotan","cat":"space","text":"Which country is the space traveller Edgar Mitchell from?","answers":["United Kingdom","United States","Poland","China"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"14spwstrdlr","cat":"stage","text":"Who wrote the play “Dyskolos”?","answers":["Arthur Miller","Edmond Rostand","Samuel Beckett","Menander"],"correct":3,"source":"wikidata","difficulty":3}
+]

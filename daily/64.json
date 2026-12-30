@@ -1,0 +1,12 @@
+[
+{"id":"1qpwsybvb8r","cat":"science","text":"Who is credited with discovering the element magnesium?","answers":["Axel Fredrik Cronstedt","Joseph Black","Johan August Arfwedson","Smithson Tennant"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"290jo7h2xpl","cat":"maths","text":"What comes next? 5, 14, 23, 32, …","answers":["40","41","44","39"],"correct":1,"source":"sums","difficulty":1},
+{"id":"1jyd09ad68c","cat":"books","text":"Who wrote “Waiting for Godot”?","answers":["Valmiki","Samuel Beckett","Charles Dickens","Ovid"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"15l6adnmern","cat":"games","text":"Which studio developed the video game “No Man's Sky”?","answers":["Hello Games","CD Projekt RED","Firaxis Games","Hidden Path Entertainment"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"iendpjulxp","cat":"geography","text":"In which country would you find Shanghai World Financial Center?","answers":["Saudi Arabia","Brazil","China","Poland"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1aht7tjl8qq","cat":"film","text":"Who directed the film “Borat”?","answers":["Larry Charles","George P. Cosmatos","Sidney Lumet","John Singleton"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"n2bz1vqsay","cat":"music","text":"Who composed the opera “Rienzi”?","answers":["Alexander Borodin","Richard Wagner","Henry Purcell","Christoph Willibald von Gluck"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"fie85mr5kd","cat":"stage","text":"Who wrote the play “Pygmalion”?","answers":["Voltaire","Luigi Pirandello","George Bernard Shaw","Sophocles"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1nacbt3ddf7","cat":"flags","text":"Which country flies this flag?","answers":["Lithuania","Finland","Estonia","Norway"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/fi.svg","fact":"Finland is in Northern Europe. Its capital is Helsinki."},
+{"id":"zjkcqm9e04","cat":"art","text":"Who painted “The Fortune Teller”?","answers":["Ivan Aivazovsky","Caravaggio","Pablo Picasso","Gustav Klimt"],"correct":1,"source":"wikidata","difficulty":3}
+]

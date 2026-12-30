@@ -1,0 +1,12 @@
+[
+{"id":"1buepzsutlm","cat":"film","text":"Who directed the film “Cinema Paradiso”?","answers":["Giuseppe Tornatore","Werner Herzog","Billy Wilder","David Fincher"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"xcp9ebt47c","cat":"games","text":"Which studio developed the video game “Warcraft II: Tides of Darkness”?","answers":["Blizzard Entertainment","Garena","Obsidian Entertainment","Quantic Dream"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"yi9ufhhp2q","cat":"music","text":"Who composed the opera “The Flying Dutchman”?","answers":["Richard Wagner","George Frideric Handel","Bedřich Smetana","Umberto Giordano"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"sb9t34yvin","cat":"maths","text":"What number is MCDLXIV in Roman numerals?","answers":["1491","1409","1464","1431"],"correct":2,"source":"sums","difficulty":2},
+{"id":"632iftkwp9","cat":"stage","text":"Who wrote the play “The Merry Wives of Windsor”?","answers":["Niccolò Machiavelli","William Shakespeare","Sophocles","Karel Čapek"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2e1h779wcq0","cat":"science","text":"Which element has the symbol Te?","answers":["Tellurium","Lutetium","Platinum","Palladium"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1i1vuknc0ez","cat":"flags","text":"Which country flies this flag?","answers":["Dominica","Bahamas","Barbados","Antigua and Barbuda"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/ag.svg","fact":"Antigua and Barbuda is in Caribbean. Its capital is Saint John's."},
+{"id":"m5b3uaoky2","cat":"geography","text":"In which country would you find Shun Hing Square?","answers":["Brazil","Spain","China","Taiwan"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"7mpym03hq7","cat":"books","text":"Which of these was written by Arthur Conan Doyle?","answers":["The Adventures of Sherlock Holmes","Lord of the Flies","Angels & Demons","Strange Case of Dr Jekyll and Mr Hyde"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"2frn0rk390t","cat":"space","text":"Which world does the moon Leda orbit?","answers":["Makemake","Earth","Jupiter","Eris"],"correct":2,"source":"wikidata","difficulty":3}
+]

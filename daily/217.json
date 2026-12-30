@@ -1,0 +1,12 @@
+[
+{"id":"23a3hg4mfun","cat":"film","text":"Who directed the film “Amélie”?","answers":["Don Siegel","Martin Scorsese","Jane Campion","Jean-Pierre Jeunet"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"fhc6lz39m5","cat":"games","text":"Which studio developed the video game “Grand Theft Auto V”?","answers":["Midway Games","Blizzard Entertainment","Ubisoft Sofia","Rockstar London"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1buaobi5fmh","cat":"maths","text":"How many minutes are there in 3 hours and 10 minutes?","answers":["190","180","200","310"],"correct":0,"source":"sums","difficulty":1},
+{"id":"529ew22svs","cat":"music","text":"Who composed the opera “Il tabarro”?","answers":["Giacomo Puccini","George Gershwin","Amilcare Ponchielli","Pyotr Ilyich Tchaikovsky"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"ba9q3grw7k","cat":"books","text":"Who wrote “Siddhartha”?","answers":["Samuel Beckett","Valmiki","Hermann Hesse","Walter Scott"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1ys08kt2995","cat":"science","text":"Which element has the symbol Fm?","answers":["Livermorium","Ruthenium","Fermium","Nobelium"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1vckqq71ucf","cat":"geography","text":"In which country would you find Messeturm?","answers":["Sweden","China","Germany","United States"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1irhbj0onx1","cat":"tech","text":"In what year did the programming language Visual Basic for Applications first appear?","answers":["2003","1985","2000","1993"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"jd3i2mzfqc","cat":"comics","text":"Who created the comics character Elektra?","answers":["Curt Swan","Frank Miller","Timothy Zahn","Matt Furie"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"26n7ytzfmjb","cat":"stage","text":"Who wrote the play “Helen”?","answers":["Samuel Beckett","Pedro Calderón de la Barca","Tennessee Williams","Euripides"],"correct":3,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"1ugytak0agy","cat":"music","text":"Which of these operas is by Pietro Mascagni?","answers":["La donna del lago","Cavalleria rusticana","Idomeneo","Elektra"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1qtnm9hiqnz","cat":"science","text":"What is the chemical symbol for germanium?","answers":["Ge","Ti","Hf","At"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1ffkhtx41le","cat":"sports","text":"What is the home ground of Real Madrid Club de Fútbol?","answers":["Estadio Monumental (Chile)","Stadio Artemio Franchi","Volksparkstadion","Bernabéu"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"twbfxw27hf","cat":"games","text":"Which of these games was developed by Taito?","answers":["God of War: Ascension","Habbo","Metro: Last Light","Arkanoid"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2ehnffvfvjw","cat":"film","text":"Which of these films was directed by Alex Proyas?","answers":["American Gangster","Resident Evil","I, Robot","Apocalypto"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1gped3yvy6p","cat":"geography","text":"In which country would you find Citadel of Salah Ed-Din?","answers":["Syria","Iran","Ghana","Ukraine"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1g77igr2kf9","cat":"flags","text":"Which country flies this flag?","answers":["Bosnia and Herzegovina","Croatia","North Macedonia","Montenegro"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/ba.svg","fact":"Bosnia and Herzegovina is in Southeast Europe. Its capital is Sarajevo."},
+{"id":"1zoi9td5t6c","cat":"maths","text":"What is the square root of 144?","answers":["14","12","9","13"],"correct":1,"source":"sums","difficulty":2},
+{"id":"28x8lny46d8","cat":"books","text":"Who wrote “Notes from Underground”?","answers":["F. Scott Fitzgerald","Vladimir Nabokov","Fyodor Dostoyevsky","Jonathan Swift"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"16fhcnsundw","cat":"stage","text":"Who wrote the music for the musical “A Little Night Music”?","answers":["Jerome Kern","Galt MacDermot","Michel Berger","Stephen Sondheim"],"correct":3,"source":"wikidata","difficulty":3}
+]

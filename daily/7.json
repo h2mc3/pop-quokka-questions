@@ -1,0 +1,12 @@
+[
+{"id":"rz9fal72t0","cat":"stage","text":"Who wrote the music for the musical “Cats”?","answers":["Stephen Sondheim","Marguerite Monnot","John Du Prez","Andrew Lloyd Webber"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"9lijxkzu8g","cat":"science","text":"Which element has the symbol Li?","answers":["Tantalum","Lithium","Fluorine","Rubidium"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1vv50ts0jo5","cat":"maths","text":"What is 7 × 6?","answers":["42","52","36","49"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1t4xb6mnlyu","cat":"film","text":"Who directed the film “Bonnie and Clyde”?","answers":["Arthur Penn","Guy Hamilton","Stanley Kubrick","Joseph L. Mankiewicz"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"28aiv6gqct8","cat":"games","text":"Which studio developed the video game “The Sims 2”?","answers":["TaleWorlds","Santa Monica Studio","Taito","Maxis"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"oh2l8h8jl4","cat":"music","text":"Who composed the opera “Siegfried”?","answers":["Camille Saint-Saëns","Gioachino Rossini","George Gershwin","Richard Wagner"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1c6w3vge97n","cat":"books","text":"Who wrote “The Catcher in the Rye”?","answers":["J. D. Salinger","Hermann Hesse","C. S. Lewis","Ovid"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"26t7o49ja1t","cat":"flags","text":"Which country flies this flag?","answers":["South Sudan","Republic of the Congo","Angola","Gabon"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/ga.svg","fact":"Gabon is in Middle Africa. Its capital is Libreville."},
+{"id":"1gkcu1cs7uy","cat":"geography","text":"In which country would you find 4 Times Square?","answers":["Brazil","Japan","Azerbaijan","United States"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"23utjgubvlv","cat":"space","text":"Which world does the moon Dysnomia orbit?","answers":["Eris","Neptune","Saturn","Jupiter"],"correct":0,"source":"wikidata","difficulty":3}
+]

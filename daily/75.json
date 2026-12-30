@@ -1,0 +1,12 @@
+[
+{"id":"c3pqw485lb","cat":"games","text":"Which of these games was developed by Valve Corporation?","answers":["Assassin's Creed Syndicate","Team Fortress 2","The Witcher 2: Assassins of Kings","Super Mario Odyssey"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"16wko3crnr9","cat":"music","text":"Whose album is “Sgt. Pepper's Lonely Hearts Club Band”?","answers":["The Doors","Rihanna","Queen","The Beatles"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"16go2yzi7wu","cat":"science","text":"Who is credited with discovering the element ytterbium?","answers":["Jean Charles Galissard de Marignac","Carl Wilhelm Scheele","Charles Hatchett","André-Louis Debierne"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"233cr96hkyg","cat":"film","text":"Which of these films was directed by Robert Benton?","answers":["The Godfather","Mission: Impossible 2","Kramer vs. Kramer","Noah"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"7bmn90s18a","cat":"geography","text":"In which country would you find Gangkhar Puensum?","answers":["Slovakia","Austria","Italy","Bhutan"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"fn4uw0vdly","cat":"flags","text":"Which country flies this flag?","answers":["Bahrain","Saudi Arabia","Syria","Türkiye"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/tr.svg","fact":"Türkiye is in Western Asia. Its capital is Ankara."},
+{"id":"u3egno041g","cat":"sports","text":"What is the home ground of AFC Bournemouth?","answers":["Estadio Monumental (Chile)","Azadi Stadium","Estádio Couto Pereira","Dean Court"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2fbydt29cek","cat":"books","text":"Which of these was written by Jules Verne?","answers":["Exodus","The Mysterious Island","The Hobbit","Ulysses"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1ts0p3s0lhj","cat":"stage","text":"Who wrote the music for the musical “Back to the Future: The Musical”?","answers":["Franz Schubert","Stephen Flaherty","Alan Silvestri","Tom Kitt"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1w3mysap16e","cat":"space","text":"Which world does the moon Carpo orbit?","answers":["Mars","Jupiter","Saturn","Eris"],"correct":1,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"rkpjyjbyoc","cat":"sports","text":"What is the home ground of São Paulo FC?","answers":["Allianz Arena","Philips Stadion","Estádio do Morumbi","Selhurst Park"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"2c5dhsdxj0l","cat":"music","text":"Who composed the opera “Oberto, conte di San Bonifacio”?","answers":["Francesco Cilea","Wolfgang Amadeus Mozart","Dmitri Shostakovich","Giuseppe Verdi"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"ihk29avb7g","cat":"games","text":"Which studio developed the video game “Rise of Nations”?","answers":["Maxis","Ready at Dawn","Big Huge Games","Rocksteady Studios"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1zs9b1nqtbl","cat":"geography","text":"In which country would you find Stone Bridge in Skopje?","answers":["France","Albania","Vietnam","North Macedonia"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1apmrws6m6u","cat":"film","text":"Who directed the film “It Happened One Night”?","answers":["Neill Blomkamp","William Friedkin","Frank Capra","Raja Gosnell"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2cuqhd3fw8e","cat":"books","text":"Which of these was written by Harriet Beecher Stowe?","answers":["Uncle Tom's Cabin","Arthashastra","Wuthering Heights","The Adventures of Pinocchio"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1fv571v3ezv","cat":"science","text":"Which element has the symbol Gd?","answers":["Gadolinium","Nickel","Thallium","Lead"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1yh00xc0i6j","cat":"flags","text":"Which country flies this flag?","answers":["Tanzania","Uganda","Zimbabwe","Ethiopia"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/ug.svg","fact":"Uganda is in Eastern Africa. Its capital is Kampala."},
+{"id":"ci78vipbf6","cat":"maths","text":"What is the square root of 196?","answers":["14","11","12","17"],"correct":0,"source":"sums","difficulty":2},
+{"id":"yzmmf2hpzv","cat":"space","text":"Which world does the moon Skathi orbit?","answers":["Neptune","Haumea","Earth","Saturn"],"correct":3,"source":"wikidata","difficulty":3}
+]

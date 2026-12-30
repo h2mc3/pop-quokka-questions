@@ -1,0 +1,12 @@
+[
+{"id":"e9yawrbh2z","cat":"maths","text":"What is 60% of 60?","answers":["49","35","41","36"],"correct":3,"source":"sums","difficulty":1},
+{"id":"255zkl0bgf9","cat":"film","text":"Who directed the film “La Dolce Vita”?","answers":["Brian De Palma","Tom Tykwer","Federico Fellini","Robert Wise"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"19lf3jh0pk3","cat":"games","text":"Which studio developed the video game “Crash Team Racing”?","answers":["Warner Bros. Games","Naughty Dog","Nintendo Entertainment Analysis & Development","Guerrilla Games"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"251vouqrf1f","cat":"books","text":"Who wrote “The Master and Margarita”?","answers":["Hans Christian Andersen","Umberto Eco","Gabriel García Márquez","Mikhail Bulgakov"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1ze1c2x7zis","cat":"stage","text":"Who wrote the music for the musical “Joseph and the Amazing Technicolor Dreamcoat”?","answers":["Mark Hollmann","Lin-Manuel Miranda","Stephen Sondheim","Andrew Lloyd Webber"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1osfd7kzjrv","cat":"music","text":"Which of these operas is by Michael Glinka?","answers":["A Life for the Tsar","Parsifal","Otello","Giovanna d'Arco"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"k1vb1zt52u","cat":"flags","text":"Which country flies this flag?","answers":["Latvia","Norway","Estonia","Ireland"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/ee.svg","fact":"Estonia is in Northern Europe. Its capital is Tallinn."},
+{"id":"1zyqki9zaqs","cat":"space","text":"Which world does the moon Aegir orbit?","answers":["Saturn","Eris","Uranus","Mars"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"lpjqmqxwyi","cat":"geography","text":"In which country would you find Kingdom Centre?","answers":["Russia","Azerbaijan","Saudi Arabia","Malaysia"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"9o6ghase2c","cat":"art","text":"Who painted “Officer and Laughing Girl”?","answers":["Piero della Francesca","Johannes Vermeer","Artemisia Gentileschi","Giorgione"],"correct":1,"source":"wikidata","difficulty":3}
+]

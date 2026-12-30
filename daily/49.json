@@ -1,0 +1,12 @@
+[
+{"id":"2f5tmkqc15a","cat":"geography","text":"In which country would you find Malbork Castle?","answers":["Poland","Russia","Iran","Syria"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1vxz0ba2mh0","cat":"maths","text":"How many minutes are there in 3 hours and 50 minutes?","answers":["240","350","230","220"],"correct":2,"source":"sums","difficulty":1},
+{"id":"2d2j3ywhpo","cat":"sports","text":"What is the home ground of Leeds United F.C.?","answers":["Volkswagen Arena","Maracanã Stadium","Elland Road","City Ground"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"7ta1fftd39","cat":"film","text":"Who directed the film “Requiem for a Dream”?","answers":["David Fincher","John Carpenter","Darren Aronofsky","J. J. Abrams"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1a5at7xofc2","cat":"books","text":"Who wrote “Jātaka”?","answers":["Ben Sira","various authors","Fuxi","Laozi"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"icu9c5j9it","cat":"music","text":"Who composed the opera “Agrippina”?","answers":["Ludwig van Beethoven","Claudio Monteverdi","George Frideric Handel","Léo Delibes"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"eez7g45vre","cat":"stage","text":"Who wrote the play “The Comedy of Errors”?","answers":["Tom Stoppard","Agatha Christie","William Shakespeare","Jean-Paul Sartre"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"8sgvojregm","cat":"games","text":"In what year did the video game “Outlast” first come out?","answers":["2013","2015","2017","2011"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"7x6k7au428","cat":"space","text":"Which world does the moon Daphnis orbit?","answers":["Neptune","Saturn","Uranus","Mars"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1dywqe7exgl","cat":"art","text":"Who painted “Temptation of Saint Anthony”?","answers":["John William Waterhouse","Ivan Kramskoi","Hieronymus Bosch","Jean-Honoré Fragonard"],"correct":2,"source":"wikidata","difficulty":3}
+]

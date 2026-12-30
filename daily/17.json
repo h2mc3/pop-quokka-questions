@@ -1,0 +1,12 @@
+[
+{"id":"243a0nn8swq","cat":"science","text":"Which element has the symbol Br?","answers":["Molybdenum","Bromine","Lutetium","Potassium"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"2asl2s8bcrc","cat":"music","text":"Who composed the opera “I due Foscari”?","answers":["Giuseppe Verdi","Georges Bizet","Bedřich Smetana","Leoš Janáček"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2d5eplvt6cy","cat":"books","text":"Who wrote “Lord of the Flies”?","answers":["William Golding","Walter Scott","Wu Cheng'en","Lewis Carroll"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1lztxkjhy3a","cat":"games","text":"Which studio developed the video game “American Truck Simulator”?","answers":["SCS Software","Capcom","Blizzard Entertainment","Riot Games"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"hn8m5bryii","cat":"film","text":"Which of these films was directed by Darren Aronofsky?","answers":["Requiem for a Dream","Hotel Rwanda","Planet of the Apes","The Seventh Seal"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"fnvizrc3t2","cat":"geography","text":"In which country would you find Mount Kinabalu?","answers":["Australia","Slovakia","Malaysia","Bhutan"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"19uoc7xkgm1","cat":"stage","text":"Who wrote the music for the musical “The Rocky Horror Show”?","answers":["Richard O'Brien","Frederick Loewe","Frank Wildhorn","Benny Andersson"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"19kknwu2nad","cat":"maths","text":"What number is MDCLX in Roman numerals?","answers":["1681","1660","1623","1712"],"correct":1,"source":"sums","difficulty":2},
+{"id":"23h1r6uz9h3","cat":"flags","text":"Which country flies this flag?","answers":["Norway","Lithuania","Ireland","Sweden"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/lt.svg","fact":"Lithuania is in Northern Europe. Its capital is Vilnius."},
+{"id":"12j2whfn6ol","cat":"sports","text":"Which football club plays home games at Stadium of Light?","answers":["VfL Wolfsburg","Sunderland A.F.C.","Real Sociedad","Leicester City F.C."],"correct":1,"source":"wikidata","difficulty":2}
+]

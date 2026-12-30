@@ -1,0 +1,12 @@
+[
+{"id":"23aabpvmord","cat":"sports","text":"Which football club plays home games at Stadio Renato Dall'Ara?","answers":["Rangers F.C.","Everton F.C.","Bologna F.C. 1909","Galatasaray S.K."],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1nk9vekqp0l","cat":"science","text":"Who is credited with discovering the element cobalt?","answers":["Emilio G. Segrè","Marguerite Perey","Yuri Oganessian","Georg Brandt"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1dd0426hyjq","cat":"games","text":"Which studio developed the video game “Arkanoid”?","answers":["Don’t Nod","Taito","SCS Software","Disney Online Studios Canada"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"zspum6nol","cat":"books","text":"Who wrote “The Ugly Duckling”?","answers":["Anthony Burgess","Joseph Heller","Hans Christian Andersen","Charles Dickens"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"l5kc3tv11n","cat":"film","text":"Which of these films was directed by John Sturges?","answers":["The Birth of a Nation","The Bridge on the River Kwai","The Magnificent Seven","The Reader"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"jv78onafeo","cat":"music","text":"Whose album is “Ummagumma”?","answers":["Black Sabbath","Pink Floyd","AC/DC","U2"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"21z4dep58lh","cat":"geography","text":"Which of these countries shares a land border with Saudi Arabia?","answers":["Oman","Georgia","Syria","Armenia"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1k2pflox7hb","cat":"flags","text":"Which country flies this flag?","answers":["Vanuatu","Solomon Islands","Fiji","Papua New Guinea"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/fj.svg","fact":"Fiji is in Melanesia. Its capital is Suva."},
+{"id":"15rcm63bnc9","cat":"space","text":"Which world does the moon S/2006 S 1 orbit?","answers":["Jupiter","Saturn","Uranus","Haumea"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"7kjvi0v4ft","cat":"art","text":"Who painted “The Sleeping Gypsy”?","answers":["Jean-François Millet","Vincent van Gogh","Henri Rousseau","Hieronymus Bosch"],"correct":2,"source":"wikidata","difficulty":3}
+]

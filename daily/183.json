@@ -1,0 +1,12 @@
+[
+{"id":"2tz9zeu2oz","cat":"geography","text":"In which country would you find Mount Athos?","answers":["Mexico","Nepal","Greece","Canada"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1h309jrvz9r","cat":"science","text":"What is the chemical symbol for helium?","answers":["Fe","I","Mo","He"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"z3ris0k9ob","cat":"games","text":"Which studio developed the video game “Resident Evil 3: Nemesis”?","answers":["Irrational Games","Capcom","8-4","Rockstar London"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1ao6lo5npd9","cat":"film","text":"Who directed the film “Girl, Interrupted”?","answers":["James Mangold","Jan de Bont","M. Night Shyamalan","Lewis Gilbert"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"15bf5bhabyp","cat":"music","text":"Which of these operas is by Engelbert Humperdinck?","answers":["Madama Butterfly","Les vêpres siciliennes","The Marriage of Figaro","Hänsel und Gretel"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1fgux80piwk","cat":"books","text":"Which of these was written by Nikolai Gogol?","answers":["Dead Souls","First Epistle to Timothy","Notes from Underground","The Kite Runner"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"wk0t692rju","cat":"maths","text":"What number is MDCCCLXIII in Roman numerals?","answers":["1912","1863","1886","1890"],"correct":1,"source":"sums","difficulty":2},
+{"id":"1bfwww2eou6","cat":"sports","text":"Which football club plays home games at Liberty Stadium?","answers":["FK Panevėžys","Swansea City A.F.C.","Cagliari Calcio","ACF Fiorentina"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"75cqczu7kb","cat":"flags","text":"Which country flies this flag?","answers":["Lebanon","Kuwait","Iraq","Qatar"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/kw.svg","fact":"Kuwait is in Western Asia. Its capital is Kuwait City."},
+{"id":"ldckd4uph3","cat":"space","text":"Which world does the moon S/2004 S 17 orbit?","answers":["Saturn","Jupiter","Earth","Neptune"],"correct":0,"source":"wikidata","difficulty":3}
+]

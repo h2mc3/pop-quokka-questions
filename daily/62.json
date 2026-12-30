@@ -1,0 +1,12 @@
+[
+{"id":"1nusoic4brl","cat":"books","text":"Who wrote “Crime and Punishment”?","answers":["Roald Dahl","Leo Tolstoy","Fyodor Dostoyevsky","Stendhal"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1xeo1a48yzl","cat":"sports","text":"Which football club plays home games at Stadio Artemio Franchi?","answers":["Feyenoord Rotterdam","ACF Fiorentina","FK Žalgiris","Borussia Dortmund"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"wjdix4i37o","cat":"music","text":"Who composed the opera “Orfeo ed Euridice”?","answers":["Giacomo Puccini","Christoph Willibald von Gluck","Jules Massenet","Charles Gounod"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"kppibnj06","cat":"film","text":"Who directed the film “Battleship Potemkin”?","answers":["Roman Polanski","Sergei Eisenstein","Frank Lloyd","Brian De Palma"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"26p5b7h7r7s","cat":"games","text":"In what year did the video game “Team Fortress 2” first come out?","answers":["2009","2004","2007","2011"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"ngq2a8gojo","cat":"geography","text":"In which country would you find Augrabies Falls?","answers":["South Africa","Republic of the Congo","Norway","India"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"116rxlm4us0","cat":"science","text":"Which element has the symbol Rf?","answers":["Nobelium","Cadmium","Rutherfordium","Caesium"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"4uan10d0lo","cat":"stage","text":"Who wrote the play “The Persians”?","answers":["Eve Ensler","Pierre Corneille","Rafeeq Mangalassery","Aeschylus"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"19jicq45k6s","cat":"space","text":"Which country is the space traveller Tracy Caldwell Dyson from?","answers":["Germany","Russia","United States","Israel"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1f9ke03ba6i","cat":"art","text":"Who painted “An Experiment on a Bird in the Air Pump”?","answers":["Théodore Géricault","Joseph Wright of Derby","J. M. W. Turner","Rembrandt"],"correct":1,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"88tfx031c4","cat":"sports","text":"What is the home ground of Arsenal F.C.?","answers":["Waldstadion","Stadium of Light","Emirates Stadium","FK Žalgiris Home Stadium"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"xrrqyt88ik","cat":"music","text":"Which of these albums is by Taylor Swift?","answers":["Talk That Talk","Folklore","Hard Candy","The Hunting Party"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1qq0g0yz93h","cat":"film","text":"Which of these films was directed by Tim Story?","answers":["Eyes Wide Shut","Spider-Man 2","The Apartment","Fantastic Four"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2428r78a9g8","cat":"games","text":"Which of these games was developed by NetherRealm Studios?","answers":["Minecraft: Story Mode","S.T.A.L.K.E.R.: Shadow of Chernobyl","War Thunder","Mortal Kombat X"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1g34wzt86yi","cat":"maths","text":"What number is DCCCXXI in Roman numerals?","answers":["800","843","808","821"],"correct":3,"source":"sums","difficulty":2},
+{"id":"q1g8nt5phe","cat":"science","text":"What is the chemical symbol for yttrium?","answers":["Np","Y","Xe","Pt"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1vesywlgcwu","cat":"books","text":"Who wrote “Arthashastra”?","answers":["George Orwell","Chanakya","Franz Kafka","Gabriel García Márquez"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"2g7wyte5r0l","cat":"geography","text":"In which country would you find One Canada Square?","answers":["United Arab Emirates","United Kingdom","Japan","Germany"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1nle8wc8kui","cat":"stage","text":"Who wrote the play “The Wasps”?","answers":["Agatha Christie","Nikolai Gogol","Aristophanes","Eve Ensler"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"192lqaru1fk","cat":"art","text":"Who painted “Madonna del Granduca”?","answers":["Raphael","Jan van Eyck","Georges Seurat","Jean-Auguste-Dominique Ingres"],"correct":0,"source":"wikidata","difficulty":3}
+]

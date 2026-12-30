@@ -1,0 +1,12 @@
+[
+{"id":"215oeg2s0la","cat":"sports","text":"Which football club plays home games at Johan Cruyff Arena?","answers":["Burnley F.C.","AFC Ajax","FK Riteriai","S.C. Corinthians Paulista"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"2e9fkun4fdx","cat":"maths","text":"What comes next? 2, 6, 10, 14, …","answers":["27","17","18","20"],"correct":2,"source":"sums","difficulty":1},
+{"id":"trjvhbs5a8","cat":"books","text":"Who wrote “The Brothers Karamazov”?","answers":["Roald Dahl","Homer","Fyodor Dostoyevsky","Erasmus"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1yapkrmeefy","cat":"music","text":"Who composed the opera “La serva padrona”?","answers":["Johann Strauss II","Giovanni Battista Pergolesi","Carl Maria von Weber","Benjamin Britten"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"xf9seasyzh","cat":"games","text":"Which of these games was developed by Warner Bros. Games?","answers":["Mass Effect 3","Metro: Last Light","Batman: Arkham Origins","Pac-Man"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"cp5i5leomy","cat":"film","text":"Who directed the film “Blood Diamond”?","answers":["Stanley Donen","Edward Zwick","Tony Kaye","George Roy Hill"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"145s1zgv6fa","cat":"science","text":"What is the chemical symbol for nobelium?","answers":["No","Cd","La","Er"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"260diz84a1g","cat":"flags","text":"Which country flies this flag?","answers":["Monaco","France","Switzerland","Netherlands"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/nl.svg","fact":"Netherlands is in Western Europe. Its capital is Amsterdam."},
+{"id":"12iuttweon1","cat":"stage","text":"Who wrote the music for the musical “Man of La Mancha”?","answers":["Charles Strouse","Claude-Michel Schönberg","John Du Prez","Mitch Leigh"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"plxlqyth56","cat":"geography","text":"In which country would you find Ibër Bridge?","answers":["Myanmar","United Kingdom","North Macedonia","Kosovo"],"correct":3,"source":"wikidata","difficulty":3}
+]

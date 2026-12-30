@@ -1,0 +1,12 @@
+[
+{"id":"l3ybjkzpbc","cat":"books","text":"Who wrote “Mein Kampf”?","answers":["Fyodor Dostoyevsky","Mario Puzo","Chanakya","Hitler"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1vct3g9t33x","cat":"music","text":"Whose album is “Stadium Arcadium”?","answers":["Iron Maiden","The Doors","Red Hot Chili Peppers","U2"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"acmggdew0w","cat":"film","text":"Who directed the film “Love Actually”?","answers":["Richard Curtis","Paul Verhoeven","Alexander Payne","Roman Polanski"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"19p1hzptzj7","cat":"games","text":"Which of these games was developed by Sulake Corporation?","answers":["Pokémon Emerald","Habbo","Metal Gear Solid 2: Sons of Liberty","The Legend of Zelda: Twilight Princess"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1wy0w7oeuoc","cat":"geography","text":"In which country would you find Gullfoss?","answers":["Uganda","Australia","New Zealand","Iceland"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"pds93vo0jn","cat":"flags","text":"Which country flies this flag?","answers":["Germany","Netherlands","Luxembourg","Monaco"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/de.svg","fact":"Germany is in Western Europe. Its capital is Berlin."},
+{"id":"25o9kibxagk","cat":"maths","text":"What is the square root of 225?","answers":["14","16","17","15"],"correct":3,"source":"sums","difficulty":2},
+{"id":"24pvh9ihndz","cat":"sports","text":"Which football club plays home games at Darius and Girėnas Stadium?","answers":["S.C. Corinthians Paulista","Sunderland A.F.C.","Juventus FC","FK Kauno Žalgiris"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1jfe2rqranp","cat":"stage","text":"Who wrote the play “Long Day's Journey into Night”?","answers":["Eugene O'Neill","Christopher Marlowe","Aeschylus","Fernando de Rojas"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"14bf59s27l0","cat":"space","text":"Which world does the moon Helene orbit?","answers":["Jupiter","Saturn","Neptune","Haumea"],"correct":1,"source":"wikidata","difficulty":3}
+]

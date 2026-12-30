@@ -1,0 +1,12 @@
+[
+{"id":"2azqs0yam26","cat":"science","text":"Which element has the symbol Mn?","answers":["Ruthenium","Manganese","Protactinium","Gallium"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"27sosief41c","cat":"film","text":"Who directed the film “The Third Man”?","answers":["Paul Verhoeven","Jonathan Demme","Franklin J. Schaffner","Carol Reed"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"auoxok3mnp","cat":"geography","text":"In which country would you find Rumeli Hisarı?","answers":["Lithuania","Portugal","Turkey","Spain"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"c04t1dp488","cat":"games","text":"Which studio developed the video game “Mario Kart DS”?","answers":["Big Huge Games","Nintendo Entertainment Analysis & Development","Hidden Path Entertainment","Feral Interactive"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1wt6zd2d2zl","cat":"music","text":"Who composed the opera “Iphigénie en Tauride”?","answers":["Ruggero Leoncavallo","Benjamin Britten","Amilcare Ponchielli","Christoph Willibald von Gluck"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"4a9xkymu54","cat":"books","text":"Who wrote “In Search of Lost Time”?","answers":["Nizami Ganjavi","Marcel Proust","Harper Lee","Gabriel García Márquez"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"zbo1t8kdj8","cat":"sports","text":"What is the home ground of Blackburn Rovers F.C.?","answers":["Unipol Domus","Beşiktaş Stadium","Ewood Park","Johan Cruyff Arena"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1ujoaccj93h","cat":"space","text":"Which country is the space traveller Frank Borman from?","answers":["Germany","United States","Poland","Israel"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"lkr7op0xxb","cat":"art","text":"Who painted “Lamentation of Christ”?","answers":["Théodore Géricault","Ilya Repin","Andrea Mantegna","Jacques-Louis David"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1hvdhv6iy1m","cat":"stage","text":"Who wrote the play “Salome”?","answers":["Sophocles","Oscar Wilde","Octave Mirbeau","Jean Racine"],"correct":1,"source":"wikidata","difficulty":3}
+]

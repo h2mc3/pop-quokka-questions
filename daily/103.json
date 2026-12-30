@@ -1,0 +1,12 @@
+[
+{"id":"1wkjcwj3sdk","cat":"geography","text":"In which country would you find Issyk-Kul?","answers":["Finland","Hungary","Kyrgyzstan","Kazakhstan"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"20kmvqhz267","cat":"games","text":"Which studio developed the video game “Harry Potter and the Philosopher's Stone”?","answers":["KnowWonder","Santa Monica Studio","Creative Assembly","Ubisoft Sofia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1cjsnjq1auo","cat":"music","text":"Who composed the opera “Giulio Cesare in Egitto”?","answers":["Pietro Mascagni","Léo Delibes","Benjamin Britten","George Frideric Handel"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"ui0wdfx3tl","cat":"film","text":"Who directed the film “The Man with the Golden Gun”?","answers":["Pierre Morel","Guy Hamilton","Francis Lawrence","Lewis Gilbert"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1idfvbt8zw1","cat":"books","text":"Who wrote “The War of the Worlds”?","answers":["Louisa May Alcott","H. G. Wells","Charles Baudelaire","Virgil"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"vl4qejw94y","cat":"stage","text":"Who wrote the music for the musical “The Addams Family”?","answers":["Andrew Lippa","Jerry Bock","Claude-Michel Schönberg","Mark Hollmann"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"zzqvkjh8rh","cat":"science","text":"What is the chemical symbol for molybdenum?","answers":["Hf","Xe","Mo","Fr"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1dg8t7au4e4","cat":"space","text":"Which country is the space traveller Scott Carpenter from?","answers":["India","Canada","United States","Hungary"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"2eu8qp13pke","cat":"art","text":"Who painted “Saint Jerome in the Wilderness”?","answers":["Emanuel Leutze","Paul Gauguin","Leonardo da Vinci","Andrea Mantegna"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"biv6zooxda","cat":"maths","text":"What is 18 in binary?","answers":["10100","10011","10010","10001"],"correct":2,"source":"sums","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"14qrk1iayqc","cat":"science","text":"Which element has the symbol Zn?","answers":["Zinc","Copper","Hafnium","Rutherfordium"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"2fsvzzd371o","cat":"maths","text":"What is 40% of 60?","answers":["24","23","22","15"],"correct":0,"source":"sums","difficulty":1},
+{"id":"yn6znu3yv8","cat":"games","text":"Which studio developed the video game “Super Mario Galaxy”?","answers":["Riot Games","Nintendo Entertainment Analysis & Development","Disney Online Studios Canada","Gravity Corporation"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"15sfhxce857","cat":"music","text":"Whose album is “Back to Black”?","answers":["Metallica","Lordi","Amy Winehouse","Kylie Minogue"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"6qzu5uoebv","cat":"film","text":"Which of these films was directed by Luc Besson?","answers":["Happy Feet","Clash of the Titans","The Fifth Element","The Man with the Golden Gun"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"giavd8fi1s","cat":"flags","text":"Which country flies this flag?","answers":["Vanuatu","Fiji","Solomon Islands","Papua New Guinea"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/sb.svg","fact":"Solomon Islands is in Melanesia. Its capital is Honiara."},
+{"id":"gu0cis0mnk","cat":"geography","text":"In which country would you find Mälaren?","answers":["Germany","Venezuela","Armenia","Sweden"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1i123m492t6","cat":"books","text":"Which of these was written by Mark Twain?","answers":["The Hobbit","Les Fleurs du mal","Adventures of Huckleberry Finn","Gospel of Luke"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"swjlmuwwoj","cat":"art","text":"Who painted “The Cardsharps”?","answers":["Caravaggio","Henri Rousseau","El Greco","Pierre-Auguste Renoir"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"mj1g5k3wee","cat":"stage","text":"Who wrote the music for the musical “American Idiot”?","answers":["Lin-Manuel Miranda","Green Day","Stephen Flaherty","Marc Shaiman"],"correct":1,"source":"wikidata","difficulty":3}
+]

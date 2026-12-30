@@ -1,0 +1,12 @@
+[
+{"id":"6ftyfjjmk0","cat":"film","text":"Who directed the film “The Good, the Bad and the Ugly”?","answers":["John Huston","Sergio Leone","Bill Condon","Darren Aronofsky"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"l03hq1tyc0","cat":"maths","text":"What is 9 × 17?","answers":["153","162","136","163"],"correct":0,"source":"sums","difficulty":1},
+{"id":"otp2zhr2zb","cat":"science","text":"What is the chemical symbol for lithium?","answers":["Os","H","Li","Lv"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1b4oissp8rl","cat":"games","text":"Which studio developed the video game “Metal Gear Solid”?","answers":["Halfbrick Studios","Konami","Ubisoft Quebec","KnowWonder"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1nfo07lqifd","cat":"music","text":"Whose album is “Goodbye Lullaby”?","answers":["Avril Lavigne","Linkin Park","Kiss","AC/DC"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"yat8ls45p3","cat":"flags","text":"Which country flies this flag?","answers":["Nepal","Maldives","Sri Lanka","Afghanistan"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/np.svg","fact":"Nepal is in Southern Asia. Its capital is Kathmandu."},
+{"id":"24pg5uw6ojo","cat":"books","text":"Who wrote “Ivanhoe”?","answers":["Walter Scott","Alexander Pushkin","Nikolai Gogol","Roald Dahl"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"hinx50v53q","cat":"geography","text":"In which country would you find 40 Wall Street?","answers":["Japan","Poland","United States","Russia"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"hkt8jcps0d","cat":"stage","text":"Who wrote the play “Henry VIII”?","answers":["John Gay","Pierre Corneille","George Bernard Shaw","William Shakespeare"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1atg8ijcwsv","cat":"art","text":"Who painted “The Art of Painting”?","answers":["Johannes Vermeer","Jean-Auguste-Dominique Ingres","Joseph Wright of Derby","Hugo Simberg"],"correct":0,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"iiu8pp7bv9","cat":"books","text":"Which of these was written by John of Patmos?","answers":["Don Quixote","Book of Revelation","The Great Gatsby","Kama Sutra"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1g8bx7bpon0","cat":"games","text":"Which of these games was developed by Midway Games?","answers":["The Walking Dead: Season One","No Man's Sky","Fruit Ninja","Mortal Kombat"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2bk0pkvj6t3","cat":"film","text":"Which of these films was directed by Charlie Chaplin?","answers":["Spider-Man 3","Into the Wild","The Kid","The Silence of the Lambs"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1y2b22r3wsi","cat":"geography","text":"In which country would you find Mount Damavand?","answers":["Iran","Argentina","Pakistan","Brazil"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"fl9aaovcj6","cat":"music","text":"Whose album is “Off the Wall”?","answers":["Ariana Grande","Michael Jackson","Adele","Nightwish"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1tj5z2j7px2","cat":"science","text":"What is the chemical symbol for berkelium?","answers":["Fe","Os","Bk","Na"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1nykj88ukh6","cat":"maths","text":"What number is MCLXXVII in Roman numerals?","answers":["1162","1126","1208","1177"],"correct":3,"source":"sums","difficulty":2},
+{"id":"1gwfny8vkh4","cat":"flags","text":"Which country flies this flag?","answers":["Morocco","Algeria","Tunisia","Sudan"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/dz.svg","fact":"Algeria is in Northern Africa. Its capital is Algiers."},
+{"id":"1auam3pl4bp","cat":"space","text":"Which world does the moon Iapetus orbit?","answers":["Saturn","Neptune","Haumea","Mars"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"2gc88mfijn2","cat":"art","text":"Who painted “The Lacemaker”?","answers":["Piero della Francesca","Johannes Vermeer","Caravaggio","Ivan Kramskoi"],"correct":1,"source":"wikidata","difficulty":3}
+]

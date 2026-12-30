@@ -1,0 +1,12 @@
+[
+{"id":"y61n6lv7zc","cat":"music","text":"Who composed the opera “Così fan tutte”?","answers":["Ruggero Leoncavallo","Wolfgang Amadeus Mozart","Claude Debussy","Alexander Borodin"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1dryilp7cb","cat":"geography","text":"In which country would you find Bran Castle?","answers":["Lithuania","China","Romania","Belarus"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"vrpmkt5ozg","cat":"stage","text":"Who wrote the play “Richard III”?","answers":["Peter Shaffer","Arthur Miller","Pierre Corneille","William Shakespeare"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2ekvh3a8myc","cat":"film","text":"Who directed the film “Sweeney Todd: The Demon Barber of Fleet Street”?","answers":["Giuseppe Tornatore","Bill Condon","Alexander Witt","Tim Burton"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2a6yx9brfvu","cat":"games","text":"Which studio developed the video game “Limbo”?","answers":["NetherRealm Studios","Criterion Games","Playdead","Irrational Games"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"17qngvv0u2m","cat":"books","text":"Which of these was written by Mikhail Bulgakov?","answers":["Love in the Time of Cholera","Epistle to the Galatians","Through the Looking-Glass","The Master and Margarita"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2477nted7qz","cat":"science","text":"What is the chemical symbol for tungsten?","answers":["W","Br","Se","Tc"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1xsiwh7w7ev","cat":"art","text":"Who painted “Impression, Sunrise”?","answers":["Hans Memling","Claude Monet","Edgar Degas","Henri Rousseau"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2cv7qeezzme","cat":"flags","text":"Which country flies this flag?","answers":["Mexico","Saint Lucia","Dominica","Dominican Republic"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/mx.svg","fact":"Mexico is in North America. Its capital is Mexico City."},
+{"id":"18zujt0rk2j","cat":"space","text":"Which world does the moon Erriapus orbit?","answers":["Makemake","Earth","Saturn","Haumea"],"correct":2,"source":"wikidata","difficulty":3}
+]

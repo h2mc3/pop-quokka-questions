@@ -1,0 +1,12 @@
+[
+{"id":"p7txou27ld","cat":"film","text":"Who directed the film “Star Wars: Episode III – Revenge of the Sith”?","answers":["George Lucas","Phyllida Lloyd","Arthur Penn","Stephen Sommers"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1f4ag7mzk1u","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Malawi","Papua New Guinea","Honduras","Malaysia"],"correct":1,"source":"atlas","difficulty":1,"fact":"Papua New Guinea covers about 462,840 km²."},
+{"id":"1fhsyfnqqcb","cat":"books","text":"Who wrote “Epistle to the Galatians”?","answers":["Stephenie Meyer","Johann Wolfgang von Goethe","Paul the Apostle","Lewis Carroll"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"2cxrx4i3kzt","cat":"music","text":"Who composed the opera “Un ballo in maschera”?","answers":["Léo Delibes","Giuseppe Verdi","Ruggero Leoncavallo","Georges Bizet"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"218aifl12mu","cat":"maths","text":"How many minutes are there in 3 hours and 35 minutes?","answers":["215","205","335","225"],"correct":0,"source":"sums","difficulty":1},
+{"id":"kt6xpzkqko","cat":"games","text":"In what year did the video game “Cyberpunk 2077” first come out?","answers":["2016","2020","2025","2022"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"b0qvnyd4eq","cat":"flags","text":"Which country flies this flag?","answers":["South Sudan","Chad","Angola","Central African Republic"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/td.svg","fact":"Chad is in Middle Africa. Its capital is N'Djamena."},
+{"id":"b95io88uef","cat":"stage","text":"Who wrote the play “The Tragical History of Doctor Faustus”?","answers":["Alexander Griboyedov","Aristophanes","Edmond Rostand","Christopher Marlowe"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"2mkb77h7qq","cat":"space","text":"Which world does the moon Setebos orbit?","answers":["Mars","Makemake","Neptune","Uranus"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"xvoceh5kib","cat":"art","text":"Who painted “L'Absinthe”?","answers":["Edgar Degas","Théodore Géricault","Petrus Christus","Jan van Eyck"],"correct":0,"source":"wikidata","difficulty":3}
+]

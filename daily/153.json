@@ -1,0 +1,12 @@
+[
+{"id":"vjvsky3f58","cat":"music","text":"Who composed the opera “Mitridate, re di Ponto”?","answers":["Alexander Borodin","Georges Bizet","Benjamin Britten","Wolfgang Amadeus Mozart"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"shzitbb662","cat":"games","text":"Which studio developed the video game “Hitman: Blood Money”?","answers":["Taito","Slightly Mad Studios","Lucasfilm Games","Feral Interactive"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"9hr4ah1005","cat":"film","text":"Who directed the film “8½”?","answers":["D. W. Griffith","Michael Mann","Federico Fellini","David Lean"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1bvtz1bc9ax","cat":"books","text":"Who wrote “Moby-Dick”?","answers":["Mark the Evangelist","Charles Baudelaire","Herman Melville","Luke the Evangelist"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"18qyo3i9tud","cat":"geography","text":"Ashgabat is the capital of which country?","answers":["Uzbekistan","Tajikistan","Turkmenistan","Kyrgyzstan"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"rwe9g0b1l2","cat":"science","text":"Which element has the symbol Bi?","answers":["Erbium","Bismuth","Nobelium","Rubidium"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1j3njrr2481","cat":"maths","text":"What number is MDCCXXVIII in Roman numerals?","answers":["1719","1752","1728","1775"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1bhp16j64iw","cat":"brands","text":"In which country is Kia based?","answers":["South Korea","United States","Netherlands","Finland"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"wbq4ynf9gf","cat":"sports","text":"What is the home ground of FK Sūduva?","answers":["London Stadium","ARVI Football Arena","Etihad Stadium","Leicester City Stadium"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1b31zp0m9ki","cat":"stage","text":"Who wrote the play “Life of Galileo”?","answers":["Alfred Jarry","Bertolt Brecht","Alexander Griboyedov","Octave Mirbeau"],"correct":1,"source":"wikidata","difficulty":3}
+]

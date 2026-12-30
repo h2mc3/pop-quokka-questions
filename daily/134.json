@@ -1,0 +1,12 @@
+[
+{"id":"20mpjtbmmu","cat":"music","text":"Whose album is “The Game”?","answers":["Iron Maiden","Queen","Basshunter","Eminem"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"ti91icwzce","cat":"film","text":"Who directed the film “Moscow Does Not Believe in Tears”?","answers":["Pierre Morel","Andrei Tarkovsky","Peter R. Hunt","Vladimir Menshov"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1fubm6ib17i","cat":"games","text":"Which of these games was developed by Maxis?","answers":["S.T.A.L.K.E.R.: Shadow of Chernobyl","Spore","Assassin's Creed Rogue","FarmVille"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1taiyme0q3n","cat":"books","text":"Which of these was written by William Golding?","answers":["In Praise of Folly","Anne of Green Gables","Lord of the Flies","Madame Bovary"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"14foawi2hws","cat":"stage","text":"Who wrote the music for the musical “Anastasia”?","answers":["Stephen Flaherty","Michel Berger","Cyndi Lauper","Elton John"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"23370al4wzb","cat":"maths","text":"What number is MCC in Roman numerals?","answers":["1210","1188","1223","1200"],"correct":3,"source":"sums","difficulty":2},
+{"id":"mz9ogghp3b","cat":"sports","text":"Which football club plays home games at Estádio José Alvalade?","answers":["S.C. Corinthians Paulista","Sporting CP","Swansea City A.F.C.","Galatasaray S.K."],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"scum1nrnkk","cat":"flags","text":"Which country flies this flag?","answers":["United Kingdom","Finland","Iceland","Denmark"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/dk.svg","fact":"Denmark is in Northern Europe. Its capital is Copenhagen."},
+{"id":"1pig0h0kcuj","cat":"geography","text":"In which country would you find Landmark 81?","answers":["United Arab Emirates","Vietnam","China","Taiwan"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"mkzd630ycg","cat":"space","text":"Which country is the space traveller Thomas P. Stafford from?","answers":["South Korea","United States","Hungary","India"],"correct":1,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"sy0i5epodz","cat":"music","text":"Whose album is “Kill 'Em All”?","answers":["Avril Lavigne","Iron Maiden","Tony Bennett","Metallica"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"9ef9pqgy2f","cat":"geography","text":"What is the capital of Nigeria?","answers":["Abuja","Accra","Banjul","Monrovia"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"ng2ad5nknw","cat":"games","text":"Which of these games was developed by KnowWonder?","answers":["Harry Potter and the Philosopher's Stone","Assassin's Creed Rogue","Star Wars: The Old Republic","The Sims 2"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1uo0fdbdbbd","cat":"film","text":"Who directed the film “The Lives of Others”?","answers":["Florian Henckel von Donnersmarck","Bill Condon","Elia Kazan","Michael Mann"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2ehaoahe16","cat":"books","text":"Who wrote “Harry Potter and the Order of the Phoenix”?","answers":["Mikhail Bulgakov","J. K. Rowling","Charlotte Brontë","Robert Louis Stevenson"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"yzsc6ffjeg","cat":"maths","text":"What is the square root of 361?","answers":["19","22","18","21"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1fwudk7rpul","cat":"science","text":"What is the chemical symbol for polonium?","answers":["Og","Ag","In","Po"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1saw7resh12","cat":"stage","text":"Who wrote the play “Trachiniae”?","answers":["Sophocles","Menander","Samuel Beckett","Fernando de Rojas"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"2dh2virtxiy","cat":"art","text":"Who painted “Madonna of Chancellor Rolin”?","answers":["Peter Paul Rubens","John William Waterhouse","Jan van Eyck","Francesco Hayez"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1k14tr98ed5","cat":"space","text":"Which world does the moon Pallene orbit?","answers":["Saturn","Mars","Neptune","Eris"],"correct":0,"source":"wikidata","difficulty":3}
+]

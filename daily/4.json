@@ -1,0 +1,12 @@
+[
+{"id":"72z102dfv2","cat":"music","text":"Whose album is “Thriller”?","answers":["Bob Dylan","Rihanna","Rammstein","Michael Jackson"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1enzjj54yps","cat":"books","text":"Which of these was written by Moses?","answers":["Torah","Almagest","The Sorrows of Young Werther","Harry Potter and the Deathly Hallows"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"5s6ton0j5d","cat":"film","text":"Which of these films was directed by Clint Eastwood?","answers":["The Lost World: Jurassic Park","Gran Torino","V for Vendetta","Lawrence of Arabia"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2449imvyfpu","cat":"games","text":"Which of these games was developed by Gearbox Software?","answers":["Hearthstone","Assassin's Creed Rogue","Half-Life: Opposing Force","Valorant"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"14yi3es20z7","cat":"flags","text":"Which country flies this flag?","answers":["Iraq","Azerbaijan","Georgia","Lebanon"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/iq.svg","fact":"Iraq is in Western Asia. Its capital is Baghdad."},
+{"id":"1nv6ibmfa2b","cat":"sports","text":"Which football club plays home games at Selhurst Park?","answers":["Crystal Palace F.C.","Tottenham Hotspur F.C.","Aston Villa F.C.","Sporting CP"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2cx0bsdzxci","cat":"science","text":"What is the chemical symbol for hassium?","answers":["Zr","Lu","Hs","Ti"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1zagyug859n","cat":"stage","text":"Who wrote the music for the musical “Funny Girl”?","answers":["Marvin Hamlisch","Mark Hollmann","Robert B. Sherman","Jule Styne"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"iugkgjamqd","cat":"geography","text":"In which country would you find Aldeyjarfoss?","answers":["Uganda","Democratic Republic of the Congo","Iceland","Estonia"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"149vwtihhg0","cat":"art","text":"Who painted “Girl Reading a Letter at an Open Window”?","answers":["Georges Seurat","Raphael","Johannes Vermeer","Rembrandt"],"correct":2,"source":"wikidata","difficulty":3}
+]

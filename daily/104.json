@@ -1,0 +1,12 @@
+[
+{"id":"1br5fvvlntu","cat":"books","text":"Who wrote “First Epistle to the Thessalonians”?","answers":["Milan Kundera","Lewis Carroll","Paul the Apostle","Harper Lee"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"12h3r0sa4wl","cat":"music","text":"Which of these operas is by Ludwig van Beethoven?","answers":["Il trovatore","Bluebeard's Castle","Fidelio","Eugene Onegin"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"qxdb3jm0bz","cat":"science","text":"What is the chemical symbol for radium?","answers":["O","Br","Rn","Ra"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"pns4oidm9s","cat":"film","text":"Who directed the film “The Last Emperor”?","answers":["Robert Wise","Stanley Kubrick","Phyllida Lloyd","Bernardo Bertolucci"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"alzhtiopdx","cat":"games","text":"Which studio developed the video game “Metro: Last Light”?","answers":["Naughty Dog","4A Games","Gaijin Entertainment","Maxis"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"ce8802qbqg","cat":"geography","text":"In which country would you find Puncak Jaya?","answers":["Philippines","Slovakia","Armenia","Indonesia"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1aozgtz3nw5","cat":"flags","text":"Which country flies this flag?","answers":["North Macedonia","Serbia","Albania","Montenegro"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/rs.svg","fact":"Serbia is in Southeast Europe. Its capital is Belgrade."},
+{"id":"22dadmi8mx7","cat":"stage","text":"Who wrote the music for the musical “Blood Brothers”?","answers":["Michel Berger","Willy Russell","Dove Attia","Green Day"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"10v5goboxhy","cat":"sports","text":"What is the home ground of SV Werder Bremen?","answers":["Turf Moor","Weserstadion","Allianz Arena","Elland Road"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"oe7y7cf16k","cat":"space","text":"Which world does the moon Taygete orbit?","answers":["Jupiter","Saturn","Earth","Eris"],"correct":0,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"154y6aenqca","cat":"sports","text":"Which football club plays home games at Estádio do Morumbi?","answers":["Blackburn Rovers F.C.","São Paulo FC","Liverpool F.C.","AFC Ajax"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1blycfi64uu","cat":"games","text":"Which studio developed the video game “Death Stranding”?","answers":["Aspyr","Running with Scissors","Guerrilla Games","Lucasfilm Games"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"zw6dxu4lz5","cat":"music","text":"Who composed the opera “Samson and Delilah”?","answers":["Pyotr Ilyich Tchaikovsky","Camille Saint-Saëns","Engelbert Humperdinck","Bedřich Smetana"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"5c4qqxjr2","cat":"film","text":"Who directed the film “The Name of the Rose”?","answers":["Jean-Jacques Annaud","John Hughes","Sam Raimi","Phyllida Lloyd"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"zc23mv4hot","cat":"books","text":"Which of these was written by Joseph Conrad?","answers":["Treasure Island","Heart of Darkness","Epistle to the Galatians","Mein Kampf"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"23mfzitcs8o","cat":"science","text":"What is the chemical symbol for lanthanum?","answers":["Pd","La","Th","Sg"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2et6p0vr5pi","cat":"stage","text":"Who wrote the music for the musical “Starlight Express”?","answers":["Dove Attia","Andrew Lloyd Webber","Mitch Leigh","Sara Bareilles"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"ajvhfkgsit","cat":"geography","text":"In which country would you find Daughters of Jacob Bridge?","answers":["Israel","Albania","North Macedonia","Bosnia and Herzegovina"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1ieng1iloty","cat":"space","text":"Which world does the moon Hati orbit?","answers":["Jupiter","Saturn","Neptune","Eris"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1bti4iy7w2i","cat":"maths","text":"What is 47 in binary?","answers":["110000","110001","101111","101110"],"correct":2,"source":"sums","difficulty":3}
+]

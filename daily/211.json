@@ -1,0 +1,12 @@
+[
+{"id":"2501dposks7","cat":"maths","text":"How many minutes are there in 2 hours and 40 minutes?","answers":["160","170","240","150"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1pyjzar35ji","cat":"stage","text":"Who wrote the play “Hamlet”?","answers":["Arthur Miller","Edward Albee","William Shakespeare","Luigi Pirandello"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"ygdcog34v5","cat":"games","text":"Which studio developed the video game “Diablo”?","answers":["Supercell","Ready at Dawn","Blizzard North","CD Projekt RED"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1gp7f2xu4i5","cat":"music","text":"Whose album is “A Rush of Blood to the Head”?","answers":["The Clash","Coldplay","Bob Dylan","One Direction"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"nwevii36q","cat":"film","text":"Who directed the film “Nosferatu”?","answers":["Louis Leterrier","Andrew Adamson","Tim Story","F. W. Murnau"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"teoro0qz2b","cat":"geography","text":"In which country would you find Mount Parnassus?","answers":["India","France","Indonesia","Greece"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"19s5mme6vup","cat":"books","text":"Which of these was written by Geoffrey Chaucer?","answers":["Beatitudes","The Canterbury Tales","Eugene Onegin","Père Goriot"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1pjv39yo1o2","cat":"flags","text":"Which country flies this flag?","answers":["Somalia","Eritrea","Rwanda","Zimbabwe"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/zw.svg","fact":"Zimbabwe is in Eastern Africa. Its capital is Harare."},
+{"id":"2ej4prc3y6b","cat":"science","text":"Which element has the symbol Ds?","answers":["Scandium","Darmstadtium","Tellurium","Strontium"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2af7aj487h8","cat":"art","text":"Who painted “Alba Madonna”?","answers":["Hieronymus Bosch","Diego Velázquez","Raphael","Titian"],"correct":2,"source":"wikidata","difficulty":3}
+]

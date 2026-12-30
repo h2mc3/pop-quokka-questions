@@ -1,0 +1,12 @@
+[
+{"id":"csxk46d5cw","cat":"science","text":"What is the chemical symbol for selenium?","answers":["Ho","Se","Tm","Ac"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1hvcwk3soxs","cat":"stage","text":"Who wrote the music for the musical “Miss Saigon”?","answers":["Lionel Bart","Claude-Michel Schönberg","Marguerite Monnot","Frank Wildhorn"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"29cnesxscg7","cat":"games","text":"Which studio developed the video game “Spider-Man”?","answers":["8-4","Bandai Namco Entertainment","Insomniac Games","Crystal Dynamics"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"db6aloqxsj","cat":"music","text":"Who composed the opera “Alceste”?","answers":["Jacques Offenbach","Francesco Cilea","Christoph Willibald von Gluck","Uzeyir Hajibeyov"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"u020n6lxjy","cat":"film","text":"Who directed the film “Dog Day Afternoon”?","answers":["Rob Cohen","Andrei Tarkovsky","Roger Michell","Sidney Lumet"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"845404ovgm","cat":"books","text":"Which of these was written by Erich Maria Remarque?","answers":["Sophie's World","Great Expectations","All Quiet on the Western Front","Harry Potter and the Half-Blood Prince"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1vd7r07cqqb","cat":"flags","text":"Which country flies this flag?","answers":["Kenya","Tanzania","Madagascar","Zambia"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/ke.svg","fact":"Kenya is in Eastern Africa. Its capital is Nairobi."},
+{"id":"erbj3z1lo7","cat":"motors","text":"Which company made the GAZ-69?","answers":["Dacia","GAZ","Kia","DeLorean Motor Company"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2cyudmattp9","cat":"geography","text":"In which country would you find Torre Moeve?","answers":["Spain","Russia","Vietnam","United Kingdom"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1n6a3c115z0","cat":"maths","text":"What is 41 in binary?","answers":["101010","101000","101001","101011"],"correct":2,"source":"sums","difficulty":3}
+]

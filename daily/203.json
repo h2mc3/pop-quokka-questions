@@ -1,0 +1,12 @@
+[
+{"id":"1i2dykghln7","cat":"film","text":"Which of these films was directed by Sam Raimi?","answers":["The Twilight Saga: New Moon","Spider-Man","Van Helsing","Bram Stoker's Dracula"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"eilltq4xo2","cat":"music","text":"Who composed the opera “Turandot”?","answers":["Gaetano Donizetti","Antonín Dvořák","Giacomo Puccini","Giacomo Meyerbeer"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"17ec95e9rwj","cat":"books","text":"Which of these was written by Ptolemy?","answers":["The Tales of Beedle the Bard","Almagest","David Copperfield","I Ching"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"10e6ti70w1","cat":"games","text":"Which studio developed the video game “Final Fantasy”?","answers":["Gaijin Entertainment","NetherRealm Studios","Square","ZeniMax Online Studios"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1rlg67y6ui7","cat":"geography","text":"What is the capital of Ivory Coast?","answers":["Yamoussoukro","Niamey","Freetown","Conakry"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1n5r8em43gn","cat":"brands","text":"In which country is Pixar based?","answers":["Czech Republic","United Kingdom","United States","Netherlands"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"134i1e6p7hf","cat":"comics","text":"Who created the comics character Snoopy?","answers":["Marv Wolfman","George Lucas","Charles M. Schulz","Curt Swan"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"mb5dao7odi","cat":"space","text":"Which world does the moon Caliban orbit?","answers":["Uranus","Makemake","Eris","Neptune"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"28sxogoq83m","cat":"stage","text":"Who wrote the music for the musical “The Music Man”?","answers":["Meredith Willson","Stephen Flaherty","Frank Wildhorn","Benny Andersson"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1w9ys3zqhgj","cat":"art","text":"Who painted “Ophelia”?","answers":["John Everett Millais","Edward Hopper","Hans Memling","Kazimir Malevich"],"correct":0,"source":"wikidata","difficulty":3}
+]

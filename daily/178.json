@@ -1,0 +1,12 @@
+[
+{"id":"q3l1isvnty","cat":"science","text":"What is the chemical symbol for strontium?","answers":["At","Sg","Sr","Bh"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"27icgc2yeo","cat":"film","text":"Who directed the film “The Bourne Supremacy”?","answers":["Paul Greengrass","Michael Bay","Lewis Milestone","Quentin Tarantino"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1ek89cnwz45","cat":"games","text":"Which studio developed the video game “Super Mario Odyssey”?","answers":["MicroProse","Jagex","Nintendo","Ion Storm"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"10df5j1q6zc","cat":"music","text":"Who composed the opera “Oberon”?","answers":["Carl Maria von Weber","Bedřich Smetana","Camille Saint-Saëns","Georges Bizet"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2efjb82bv94","cat":"books","text":"Who wrote “Paradise Lost”?","answers":["Hermann Hesse","Geoffrey Chaucer","John Milton","William Golding"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1yqovfkp3ix","cat":"flags","text":"Which country flies this flag?","answers":["Trinidad and Tobago","Antigua and Barbuda","Saint Kitts and Nevis","Jamaica"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/kn.svg","fact":"Saint Kitts and Nevis is in Caribbean. Its capital is Basseterre."},
+{"id":"73tlaijl97","cat":"geography","text":"In which country would you find Český Krumlov Castle?","answers":["Sweden","Italy","Liechtenstein","Czech Republic"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"2968u6yv66l","cat":"art","text":"Who painted “The Magpie on the Gallows”?","answers":["Michelangelo","Pieter Bruegel the Elder","Jean-Honoré Fragonard","Piero della Francesca"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"162afdwuop2","cat":"maths","text":"What is 53 in binary?","answers":["110110","110111","110101","110100"],"correct":2,"source":"sums","difficulty":3},
+{"id":"1aru9s4kxs6","cat":"comics","text":"Who created the comics character General Grievous?","answers":["E. C. Segar","Stan Lee","Matt Furie","George Lucas"],"correct":3,"source":"wikidata","difficulty":3}
+]

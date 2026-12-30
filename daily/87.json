@@ -1,0 +1,12 @@
+[
+{"id":"6xsfhqxmum","cat":"maths","text":"What comes next? 7, 14, 21, 28, …","answers":["27","28","35","30"],"correct":2,"source":"sums","difficulty":1},
+{"id":"21uawe1fxtr","cat":"music","text":"Who composed the opera “Pelléas et Mélisande”?","answers":["Camille Saint-Saëns","Ludwig van Beethoven","Claude Debussy","Wolfgang Amadeus Mozart"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"pgu7i876ml","cat":"film","text":"Which of these films was directed by Jonathan Frakes?","answers":["Midnight Cowboy","Dogville","Star Trek: First Contact","Eyes Wide Shut"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"jkvw0b98u7","cat":"games","text":"Which studio developed the video game “Guitar Hero”?","answers":["Harmonix Music Systems","Lucasfilm Games","Hidden Path Entertainment","Stainless Steel Studios"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2d3e3bzzu2k","cat":"flags","text":"Which country flies this flag?","answers":["Israel","Saudi Arabia","United Arab Emirates","Iraq"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/sa.svg","fact":"Saudi Arabia is in Western Asia. Its capital is Riyadh."},
+{"id":"x24j6bdybg","cat":"science","text":"Which element has the symbol La?","answers":["Lanthanum","Polonium","Hassium","Krypton"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"281iuunswjd","cat":"geography","text":"What is the capital of Gabon?","answers":["Kinshasa","Luanda","N'Djamena","Libreville"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"pasp0syasr","cat":"books","text":"Which of these was written by Johanna Spyri?","answers":["I Ching","Strange Case of Dr Jekyll and Mr Hyde","Jane Eyre","Heidi"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"2bpvxa9jupd","cat":"space","text":"Which world does the moon Cupid orbit?","answers":["Uranus","Mars","Makemake","Haumea"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"2a03zjbpj19","cat":"art","text":"Who painted “The Blind Leading the Blind”?","answers":["Vincent van Gogh","Andrea Mantegna","Francesco Hayez","Pieter Bruegel the Elder"],"correct":3,"source":"wikidata","difficulty":3}
+]

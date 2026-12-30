@@ -1,0 +1,12 @@
+[
+{"id":"24kry0yg2ee","cat":"music","text":"Whose album is “Let It Be”?","answers":["Michael Jackson","The Beatles","Billie Eillish","Guns N' Roses"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"10blykemu26","cat":"science","text":"What is the chemical symbol for copper?","answers":["Cu","Ta","Sr","Fl"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"11xwkrk1xtz","cat":"stage","text":"Who wrote the music for the musical “Carousel”?","answers":["Henry Krieger","Richard Rodgers","Alan Silvestri","Duncan Sheik"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"iqufh29av7","cat":"film","text":"Who directed the film “Big Fish”?","answers":["Rob Cohen","Paul Greengrass","Ang Lee","Tim Burton"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1h1swevppxw","cat":"geography","text":"In which country would you find Mayon?","answers":["Kenya","United Kingdom","Philippines","Nepal"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1ebzqr74dvv","cat":"games","text":"Which studio developed the video game “World of Tanks”?","answers":["Arkane Studios","Santa Monica Studio","Cyan Worlds","Wargaming"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"13kj0lvbkpa","cat":"maths","text":"What number is CCLXII in Roman numerals?","answers":["235","262","251","313"],"correct":1,"source":"sums","difficulty":2},
+{"id":"gjviu0lgbh","cat":"sports","text":"Which football club plays home games at Ibrox Stadium?","answers":["West Bromwich Albion F.C.","Southampton F.C.","FK Riteriai","Rangers F.C."],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"csk504sygc","cat":"books","text":"Which of these was written by various authors?","answers":["Commentarii de Bello Gallico","Bluebeard","In Search of Lost Time","Suda"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"glqhlw8fys","cat":"space","text":"Which world does the moon S/2003 J 19 orbit?","answers":["Jupiter","Makemake","Uranus","Neptune"],"correct":0,"source":"wikidata","difficulty":3}
+]

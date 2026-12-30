@@ -1,0 +1,12 @@
+[
+{"id":"1sblwfe585i","cat":"books","text":"Who wrote “The Republic”?","answers":["Plato","Marcel Proust","James Fenimore Cooper","Paulo Coelho"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1ysty2mkcwx","cat":"maths","text":"What is 16 × 12?","answers":["208","192","180","202"],"correct":1,"source":"sums","difficulty":1},
+{"id":"1lqbwk2wx5b","cat":"science","text":"What is the chemical symbol for caesium?","answers":["C","Cs","Cl","Ho"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1umx3bmr4es","cat":"music","text":"Whose album is “Unapologetic”?","answers":["Nirvana","Metallica","Rihanna","Pink Floyd"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2d4myinmw8h","cat":"games","text":"Which of these games was developed by Harmonix Music Systems?","answers":["Super Mario Bros. 3","Final Fantasy X","Guitar Hero","Dishonored"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"tthqvtcia2","cat":"sports","text":"Which football club plays home games at Stadio Ennio Tardini?","answers":["PSV Eindhoven","Sevilla FC","Parma Calcio 1913","Atlético Madrid"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"29le85pu6re","cat":"film","text":"Who directed the film “The Smurfs”?","answers":["Raja Gosnell","Elia Kazan","Sergei Eisenstein","Rob Cohen"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1d1ochw6ell","cat":"flags","text":"Which country flies this flag?","answers":["Armenia","Georgia","Israel","United Arab Emirates"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/ae.svg","fact":"United Arab Emirates is in Western Asia. Its capital is Abu Dhabi."},
+{"id":"19o96hhiw38","cat":"geography","text":"In which country would you find Seagram Building?","answers":["United Kingdom","United States","Vietnam","Australia"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1q8k8f9qgro","cat":"art","text":"Who painted “The Gleaners”?","answers":["Pablo Picasso","René Magritte","Jean-François Millet","James McNeill Whistler"],"correct":2,"source":"wikidata","difficulty":3}
+]

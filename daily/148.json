@@ -1,0 +1,12 @@
+[
+{"id":"1ilx9eb8kc2","cat":"maths","text":"What is 15 × 6?","answers":["105","90","84","100"],"correct":1,"source":"sums","difficulty":1},
+{"id":"20770c94xvp","cat":"film","text":"Who directed the film “Bram Stoker's Dracula”?","answers":["Gary Winick","Francis Ford Coppola","Wolfgang Becker","Richard Curtis"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1mzzpkfaaal","cat":"music","text":"Whose album is “Dreaming of You”?","answers":["Eminem","Billie Eillish","Suzette Quintanilla","Queen"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1a8pk1g0vds","cat":"geography","text":"In which country would you find Lake Neuchâtel?","answers":["Italy","Canada","Kyrgyzstan","Switzerland"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1s92jwi58mu","cat":"games","text":"Which studio developed the video game “The Need for Speed”?","answers":["EA Vancouver","Nintendo","Square","Garena"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"ptp7l7dbz4","cat":"books","text":"Which of these was written by Oscar Wilde?","answers":["The Picture of Dorian Gray","Proverbs","Works and Days","Faust"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1eqqfk4eb1v","cat":"flags","text":"Which country flies this flag?","answers":["Gambia","Guinea-Bissau","Niger","Mali"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/ml.svg","fact":"Mali is in Western Africa. Its capital is Bamako."},
+{"id":"95nb3b1zxv","cat":"sports","text":"What is the home ground of Sporting CP?","answers":["Estádio José Alvalade","Ramón Sánchez Pizjuán Stadium","Philips Stadion","Stadio Artemio Franchi"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"12el4vriy2l","cat":"stage","text":"Who wrote the music for the musical “Heathers: The Musical”?","answers":["Frederick Loewe","Cy Coleman","Kevin Murphy","Dove Attia"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"29rfx547mmf","cat":"space","text":"Which world does the moon Erinome orbit?","answers":["Jupiter","Uranus","Neptune","Makemake"],"correct":0,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"1um7855vba3","cat":"games","text":"Which of these games was developed by CD Projekt RED?","answers":["Cyberpunk 2077","Mario Kart 8","Fruit Ninja","Super Mario Bros."],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"2pmtof8q38","cat":"sports","text":"What is the home ground of ACF Fiorentina?","answers":["FK Žalgiris Home Stadium","Unipol Domus","Stadio Artemio Franchi","Molineux Stadium"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1lzhvqh4esl","cat":"film","text":"Which of these films was directed by Oliver Hirschbiegel?","answers":["Downfall","Jerry Maguire","Saw II","A Man for All Seasons"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"m4nek5b0bb","cat":"books","text":"Who wrote “Nicomachean Ethics”?","answers":["Anthony Burgess","Solomon","Aristotle","Mao Zedong"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"20n01udcde4","cat":"geography","text":"In which country would you find Goðafoss?","answers":["India","Sweden","Iceland","United States"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1m10n39mxxa","cat":"music","text":"Whose album is “The Best Damn Thing”?","answers":["Amy Winehouse","Rammstein","Avril Lavigne","Black Sabbath"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1d8afhu2wyl","cat":"science","text":"What is the chemical symbol for bohrium?","answers":["Al","Bh","Es","Kr"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"15r6ja3xckg","cat":"flags","text":"Which country flies this flag?","answers":["Afghanistan","Bhutan","Bangladesh","Sri Lanka"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/af.svg","fact":"Afghanistan is in Southern Asia. Its capital is Kabul."},
+{"id":"1kbsxl4yg81","cat":"space","text":"Which world does the moon Hippocamp orbit?","answers":["Neptune","Eris","Makemake","Uranus"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1sj0lfzgyuy","cat":"stage","text":"Who wrote the play “Cat on a Hot Tin Roof”?","answers":["Tennessee Williams","Henrik Ibsen","Kalidasa","Aeschylus"],"correct":0,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"vahnynktll","cat":"books","text":"Who wrote “The Divine Comedy”?","answers":["Brothers Grimm","Shi Nai'an","Ernest Hemingway","Dante Alighieri"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"15wrsjy8wfm","cat":"science","text":"What is the chemical symbol for uranium?","answers":["U","Ni","Hf","Gd"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"wkz6cb3u36","cat":"maths","text":"How many minutes are there in 1 hour and 35 minutes?","answers":["95","135","85","105"],"correct":0,"source":"sums","difficulty":1},
+{"id":"12t1nn73w0a","cat":"film","text":"Who directed the film “The Magnificent Seven”?","answers":["Fritz Lang","Ridley Scott","Stephen Daldry","John Sturges"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"9v6p5wbbs","cat":"music","text":"Who composed the opera “Lakmé”?","answers":["Léo Delibes","Johann Strauss II","Jules Massenet","Charles Gounod"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2avmvolgdwv","cat":"games","text":"Which studio developed the video game “Valorant”?","answers":["Riot Games","Playdead","Crystal Dynamics","Team Ico"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"psicnj67nf","cat":"geography","text":"What is the capital of Belgium?","answers":["Vaduz","Monaco","Amsterdam","Brussels"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1qr7uc0ghlm","cat":"brands","text":"In which country is Puma based?","answers":["Japan","United Kingdom","Dutch Republic","Germany"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1g4p8v79f8h","cat":"flags","text":"Which country flies this flag?","answers":["Sudan","Tunisia","Morocco","Libya"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/tn.svg","fact":"Tunisia is in Northern Africa. Its capital is Tunis."},
+{"id":"1m432mrizff","cat":"art","text":"Who painted “The Procuress”?","answers":["Diego Velázquez","Pablo Picasso","Ilya Repin","Johannes Vermeer"],"correct":3,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"jr43wo0lvr","cat":"books","text":"Who wrote “Mahabharata”?","answers":["Vyasa","William Golding","John Green","Luke the Evangelist"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1hbwtldrkha","cat":"science","text":"Which element has the symbol C?","answers":["Thorium","Actinium","Yttrium","Carbon"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"ow5ustubj3","cat":"maths","text":"What comes next? 8, 16, 32, 64, …","answers":["133","120","128","123"],"correct":2,"source":"sums","difficulty":1},
+{"id":"12xly150c9x","cat":"games","text":"Which of these games was developed by 2K Marin?","answers":["Crash Bandicoot","BioShock 2","Subway Surfers","God of War: Chains of Olympus"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"15ubbatnun5","cat":"music","text":"Who composed the opera “Rinaldo”?","answers":["Henry Purcell","George Frideric Handel","Léo Delibes","Antonín Dvořák"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"y2jkwthhgl","cat":"film","text":"Who directed the film “Clash of the Titans”?","answers":["Paul Verhoeven","Billy Wilder","Louis Leterrier","Marc Forster"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"4ucddk5fva","cat":"geography","text":"What is the official currency of Saint Vincent and the Grenadines?","answers":["Panamanian balboa","Canadian dollar","Barbadian dollar","Eastern Caribbean dollar"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"om2h173cb3","cat":"sports","text":"What is the home ground of Real Betis Balompié?","answers":["Parc Olympique Lyonnais","Westfalenstadion","Estadio Benito Villamarín","Allianz Arena"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"133ro4jd7ss","cat":"art","text":"Who painted “The Descent from the Cross”?","answers":["Michelangelo","Edgar Degas","Parmigianino","Rogier van der Weyden"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"20f623d54bj","cat":"stage","text":"Who wrote the music for the musical “On the Town”?","answers":["Frederick Loewe","Leonard Bernstein","Alan Menken","Frank Wildhorn"],"correct":1,"source":"wikidata","difficulty":3}
+]

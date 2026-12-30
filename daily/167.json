@@ -1,0 +1,12 @@
+[
+{"id":"1dpp06hkx9k","cat":"film","text":"Which of these films was directed by Jean-Jacques Annaud?","answers":["Enemy at the Gates","Big Fish","Charlie and the Chocolate Factory","The Expendables"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"21w28ueeioc","cat":"music","text":"Which of these albums is by One Direction?","answers":["News of the World","Up All Night","A Matter of Life and Death","Hardwired… to Self-Destruct"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2cg3yu9nrpx","cat":"books","text":"Who wrote “Through the Looking-Glass”?","answers":["Fyodor Dostoyevsky","Lewis Carroll","Marcus Aurelius","Simone de Beauvoir"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1e1w35pbtnb","cat":"flags","text":"Which country flies this flag?","answers":["Poland","Austria","Czechia","Slovenia"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/at.svg","fact":"Austria is in Central Europe. Its capital is Vienna."},
+{"id":"12220a5kgje","cat":"maths","text":"What number is CLXXVII in Roman numerals?","answers":["215","177","199","229"],"correct":1,"source":"sums","difficulty":2},
+{"id":"22kjpeg0tlk","cat":"art","text":"Who painted “Liberty Leading the People”?","answers":["Eugène Delacroix","Vincent van Gogh","Pierre-Auguste Renoir","René Magritte"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"28nz2ui94wn","cat":"games","text":"In what year did the video game “Half-Life 2: Episode One” first come out?","answers":["2012","2002","2011","2006"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"jm3x8bhies","cat":"space","text":"Which world does the moon Suttungr orbit?","answers":["Mars","Eris","Saturn","Neptune"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"6s1wz72uph","cat":"stage","text":"Who wrote the play “Hippolytus”?","answers":["Bertolt Brecht","Anton Chekhov","Jean-Paul Sartre","Euripides"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"16ah5zm4wjz","cat":"geography","text":"In which country would you find Grand Lisboa?","answers":["China","France","Malaysia","Russia"],"correct":0,"source":"wikidata","difficulty":3}
+]

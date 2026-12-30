@@ -1,0 +1,12 @@
+[
+{"id":"e1p77q69l9","cat":"maths","text":"What is 15% of 140?","answers":["31","19","20","21"],"correct":3,"source":"sums","difficulty":1},
+{"id":"1adm1v7qz6c","cat":"science","text":"Which element has the symbol V?","answers":["Bromine","Vanadium","Caesium","Bismuth"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"oaeb53plv4","cat":"film","text":"Who directed the film “American History X”?","answers":["Jon Favreau","Clint Eastwood","Tony Kaye","Jean-Luc Godard"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"15l1wd7t7rk","cat":"books","text":"Which of these was written by Pedro Calderón de la Barca?","answers":["The Kite Runner","Arthashastra","Life is a Dream","Gone with the Wind"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2dxdfkzxaqz","cat":"flags","text":"Which country flies this flag?","answers":["Tajikistan","Turkmenistan","Uzbekistan","Kyrgyzstan"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/uz.svg","fact":"Uzbekistan is in Central Asia. Its capital is Tashkent."},
+{"id":"2az1w8w21g","cat":"geography","text":"In which country would you find Lake Winnipeg?","answers":["Kazakhstan","Sweden","Armenia","Canada"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1qy4xwhckk8","cat":"music","text":"Who composed the opera “La favorite”?","answers":["Béla Bartók","Ludwig van Beethoven","Gaetano Donizetti","Giuseppe Verdi"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"cygyo3lkms","cat":"games","text":"In what year did the video game “Assassin's Creed Valhalla” first come out?","answers":["2024","2019","2020","2016"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"22hjpyrni2s","cat":"space","text":"Which country is the space traveller Liu Yang from?","answers":["India","China","South Korea","Canada"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"ptlv7nflz","cat":"stage","text":"Who wrote the play “Abhigyanashakuntalam”?","answers":["Fernando de Rojas","Kalidasa","Henrik Ibsen","Alexander Pushkin"],"correct":1,"source":"wikidata","difficulty":3}
+]

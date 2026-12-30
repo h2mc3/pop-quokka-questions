@@ -1,0 +1,12 @@
+[
+{"id":"1bizy7mzvkx","cat":"science","text":"Which element has the symbol Ca?","answers":["Dubnium","Krypton","Erbium","Calcium"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"141dn9tawo3","cat":"books","text":"Which of these was written by Antoine de Saint-Exupéry?","answers":["Harry Potter and the Philosopher's Stone","Sirach","The Little Prince","Aeneid"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"tsn046nayi","cat":"film","text":"Which of these films was directed by Arthur Penn?","answers":["The Social Network","The Chronicles of Narnia: Prince Caspian","Charade","Bonnie and Clyde"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"17rf0tvlxbk","cat":"games","text":"Which studio developed the video game “Mario Bros.”?","answers":["FromSoftware","Criterion Games","2K Marin","Nintendo"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"a3rsztweyb","cat":"music","text":"Who composed the opera “Les vêpres siciliennes”?","answers":["Giuseppe Verdi","Michael Glinka","Claude Debussy","Antonín Dvořák"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"cbohah8frz","cat":"geography","text":"In which country would you find Antonivka Road Bridge?","answers":["Ukraine","Israel","North Macedonia","Netherlands"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1251ej2a0wv","cat":"stage","text":"Who wrote the play “The Bacchae”?","answers":["Friedrich Schiller","Fernando de Rojas","Euripides","Rafeeq Mangalassery"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"20xswmtj9nd","cat":"maths","text":"What is 56 in binary?","answers":["111001","110111","111000","111010"],"correct":2,"source":"sums","difficulty":3},
+{"id":"2cd7zv1xm5s","cat":"space","text":"Which world does the moon Siarnaq orbit?","answers":["Makemake","Eris","Jupiter","Saturn"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"6a0ieniqwb","cat":"art","text":"Who painted “Road with Cypress and Star”?","answers":["Caravaggio","Hugo Simberg","Vincent van Gogh","Sandro Botticelli"],"correct":2,"source":"wikidata","difficulty":3}
+]

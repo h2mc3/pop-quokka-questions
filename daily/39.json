@@ -1,0 +1,12 @@
+[
+{"id":"1t3tl8n3tcg","cat":"science","text":"What is the chemical symbol for argon?","answers":["Sn","Bh","Ar","Yb"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"eavt9hzysu","cat":"maths","text":"How many minutes are there in 3 hours and 20 minutes?","answers":["210","190","320","200"],"correct":3,"source":"sums","difficulty":1},
+{"id":"i2f1613760","cat":"film","text":"Who directed the film “The Proposal”?","answers":["Ang Lee","Charlie Chaplin","Anne Fletcher","John Hughes"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"192fvggs9ar","cat":"music","text":"Whose album is “The Book of Souls”?","answers":["Iron Maiden","Coldplay","The Beatles","Rammstein"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"71o7vr7coe","cat":"geography","text":"Islamabad is the capital of which country?","answers":["India","Sri Lanka","Maldives","Pakistan"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1sgtfzk85df","cat":"books","text":"Who wrote “The Hound of the Baskervilles”?","answers":["Julius Caesar","Erich Maria Remarque","Homer","Arthur Conan Doyle"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"g2vp0y1y4n","cat":"games","text":"Which studio developed the video game “Warcraft III: Reign of Chaos”?","answers":["Steve Russell","8-4","Blizzard Entertainment","Game Freak"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"26md8ta6brl","cat":"sports","text":"What is the home ground of Parma Calcio 1913?","answers":["Stadio Ennio Tardini","Elland Road","Anfield","City Ground"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"x3mx1ol85k","cat":"art","text":"Who painted “The Music Lesson”?","answers":["Henri Rousseau","Johannes Vermeer","William-Adolphe Bouguereau","Hans Holbein the Younger"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"xzbq74kydx","cat":"space","text":"Which world does the moon Kore orbit?","answers":["Neptune","Jupiter","Uranus","Earth"],"correct":1,"source":"wikidata","difficulty":3}
+]

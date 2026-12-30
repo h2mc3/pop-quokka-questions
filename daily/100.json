@@ -1,0 +1,12 @@
+[
+{"id":"wgxjg2yten","cat":"sports","text":"What is the home ground of West Ham United F.C.?","answers":["Azadi Stadium","London Stadium","Maracanã Stadium","Elland Road"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"j53awm7ho","cat":"science","text":"What is the chemical symbol for praseodymium?","answers":["Rb","Ag","Pr","Al"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"21sk329lo7","cat":"film","text":"Which of these films was directed by Edward Zwick?","answers":["The Last Samurai","The Descendants","Bonnie and Clyde","Enemy at the Gates"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1wosmcvw2tx","cat":"games","text":"Which of these games was developed by Big Huge Games?","answers":["Life Is Strange","Rise of Nations","New Super Mario Bros. Wii","Tekken 7"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"13a336u8s81","cat":"books","text":"Which of these was written by http://www.wikidata.org/.well-known/genid/1f5dfdad03be7aa694df97082d24e223?","answers":["Talmud","Heart of Darkness","Dead Souls","The Tale of Igor's Campaign"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1nkfiqwaxkj","cat":"music","text":"Who composed the opera “Bluebeard's Castle”?","answers":["Béla Bartók","Jacques Offenbach","Johann Christoph Pepusch","Johann Strauss II"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1v671np7vzx","cat":"maths","text":"What is the square root of 441?","answers":["20","25","21","22"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1gihicn07vi","cat":"geography","text":"In which country would you find Zifeng Tower?","answers":["United Arab Emirates","Vietnam","China","Japan"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"db0jpltcsb","cat":"art","text":"Who painted “The Lunch”?","answers":["Claude Monet","Francesco Hayez","Hans Holbein the Younger","Diego Velázquez"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"3xo6ghn5o5","cat":"space","text":"Which world does the moon Ariel orbit?","answers":["Eris","Saturn","Neptune","Uranus"],"correct":3,"source":"wikidata","difficulty":3}
+]

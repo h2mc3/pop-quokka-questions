@@ -1,0 +1,12 @@
+[
+{"id":"2dzi44eji40","cat":"books","text":"Who wrote “Torah”?","answers":["H. G. Wells","Arthur Conan Doyle","Moses","Alexander Pushkin"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1sdh272llv0","cat":"science","text":"Which element has the symbol Cs?","answers":["Hydrogen","Caesium","Dysprosium","Erbium"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"9wh7hvedjo","cat":"music","text":"Which of these albums is by Iron Maiden?","answers":["A Girl Like Me","Dookie","Parachutes","Killers"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1vj8dtvivy9","cat":"games","text":"Which studio developed the video game “Star Wars: Knights of the Old Republic”?","answers":["SCS Software","Bioware","Nintendo Entertainment Analysis & Development","Sulake Corporation"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"aysdwae6rk","cat":"film","text":"Who directed the film “Spartacus”?","answers":["Stanley Kubrick","Guy Ritchie","Sam Raimi","Woody Allen"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1k7a0gds4jm","cat":"flags","text":"Which country flies this flag?","answers":["Bhutan","Sri Lanka","Iran","India"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/bt.svg","fact":"Bhutan is in Southern Asia. Its capital is Thimphu."},
+{"id":"s3nily7lh1","cat":"sports","text":"Which football club plays home games at St Mary's Stadium?","answers":["Bologna F.C. 1909","Southampton F.C.","Olympique Lyonnais","Wolverhampton Wanderers F.C."],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1na6noy5nun","cat":"geography","text":"In which country would you find Kravica?","answers":["China","Ethiopia","Laos","Bosnia and Herzegovina"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1wh3cx3vvub","cat":"maths","text":"What is 44 in binary?","answers":["101011","101110","101101","101100"],"correct":3,"source":"sums","difficulty":3},
+{"id":"1fnatgzwwoh","cat":"stage","text":"Who wrote the play “Who's Afraid of Virginia Woolf?”?","answers":["Edward Albee","Peter Shaffer","Eugène Ionesco","Molière"],"correct":0,"source":"wikidata","difficulty":3}
+]

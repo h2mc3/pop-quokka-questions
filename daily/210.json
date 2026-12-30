@@ -1,0 +1,12 @@
+[
+{"id":"238wrr8bfsc","cat":"music","text":"Who composed the opera “Porgy and Bess”?","answers":["George Gershwin","Claude Debussy","Andrew Lloyd Webber","Jacques Offenbach"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1ofci3eewki","cat":"film","text":"Which of these films was directed by David Lean?","answers":["Apocalypto","The Bridge on the River Kwai","The Descendants","The Beach"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"q5qwqicbmj","cat":"games","text":"Which of these games was developed by Quantic Dream?","answers":["Beyond: Two Souls","Metro: Last Light","Nintendogs","Hay Day"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"107x43zj4o5","cat":"books","text":"Which of these was written by John Milton?","answers":["Paradise Lost","Waiting for Godot","The Adventures of Tom Sawyer","Dream of the Red Chamber"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2a3jkxhpy9w","cat":"geography","text":"In which country would you find Akershus Fortress?","answers":["Norway","Poland","Ghana","Estonia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2bxojg7fomo","cat":"motors","text":"Which company made the Kia Heart?","answers":["Maserati","Kia","Mercedes-Benz Group","Alfa Romeo"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1ibttistru3","cat":"stage","text":"Who wrote the play “The Winter's Tale”?","answers":["Luigi Pirandello","William Shakespeare","Shudraka","Anton Chekhov"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1377s96tp30","cat":"tech","text":"In what year did the programming language Go first appear?","answers":["2012","2005","2003","2009"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1hvw0twubci","cat":"comics","text":"Who created the comics character Count Dooku?","answers":["Marv Wolfman","Naji al-Ali","George Lucas","Alex Raymond"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"6teipbjh5k","cat":"space","text":"Which world does the moon S/2006 S 3 orbit?","answers":["Saturn","Eris","Makemake","Neptune"],"correct":0,"source":"wikidata","difficulty":3}
+]

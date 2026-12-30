@@ -1,0 +1,12 @@
+[
+{"id":"1up8tfk4bnr","cat":"music","text":"Who composed the opera “Fidelio”?","answers":["Francesco Cilea","Giovanni Battista Pergolesi","Gaetano Donizetti","Ludwig van Beethoven"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"2c9zqft4yfl","cat":"books","text":"Who wrote “The Tale of Genji”?","answers":["Daniel Defoe","Vladimir Nabokov","Aleksandr Solzhenitsyn","Murasaki Shikibu"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"16hfoxuu78v","cat":"science","text":"Which element has the symbol Pb?","answers":["Silicon","Caesium","Lead","Molybdenum"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"279f29tnk2n","cat":"games","text":"Which of these games was developed by Wargaming?","answers":["Wii Sports","Pokémon Yellow","Super Mario Odyssey","World of Tanks"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"5s9c432wdg","cat":"film","text":"Who directed the film “Basic Instinct”?","answers":["John Carpenter","Wes Craven","Paul Verhoeven","Quentin Tarantino"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2ex994kdsr0","cat":"geography","text":"In which country would you find Château de Vincennes?","answers":["France","Turkey","Austria","Ukraine"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"w3ol2ypho1","cat":"flags","text":"Which country flies this flag?","answers":["San Marino","Malta","Greece","Andorra"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/sm.svg","fact":"San Marino is in Southern Europe. Its capital is City of San Marino."},
+{"id":"1s3s0v0749n","cat":"sports","text":"What is the home ground of Crystal Palace F.C.?","answers":["Estádio do Morumbi","Selhurst Park","Şükrü Saracoğlu Stadium","Neo Química Arena"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1yzeapp4prr","cat":"art","text":"Who painted “The Torment of Saint Anthony”?","answers":["Jean-Honoré Fragonard","Michelangelo","J. M. W. Turner","Andrea Mantegna"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"k50pevsuv5","cat":"space","text":"Which world does the moon Galatea orbit?","answers":["Uranus","Jupiter","Haumea","Neptune"],"correct":3,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"1g60j5mg68s","cat":"science","text":"What is the chemical symbol for beryllium?","answers":["Db","Be","Ne","Y"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"118u2xiac8v","cat":"geography","text":"In which country would you find Adam's Peak?","answers":["Ecuador","Egypt","China","Sri Lanka"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1uw8rycibew","cat":"film","text":"Who directed the film “Indiana Jones and the Last Crusade”?","answers":["Steven Spielberg","Gabriele Muccino","Elia Kazan","Pedro Almodóvar"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"6p3n7uag1u","cat":"music","text":"Which of these albums is by System of a Down?","answers":["Toxicity","A Rush of Blood to the Head","Killers","How to Dismantle an Atomic Bomb"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"24rctvvzune","cat":"games","text":"Which studio developed the video game “Warframe”?","answers":["Mojang Studios","Midway Games","Konami","Digital Extremes"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"qrftb9kumq","cat":"books","text":"Who wrote “Thus Spoke Zarathustra”?","answers":["Agatha Christie","J. D. Salinger","various authors","Friedrich Nietzsche"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1kc9wblchcq","cat":"maths","text":"What number is DXCIV in Roman numerals?","answers":["571","594","545","599"],"correct":1,"source":"sums","difficulty":2},
+{"id":"2dfycby715i","cat":"stage","text":"Who wrote the music for the musical “Jekyll & Hyde”?","answers":["Frank Wildhorn","Alan Silvestri","Richard Rodgers","Peter Allen"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"16uulw2extb","cat":"art","text":"Who painted “Venus and Mars”?","answers":["Sandro Botticelli","John Everett Millais","Bronzino","Rembrandt"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1kbt27r67nd","cat":"space","text":"Which country is the space traveller Mirosław Hermaszewski from?","answers":["Poland","Hungary","China","India"],"correct":0,"source":"wikidata","difficulty":3}
+]

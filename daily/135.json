@@ -1,0 +1,12 @@
+[
+{"id":"281t13ea4dk","cat":"books","text":"Which of these was written by Harper Lee?","answers":["Ramayana","To Kill a Mockingbird","The Alchemist","Ulysses"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1sxj54dqdkp","cat":"music","text":"Whose album is “Mutter”?","answers":["Rammstein","Miles Davis","Queen","Michael Jackson"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"173qpjmevbz","cat":"games","text":"Which studio developed the video game “Super Smash Bros.”?","answers":["Square","Naughty Dog","HAL Laboratory","Slightly Mad Studios"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"qqq1g4ap12","cat":"film","text":"Which of these films was directed by Joe Wright?","answers":["Pride & Prejudice","Scarface","Valkyrie","Mrs. Miniver"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2b921y2zb7z","cat":"geography","text":"In which country would you find Warwick Castle?","answers":["United Kingdom","Iran","Greece","Romania"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"11tc6hqtjf6","cat":"stage","text":"Who wrote the music for the musical “Billy Elliot the Musical”?","answers":["Imogen Heap","Clark Gesner","Elton John","Lin-Manuel Miranda"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"26axuskg2q3","cat":"science","text":"What is the chemical symbol for palladium?","answers":["Pb","P","Cf","Pd"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"500wbag28q","cat":"maths","text":"What is 14 in binary?","answers":["10000","1111","1110","1101"],"correct":2,"source":"sums","difficulty":3},
+{"id":"tzm2gddmnl","cat":"space","text":"Which world does the moon Ymir orbit?","answers":["Saturn","Haumea","Uranus","Jupiter"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"awd73aii8v","cat":"art","text":"Who painted “Netherlandish Proverbs”?","answers":["Claude Monet","Pieter Bruegel the Elder","Peter Paul Rubens","Georges Seurat"],"correct":1,"source":"wikidata","difficulty":3}
+]

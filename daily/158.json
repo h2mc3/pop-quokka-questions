@@ -1,0 +1,12 @@
+[
+{"id":"xe5a19rj98","cat":"film","text":"Who directed the film “Schindler's List”?","answers":["Paul Greengrass","Steven Spielberg","Clint Eastwood","Lars von Trier"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1z8llwwhswr","cat":"music","text":"Whose album is “Hot Space”?","answers":["Queen","Billie Eillish","Rammstein","Metallica"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"mivzpgc74o","cat":"maths","text":"What is 17 × 16?","answers":["272","289","282","256"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1c753d4y9bt","cat":"science","text":"Who is credited with discovering the element erbium?","answers":["André-Louis Debierne","Axel Fredrik Cronstedt","Andrés Manuel del Río","Carl Gustaf Mosander"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1o69bofxwq9","cat":"sports","text":"What is the home ground of VfB Stuttgart?","answers":["Old Trafford","Allianz Parque","MHPArena","Etihad Stadium"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1inx5ftgusk","cat":"books","text":"Which of these was written by Umberto Eco?","answers":["Dune","Sirach","The Wonderful Wizard of Oz","The Name of the Rose"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"111l5g37pam","cat":"games","text":"Which studio developed the video game “Fate/stay night”?","answers":["Game Freak","Type‐Moon","Quantic Dream","Gameforge"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"lxpjr8nh88","cat":"geography","text":"In which country would you find Castel Nuovo?","answers":["Romania","France","Greece","Italy"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"27axy2109f6","cat":"art","text":"Who painted “Sacred and Profane Love”?","answers":["Pieter Bruegel the Elder","Rogier van der Weyden","Titian","Hieronymus Bosch"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"nij3ibacqx","cat":"space","text":"Which world does the moon Naiad orbit?","answers":["Uranus","Mars","Neptune","Earth"],"correct":2,"source":"wikidata","difficulty":3}
+]

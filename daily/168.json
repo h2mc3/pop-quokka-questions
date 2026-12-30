@@ -1,0 +1,12 @@
+[
+{"id":"1b1u8gp4pwg","cat":"music","text":"Who composed the opera “Don Giovanni”?","answers":["Georges Bizet","Sergei Prokofiev","Gaetano Donizetti","Wolfgang Amadeus Mozart"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1tn7j1pcb6i","cat":"sports","text":"What is the home ground of Bayer 04 Leverkusen?","answers":["BayArena","Ewood Park","Etihad Stadium","Stadium of Light"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"zzo46zh6q8","cat":"science","text":"Who is credited with discovering the element curium?","answers":["Eugène-Anatole Demarçay","Axel Fredrik Cronstedt","Glenn Theodore Seaborg","Carl Gustaf Mosander"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"nu0020il9","cat":"maths","text":"What comes next? 2, 11, 20, 29, …","answers":["38","44","31","47"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1exmw9tsejy","cat":"film","text":"Who directed the film “Oldboy”?","answers":["Alex Proyas","Tony Kaye","Alexander Payne","Park Chan-wook"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"23yw4j37y1n","cat":"games","text":"Which studio developed the video game “Fallout: New Vegas”?","answers":["Obsidian Entertainment","Clover Studio","HAL Laboratory","Sonic Team"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"rnycoijes2","cat":"books","text":"Who wrote “A Game of Thrones”?","answers":["Mark the Evangelist","Voltaire","George R. R. Martin","Roald Dahl"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"nsuu59r233","cat":"geography","text":"In which country would you find Skógafoss?","answers":["Iceland","Sweden","South Africa","Venezuela"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2ah1mizakn","cat":"flags","text":"Which country flies this flag?","answers":["Micronesia","Nauru","Marshall Islands","Kiribati"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/mh.svg","fact":"Marshall Islands is in Micronesia. Its capital is Majuro."},
+{"id":"25jggs7j8qj","cat":"space","text":"Which world does the moon Aoede orbit?","answers":["Eris","Haumea","Jupiter","Earth"],"correct":2,"source":"wikidata","difficulty":3}
+]

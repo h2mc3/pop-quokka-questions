@@ -1,0 +1,12 @@
+[
+{"id":"1b18bpzw05a","cat":"maths","text":"What is 19 × 19?","answers":["380","371","342","361"],"correct":3,"source":"sums","difficulty":1},
+{"id":"1sioiigzi64","cat":"sports","text":"What is the home ground of AC Milan?","answers":["Dean Court","Weserstadion","Stadio Artemio Franchi","Giuseppe Meazza Stadium"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1ijqawo15k4","cat":"games","text":"Which studio developed the video game “Final Fantasy III”?","answers":["Linden Lab","Square","Irrational Games","Team Silent"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"wec7juekwj","cat":"music","text":"Who composed the opera “La Gioconda”?","answers":["Claudio Monteverdi","Alban Berg","Richard Wagner","Amilcare Ponchielli"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"19rc732vdw2","cat":"geography","text":"In which country would you find Pico de Orizaba?","answers":["New Zealand","Israel","Sri Lanka","Mexico"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"q4go9623an","cat":"science","text":"What is the chemical symbol for nihonium?","answers":["Mg","K","Pd","Nh"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1lanupzbo2g","cat":"film","text":"Which of these films was directed by Richard Curtis?","answers":["Crouching Tiger, Hidden Dragon","Love Actually","The Sixth Sense","The Bridge on the River Kwai"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"zawjt7aamz","cat":"books","text":"Who wrote “Madame Bovary”?","answers":["Gustave Flaubert","John Green","Robert Louis Stevenson","Alexandre Dumas"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1reigrs7l36","cat":"space","text":"Which country is the space traveller Peggy Whitson from?","answers":["United States","United Kingdom","India","Canada"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1rwrgkmeigo","cat":"stage","text":"Who wrote the play “Suppliants”?","answers":["Aeschylus","Federico García Lorca","Agatha Christie","Luigi Pirandello"],"correct":0,"source":"wikidata","difficulty":3}
+]

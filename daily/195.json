@@ -1,0 +1,12 @@
+[
+{"id":"23pb3skwgn4","cat":"sports","text":"Which football club plays home games at Azadi Stadium?","answers":["Persepolis F.C.","Nea Salamis Famagusta FC","FK Banga Gargždai","FC Dynamo Kyiv"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"ber4xbfs9h","cat":"maths","text":"What is 5% of 320?","answers":["16","20","11","23"],"correct":0,"source":"sums","difficulty":1},
+{"id":"hq7dp33btd","cat":"film","text":"Who directed the film “North by Northwest”?","answers":["Jean-Luc Godard","Alfred Hitchcock","William Wyler","Werner Herzog"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1rdh02co5ks","cat":"music","text":"Who composed the opera “I Lombardi alla prima crociata”?","answers":["Giuseppe Verdi","Richard Strauss","George Gershwin","Bedřich Smetana"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"11fbu5xkn68","cat":"games","text":"Which studio developed the video game “Wii Fit”?","answers":["Westwood Studios","Halfbrick Studios","Nintendo Entertainment Analysis & Development","Crystal Dynamics"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1vs5mtzub4i","cat":"books","text":"Who wrote “The Time Machine”?","answers":["Niccolò Machiavelli","Elias Lönnrot","George R. R. Martin","H. G. Wells"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"efkdv5ahpa","cat":"brands","text":"In which country is Yandex based?","answers":["Russia","China","Japan","Dutch Republic"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1zghaaabn4p","cat":"flags","text":"Which country flies this flag?","answers":["Sierra Leone","Gambia","Burkina Faso","Togo"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/bf.svg","fact":"Burkina Faso is in Western Africa. Its capital is Ouagadougou."},
+{"id":"6v3oqifstn","cat":"comics","text":"Who created the comics character C-3PO?","answers":["Bill Everett","Miguel de Cervantes","William Shakespeare","Anakin Skywalker"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"w4g7842j9g","cat":"geography","text":"In which country would you find Merdeka 118?","answers":["United States","Kuwait","Australia","Malaysia"],"correct":3,"source":"wikidata","difficulty":3}
+]

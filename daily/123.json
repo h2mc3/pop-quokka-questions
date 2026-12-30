@@ -1,0 +1,12 @@
+[
+{"id":"1q63xoes61o","cat":"music","text":"Whose album is “Magical Mystery Tour”?","answers":["The Beatles","Miles Davis","AC/DC","Iron Maiden"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1hdc2yi7da9","cat":"science","text":"Who is credited with discovering the element sulfur?","answers":["Antoine Lavoisier","Johan August Arfwedson","Glenn Theodore Seaborg","Carl Wilhelm Scheele"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"iwteuw4jq9","cat":"games","text":"Which of these games was developed by Square Enix?","answers":["Minecraft: Story Mode","Silent Hill 4: The Room","S.T.A.L.K.E.R.: Clear Sky","Kingdom Hearts II"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1b0utxds36m","cat":"geography","text":"In which country would you find Svartifoss?","answers":["Iceland","Italy","Laos","Peru"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1bm7tu3nvcx","cat":"film","text":"Who directed the film “Charlotte's Web”?","answers":["Tony Kaye","Zack Snyder","Sean Penn","Gary Winick"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"ftk7c4fl0f","cat":"flags","text":"Which country flies this flag?","answers":["Laos","Singapore","Philippines","Brunei"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/ph.svg","fact":"Philippines is in South-Eastern Asia. Its capital is Manila."},
+{"id":"1jp3l7sk60d","cat":"books","text":"Who wrote “The Return of the King”?","answers":["J. R. R. Tolkien","Patanjali","Julius Caesar","Harper Lee"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1wjrhy7tjkq","cat":"space","text":"Which world does the moon Lysithea orbit?","answers":["Jupiter","Eris","Earth","Mars"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1kudkd7hs6r","cat":"art","text":"Who painted “Stańczyk”?","answers":["Jan Matejko","John William Waterhouse","Peter Paul Rubens","Karl Bryullov"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"25vw0c9gv36","cat":"stage","text":"Who wrote the play “The Wild Duck”?","answers":["Arthur Miller","Eve Ensler","Eugène Ionesco","Henrik Ibsen"],"correct":3,"source":"wikidata","difficulty":3}
+]

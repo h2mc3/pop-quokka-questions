@@ -1,0 +1,12 @@
+[
+{"id":"21yf2igqgcd","cat":"film","text":"Who directed the film “Mission: Impossible III”?","answers":["Alan J. Pakula","J. J. Abrams","Werner Herzog","Quentin Tarantino"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"12qwccm0wtw","cat":"music","text":"Who composed the opera “Jenůfa”?","answers":["Léo Delibes","Antonín Dvořák","Henry Purcell","Leoš Janáček"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"28p3wr2b3ju","cat":"books","text":"Which of these was written by Khaled Hosseini?","answers":["Les Misérables","Around the World in Eighty Days","The Kite Runner","Classic of Poetry"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"5kr6pcpwxl","cat":"games","text":"Which studio developed the video game “FIFA 13”?","answers":["Gearbox Software","EA Vancouver","Supercell","Arkane Studios"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1f7gxpgo5dl","cat":"flags","text":"Which country flies this flag?","answers":["Cyprus","Vatican City","Spain","Malta"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/mt.svg","fact":"Malta is in Southern Europe. Its capital is Valletta."},
+{"id":"131qfikd1nt","cat":"science","text":"Which element has the symbol Pm?","answers":["Selenium","Niobium","Rutherfordium","Promethium"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"bcebi7pb38","cat":"geography","text":"In which country would you find Les Ferreres Aqueduct?","answers":["Greece","Russia","Spain","Bangladesh"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1ynam63k186","cat":"stage","text":"Who wrote the play “The Maid of Orleans”?","answers":["Arthur Miller","Christopher Marlowe","Alfred Jarry","Friedrich Schiller"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"2pm1a2f29","cat":"space","text":"Which world does the moon Sycorax orbit?","answers":["Eris","Uranus","Neptune","Mars"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"17qg5li513d","cat":"art","text":"Who painted “The Martyrdom of Saint Matthew”?","answers":["Diego Velázquez","Jean-Honoré Fragonard","Caravaggio","Sandro Botticelli"],"correct":2,"source":"wikidata","difficulty":3}
+]

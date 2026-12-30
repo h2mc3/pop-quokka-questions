@@ -1,0 +1,12 @@
+[
+{"id":"1caohxajca2","cat":"games","text":"Which studio developed the video game “BioShock”?","answers":["Travian Games","Santa Monica Studio","Irrational Games","Linden Lab"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"yyrszchl9v","cat":"science","text":"Who is credited with discovering the element germanium?","answers":["Louis Nicolas Vauquelin","Carl Auer von Welsbach","Charles Hatchett","Clemens Winkler"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"2cg4hybtzdd","cat":"geography","text":"In which country would you find El Alamillo bridge?","answers":["Netherlands","Estonia","Spain","Bulgaria"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"vftuejozpq","cat":"film","text":"Who directed the film “Saw”?","answers":["Roberto Benigni","James Wan","F. W. Murnau","John Carpenter"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"9z4ajza1do","cat":"music","text":"Which of these albums is by Slayer?","answers":["Reign in Blood","Talk That Talk","Dreaming of You","Garage Inc."],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"xtp8sduub0","cat":"books","text":"Who wrote “Heart of Darkness”?","answers":["Adam Smith","Joseph Conrad","Ptolemy","Milan Kundera"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"c2lvllf1ch","cat":"maths","text":"What number is MDCCLI in Roman numerals?","answers":["1702","1728","1751","1782"],"correct":2,"source":"sums","difficulty":2},
+{"id":"266nr0kfruh","cat":"brands","text":"In which country is Pfizer based?","answers":["Finland","United States","Sweden","Dutch Republic"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"epi0olnivn","cat":"stage","text":"Who wrote the play “Boris Godunov”?","answers":["Fernando de Rojas","Edmond Rostand","Molière","Alexander Pushkin"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1asdiyhfvmo","cat":"art","text":"Who painted “The Coronation of Napoleon”?","answers":["Ivan Aivazovsky","Jacques-Louis David","Giorgione","Hans Holbein the Younger"],"correct":1,"source":"wikidata","difficulty":3}
+]

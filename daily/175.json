@@ -1,0 +1,12 @@
+[
+{"id":"ep0tqq4h97","cat":"sports","text":"What is the home ground of Club Social y Deportivo Colo-Colo?","answers":["Estadio Monumental (Chile)","Neo Química Arena","Juventus Stadium","Weserstadion"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1qj5uz9p5sr","cat":"brands","text":"In which country is SpaceX based?","answers":["United States","Japan","Czech Republic","Russia"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1ungxrsow62","cat":"music","text":"Whose album is “The Miracle”?","answers":["Slayer","Eminem","Iron Maiden","Queen"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"12apvdtwrod","cat":"games","text":"Which of these games was developed by Type‐Moon?","answers":["God of War III","Star Wars Jedi: Fallen Order","Super Mario Kart","Fate/stay night"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"vtivmhn3sb","cat":"geography","text":"In which country would you find Gediminas' Tower?","answers":["Slovenia","Lithuania","Estonia","Latvia"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"28ib1jqewuq","cat":"film","text":"Which of these films was directed by Peter R. Hunt?","answers":["Aguirre, the Wrath of God","Van Helsing","The Hours","On Her Majesty's Secret Service"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1csrm1jxt94","cat":"books","text":"Who wrote “The Silmarillion”?","answers":["Snorri Sturluson","various authors","Aristotle","J. R. R. Tolkien"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1g2rky6icp0","cat":"comics","text":"Who created the comics character Qui-Gon Jinn?","answers":["Matt Furie","Mike Mignola","George Lucas","Shigeru Miyamoto"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1qefgjjsbp7","cat":"stage","text":"Who wrote the play “Iphigenia in Tauris”?","answers":["Niccolò Machiavelli","Bertolt Brecht","Henrik Ibsen","Euripides"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"et0zj6n4nc","cat":"maths","text":"What is 27 in binary?","answers":["11101","11100","11011","11010"],"correct":2,"source":"sums","difficulty":3}
+]

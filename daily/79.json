@@ -1,0 +1,12 @@
+[
+{"id":"29mp0v0hz6n","cat":"games","text":"Which of these games was developed by Treyarch?","answers":["Spider-Man","Death Stranding","Silent Hill 4: The Room","Call of Duty: Black Ops II"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2ajw945aja3","cat":"film","text":"Who directed the film “Saw II”?","answers":["James L. Brooks","Rob Cohen","Darren Lynn Bousman","Danny Boyle"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"eo0a73l1qa","cat":"music","text":"Who composed the opera “Les Huguenots”?","answers":["George Gershwin","Pyotr Ilyich Tchaikovsky","Giacomo Meyerbeer","Giacomo Puccini"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"16dqbtwjwt0","cat":"books","text":"Which of these was written by Boris Pasternak?","answers":["Quotations from Chairman Mao Tse-tung","The Tales of Beedle the Bard","Anne of Green Gables","Doctor Zhivago"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1ct1ck5i99h","cat":"geography","text":"In which country would you find Conwy Castle?","answers":["Norway","Iran","Lithuania","United Kingdom"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1210f2zpm8s","cat":"stage","text":"Who wrote the play “Twelfth Night”?","answers":["Voltaire","Tennessee Williams","Fernando de Rojas","William Shakespeare"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1r4walttx6v","cat":"science","text":"Which element has the symbol Y?","answers":["Tin","Yttrium","Strontium","Gadolinium"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1ufel6u8ms4","cat":"flags","text":"Which country flies this flag?","answers":["Micronesia","Marshall Islands","Palau","Nauru"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/pw.svg","fact":"Palau is in Micronesia. Its capital is Ngerulmud."},
+{"id":"1oitde27xv","cat":"art","text":"Who painted “Adoration of the Magi”?","answers":["Leonardo da Vinci","James McNeill Whistler","Johannes Vermeer","Edward Hopper"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"a4j91f9hgc","cat":"maths","text":"What is 48 in binary?","answers":["110000","101111","110010","110001"],"correct":0,"source":"sums","difficulty":3}
+]

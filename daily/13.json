@@ -1,0 +1,12 @@
+[
+{"id":"24bvwc3avb1","cat":"film","text":"Who directed the film “The Pianist”?","answers":["Roman Polanski","John Woo","Larry Charles","Martin Scorsese"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"ihbjv7udjm","cat":"science","text":"What is the chemical symbol for sodium?","answers":["Rf","Na","Cs","Es"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1iwi14eefov","cat":"music","text":"Whose album is “Reload”?","answers":["Metallica","Billie Eillish","Pink Floyd","Guns N' Roses"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2drpk09bagn","cat":"books","text":"Which of these was written by Stephenie Meyer?","answers":["Exodus","Twilight","Siddhartha","To Kill a Mockingbird"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2acxneeq1c4","cat":"geography","text":"In which country would you find Ryugyong Hotel?","answers":["South Korea","North Korea","Bosnia and Herzegovina","Azerbaijan"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"z93atof58q","cat":"games","text":"Which of these games was developed by Nintendo?","answers":["New Super Mario Bros.","God of War II","Spider-Man","The Legend of Zelda: A Link to the Past"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"17up8f8swhl","cat":"flags","text":"Which country flies this flag?","answers":["Madagascar","Zambia","Eritrea","Mozambique"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/mg.svg","fact":"Madagascar is in Eastern Africa. Its capital is Antananarivo."},
+{"id":"1qbn2fhdk9f","cat":"stage","text":"Who wrote the play “Rhinoceros”?","answers":["Alexander Griboyedov","Peter Shaffer","Eugène Ionesco","August Strindberg"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1taxbccydvn","cat":"art","text":"Who painted “Boy with a Basket of Fruit”?","answers":["Jean-Honoré Fragonard","Caravaggio","William-Adolphe Bouguereau","Parmigianino"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1vxhrekna0v","cat":"space","text":"Which world does the moon Ferdinand orbit?","answers":["Haumea","Earth","Uranus","Saturn"],"correct":2,"source":"wikidata","difficulty":3}
+]

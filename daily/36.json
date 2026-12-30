@@ -1,0 +1,12 @@
+[
+{"id":"g16jrehjby","cat":"geography","text":"In which country would you find Lake Michigan?","answers":["Sweden","Italy","Switzerland","United States"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"rxtkz7q6rq","cat":"books","text":"Who wrote “The Canterbury Tales”?","answers":["Geoffrey Chaucer","Patanjali","Hesiod","Wu Cheng'en"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2boeh0lqabh","cat":"film","text":"Which of these films was directed by Mel Gibson?","answers":["The Hours","Eyes Wide Shut","The Great Dictator","Apocalypto"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"tk58g7up2u","cat":"games","text":"Which of these games was developed by Ready at Dawn?","answers":["God of War: Ghost of Sparta","FIFA 19","Need for Speed: Hot Pursuit","Star Wars Jedi: Fallen Order"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"cbha9qoyr5","cat":"music","text":"Whose album is “The Joshua Tree”?","answers":["The Doors","U2","Iron Maiden","Ariana Grande"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"15cp4p8qafx","cat":"science","text":"Which element has the symbol Sm?","answers":["Samarium","Lawrencium","Cadmium","Praseodymium"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"27w1s6uqiuq","cat":"flags","text":"Which country flies this flag?","answers":["Colombia","Chile","Uruguay","Paraguay"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/co.svg","fact":"Colombia is in South America. Its capital is Bogotá."},
+{"id":"28b05asrcdp","cat":"stage","text":"Who wrote the music for the musical “Kiss Me, Kate”?","answers":["Leonard Bernstein","Cole Porter","Jonathan Larson","Andrew Lippa"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1i4wk2aq03h","cat":"art","text":"Who painted “The Balcony”?","answers":["Édouard Manet","Paul Gauguin","Karl Bryullov","Ivan Kramskoi"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"29aqzmawgmx","cat":"space","text":"Which world does the moon Helike orbit?","answers":["Jupiter","Saturn","Eris","Earth"],"correct":0,"source":"wikidata","difficulty":3}
+]

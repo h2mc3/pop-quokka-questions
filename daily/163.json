@@ -1,0 +1,12 @@
+[
+{"id":"23vvvic1hgp","cat":"sports","text":"What is the home ground of Bologna F.C. 1909?","answers":["Ibrox Stadium","City Ground","Stadio Renato Dall'Ara","Bernabéu"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"7jiyoj1jmz","cat":"games","text":"Which of these games was developed by HAL Laboratory?","answers":["Super Smash Bros.","The Witcher 3: Wild Hunt","Space Invaders","Sonic the Hedgehog"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"114fc54et55","cat":"film","text":"Which of these films was directed by George Miller?","answers":["Thunderball","Happy Feet","Dirty Harry","The Hours"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2e3244nf8iy","cat":"music","text":"Whose album is “To Beast or Not to Beast”?","answers":["Lordi","Coldplay","Nirvana","Iron Maiden"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"sqyzxw4zo8","cat":"geography","text":"In which country would you find Edifício Itália?","answers":["Brazil","Malaysia","Saudi Arabia","France"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1itoqvjybt","cat":"books","text":"Which of these was written by Hans Christian Andersen?","answers":["Anna Karenina","Wuthering Heights","The Ugly Duckling","David Copperfield"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1camunrs9yk","cat":"science","text":"What is the chemical symbol for thorium?","answers":["He","Sg","Th","Po"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1atbtln4mi8","cat":"flags","text":"Which country flies this flag?","answers":["Eritrea","Ethiopia","Kenya","Somalia"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/et.svg","fact":"Ethiopia is in Eastern Africa. Its capital is Addis Ababa."},
+{"id":"z1uropggrt","cat":"art","text":"Who painted “Medusa”?","answers":["Titian","Piero della Francesca","Claude Monet","Caravaggio"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"a4e8ep0zj4","cat":"stage","text":"Who wrote the play “Ubu roi”?","answers":["Edmond Rostand","Karel Čapek","Alfred Jarry","Eugene O'Neill"],"correct":2,"source":"wikidata","difficulty":3}
+]

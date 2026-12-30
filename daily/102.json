@@ -1,0 +1,12 @@
+[
+{"id":"6h9hz2t3ha","cat":"sports","text":"Which football club plays home games at BayArena?","answers":["Bayer 04 Leverkusen","SS Lazio","Juventus FC","Club Atlético River Plate"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1h2nd0kbdtf","cat":"games","text":"Which of these games was developed by Capcom?","answers":["Travian","FIFA 14","Resident Evil 3: Nemesis","Need for Speed: Underground 2"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2bmv7uxfrbu","cat":"music","text":"Whose album is “Fear of the Dark”?","answers":["Red Hot Chili Peppers","Linkin Park","Iron Maiden","The Beatles"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"25pxetnznl6","cat":"film","text":"Who directed the film “As Good as It Gets”?","answers":["James L. Brooks","Sylvester Stallone","David Fincher","Danny Boyle"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"vvsingyqj","cat":"geography","text":"In which country would you find Dragon River Bridge?","answers":["Argentina","Japan","United Kingdom","Vietnam"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1sq0strm49m","cat":"books","text":"Who wrote “Robinson Crusoe”?","answers":["Hesiod","Jack London","Daniel Defoe","Charlotte Brontë"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1kr2e0luv4d","cat":"stage","text":"Who wrote the play “Measure for Measure”?","answers":["Aristophanes","William Shakespeare","Tom Stoppard","Edward Albee"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"jzo194shfw","cat":"maths","text":"What number is MCCCXXVI in Roman numerals?","answers":["1326","1366","1292","1271"],"correct":0,"source":"sums","difficulty":2},
+{"id":"2e58lkzkr5c","cat":"science","text":"Which element has the symbol Hf?","answers":["Strontium","Protactinium","Bismuth","Hafnium"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"vanxp7jc0c","cat":"space","text":"Which country is the space traveller Anna Lee Fisher from?","answers":["India","Russia","Canada","United States"],"correct":3,"source":"wikidata","difficulty":3}
+]

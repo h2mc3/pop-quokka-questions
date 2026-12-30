@@ -1,0 +1,12 @@
+[
+{"id":"2ffysz0h2nu","cat":"games","text":"Which studio developed the video game “Halo: Reach”?","answers":["Warner Bros. Games","Bungie","Rocksteady Studios","5pb. Inc."],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"21iyv11195m","cat":"books","text":"Which of these was written by Jaroslav Hašek?","answers":["Twilight","The Good Soldier Švejk","Leviticus","Dracula"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"b8xu8vjzrc","cat":"flags","text":"Which country flies this flag?","answers":["Eswatini","Namibia","South Africa","Lesotho"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/za.svg","fact":"South Africa is in Southern Africa. Its capital is Pretoria."},
+{"id":"1x6ilux3j9i","cat":"film","text":"Who directed the film “Scream”?","answers":["Wes Craven","Pierre Morel","Clint Eastwood","Sergei Eisenstein"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"xhbk6yo7ww","cat":"space","text":"Which world does the moon Ganymede orbit?","answers":["Earth","Eris","Jupiter","Neptune"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"pmunis1wb4","cat":"science","text":"Which element has the symbol Rg?","answers":["Magnesium","Roentgenium","Livermorium","Praseodymium"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2d0gd73g32","cat":"music","text":"Whose album is “Hardwired… to Self-Destruct”?","answers":["Led Zeppelin","Metallica","Kylie Minogue","Rammstein"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1vmy5rmms01","cat":"geography","text":"In which country would you find Corvin Castle?","answers":["Romania","Liechtenstein","Spain","Slovakia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"t74mhclp22","cat":"sports","text":"Which football club plays home games at FK Žalgiris Home Stadium?","answers":["Swansea City A.F.C.","Bayer 04 Leverkusen","Valencia CF","FK Riteriai"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1211kpmowtg","cat":"stage","text":"Who wrote the play “Philoctetes”?","answers":["Sophocles","Oscar Wilde","Maxim Gorky","August Strindberg"],"correct":0,"source":"wikidata","difficulty":3}
+]

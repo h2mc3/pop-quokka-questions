@@ -1,0 +1,12 @@
+[
+{"id":"ftumtlvf27","cat":"music","text":"Whose album is “A Day at the Races”?","answers":["Queen","Linkin Park","AC/DC","Tony Bennett"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"xz5jfvbfma","cat":"books","text":"Who wrote “Kalevala”?","answers":["Aldous Huxley","Friedrich Nietzsche","Nestor the Chronicler","Elias Lönnrot"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1qgyguowjm8","cat":"film","text":"Who directed the film “Speed”?","answers":["Sylvester Stallone","D. W. Griffith","Jan de Bont","Akira Kurosawa"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1jxxx35o9dd","cat":"geography","text":"In which country would you find Kuala Lumpur Tower?","answers":["South Korea","Malaysia","Azerbaijan","Vietnam"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"12fm90dn96j","cat":"flags","text":"Which country flies this flag?","answers":["Mauritania","Guinea","Guinea-Bissau","Sierra Leone"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/gn.svg","fact":"Guinea is in Western Africa. Its capital is Conakry."},
+{"id":"1cnxtht5f9a","cat":"sports","text":"Which football club plays home games at Unipol Domus?","answers":["Burnley F.C.","Atalanta BC","Cagliari Calcio","Clube de Regatas do Flamengo"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"179auel41jq","cat":"games","text":"In what year did the video game “Hattrick” first come out?","answers":["1991","2002","2003","1997"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1f824ubpxrh","cat":"stage","text":"Who wrote the play “The House of Bernarda Alba”?","answers":["Federico García Lorca","Niccolò Machiavelli","Kalidasa","Karel Čapek"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"210fq6olsjd","cat":"art","text":"Who painted “Rokeby Venus”?","answers":["Pieter Bruegel the Elder","Diego Velázquez","Rembrandt","Edgar Degas"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"29mnlfu673x","cat":"space","text":"Which world does the moon Arche orbit?","answers":["Uranus","Jupiter","Earth","Haumea"],"correct":1,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"bu9wx70q2x","cat":"music","text":"Who composed the opera “Tristan und Isolde”?","answers":["Benjamin Britten","Antonín Dvořák","Richard Wagner","Wolfgang Amadeus Mozart"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"13qvpiieuvn","cat":"maths","text":"What is 75% of 140?","answers":["93","105","119","95"],"correct":1,"source":"sums","difficulty":1},
+{"id":"bc3a6q589i","cat":"space","text":"Which world does the moon Moon orbit?","answers":["Jupiter","Earth","Uranus","Eris"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"8jipdw0r5i","cat":"games","text":"Which studio developed the video game “Need for Speed: Hot Pursuit”?","answers":["Stainless Steel Studios","FromSoftware","Sulake Corporation","Criterion Games"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1obkiuofz8g","cat":"film","text":"Who directed the film “Taken”?","answers":["Pierre Morel","Paul Verhoeven","Billy Wilder","Neill Blomkamp"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1csz7gnykeq","cat":"flags","text":"Which country flies this flag?","answers":["Mauritania","Benin","Liberia","Senegal"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/bj.svg","fact":"Benin is in Western Africa. Its capital is Porto-Novo."},
+{"id":"9mqmhf9wpb","cat":"sports","text":"Which football club plays home games at Volksparkstadion?","answers":["Hamburger SV","Leicester City F.C.","SS Lazio","Coritiba F.C."],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"qoe98h4ugq","cat":"geography","text":"In which country would you find Telekom Tower?","answers":["United Kingdom","Poland","Taiwan","Malaysia"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1jw6wnn3dyu","cat":"books","text":"Who wrote “A Clockwork Orange”?","answers":["James Fenimore Cooper","Anthony Burgess","Samuel Beckett","Mary Shelley"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"14bp46p5l6u","cat":"art","text":"Who painted “Madonna of the Carnation”?","answers":["Paolo Veronese","Leonardo da Vinci","Henri Rousseau","Ilya Repin"],"correct":1,"source":"wikidata","difficulty":3}
+]

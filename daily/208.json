@@ -1,0 +1,12 @@
+[
+{"id":"afz1siafyu","cat":"music","text":"Who composed the opera “Aroldo”?","answers":["Amilcare Ponchielli","Giuseppe Verdi","Ludwig van Beethoven","Johann Christoph Pepusch"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"zduz7w1b0n","cat":"games","text":"Which studio developed the video game “New Super Mario Bros.”?","answers":["Nintendo","Kiloo","Type‐Moon","Telltale Games"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2c08y0tbu3y","cat":"film","text":"Who directed the film “The Chronicles of Narnia: Prince Caspian”?","answers":["David Lynch","Lewis Gilbert","Andrew Adamson","Darren Aronofsky"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"23jmq6o2b36","cat":"geography","text":"In which country would you find Citadel of Aleppo?","answers":["Sweden","Ukraine","Syria","Latvia"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1rem76gqkmh","cat":"science","text":"What is the chemical symbol for zirconium?","answers":["Zr","Re","Os","Si"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1ml12mlm0qt","cat":"sports","text":"Which football club plays home games at ARVI Football Arena?","answers":["Palermo F.C.","PFC CSKA Moscow","FK Sūduva","Clube de Regatas do Flamengo"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2ahvbd5ryfz","cat":"motors","text":"Which company made the BMW Z3?","answers":["BMW","Fiat","Ford of Europe","Renault"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"ruh2nvjhqx","cat":"books","text":"Who wrote “The Mysterious Island”?","answers":["Johann Wolfgang von Goethe","Chanakya","Jules Verne","Gustave Flaubert"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"jczlz8jw6","cat":"space","text":"Which world does the moon Hyrrokkin orbit?","answers":["Eris","Uranus","Saturn","Jupiter"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"18p373ft18x","cat":"tech","text":"In what year did the programming language XSLT first appear?","answers":["2005","2002","1999","1994"],"correct":2,"source":"wikidata","difficulty":3}
+]

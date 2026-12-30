@@ -1,0 +1,12 @@
+[
+{"id":"qorlj4krg0","cat":"music","text":"Who composed the opera “Il trovatore”?","answers":["Giuseppe Verdi","Charles Gounod","Johann Christoph Pepusch","Gioachino Rossini"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"23df4w5fk10","cat":"maths","text":"What comes next? 2, 10, 18, 26, …","answers":["42","33","34","30"],"correct":2,"source":"sums","difficulty":1},
+{"id":"1usxjot9h3a","cat":"science","text":"Which element has the symbol H?","answers":["Americium","Chromium","Hydrogen","Silicon"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1cdb6m35xew","cat":"geography","text":"In which country would you find Mount Whitney?","answers":["South Africa","United States","Mexico","Malaysia"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1ycifml0fvx","cat":"games","text":"Which studio developed the video game “Prototype”?","answers":["Hidden Path Entertainment","Sora Ltd.","CD Projekt RED","Radical Entertainment"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"i1s1x7mnzj","cat":"film","text":"Who directed the film “Jackie Brown”?","answers":["Anne Fletcher","Federico Fellini","Carol Reed","Quentin Tarantino"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"22uvpdrr9zc","cat":"books","text":"Which of these was written by Carlo Collodi?","answers":["Anna Karenina","Eragon","A Christmas Carol","The Adventures of Pinocchio"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"rxssix25d3","cat":"space","text":"Which world does the moon Ananke orbit?","answers":["Jupiter","Makemake","Haumea","Mars"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"jvktcppxhh","cat":"stage","text":"Who wrote the play “The Phoenician Women”?","answers":["Euripides","Pierre Corneille","Kalidasa","Rafeeq Mangalassery"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"2e8283ib00q","cat":"art","text":"Who painted “At Eternity's Gate”?","answers":["Raphael","Pablo Picasso","Vincent van Gogh","Andrea Mantegna"],"correct":2,"source":"wikidata","difficulty":3}
+]

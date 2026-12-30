@@ -1,0 +1,12 @@
+[
+{"id":"11k5vrjp6yk","cat":"music","text":"Whose album is “Nevermind”?","answers":["Nirvana","Slayer","Amy Winehouse","Ariana Grande"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"2dendnz99hw","cat":"maths","text":"What is 13 × 6?","answers":["78","88","91","72"],"correct":0,"source":"sums","difficulty":1},
+{"id":"tnciotmz1n","cat":"games","text":"Which studio developed the video game “Mass Effect 3”?","answers":["Radical Entertainment","Sora Ltd.","Bioware","Treyarch"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"4p0u1f4p7t","cat":"geography","text":"In which country would you find Poyang Lake?","answers":["Venezuela","Cambodia","China","Kyrgyzstan"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"a9yx3njx2v","cat":"film","text":"Who directed the film “The Sound of Music”?","answers":["Andrew Adamson","Robert Wise","D. W. Griffith","Peter R. Hunt"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"90rdaceziu","cat":"flags","text":"Which country flies this flag?","answers":["Laos","Thailand","Indonesia","Philippines"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/la.svg","fact":"Laos is in South-Eastern Asia. Its capital is Vientiane."},
+{"id":"28es7gfcvth","cat":"science","text":"What is the chemical symbol for tennessine?","answers":["Ca","Sr","As","Ts"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1br8bbv3osz","cat":"books","text":"Who wrote “Love in the Time of Cholera”?","answers":["Christopher Paolini","Johanna Spyri","Charles Dickens","Gabriel García Márquez"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"ipxte2r5w","cat":"stage","text":"Who wrote the play “The Frogs”?","answers":["Tom Stoppard","Christopher Marlowe","Aristophanes","Eugène Ionesco"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1gujfjnvi4o","cat":"space","text":"Which world does the moon Trinculo orbit?","answers":["Uranus","Saturn","Eris","Haumea"],"correct":0,"source":"wikidata","difficulty":3}
+]

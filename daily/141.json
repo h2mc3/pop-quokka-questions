@@ -1,0 +1,12 @@
+[
+{"id":"1r0ac7x1t87","cat":"science","text":"What is the chemical symbol for cobalt?","answers":["P","Co","Zn","Na"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"225yxyuon0v","cat":"music","text":"Which of these operas is by Jules Massenet?","answers":["Alcina","Tannhäuser","Werther","Adriana Lecouvreur"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"40przx2pi4","cat":"games","text":"Which of these games was developed by Team Ico?","answers":["Undertale","Half-Life: Blue Shift","Shadow of the Colossus","Fable"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"gbeveucdy8","cat":"film","text":"Who directed the film “Octopussy”?","answers":["John Glen","Michael Mann","Frank Capra","Robert Zemeckis"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1cp4eqlz5iq","cat":"books","text":"Which of these was written by Friedrich Nietzsche?","answers":["Ramayana","Thus Spoke Zarathustra","The Little Prince","The Tales of Beedle the Bard"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2b1zupril2i","cat":"geography","text":"In which country would you find Skopje Aqueduct?","answers":["India","Italy","Vietnam","North Macedonia"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"t6ezciuk43","cat":"maths","text":"What number is CIX in Roman numerals?","answers":["109","93","144","164"],"correct":0,"source":"sums","difficulty":2},
+{"id":"2ejjx6ew0bs","cat":"stage","text":"Who wrote the music for the musical “Sunday in the Park with George”?","answers":["Lionel Bart","Duncan Sheik","Stephen Sondheim","Galt MacDermot"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"2dr5rbffqeg","cat":"space","text":"Which world does the moon Titania orbit?","answers":["Uranus","Makemake","Saturn","Jupiter"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1lrikpkgbug","cat":"art","text":"Who painted “Women in the Garden”?","answers":["Claude Monet","Leonardo da Vinci","Jan Matejko","Henri Rousseau"],"correct":0,"source":"wikidata","difficulty":3}
+]

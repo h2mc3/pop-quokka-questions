@@ -1,0 +1,12 @@
+[
+{"id":"hzhny07tf1","cat":"music","text":"Who composed the opera “Der Ring des Nibelungen”?","answers":["Richard Wagner","Bedřich Smetana","Ludwig van Beethoven","Claude Debussy"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"7wbsx32pz1","cat":"science","text":"Which element has the symbol F?","answers":["Fluorine","Tellurium","Ytterbium","Zirconium"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1wbiojewbyy","cat":"film","text":"Which of these films was directed by Michael Bay?","answers":["Pride & Prejudice","The Smurfs","Pan's Labyrinth","Armageddon"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2ersk1kjpa3","cat":"geography","text":"Which of these countries shares a land border with Malawi?","answers":["Zimbabwe","Somalia","Zambia","Uganda"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"u6v4xtz7k6","cat":"maths","text":"What is the square root of 324?","answers":["22","17","20","18"],"correct":3,"source":"sums","difficulty":2},
+{"id":"vht3q2y3ep","cat":"flags","text":"Which country flies this flag?","answers":["Micronesia","Tonga","Vanuatu","New Zealand"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/nz.svg","fact":"New Zealand is in Australia and New Zealand. Its capital is Wellington."},
+{"id":"1pk3h4eyeae","cat":"games","text":"In what year did the video game “Assassin's Creed Unity” first come out?","answers":["2010","2009","2014","2018"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"19stksosiiw","cat":"books","text":"Which of these was written by Anthony Burgess?","answers":["A Clockwork Orange","Eugene Onegin","Meditations","Analects"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"59kuuyg0bp","cat":"stage","text":"Who wrote the play “John Gabriel Borkman”?","answers":["Pierre Corneille","Jean-Paul Sartre","Friedrich Schiller","Henrik Ibsen"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"m76qo4vekw","cat":"space","text":"Which world does the moon Mundilfari orbit?","answers":["Jupiter","Saturn","Mars","Uranus"],"correct":1,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"xuxz15w9rt","cat":"books","text":"Which of these was written by http://www.wikidata.org/.well-known/genid/830d77a434329210c0f1c0a4d0fe5f5c?","answers":["The Gambler","Ramayana","Faust","Leviticus"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"ehxzo2eiph","cat":"maths","text":"What is 5% of 220?","answers":["19","16","12","11"],"correct":3,"source":"sums","difficulty":1},
+{"id":"3ibs0ueabr","cat":"music","text":"Which of these albums is by Red Hot Chili Peppers?","answers":["Talk That Talk","The Works","Blood Sugar Sex Magik","Century Child"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"pewl77442v","cat":"film","text":"Who directed the film “Licence to Kill”?","answers":["Charlie Chaplin","John Carpenter","Akira Kurosawa","John Glen"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1drfe03vd63","cat":"games","text":"Which of these games was developed by Gaijin Entertainment?","answers":["Batman: Arkham Knight","War Thunder","S.T.A.L.K.E.R.: Clear Sky","Mount & Blade"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"kuv9imyba1","cat":"geography","text":"In which country would you find Tour Montparnasse?","answers":["Australia","Azerbaijan","France","Japan"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"22ftu88lt1a","cat":"science","text":"Which element has the symbol Fl?","answers":["Flerovium","Lanthanum","Dubnium","Darmstadtium"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"zyfre40njd","cat":"flags","text":"Which country flies this flag?","answers":["Lebanon","Jordan","Azerbaijan","Iraq"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/lb.svg","fact":"Lebanon is in Western Asia. Its capital is Beirut."},
+{"id":"vrl4y42mup","cat":"space","text":"Which world does the moon Puck orbit?","answers":["Uranus","Earth","Saturn","Makemake"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"26bhsfwebh8","cat":"stage","text":"Who wrote the music for the musical “The Wiz”?","answers":["Charlie Smalls","Duncan Sheik","Stephen Trask","Irving Berlin"],"correct":0,"source":"wikidata","difficulty":3}
+]

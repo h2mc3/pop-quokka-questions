@@ -1,0 +1,12 @@
+[
+{"id":"1fjge4tgzz","cat":"sports","text":"Which football club plays home games at Ammochostos Epistrofi Stadium?","answers":["Aston Villa F.C.","Leeds United F.C.","FK Banga Gargždai","Nea Salamis Famagusta FC"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"25t1ne153wf","cat":"science","text":"Which element has the symbol B?","answers":["Tellurium","Strontium","Aluminium","Boron"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"ux85mont57","cat":"games","text":"Which studio developed the video game “Hearthstone”?","answers":["Sonic Team","Ubisoft Sofia","Blizzard Entertainment","Linden Lab"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1z8dq7ko9df","cat":"film","text":"Which of these films was directed by M. Night Shyamalan?","answers":["Dirty Harry","The Sixth Sense","Aguirre, the Wrath of God","All Quiet on the Western Front"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"268anub4kvk","cat":"music","text":"Whose album is “Obscured by Clouds”?","answers":["Bob Dylan","Eminem","AC/DC","Pink Floyd"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1b30lfzcgv1","cat":"books","text":"Which of these was written by Milan Kundera?","answers":["The Unbearable Lightness of Being","Talmud","The Red and the Black","The Hunger Games"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"poz3jgfg7v","cat":"geography","text":"In which country would you find Haapsalu Castle?","answers":["Romania","Estonia","United Kingdom","Belarus"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"so9ocwgtxl","cat":"brands","text":"In which country is Siemens based?","answers":["Italy","China","Taiwan","Germany"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"242jzs7bfhf","cat":"space","text":"Which world does the moon S/2003 J 12 orbit?","answers":["Jupiter","Haumea","Neptune","Saturn"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"125nujl7x9c","cat":"art","text":"Who painted “The Nightmare”?","answers":["Jean-Auguste-Dominique Ingres","Henry Fuseli","Leonardo da Vinci","Emanuel Leutze"],"correct":1,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"xc4kkm9vcd","cat":"film","text":"Who directed the film “Life Is Beautiful”?","answers":["Michael Bay","Gabriele Muccino","Roberto Benigni","Federico Fellini"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"ixmctmebqj","cat":"science","text":"Which element has the symbol Cr?","answers":["Niobium","Beryllium","Antimony","Chromium"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1zanp1ow974","cat":"books","text":"Who wrote “The Grapes of Wrath”?","answers":["Umberto Eco","John Steinbeck","Marcus Aurelius","Carlo Collodi"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"6bezft6ece","cat":"music","text":"Whose album is “Positions”?","answers":["Basshunter","Eminem","Ariana Grande","AC/DC"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"20i1k2ppqyr","cat":"games","text":"Which studio developed the video game “Final Fantasy XII”?","answers":["Square Enix","Steve Russell","Santa Monica Studio","Sonic Team"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1zsnbovym3t","cat":"geography","text":"In which country would you find Huangguoshu Waterfall?","answers":["Uganda","Morocco","Venezuela","China"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"y905bikx3p","cat":"flags","text":"Which country flies this flag?","answers":["Belgium","France","Switzerland","Liechtenstein"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/fr.svg","fact":"France is in Western Europe. Its capital is Paris."},
+{"id":"1en5t6mciuz","cat":"space","text":"Which world does the moon Titan orbit?","answers":["Makemake","Mars","Saturn","Earth"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"lyjtshf379","cat":"maths","text":"What is 24 in binary?","answers":["11001","11000","10111","11010"],"correct":1,"source":"sums","difficulty":3},
+{"id":"2fmqncn81qq","cat":"stage","text":"Who wrote the play “Iphigenia in Aulis”?","answers":["Edward Albee","Christopher Marlowe","Euripides","Pierre Corneille"],"correct":2,"source":"wikidata","difficulty":3}
+]

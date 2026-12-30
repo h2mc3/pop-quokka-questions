@@ -1,0 +1,12 @@
+[
+{"id":"2atb1ri9847","cat":"brands","text":"In which country is McDonald's based?","answers":["Germany","United Kingdom","China","United States"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"24not0sf2eh","cat":"film","text":"Who directed the film “The Apartment”?","answers":["Gabriele Muccino","John Huston","D. W. Griffith","Billy Wilder"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"m27e4tw9x5","cat":"music","text":"Who composed the opera “Werther”?","answers":["Alexander Borodin","Giuseppe Verdi","Francesco Cilea","Jules Massenet"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"23vzoz82715","cat":"games","text":"In what year did the video game “The Witcher 3: Wild Hunt” first come out?","answers":["2017","2021","2020","2015"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"b4qyfod184","cat":"books","text":"Who wrote “Water Margin”?","answers":["Christopher Paolini","Shi Nai'an","Franz Kafka","Pedro Calderón de la Barca"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1mbbsx3scd2","cat":"geography","text":"Port-au-Prince is the capital of which country?","answers":["Bahamas","Haiti","Dominica","Cuba"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"2znpxed020","cat":"science","text":"What is the chemical symbol for darmstadtium?","answers":["Ac","Ds","Gd","Ag"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"20l217kyz4h","cat":"tech","text":"In what year did the programming language Objective-C first appear?","answers":["1982","1984","1985","1986"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"pfgw0likyp","cat":"space","text":"Which world does the moon Narvi orbit?","answers":["Saturn","Eris","Neptune","Jupiter"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"dbemy148u7","cat":"maths","text":"What is 32 in binary?","answers":["100000","100010","11111","100001"],"correct":0,"source":"sums","difficulty":3}
+]

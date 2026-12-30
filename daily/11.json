@@ -1,0 +1,12 @@
+[
+{"id":"5ienl47q5l","cat":"science","text":"Which element has the symbol Sr?","answers":["Phosphorus","Scandium","Strontium","Chromium"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"11k83amh0a8","cat":"music","text":"Whose album is “Garage Inc.”?","answers":["Metallica","System of a Down","Tony Bennett","Avril Lavigne"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"nwgoucvo1j","cat":"film","text":"Who directed the film “All About My Mother”?","answers":["Pedro Almodóvar","Quentin Tarantino","Sylvester Stallone","James McTeigue"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"18nm8mj3i2y","cat":"games","text":"Which of these games was developed by Insomniac Games?","answers":["Zelda II: The Adventure of Link","Team Fortress 2","Spyro the Dragon","Empire Earth"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"14dn3f5ke08","cat":"maths","text":"Which of these is a prime number?","answers":["29","81","63","27"],"correct":0,"source":"sums","difficulty":2},
+{"id":"27bdlmeb0tc","cat":"flags","text":"Which country flies this flag?","answers":["Panama","Belize","Costa Rica","Guatemala"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/bz.svg","fact":"Belize is in Central America. Its capital is Belmopan."},
+{"id":"1whdia2izpc","cat":"books","text":"Who wrote “The Last of the Mohicans”?","answers":["Aesop","Giovanni Boccaccio","James Fenimore Cooper","Paulo Coelho"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"nxqe3dps77","cat":"space","text":"Which world does the moon S/2003 J 9 orbit?","answers":["Haumea","Jupiter","Neptune","Earth"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1oozhg6lo60","cat":"stage","text":"Who wrote the play “King John”?","answers":["Molière","William Shakespeare","George Bernard Shaw","Pierre Corneille"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1tmu1vklwu3","cat":"geography","text":"In which country would you find Pidhirtsi Castle?","answers":["Spain","Russia","Ukraine","Greece"],"correct":2,"source":"wikidata","difficulty":3}
+]

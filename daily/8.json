@@ -1,0 +1,12 @@
+[
+{"id":"1l55to3ktrd","cat":"stage","text":"Who wrote the music for the musical “Chicago”?","answers":["Cole Porter","Benny Andersson","John Kander","Bob Gaudio"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"18lxirurot1","cat":"geography","text":"In which country would you find 7 World Trade Center?","answers":["Azerbaijan","United Kingdom","United States","Saudi Arabia"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"kju0rh7mol","cat":"film","text":"Who directed the film “American Gangster”?","answers":["Alex Proyas","Bernardo Bertolucci","James Mangold","Ridley Scott"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"x4q6iyq25u","cat":"books","text":"Which of these was written by http://www.wikidata.org/.well-known/genid/930ca3c946c015469266815e62de93ae?","answers":["The Unbearable Lightness of Being","Poetic Edda","Classic of Poetry","The Adventures of Pinocchio"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"q6jbnow1hg","cat":"games","text":"Which studio developed the video game “Candy Crush Saga”?","answers":["King","TaleWorlds","Arkane Studios","Mojang Studios"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"yh22327pk9","cat":"science","text":"What is the chemical symbol for copernicium?","answers":["Cn","Rg","Zr","Xe"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"uv3c9stv67","cat":"music","text":"Whose album is “Like a Prayer”?","answers":["Black Sabbath","Pink Floyd","Madonna","One Direction"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"10sfazctpc2","cat":"maths","text":"What number is CMXCIX in Roman numerals?","answers":["1048","996","1003","999"],"correct":3,"source":"sums","difficulty":2},
+{"id":"15jqb4hlf90","cat":"sports","text":"What is the home ground of FC Zenit Saint Petersburg?","answers":["VEB Arena","RheinEnergie Stadion","Gazprom Arena","Stadio Friuli"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1tyvpqkvnnf","cat":"space","text":"Which world does the moon Pasiphae orbit?","answers":["Eris","Jupiter","Mars","Neptune"],"correct":1,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"29cy1o5uws7","cat":"games","text":"Which studio developed the video game “Second Life”?","answers":["Hello Games","Ubisoft Quebec","Linden Lab","Feral Interactive"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"qn3bswizf9","cat":"maths","text":"What is 20% of 260?","answers":["52","42","45","46"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1cm0fkoeeyw","cat":"film","text":"Which of these films was directed by Pierre Morel?","answers":["Basic Instinct","Taken","Metropolis","The Breakfast Club"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"15h5rvsn9v","cat":"geography","text":"Which of these countries shares a land border with Belgium?","answers":["Liechtenstein","Monaco","Switzerland","France"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"25yzqilikuq","cat":"music","text":"Whose album is “Four”?","answers":["System of a Down","The Doors","Joy Division","One Direction"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"ypmhsx1p3g","cat":"sports","text":"What is the home ground of FK Panevėžys?","answers":["Elland Road","Unipol Domus","Ammochostos Epistrofi Stadium","Aukštaitija Stadium"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"c9xxm6rlp6","cat":"books","text":"Who wrote “Heidi”?","answers":["Johanna Spyri","Lucy Maud Montgomery","Paul the Apostle","John Milton"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1yr1y385u8s","cat":"stage","text":"Who wrote the play “Oresteia”?","answers":["Euripides","Aeschylus","Eve Ensler","Tom Stoppard"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"gimgv1we6r","cat":"space","text":"Which world does the moon Orthosie orbit?","answers":["Saturn","Eris","Mars","Jupiter"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"nt64zp8ggw","cat":"art","text":"Who painted “Nighthawks”?","answers":["Eugène Delacroix","Edward Hopper","Hans Holbein the Younger","Francesco Hayez"],"correct":1,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"i9xs400034","cat":"books","text":"Who wrote “Twenty Thousand Leagues Under the Sea”?","answers":["Franz Kafka","Turold","Robert Louis Stevenson","Jules Verne"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"21ihftm4md4","cat":"music","text":"Who composed the opera “Wozzeck”?","answers":["Andrew Lloyd Webber","Giovanni Battista Pergolesi","Alban Berg","Vincenzo Bellini"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1qq7oaxpjm","cat":"film","text":"Which of these films was directed by Lewis Gilbert?","answers":["You Only Live Twice","Who Framed Roger Rabbit","Edward Scissorhands","Mission: Impossible III"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"26m0et3rcj","cat":"games","text":"Which of these games was developed by Arkane Studios?","answers":["New Super Mario Bros. Wii","Splatoon","Resident Evil 3: Nemesis","Dishonored"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"23o1snadtj3","cat":"maths","text":"What number is CMXXXIII in Roman numerals?","answers":["992","951","903","933"],"correct":3,"source":"sums","difficulty":2},
+{"id":"eaktwcf6gw","cat":"science","text":"What is the chemical symbol for ruthenium?","answers":["B","Ru","Mn","Bi"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1jqrgcfvjxv","cat":"geography","text":"In which country would you find Valaste Waterfall?","answers":["Sweden","New Zealand","Republic of the Congo","Estonia"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"on94r8i75d","cat":"stage","text":"Who wrote the play “Richard II”?","answers":["Federico García Lorca","William Shakespeare","Anton Chekhov","Friedrich Schiller"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"267ark2ryji","cat":"art","text":"Who painted “Flagellation of Christ”?","answers":["Piero della Francesca","Parmigianino","Jean-Honoré Fragonard","Ilya Repin"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"wd3p1u6kpe","cat":"space","text":"Which world does the moon Enceladus orbit?","answers":["Earth","Saturn","Neptune","Mars"],"correct":1,"source":"wikidata","difficulty":3}
+]

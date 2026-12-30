@@ -1,0 +1,12 @@
+[
+{"id":"iggizm9hht","cat":"geography","text":"In which country would you find Nanga Parbat?","answers":["Pakistan","Slovenia","United States","Malaysia"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"25n9mlx347p","cat":"science","text":"What is the chemical symbol for silver?","answers":["Fm","S","Ag","Cr"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"y5c81ydkgy","cat":"sports","text":"Which football club plays home games at Hill Dickinson Stadium?","answers":["FK Riteriai","Celtic F.C.","Everton F.C.","Sunderland A.F.C."],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"4ec2yvk46g","cat":"books","text":"Who wrote “The Trial”?","answers":["Franz Kafka","Antoine de Saint-Exupéry","Stephen Hawking","Solomon"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"y0kfsyozk8","cat":"games","text":"Which studio developed the video game “Super Mario 64”?","answers":["Quantic Dream","Sora Ltd.","Nintendo Entertainment Analysis & Development","Creative Assembly"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1l9d270ddnc","cat":"film","text":"Which of these films was directed by Phyllida Lloyd?","answers":["Kramer vs. Kramer","Mamma Mia!","Beetlejuice","The Fifth Element"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"y14opw45bh","cat":"music","text":"Which of these operas is by Antonín Dvořák?","answers":["La finta semplice","Oberto, conte di San Bonifacio","Anna Bolena","Rusalka"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1wgfxdogt1g","cat":"stage","text":"Who wrote the music for the musical “Into the Woods”?","answers":["Benny Andersson","Stephen Sondheim","Jule Styne","Sara Bareilles"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1fxkoa75zr","cat":"flags","text":"Which country flies this flag?","answers":["Brazil","United States","Saint Kitts and Nevis","Haiti"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/us.svg","fact":"United States is in North America. Its capital is Washington D.C.."},
+{"id":"1l6a0jy5nus","cat":"space","text":"Which world does the moon Fenrir orbit?","answers":["Jupiter","Saturn","Haumea","Earth"],"correct":1,"source":"wikidata","difficulty":3}
+]

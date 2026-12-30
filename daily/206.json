@@ -1,0 +1,12 @@
+[
+{"id":"2210cylohas","cat":"books","text":"Who wrote “Iliad”?","answers":["Hans Christian Andersen","Giovanni Boccaccio","Victor Hugo","Homer"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"3kb0mxgcbl","cat":"science","text":"Which element has the symbol Cd?","answers":["Potassium","Cadmium","Technetium","Praseodymium"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1prz63l8ejx","cat":"film","text":"Who directed the film “The Notebook”?","answers":["Robert Benton","Peter R. Hunt","Doug Liman","Nick Cassavetes"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"lr3kzfzj5g","cat":"music","text":"Whose album is “Music & Me”?","answers":["Nirvana","The Jimi Hendrix Experience","Pink Floyd","Michael Jackson"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1pkyoljoiec","cat":"games","text":"Which studio developed the video game “Ragnarok Online”?","answers":["Obsidian Entertainment","Kiloo","Gravity Corporation","HAL Laboratory"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"ust3puzido","cat":"geography","text":"In which country would you find Mount of Olives?","answers":["Malaysia","Indonesia","Greece","Israel"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"m5eaxlg2jw","cat":"brands","text":"In which country is WWE based?","answers":["Czech Republic","Dutch Republic","United States","United Kingdom"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1jhivsog0n0","cat":"sports","text":"What is the home ground of Fulham F.C.?","answers":["City Ground","Estádio do Dragão","Selhurst Park","Craven Cottage"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"lcm0oxjqzm","cat":"space","text":"Which world does the moon Himalia orbit?","answers":["Jupiter","Neptune","Mars","Saturn"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"mmvb5y6lal","cat":"comics","text":"Who created the comics character Handala?","answers":["Alex Raymond","Naji al-Ali","Stan Lee","Jim Davis"],"correct":1,"source":"wikidata","difficulty":3}
+]

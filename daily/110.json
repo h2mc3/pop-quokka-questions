@@ -1,0 +1,12 @@
+[
+{"id":"23n6fkqdva3","cat":"maths","text":"What is 20% of 80?","answers":["19","16","25","26"],"correct":1,"source":"sums","difficulty":1},
+{"id":"jkrc6ap3s","cat":"music","text":"Who composed the opera “Maria Stuarda”?","answers":["Gaetano Donizetti","Béla Bartók","Bedřich Smetana","Pyotr Ilyich Tchaikovsky"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2cmintorvs2","cat":"books","text":"Which of these was written by James Joyce?","answers":["Allegory of the Cave","Père Goriot","Ulysses","The Wonderful Wizard of Oz"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1obsx7h3p57","cat":"film","text":"Which of these films was directed by John Singleton?","answers":["The Usual Suspects","The Expendables","American History X","2 Fast 2 Furious"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"22by7yi1p5l","cat":"games","text":"Which studio developed the video game “Splatoon”?","answers":["Halfbrick Studios","Square Enix","CD Projekt RED","Nintendo Entertainment Analysis & Development"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1p49j9wvc5k","cat":"science","text":"Which element has the symbol Ts?","answers":["Livermorium","Tennessine","Thallium","Molybdenum"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1w9bmi44fw8","cat":"flags","text":"Which country flies this flag?","answers":["Argentina","Bolivia","Paraguay","Peru"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/bo.svg","fact":"Bolivia is in South America. Its capital is Sucre."},
+{"id":"20fnvi1unv5","cat":"geography","text":"What is the capital of Finland?","answers":["Oslo","Dublin","Helsinki","Tallinn"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1zhs4f8009d","cat":"stage","text":"Who wrote the play “Henry V”?","answers":["Karel Čapek","William Shakespeare","Christopher Marlowe","Gotthold Ephraim Lessing"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"sovqt0rc3u","cat":"art","text":"Who painted “La Belle Jardinière”?","answers":["Raphael","Caspar David Friedrich","Jean-François Millet","Titian"],"correct":0,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"1rhfayrxtt4","cat":"maths","text":"What is 40% of 40?","answers":["17","16","13","3"],"correct":1,"source":"sums","difficulty":1},
+{"id":"eh3a1dtotk","cat":"music","text":"Who composed the opera “Apollo et Hyacinthus”?","answers":["Giacomo Meyerbeer","Giuseppe Verdi","Henry Purcell","Wolfgang Amadeus Mozart"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"4xb5yhlv0o","cat":"games","text":"Which studio developed the video game “Battlefield 4”?","answers":["2K Marin","Hidden Path Entertainment","DICE","Feral Interactive"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"291jjae3hc0","cat":"film","text":"Which of these films was directed by Chris Weitz?","answers":["The Twilight Saga: New Moon","Finding Neverland","Shutter Island","Dune"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"r2p9qoamlh","cat":"science","text":"What is the chemical symbol for plutonium?","answers":["P","Cf","Pu","Gd"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1y55wocunhs","cat":"flags","text":"Which country flies this flag?","answers":["Israel","Saudi Arabia","Syria","Georgia"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/sy.svg","fact":"Syria is in Western Asia. Its capital is Damascus."},
+{"id":"i89v2yndqc","cat":"geography","text":"In which country would you find Dunnottar Castle?","answers":["China","Syria","United Kingdom","Belarus"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"24jo95k4f7w","cat":"books","text":"Which of these was written by Mario Puzo?","answers":["The Lord of the Rings","The Godfather","Meditations","The Divine Comedy"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1ns8ec2pbw0","cat":"stage","text":"Who wrote the play “Kithaab”?","answers":["Friedrich Schiller","Gotthold Ephraim Lessing","Rafeeq Mangalassery","Sophocles"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1llkx9683w9","cat":"art","text":"Who painted “Arnolfini Portrait”?","answers":["Diego Velázquez","Jan van Eyck","Gustav Klimt","Paolo Veronese"],"correct":1,"source":"wikidata","difficulty":3}
+]

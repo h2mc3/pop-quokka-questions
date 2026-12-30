@@ -1,0 +1,12 @@
+[
+{"id":"160fei8ga6f","cat":"maths","text":"How many minutes are there in 2 hours and 20 minutes?","answers":["130","220","150","140"],"correct":3,"source":"sums","difficulty":1},
+{"id":"20zg7u1yith","cat":"science","text":"What is the chemical symbol for sulfur?","answers":["Zn","Sr","Fm","S"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"cxss66cge","cat":"games","text":"Which of these games was developed by Obsidian Entertainment?","answers":["Frogger","Steins;Gate","Fallout: New Vegas","Spider-Man"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"z4t0kcvn7q","cat":"music","text":"Whose album is “Achtung Baby”?","answers":["Coldplay","U2","The Doors","Rihanna"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"24diy0l2f72","cat":"books","text":"Who wrote “Around the World in Eighty Days”?","answers":["Jules Verne","Aristotle","Elias Lönnrot","Gustave Flaubert"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"7prwq3po41","cat":"film","text":"Which of these films was directed by Tom Tykwer?","answers":["Girl, Interrupted","Borat","Run Lola Run","The Expendables"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"19p7hkqlqba","cat":"geography","text":"In which country would you find Lake Inari?","answers":["Nicaragua","Australia","Cambodia","Finland"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"128damk2u3x","cat":"flags","text":"Which country flies this flag?","answers":["Timor-Leste","Laos","Myanmar","Singapore"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/tl.svg","fact":"Timor-Leste is in South-Eastern Asia. Its capital is Dili."},
+{"id":"1nxa5cvgojf","cat":"stage","text":"Who wrote the play “Scapin the Schemer”?","answers":["Molière","Edward Albee","Alexander Pushkin","Menander"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"rw5vlnv5pg","cat":"art","text":"Who painted “Café Terrace at Night”?","answers":["Rembrandt","El Greco","J. M. W. Turner","Vincent van Gogh"],"correct":3,"source":"wikidata","difficulty":3}
+]

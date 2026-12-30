@@ -1,0 +1,12 @@
+[
+{"id":"b24pe18tas","cat":"maths","text":"What is 14 × 8?","answers":["122","104","126","112"],"correct":3,"source":"sums","difficulty":1},
+{"id":"21zvisk95s6","cat":"games","text":"Which studio developed the video game “Frogger”?","answers":["Team Ico","Konami","Firaxis Games","Crytek UK"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1hrhpx32cpu","cat":"film","text":"Who directed the film “Halloween”?","answers":["Richard Curtis","Jan de Bont","John Carpenter","John Huston"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"cl2srsk5pt","cat":"music","text":"Who composed the opera “Die Feen”?","answers":["Ludwig van Beethoven","Giacomo Puccini","George Frideric Handel","Richard Wagner"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1e4e6viz2m1","cat":"geography","text":"In which country would you find Vulcano?","answers":["Sweden","Italy","Austria","Switzerland"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"9rlw64yr3f","cat":"science","text":"Which element has the symbol Og?","answers":["Selenium","Palladium","Technetium","Oganesson"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"mgdcqh2qb2","cat":"books","text":"Who wrote “The Gambler”?","answers":["Paul the Apostle","Aldous Huxley","F. Scott Fitzgerald","Fyodor Dostoyevsky"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"pfmcdpqftu","cat":"space","text":"Which world does the moon Elara orbit?","answers":["Jupiter","Neptune","Earth","Makemake"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"3jywka4rkm","cat":"stage","text":"Who wrote the music for the musical “Hadestown”?","answers":["Anaïs Mitchell","Jim Steinman","Tom Kitt","Darren Criss"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"6fmh0o5l7i","cat":"art","text":"Who painted “Washington Crossing the Delaware”?","answers":["Grant Wood","Caspar David Friedrich","Ivan Aivazovsky","Emanuel Leutze"],"correct":3,"source":"wikidata","difficulty":3}
+]

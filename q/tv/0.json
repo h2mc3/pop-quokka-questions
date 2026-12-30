@@ -1,0 +1,12 @@
+[
+{"id":"tlek3ci8tf","cat":"tv","text":"What is the coffee shop in “Friends” called?","answers":["The Max","Monk’s","Central Perk","Café Nervosa"],"correct":2,"source":"starter","difficulty":1},
+{"id":"tltazpzrwe","cat":"tv","text":"Which family lives at 742 Evergreen Terrace?","answers":["The Belchers","The Simpsons","The Flintstones","The Griffins"],"correct":1,"source":"starter","difficulty":1},
+{"id":"272jw983vg6","cat":"tv","text":"In “Doctor Who”, what does the TARDIS look like from outside?","answers":["A phone booth","A lift","A wardrobe","A police box"],"correct":3,"source":"starter","difficulty":1},
+{"id":"179b31vq7l4","cat":"tv","text":"Which show is set in Hawkins, Indiana?","answers":["Riverdale","Stranger Things","Twin Peaks","Dark"],"correct":1,"source":"starter","difficulty":1},
+{"id":"15y48jqzre3","cat":"tv","text":"What job does Walter White have at the start of “Breaking Bad”?","answers":["Chemistry teacher","Car salesman","Pharmacist","Lawyer"],"correct":0,"source":"starter","difficulty":1},
+{"id":"1gxrbcl3bo6","cat":"tv","text":"Where does SpongeBob SquarePants live?","answers":["In an anchor","In a teapot","Under a rock","In a pineapple"],"correct":3,"source":"starter","difficulty":1},
+{"id":"1q75nbzo995","cat":"tv","text":"Which paper company employs the staff of the US version of “The Office”?","answers":["Wernham Hogg","Initech","Prestige Worldwide","Dunder Mifflin"],"correct":3,"source":"starter","difficulty":1},
+{"id":"1qmdkf6s808","cat":"tv","text":"What is the surname of the television and film director who created the series Alias?","answers":["Johnson","Jefferson","Abrams","Jackson"],"correct":2,"source":"tta","difficulty":3},
+{"id":"78e9ki2ywk","cat":"tv","text":"Which bar is Barney Gumble one of the regulars at?","answers":["Paddy's Pub","The Drunken Clam","Cheers","Moe's"],"correct":3,"source":"tta","difficulty":2},
+{"id":"147voo7pbew","cat":"tv","text":"Which media tycoon founded the Fox News Channel?","answers":["Rupert Murdoch","Ted Turner","Sumner Redstone","Barry Diller"],"correct":0,"source":"tta","difficulty":2}
+]

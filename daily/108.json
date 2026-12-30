@@ -1,0 +1,12 @@
+[
+{"id":"ez085pevw2","cat":"sports","text":"What is the home ground of AFC Ajax?","answers":["Craven Cottage","Giuseppe Meazza Stadium","Parc des Princes","Johan Cruyff Arena"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1ltdenhrngo","cat":"music","text":"Whose album is “St. Anger”?","answers":["Coldplay","Iron Maiden","Metallica","The Jimi Hendrix Experience"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1vc5arvk08v","cat":"film","text":"Who directed the film “Breathless”?","answers":["Jean-Luc Godard","John Sturges","Tim Story","Franklin J. Schaffner"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"jrv1vuuztw","cat":"geography","text":"Which of these countries shares a land border with Ghana?","answers":["Guinea","Burkina Faso","Benin","Cape Verde"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"2abe5b3hb9r","cat":"games","text":"Which studio developed the video game “Ikariam”?","answers":["Mojang Studios","SCS Software","Criterion Games","Gameforge"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"9tzrspo062","cat":"books","text":"Which of these was written by Aristotle?","answers":["Waiting for Godot","Nicomachean Ethics","Leviticus","One Hundred Years of Solitude"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"qu0x25y72y","cat":"science","text":"What is the chemical symbol for hafnium?","answers":["Pt","Hf","Bi","Tl"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"7fjxui6qei","cat":"space","text":"Which country is the space traveller Pete Conrad from?","answers":["United States","Russia","China","Japan"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1v0mqjstfvm","cat":"art","text":"Who painted “The Hunters in the Snow”?","answers":["Jean-Auguste-Dominique Ingres","Pieter Bruegel the Elder","Piero della Francesca","Thomas Gainsborough"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"26a69elvb8j","cat":"stage","text":"Who wrote the music for the musical “Brigadoon”?","answers":["Frederick Loewe","Andrew Lippa","Frank Wildhorn","Alan Silvestri"],"correct":0,"source":"wikidata","difficulty":3}
+]

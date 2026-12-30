@@ -1,0 +1,12 @@
+[
+{"id":"14luz7d3p23","cat":"film","text":"Who directed the film “Butch Cassidy and the Sundance Kid”?","answers":["Larry Charles","John Schlesinger","Edward Zwick","George Roy Hill"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"16wbrfp08b6","cat":"books","text":"Who wrote “Harry Potter and the Chamber of Secrets”?","answers":["Virgil","J. K. Rowling","Mikhail Bulgakov","Honoré de Balzac"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"dg3soxfbjf","cat":"games","text":"Which studio developed the video game “War Thunder”?","answers":["Gaijin Entertainment","DICE","Gravity Corporation","Taito"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"7ypvltqxw4","cat":"geography","text":"In which country would you find Khone Phapheng Falls?","answers":["New Zealand","Laos","Venezuela","Norway"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1mu3qps96i7","cat":"music","text":"Which of these operas is by Claudio Monteverdi?","answers":["Bluebeard's Castle","Aroldo","Peter Grimes","L'incoronazione di Poppea"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"uf5o6sp53s","cat":"motors","text":"Which company made the Chrysler 300?","answers":["Ferrari","Jaguar Cars","Volvo Cars","Stellantis North America"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"27ixbbj91bj","cat":"flags","text":"Which country flies this flag?","answers":["Dominica","Haiti","Saint Lucia","Saint Kitts and Nevis"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/lc.svg","fact":"Saint Lucia is in Caribbean. Its capital is Castries."},
+{"id":"2blh9dqnca4","cat":"maths","text":"What number is CXLVIII in Roman numerals?","answers":["148","91","150","171"],"correct":0,"source":"sums","difficulty":2},
+{"id":"287zi2nxpd5","cat":"stage","text":"Who wrote the music for the musical “Rebecca”?","answers":["Clark Gesner","Sylvester Levay","Lionel Bart","Mark Hollmann"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1qv835qoru8","cat":"space","text":"Which world does the moon Sao orbit?","answers":["Haumea","Earth","Neptune","Jupiter"],"correct":2,"source":"wikidata","difficulty":3}
+]

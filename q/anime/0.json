@@ -1,0 +1,9 @@
+[
+{"id":"1ijt4juj418","cat":"anime","text":"What does Monkey D. Luffy want to find?","answers":["The Holy Grail","The One Piece","The Death Note","The Dragon Balls"],"correct":1,"source":"starter","difficulty":1},
+{"id":"wwajiifa6f","cat":"anime","text":"How many Dragon Balls make a full set?","answers":["Six","Seven","Nine","Five"],"correct":1,"source":"starter","difficulty":1},
+{"id":"k4rvnnxlfa","cat":"anime","text":"What is the name of the fox spirit sealed inside Naruto?","answers":["Matatabi","Shukaku","Kurama","Gyuki"],"correct":2,"source":"starter","difficulty":1},
+{"id":"2d1re43arr0","cat":"anime","text":"Who directed “Spirited Away”?","answers":["Hayao Miyazaki","Isao Takahata","Makoto Shinkai","Satoshi Kon"],"correct":0,"source":"starter","difficulty":1},
+{"id":"qcyk0aj3nu","cat":"anime","text":"Which anime is about volleyball?","answers":["Free!","Haikyu!!","Blue Lock","Slam Dunk"],"correct":1,"source":"starter","difficulty":1},
+{"id":"u1vn7k6hif","cat":"anime","text":"What animal does Luna from “Sailor Moon” appear as?","answers":["A fox","An owl","A rabbit","A cat"],"correct":3,"source":"starter","difficulty":1},
+{"id":"15qfzkkz1jf","cat":"anime","text":"Which school do the heroes of “My Hero Academia” attend?","answers":["Ouran Academy","Seirin High","U.A. High","Karasuno High"],"correct":2,"source":"starter","difficulty":1}
+]

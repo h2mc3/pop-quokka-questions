@@ -1,0 +1,12 @@
+[
+{"id":"1z03xr5tag","cat":"music","text":"Who composed the opera “Don Carlos”?","answers":["Béla Bartók","Engelbert Humperdinck","Giuseppe Verdi","Camille Saint-Saëns"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"20r9r8a5hta","cat":"sports","text":"Which football club plays home games at Şükrü Saracoğlu Stadium?","answers":["FK Banga Gargždai","Liverpool F.C.","Torino FC","Fenerbahçe Istanbul"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"29pe1y0iwde","cat":"games","text":"Which of these games was developed by Lucasfilm Games?","answers":["Mario Kart 64","Grim Fandango","Super Mario Land","Warcraft II: Tides of Darkness"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"24heyi9ogja","cat":"film","text":"Who directed the film “On the Waterfront”?","answers":["Franklin J. Schaffner","Sofia Coppola","Bryan Singer","Elia Kazan"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"eosak5n6ro","cat":"geography","text":"Freetown is the capital of which country?","answers":["Sierra Leone","Mauritania","Guinea","Nigeria"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"ciwcy6g0io","cat":"flags","text":"Which country flies this flag?","answers":["Spain","Italy","Malta","Cyprus"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/cy.svg","fact":"Cyprus is in Southern Europe. Its capital is Nicosia."},
+{"id":"1lvwhgxu1og","cat":"motors","text":"Which company made the BMW E30?","answers":["BMW","Daimler-Benz AG","Audi AG","Peugeot"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1tgidnetra1","cat":"books","text":"Who wrote “The Hunger Games”?","answers":["Dante Alighieri","Suzanne Collins","Anne Frank","Dan Brown"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"13f2582cg48","cat":"maths","text":"What is 21 in binary?","answers":["10111","10101","10100","10110"],"correct":1,"source":"sums","difficulty":3},
+{"id":"q20t7s26sv","cat":"comics","text":"Who created the comics character Cuthbert Calculus?","answers":["Curt Swan","Hergé","Walt Disney","Charles M. Schulz"],"correct":1,"source":"wikidata","difficulty":3}
+]

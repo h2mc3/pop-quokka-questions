@@ -1,0 +1,12 @@
+[
+{"id":"1greid6142v","cat":"science","text":"What is the chemical symbol for chlorine?","answers":["Al","Cl","Tm","Ga"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"mnyankrx5l","cat":"maths","text":"What is 7 × 14?","answers":["108","84","98","105"],"correct":2,"source":"sums","difficulty":1},
+{"id":"221p0qdx5v4","cat":"games","text":"Which studio developed the video game “Hay Day”?","answers":["Guerrilla Games","Supercell","Rockstar London","2K Marin"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"egvmqw8rlp","cat":"film","text":"Who directed the film “District 9”?","answers":["William Friedkin","Chris Weitz","Neill Blomkamp","Carol Reed"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"19cjydagx6b","cat":"geography","text":"What is the official currency of Portugal?","answers":["Euro","Icelandic króna","Bulgarian lev","Belarusian ruble"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1muvvcryv00","cat":"music","text":"Who composed the opera “Götterdämmerung”?","answers":["Jules Massenet","Richard Wagner","Christoph Willibald von Gluck","Georges Bizet"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"ud827hkucq","cat":"books","text":"Which of these was written by C. S. Lewis?","answers":["New Moon","The Lion, the Witch, and the Wardrobe","Ivanhoe","The Plague"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"25jznwjiacr","cat":"motors","text":"Which company made the Chevrolet Suburban?","answers":["Tata Motors Limited","General Motors","Groupe PSA","Stellantis Europe"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"23axp2rpcnf","cat":"space","text":"Which world does the moon Kari orbit?","answers":["Uranus","Saturn","Eris","Haumea"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"26plxca0jzd","cat":"stage","text":"Who wrote the music for the musical “Waitress”?","answers":["Richard O'Brien","Willy Russell","Sara Bareilles","Stephen Trask"],"correct":2,"source":"wikidata","difficulty":3}
+]

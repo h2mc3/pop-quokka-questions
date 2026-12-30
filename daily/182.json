@@ -1,0 +1,12 @@
+[
+{"id":"20fjtbvuf53","cat":"motors","text":"Which company made the BMW X3?","answers":["DeLorean Motor Company","Volvo Cars","Opel","BMW"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"csl7gnimo9","cat":"books","text":"Who wrote “The Snow Queen”?","answers":["George R. R. Martin","Joseph Heller","William Golding","Hans Christian Andersen"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"25iojz7vija","cat":"film","text":"Who directed the film “Rambo: First Blood Part II”?","answers":["Paul W. S. Anderson","Don Siegel","George P. Cosmatos","Paul Greengrass"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"kv3vas4dty","cat":"music","text":"Which of these operas is by Pyotr Ilyich Tchaikovsky?","answers":["La rondine","Il trovatore","William Tell","The Queen of Spades"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"vulmq12g20","cat":"games","text":"Which of these games was developed by Guerrilla Games?","answers":["God of War III","Batman: Arkham Knight","Death Stranding","Far Cry 6"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1kjzuea5vtv","cat":"geography","text":"In which country would you find Kebnekaise?","answers":["Austria","Malaysia","Sweden","Sri Lanka"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2gfwdz5xo2d","cat":"sports","text":"What is the home ground of Villarreal CF?","answers":["FK Žalgiris Home Stadium","Stade Vélodrome","Maracanã Stadium","Estadio de la Cerámica"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"q5re07u8q9","cat":"flags","text":"Which country flies this flag?","answers":["Guatemala","Nicaragua","Costa Rica","El Salvador"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/sv.svg","fact":"El Salvador is in Central America. Its capital is San Salvador."},
+{"id":"nr3hnfz15l","cat":"art","text":"Who painted “The Kiss”?","answers":["Gustav Klimt","Titian","Joseph Wright of Derby","James McNeill Whistler"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1nkdbqpf6ya","cat":"science","text":"Which element has the symbol Rh?","answers":["Silver","Caesium","Tungsten","Rhodium"],"correct":3,"source":"wikidata","difficulty":2}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"23tpfwetz8l","cat":"games","text":"Which studio developed the video game “Undertale”?","answers":["Ubisoft Sofia","Maxis","8-4","Naughty Dog"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"2bhtq8jj73p","cat":"science","text":"What is the chemical symbol for francium?","answers":["I","B","Hg","Fr"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1j9dm76hstw","cat":"music","text":"Which of these albums is by The Beach Boys?","answers":["The Wall","One Hot Minute","Hard Candy","Pet Sounds"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1ng2h0vwjmx","cat":"books","text":"Who wrote “I Ching”?","answers":["Samuel Beckett","Gabriel García Márquez","Fuxi","Agatha Christie"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1383hhuxhzw","cat":"film","text":"Who directed the film “Public Enemies”?","answers":["Tom Shadyac","Stanley Donen","Michael Mann","Jane Campion"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2d95iuiuaij","cat":"geography","text":"In which country would you find Lake Balaton?","answers":["Switzerland","Finland","Hungary","Sweden"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"dejh6kncgi","cat":"flags","text":"Which country flies this flag?","answers":["Afghanistan","Maldives","Sri Lanka","Pakistan"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/lk.svg","fact":"Sri Lanka is in Southern Asia. Its capital is Colombo."},
+{"id":"25oqxdyhvv5","cat":"stage","text":"Who wrote the music for the musical “Godspell”?","answers":["Franz Schubert","Thomas Baker","Jule Styne","Stephen Schwartz"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"ffgm7eooml","cat":"space","text":"Which country is the space traveller Mark Kelly from?","answers":["United States","India","Hungary","Germany"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"291bilglg74","cat":"art","text":"Who painted “The Geographer”?","answers":["Johannes Vermeer","Caravaggio","Jean-Honoré Fragonard","Henry Fuseli"],"correct":0,"source":"wikidata","difficulty":3}
+]

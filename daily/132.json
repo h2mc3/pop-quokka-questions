@@ -1,0 +1,12 @@
+[
+{"id":"14la86yu7c2","cat":"maths","text":"What comes next? 2, 5, 8, 11, …","answers":["14","19","7","16"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1k10smfu7mz","cat":"science","text":"What is the chemical symbol for platinum?","answers":["Pt","Og","Ag","Be"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"19v8l9uvxua","cat":"sports","text":"What is the home ground of Borussia Dortmund?","answers":["Juventus Stadium","Volksparkstadion","Villa Park","Westfalenstadion"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"14opjrgg2ve","cat":"music","text":"Whose album is “October”?","answers":["Christina Aguilera","U2","Kylie Minogue","Queen"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"oownpldvvs","cat":"film","text":"Which of these films was directed by Alexander Payne?","answers":["The Descendants","Blade Runner","Van Helsing","The Godfather"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2e6frsectmj","cat":"flags","text":"Which country flies this flag?","answers":["Saint Lucia","Jamaica","Dominica","Saint Kitts and Nevis"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/dm.svg","fact":"Dominica is in Caribbean. Its capital is Roseau."},
+{"id":"ak9fapvrui","cat":"games","text":"In what year did the video game “Age of Empires III” first come out?","answers":["2005","2009","2004","2002"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1gp5tunh54d","cat":"books","text":"Which of these was written by Agatha Christie?","answers":["And Then There Were None","Moby-Dick","The Stranger","Epistle to the Philippians"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1r45gekxt17","cat":"geography","text":"In which country would you find The Center?","answers":["Brazil","Saudi Arabia","Bosnia and Herzegovina","China"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"2dfy5ls2vri","cat":"art","text":"Who painted “Belshazzar's Feast”?","answers":["Jan Matejko","Peter Paul Rubens","Andrea Mantegna","Rembrandt"],"correct":3,"source":"wikidata","difficulty":3}
+]

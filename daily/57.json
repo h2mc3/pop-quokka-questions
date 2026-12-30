@@ -1,0 +1,12 @@
+[
+{"id":"7pxjz6kmal","cat":"maths","text":"What is 15% of 340?","answers":["51","63","64","39"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1xkcpavj58n","cat":"film","text":"Who directed the film “Zodiac”?","answers":["Joe Wright","Ingmar Bergman","Cameron Crowe","David Fincher"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1lr28jk5e1c","cat":"music","text":"Whose album is “Boy”?","answers":["Sex Pistols","The Beatles","The Jimi Hendrix Experience","U2"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1n2475bnx4s","cat":"geography","text":"What is the capital of Venezuela?","answers":["Georgetown","Brasília","Caracas","Montevideo"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"15l2wo7rz8p","cat":"books","text":"Who wrote “The Wealth of Nations”?","answers":["Adam Smith","Elias Lönnrot","Hans Christian Andersen","Roald Dahl"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1lwo3d0kysy","cat":"stage","text":"Who wrote the play “The Importance of Being Earnest”?","answers":["Peter Shaffer","Pierre-Augustin de Beaumarchais","Rafeeq Mangalassery","Oscar Wilde"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1xgr7i520yv","cat":"games","text":"Which studio developed the video game “Batman: Arkham Knight”?","answers":["Gravity Corporation","Rocksteady Studios","Core Design","Radical Entertainment"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"17jc3ql2xk3","cat":"science","text":"What is the chemical symbol for livermorium?","answers":["Mn","Sr","Lv","Nd"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"26yxkkb1eqm","cat":"flags","text":"Which country flies this flag?","answers":["Bosnia and Herzegovina","Serbia","Albania","Montenegro"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/al.svg","fact":"Albania is in Southeast Europe. Its capital is Tirana."},
+{"id":"1cfpo6x1lpl","cat":"space","text":"Which world does the moon Thebe orbit?","answers":["Mars","Uranus","Earth","Jupiter"],"correct":3,"source":"wikidata","difficulty":3}
+]

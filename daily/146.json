@@ -1,0 +1,12 @@
+[
+{"id":"136lbsfaa7p","cat":"science","text":"Which element has the symbol K?","answers":["Polonium","Neon","Potassium","Neptunium"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"wj3mdddx4m","cat":"games","text":"Which studio developed the video game “Super Mario Land”?","answers":["KnowWonder","Digital Extremes","Hello Games","Nintendo Entertainment Analysis & Development"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"108h53hd70s","cat":"music","text":"Which of these albums is by Basshunter?","answers":["A Rush of Blood to the Head","Minutes to Midnight","LOL","Dark Passion Play"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1eum55vguqt","cat":"books","text":"Which of these was written by Voltaire?","answers":["Angels & Demons","Thus Spoke Zarathustra","Candide","Kama Sutra"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"xrg4xs0ad9","cat":"film","text":"Who directed the film “Cast Away”?","answers":["Robert Zemeckis","Quentin Tarantino","Arthur Penn","Edward Zwick"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2dmdo0xugfo","cat":"geography","text":"In which country would you find Severn Bridge?","answers":["Armenia","United Kingdom","Iraq","Bulgaria"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2cjxc5u1mbl","cat":"flags","text":"Which country flies this flag?","answers":["Oman","Jordan","Qatar","Saudi Arabia"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/qa.svg","fact":"Qatar is in Western Asia. Its capital is Doha."},
+{"id":"2bu9zubutbx","cat":"stage","text":"Who wrote the play “Hecuba”?","answers":["Arthur Miller","Pedro Calderón de la Barca","Molière","Euripides"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"zx42pvr03o","cat":"art","text":"Who painted “Hylas and the Nymphs”?","answers":["John William Waterhouse","Henri Rousseau","Peter Paul Rubens","Eugène Delacroix"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"11vwx7k66ou","cat":"space","text":"Which world does the moon S/2015 (136472) 1 orbit?","answers":["Eris","Saturn","Makemake","Haumea"],"correct":2,"source":"wikidata","difficulty":3}
+]

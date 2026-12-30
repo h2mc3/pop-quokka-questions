@@ -1,0 +1,12 @@
+[
+{"id":"1uhzvto0sr3","cat":"maths","text":"What is 7 × 7?","answers":["42","49","59","56"],"correct":1,"source":"sums","difficulty":1},
+{"id":"1su81niwfr9","cat":"science","text":"Which element has the symbol Al?","answers":["Darmstadtium","Rubidium","Aluminium","Calcium"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"a2grc67yrt","cat":"film","text":"Who directed the film “The Usual Suspects”?","answers":["Tom Shadyac","James McTeigue","Bryan Singer","Tom Tykwer"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"3un9knzdzk","cat":"music","text":"Who composed the opera “Ruslan and Lyudmila”?","answers":["Michael Glinka","Gioachino Rossini","Camille Saint-Saëns","Georges Bizet"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"5qhd87dgkf","cat":"books","text":"Who wrote “The Count of Monte Cristo”?","answers":["Mark the Evangelist","Joseph Conrad","Umberto Eco","Alexandre Dumas"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"13022x3jwra","cat":"flags","text":"Which country flies this flag?","answers":["Eswatini","Botswana","Lesotho","South Africa"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/sz.svg","fact":"Eswatini is in Southern Africa. Its capital is Lobamba."},
+{"id":"1i1f89uu5u","cat":"motors","text":"Which company made the Citroën ZX?","answers":["Peugeot","Hyundai Motor Company","Fiat S.p.A.","Groupe PSA"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"hj9rnbusw7","cat":"games","text":"In what year did the video game “Battlefield 1” first come out?","answers":["2016","2017","2015","2014"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"lr1rwmveo2","cat":"geography","text":"In which country would you find Metropolitan Life Insurance Company Tower?","answers":["United Kingdom","United States","Poland","Sweden"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"8bzcr1nnt2","cat":"stage","text":"Who wrote the play “Six Characters in Search of an Author”?","answers":["Luigi Pirandello","Rafeeq Mangalassery","Eugene O'Neill","William Shakespeare"],"correct":0,"source":"wikidata","difficulty":3}
+]

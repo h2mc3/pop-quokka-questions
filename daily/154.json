@@ -1,0 +1,12 @@
+[
+{"id":"1d4vt68d1it","cat":"science","text":"What is the chemical symbol for rubidium?","answers":["As","Rb","Hf","N"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1x6ztmr217w","cat":"maths","text":"What is 25% of 380?","answers":["86","95","88","90"],"correct":1,"source":"sums","difficulty":1},
+{"id":"c62u53i2qf","cat":"film","text":"Who directed the film “Easy Rider”?","answers":["Quentin Tarantino","Dennis Hopper","Cameron Crowe","Stephen Daldry"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"155tyvn8cjm","cat":"music","text":"Who composed the opera “Lucrezia Borgia”?","answers":["Andrew Lloyd Webber","Leoš Janáček","Vincenzo Bellini","Gaetano Donizetti"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"rfysyrtnb2","cat":"books","text":"Which of these was written by Hermann Hesse?","answers":["The Old Man and the Sea","Dead Souls","Siddhartha","The Count of Monte Cristo"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"feskevsxyq","cat":"games","text":"Which studio developed the video game “Metal Gear Solid 2: Sons of Liberty”?","answers":["Square","Nintendo Entertainment Analysis & Development","Creative Assembly","Konami"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"dyx8ei87qk","cat":"geography","text":"In which country would you find Lake Sevan?","answers":["Italy","Kazakhstan","Sweden","Armenia"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"16nrfxoeapp","cat":"flags","text":"Which country flies this flag?","answers":["Haiti","Cuba","Antigua and Barbuda","Dominican Republic"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/do.svg","fact":"Dominican Republic is in Caribbean. Its capital is Santo Domingo."},
+{"id":"2du7pwudw2d","cat":"space","text":"Which world does the moon Hegemone orbit?","answers":["Jupiter","Earth","Mars","Haumea"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"tl6ooqvxom","cat":"art","text":"Who painted “The Ninth Wave”?","answers":["Jean-Honoré Fragonard","Thomas Gainsborough","Ivan Aivazovsky","Francisco Goya"],"correct":2,"source":"wikidata","difficulty":3}
+]

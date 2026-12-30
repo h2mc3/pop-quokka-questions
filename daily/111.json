@@ -1,0 +1,12 @@
+[
+{"id":"lonzv9dcdq","cat":"sports","text":"What is the home ground of Clube de Regatas do Flamengo?","answers":["VEB Arena","Maracanã Stadium","Ammochostos Epistrofi Stadium","Stadio Atleti Azzurri d'Italia"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"9xfu0lisp","cat":"games","text":"Which studio developed the video game “Club Penguin”?","answers":["Aspyr","Bungie","Disney Online Studios Canada","Game Freak"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2b70a6bgku2","cat":"books","text":"Which of these was written by Johann Wolfgang von Goethe?","answers":["Paradise Lost","One Hundred Years of Solitude","The Wealth of Nations","Faust"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"57p9ict5so","cat":"music","text":"Who composed the opera “Das Rheingold”?","answers":["Francesco Cilea","Giuseppe Verdi","Carl Maria von Weber","Richard Wagner"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1jmpclrhnk9","cat":"film","text":"Who directed the film “All Quiet on the Western Front”?","answers":["Alex Proyas","Alexander Witt","Luc Besson","Lewis Milestone"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"14grkygbc0x","cat":"stage","text":"Who wrote the play “Prometheus Bound”?","answers":["Alfred Jarry","Aeschylus","Plautus","Federico García Lorca"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"24p6sr6bmzk","cat":"science","text":"Which element has the symbol Ho?","answers":["Astatine","Holmium","Flerovium","Promethium"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2dcebwj6hj8","cat":"flags","text":"Which country flies this flag?","answers":["Maldives","Nepal","Pakistan","Afghanistan"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/mv.svg","fact":"Maldives is in Southern Asia. Its capital is Malé."},
+{"id":"qa1jrdtxfy","cat":"geography","text":"In which country would you find Bellagio Hotel & Casino?","answers":["Azerbaijan","United States","Malaysia","Australia"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"lslswprcwm","cat":"art","text":"Who painted “Aristotle with a Bust of Homer”?","answers":["Rembrandt","Karl Bryullov","Henry Fuseli","Emanuel Leutze"],"correct":0,"source":"wikidata","difficulty":3}
+]

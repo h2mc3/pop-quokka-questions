@@ -1,0 +1,12 @@
+[
+{"id":"jq5iq0yafn","cat":"music","text":"Who composed the opera “La gazza ladra”?","answers":["Francesco Cilea","Carl Maria von Weber","Georges Bizet","Gioachino Rossini"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"s71dbnt8b9","cat":"books","text":"Who wrote “The Gulag Archipelago”?","answers":["Marcus Aurelius","H. G. Wells","Aleksandr Solzhenitsyn","Mao Zedong"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1f90b301svs","cat":"geography","text":"In which country would you find West Lake?","answers":["Canada","Venezuela","Kyrgyzstan","China"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2a7mjyxxcyd","cat":"games","text":"Which studio developed the video game “Mafia III”?","answers":["Gameforge","TaleWorlds","Aspyr","Ubisoft Quebec"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1iresiby105","cat":"film","text":"Who directed the film “The Fast and the Furious: Tokyo Drift”?","answers":["Michael Mann","Federico Fellini","Andrew Adamson","Justin Lin"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"284ovc4yeth","cat":"flags","text":"Which country flies this flag?","answers":["Nauru","Palau","Marshall Islands","Micronesia"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/nr.svg","fact":"Nauru is in Micronesia. Its capital is Yaren."},
+{"id":"128pppvwrvi","cat":"science","text":"What is the chemical symbol for roentgenium?","answers":["Rh","Mn","Rg","K"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"235nmuyfuuc","cat":"stage","text":"Who wrote the music for the musical “The Black Crook”?","answers":["Green Day","Thomas Baker","Jim Steinman","Dove Attia"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1ldmjnw45x8","cat":"maths","text":"What is 25 in binary?","answers":["11000","11001","11010","11011"],"correct":1,"source":"sums","difficulty":3},
+{"id":"15rkq1sfgc","cat":"art","text":"Who painted “A Young Girl Reading”?","answers":["René Magritte","Ivan Aivazovsky","Paolo Veronese","Jean-Honoré Fragonard"],"correct":3,"source":"wikidata","difficulty":3}
+]

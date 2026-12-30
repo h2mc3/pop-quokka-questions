@@ -1,0 +1,12 @@
+[
+{"id":"1z3m3rt2rta","cat":"film","text":"Which of these films was directed by James McTeigue?","answers":["Scarface","Halloween","V for Vendetta","Indiana Jones and the Last Crusade"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"bofza103mt","cat":"geography","text":"In which country would you find Mount Kailash?","answers":["Armenia","Slovakia","Nepal","China"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"256b9uw62e","cat":"maths","text":"What is 75% of 200?","answers":["155","151","136","150"],"correct":3,"source":"sums","difficulty":1},
+{"id":"1w42qm0mbjg","cat":"games","text":"Which studio developed the video game “Mortal Kombat”?","answers":["Midway Games","Nintendo","DICE","Blizzard North"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"ohshokcyq6","cat":"science","text":"What is the chemical symbol for lawrencium?","answers":["Lr","Ni","Rb","Ca"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1g46memu3oh","cat":"music","text":"Which of these operas is by Alban Berg?","answers":["The Pearl Fishers","Wozzeck","Manon","L'italiana in Algeri"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1ua7f0qu4oq","cat":"books","text":"Who wrote “Charlie and the Chocolate Factory”?","answers":["Ovid","Agatha Christie","Roald Dahl","Murasaki Shikibu"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"19db797gf98","cat":"space","text":"Which world does the moon Bestla orbit?","answers":["Eris","Neptune","Makemake","Saturn"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"lvq39vrcfv","cat":"art","text":"Who painted “The Sleepers”?","answers":["Caspar David Friedrich","Titian","Gustave Courbet","Henri Rousseau"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1mvsgyce5mk","cat":"stage","text":"Who wrote the play “Don Juan”?","answers":["Molière","Octave Mirbeau","Plautus","Karel Čapek"],"correct":0,"source":"wikidata","difficulty":3}
+]

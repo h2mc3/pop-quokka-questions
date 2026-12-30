@@ -1,0 +1,12 @@
+[
+{"id":"2cgsky8w39t","cat":"maths","text":"What is 16 × 15?","answers":["240","225","256","250"],"correct":0,"source":"sums","difficulty":1},
+{"id":"smf8kr63s6","cat":"film","text":"Who directed the film “Spider-Man 2”?","answers":["Sam Raimi","Raja Gosnell","George Cukor","James Mangold"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2935thq6og6","cat":"music","text":"Who composed the opera “Lulu”?","answers":["Henry Purcell","Giacomo Meyerbeer","Alban Berg","Engelbert Humperdinck"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"27qvzwlbw48","cat":"games","text":"Which studio developed the video game “Shadow of the Colossus”?","answers":["Naughty Dog","Square","Team Ico","HAL Laboratory"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"hwfy8w6mx1","cat":"geography","text":"What is the capital of Kiribati?","answers":["Ngerulmud","Yaren","Majuro","South Tarawa"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"d7y0wtdjs2","cat":"flags","text":"Which country flies this flag?","answers":["Seychelles","Malawi","Comoros","Madagascar"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/sc.svg","fact":"Seychelles is in Eastern Africa. Its capital is Victoria."},
+{"id":"b3d6mqlvmi","cat":"brands","text":"In which country is The Coca-Cola Company based?","answers":["United States","Sweden","Germany","Czech Republic"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1c9xsz4wfei","cat":"motors","text":"Which company made the Fiat Ducato?","answers":["DeLorean Motor Company","Saab Automobile","Toyota","Stellantis Europe"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1g9ya23upwn","cat":"comics","text":"Who created the comics character Obi-Wan Kenobi?","answers":["George Lucas","E. C. Segar","Marv Wolfman","Naji al-Ali"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"29nbnifjmbp","cat":"books","text":"Who wrote “Little Women”?","answers":["Louisa May Alcott","John Green","Marcel Proust","Anne Frank"],"correct":0,"source":"wikidata","difficulty":3}
+]

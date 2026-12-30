@@ -1,0 +1,12 @@
+[
+{"id":"1wv0k0bs57r","cat":"books","text":"Which of these was written by Lewis Carroll?","answers":["The Raven","Alice's Adventures in Wonderland","The Good Soldier Švejk","The Gulag Archipelago"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"y136g6fq4y","cat":"science","text":"What is the chemical symbol for aluminium?","answers":["S","Th","Al","Sr"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1gpmat2hwl4","cat":"sports","text":"What is the home ground of Genoa CFC?","answers":["Turf Moor","Ibrox Stadium","Parc des Princes","Stadio Luigi Ferraris"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1ao7m2h0su9","cat":"music","text":"Who composed the opera “Rusalka”?","answers":["Carl Maria von Weber","Antonín Dvořák","Giacomo Meyerbeer","Jacques Offenbach"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"289qdc33gyq","cat":"film","text":"Which of these films was directed by Tony Kaye?","answers":["Rambo: First Blood Part II","Clash of the Titans","Dog Day Afternoon","American History X"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"a7m284lyuc","cat":"games","text":"Which studio developed the video game “Kingdom Hearts II”?","answers":["Sonic Team","ZeniMax Online Studios","Mojang Studios","Square Enix"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"3xnjtqslav","cat":"geography","text":"In which country would you find Vänern?","answers":["Australia","Canada","Sweden","Russia"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"rcy2fxlp3i","cat":"stage","text":"Who wrote the music for the musical “Annie Get Your Gun”?","answers":["Bob Gaudio","Kevin Murphy","Michel Berger","Irving Berlin"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1jjhvx9wk3p","cat":"flags","text":"Which country flies this flag?","answers":["Georgia","Bahrain","Iraq","Yemen"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/bh.svg","fact":"Bahrain is in Western Asia. Its capital is Manama."},
+{"id":"np9pzz2ygf","cat":"space","text":"Which world does the moon Dia orbit?","answers":["Saturn","Jupiter","Uranus","Mars"],"correct":1,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"x066eg8iyd","cat":"sports","text":"What is the home ground of Liverpool F.C.?","answers":["VEB Arena","ista-Borussia-Park","Anfield","Gargždai Stadium"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"bvom57xty5","cat":"games","text":"Which studio developed the video game “Dragon Age: Inquisition”?","answers":["Bioware","SCS Software","Obsidian Entertainment","Crytek UK"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"jmiqubzpc4","cat":"music","text":"Who composed the opera “Boris Godunov”?","answers":["Johann Strauss II","Giacomo Meyerbeer","Richard Strauss","Modest Petrovich Mussorgsky"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1vhv93g0ub3","cat":"film","text":"Who directed the film “RoboCop”?","answers":["Paul Verhoeven","Roland Joffé","George Roy Hill","Lewis Gilbert"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"ezzhyscuiw","cat":"books","text":"Who wrote “Fahrenheit 451”?","answers":["Suzanne Collins","Ray Bradbury","Leo Tolstoy","Brothers Grimm"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1ahvyw68h2w","cat":"geography","text":"In which country would you find Lake Garda?","answers":["Italy","Finland","Russia","Armenia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"wlxry4pjib","cat":"science","text":"What is the chemical symbol for californium?","answers":["Sc","Cf","Nh","Bh"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"z341lg1ch9","cat":"maths","text":"What is 36 in binary?","answers":["100011","100101","100100","100110"],"correct":2,"source":"sums","difficulty":3},
+{"id":"4znw2rfuor","cat":"stage","text":"Who wrote the play “Cyrano de Bergerac”?","answers":["Samuel Beckett","Maxim Gorky","Edmond Rostand","Friedrich Schiller"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"kssax2xl5w","cat":"space","text":"Which world does the moon Adrastea orbit?","answers":["Haumea","Jupiter","Neptune","Eris"],"correct":1,"source":"wikidata","difficulty":3}
+]

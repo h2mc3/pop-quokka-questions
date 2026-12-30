@@ -1,0 +1,12 @@
+[
+{"id":"1rkagdxyv77","cat":"geography","text":"In which country would you find Denali?","answers":["Israel","Iran","United States","Bhutan"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"24tcvv7xazi","cat":"science","text":"Who is credited with discovering the element praseodymium?","answers":["Joseph Black","Charles Hatchett","William Crookes","Carl Gustaf Mosander"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"m0lclgmdw4","cat":"film","text":"Which of these films was directed by Terry George?","answers":["The Lives of Others","On Her Majesty's Secret Service","Hotel Rwanda","Twilight"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"nm52ln6equ","cat":"music","text":"Whose album is “Rated R”?","answers":["Rammstein","Red Hot Chili Peppers","Rihanna","Eminem"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"u5gw803qrl","cat":"games","text":"Which studio developed the video game “FIFA 19”?","answers":["EA Vancouver","Garena","Disney Online Studios Canada","Radical Entertainment"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"24apcaqo3s9","cat":"flags","text":"Which country flies this flag?","answers":["Zambia","Ethiopia","Rwanda","Zimbabwe"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/zm.svg","fact":"Zambia is in Eastern Africa. Its capital is Lusaka."},
+{"id":"2480iv05p3j","cat":"books","text":"Who wrote “Murder on the Orient Express”?","answers":["Agatha Christie","J. K. Rowling","Brothers Grimm","Paul the Apostle"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"25qig4pn2sz","cat":"stage","text":"Who wrote the play “Mahomet”?","answers":["William Shakespeare","Johann Wolfgang von Goethe","Voltaire","Friedrich Schiller"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1jwzdon7kmd","cat":"comics","text":"Who created the comics character Cyborg?","answers":["Marv Wolfman","Charles M. Schulz","David Michelinie","Frank Miller"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"2febaxem64m","cat":"space","text":"Which world does the moon Tarqeq orbit?","answers":["Uranus","Neptune","Makemake","Saturn"],"correct":3,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"kkzxua798m","cat":"maths","text":"What is 40% of 260?","answers":["104","114","92","105"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1sndf5q5usx","cat":"music","text":"Which of these albums is by Ariana Grande?","answers":["Soundtrack From The Film “More”","Yours Truly","Thriller","Minutes to Midnight"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"zdsjg2ql2d","cat":"games","text":"Which studio developed the video game “Half-Life 2: Episode One”?","answers":["Steve Russell","Valve Corporation","Gaijin Entertainment","Type‐Moon"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"al9cm4nl9s","cat":"science","text":"What is the chemical symbol for rhodium?","answers":["Si","Rh","Ts","Pu"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1j3qqmc3rvz","cat":"geography","text":"In which country would you find Nanda Devi?","answers":["Saudi Arabia","India","Australia","Philippines"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"28x08sqdvpe","cat":"film","text":"Who directed the film “The Kid”?","answers":["Jonathan Frakes","J. J. Abrams","Michael Curtiz","Charlie Chaplin"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"144dnr15huu","cat":"books","text":"Which of these was written by Albert Camus?","answers":["The Little Match Girl","Fantastic Beasts and Where to Find Them","The Plague","Kama Sutra"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"xlkxgkrjyp","cat":"stage","text":"Who wrote the music for the musical “A Very Potter Musical”?","answers":["Darren Criss","Andrew Lippa","Tom Kitt","Jim Steinman"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"p8qemq7hpa","cat":"space","text":"Which world does the moon Anthe orbit?","answers":["Saturn","Neptune","Mars","Makemake"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1m8z7wv0eu6","cat":"art","text":"Who painted “White House at Night”?","answers":["Caspar David Friedrich","Jean-Auguste-Dominique Ingres","John Everett Millais","Vincent van Gogh"],"correct":3,"source":"wikidata","difficulty":3}
+]

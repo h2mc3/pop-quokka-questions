@@ -1,0 +1,12 @@
+[
+{"id":"1ch9rtuvpsi","cat":"geography","text":"In which country would you find Neuschwanstein Castle?","answers":["Germany","Estonia","Hungary","Liechtenstein"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"o5ygguzzih","cat":"stage","text":"Who wrote the music for the musical “The Phantom of the Opera”?","answers":["Andrew Lloyd Webber","Empereur Toshiba","Leonard Bernstein","Galt MacDermot"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1slnbecbfci","cat":"games","text":"Which studio developed the video game “Batman: Arkham Origins”?","answers":["Criterion Games","Harmonix Music Systems","Warner Bros. Games","Gaijin Entertainment"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1uytaucccq9","cat":"film","text":"Which of these films was directed by Quentin Tarantino?","answers":["Midnight Cowboy","Jackie Brown","The Untouchables","Scarface"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1gba3d2k3cq","cat":"music","text":"Who composed the opera “Elektra”?","answers":["Vincenzo Bellini","Franz Lehár","Leoš Janáček","Richard Strauss"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"22j9lfahnhh","cat":"sports","text":"What is the home ground of Real Sociedad?","answers":["Giuseppe Meazza Stadium","Darius and Girėnas Stadium","Estadio de la Cerámica","Anoeta Stadium"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"lrjd0djwm4","cat":"flags","text":"Which country flies this flag?","answers":["Palau","Nauru","Micronesia","Marshall Islands"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/fm.svg","fact":"Micronesia is in Micronesia. Its capital is Palikir."},
+{"id":"8jiywzt9vy","cat":"books","text":"Who wrote “Anne of Green Gables”?","answers":["Alexander Pushkin","Lucy Maud Montgomery","Fuxi","Walter Scott"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"lfzaor74ll","cat":"maths","text":"What is 33 in binary?","answers":["100000","100001","100010","100011"],"correct":1,"source":"sums","difficulty":3},
+{"id":"2fvys6yp0zr","cat":"space","text":"Which world does the moon Cressida orbit?","answers":["Saturn","Eris","Uranus","Makemake"],"correct":2,"source":"wikidata","difficulty":3}
+]

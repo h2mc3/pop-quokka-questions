@@ -1,0 +1,12 @@
+[
+{"id":"242zfntfu3a","cat":"music","text":"Who composed the opera “Parsifal”?","answers":["Johann Strauss II","Jules Massenet","Richard Wagner","George Frideric Handel"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"28hxp2zzmm2","cat":"sports","text":"Which football club plays home games at De Kuip?","answers":["Feyenoord Rotterdam","Southampton F.C.","Rangers F.C.","Galatasaray S.K."],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"78m9k4oudb","cat":"science","text":"Which element has the symbol O?","answers":["Rubidium","Thulium","Oxygen","Xenon"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1ilc8q9xvbs","cat":"film","text":"Who directed the film “World War Z”?","answers":["Roland Emmerich","Bill Condon","Joseph L. Mankiewicz","Marc Forster"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1ob6qvmsqu1","cat":"games","text":"Which of these games was developed by Ubisoft Toronto?","answers":["Mortal Kombat 11","No Man's Sky","Prototype","Far Cry 6"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"sj8x6d1eh4","cat":"books","text":"Who wrote “The Raven”?","answers":["Chanakya","Edgar Allan Poe","Roald Dahl","Stephenie Meyer"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"ztj8e050a3","cat":"geography","text":"In which country would you find International Commerce Centre?","answers":["Japan","United Kingdom","China","Saudi Arabia"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"24fe6kyeovm","cat":"motors","text":"Which company made the Alfa Romeo 159?","answers":["Bentley","AvtoVAZ","Škoda Auto","Fiat S.p.A."],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1jl1z0vi0r4","cat":"space","text":"Which world does the moon Deimos orbit?","answers":["Jupiter","Saturn","Mars","Uranus"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"vfyrtg3643","cat":"maths","text":"What is 39 in binary?","answers":["100110","100111","101000","101001"],"correct":1,"source":"sums","difficulty":3}
+]

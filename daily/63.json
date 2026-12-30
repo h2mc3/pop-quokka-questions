@@ -1,0 +1,12 @@
+[
+{"id":"pwxexvbtn2","cat":"science","text":"Who is credited with discovering the element rutherfordium?","answers":["Albert Ghiorso","Johan August Arfwedson","Jöns Jacob Berzelius","Daniel Rutherford"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"mmw71knyxr","cat":"maths","text":"How many minutes are there in 3 hours and 25 minutes?","answers":["195","205","325","215"],"correct":1,"source":"sums","difficulty":1},
+{"id":"l7v6ljagrl","cat":"geography","text":"Dublin is the capital of which country?","answers":["United Kingdom","Ireland","Finland","Norway"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1o813283e5t","cat":"music","text":"Who composed the opera “Tancredi”?","answers":["Richard Strauss","Pyotr Ilyich Tchaikovsky","Gioachino Rossini","Engelbert Humperdinck"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1sizkzmlxwe","cat":"film","text":"Who directed the film “Hotel Rwanda”?","answers":["Terry George","Darren Aronofsky","Roberto Benigni","Andrei Tarkovsky"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"23f5cpkythh","cat":"games","text":"In what year did the video game “The Witcher 2: Assassins of Kings” first come out?","answers":["2017","2011","2014","2009"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1shqnn3gx22","cat":"stage","text":"Who wrote the music for the musical “The Full Monty”?","answers":["Galt MacDermot","Empereur Toshiba","David Yazbek","Warren Casey"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1skqhd2e0dz","cat":"books","text":"Which of these was written by Jostein Gaarder?","answers":["Harry Potter and the Half-Blood Prince","Epistle to the Galatians","Sophie's World","Second Epistle to Timothy"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1vkbcozig8a","cat":"space","text":"Which world does the moon Jarnsaxa orbit?","answers":["Mars","Saturn","Makemake","Haumea"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"15eozvs8hyx","cat":"art","text":"Who painted “Three Graces”?","answers":["Johannes Vermeer","Raphael","Artemisia Gentileschi","Paul Cézanne"],"correct":1,"source":"wikidata","difficulty":3}
+]

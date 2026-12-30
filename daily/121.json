@@ -1,0 +1,12 @@
+[
+{"id":"12ud89po27g","cat":"sports","text":"Which football club plays home games at Stadio Diego Armando Maradona?","answers":["FK Banga Gargždai","Bayer 04 Leverkusen","SSC Napoli","Blackburn Rovers F.C."],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"t57t4s56ea","cat":"music","text":"Whose album is “The Endless River”?","answers":["Billie Eillish","King Crimson","Pink Floyd","Adele"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2ekxvqc7wh0","cat":"games","text":"Which of these games was developed by Bungie?","answers":["Hitman: Blood Money","Portal","Super Mario Bros.","Halo 3"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"21pqhywivi6","cat":"books","text":"Which of these was written by Frank Herbert?","answers":["The Trial","The Canterbury Tales","Dune","Oliver Twist"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"olhk9aug5e","cat":"film","text":"Who directed the film “Mrs. Miniver”?","answers":["David Lynch","Michael Curtiz","William Wyler","John Glen"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2a48mka2r3x","cat":"geography","text":"In which country would you find Ouzoud Falls?","answers":["Morocco","India","Canada","Guyana"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"149yqjg0kwa","cat":"science","text":"Which element has the symbol Pd?","answers":["Seaborgium","Carbon","Palladium","Mendelevium"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1xx71o2ym1r","cat":"stage","text":"Who wrote the music for the musical “Hello, Dolly!”?","answers":["Leonard Bernstein","David Yazbek","Tim Minchin","Jerry Herman"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1a7rlaljvsu","cat":"flags","text":"Which country flies this flag?","answers":["Italy","Portugal","Spain","San Marino"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/pt.svg","fact":"Portugal is in Southern Europe. Its capital is Lisbon."},
+{"id":"1cqzakhv7lr","cat":"space","text":"Which world does the moon S/2007 S 3 orbit?","answers":["Neptune","Makemake","Saturn","Haumea"],"correct":2,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"168q25u164z","cat":"art","text":"Who painted “Mona Lisa”?","answers":["Pablo Picasso","Eugène Delacroix","Paolo Veronese","Leonardo da Vinci"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"13n8r08vo8t","cat":"science","text":"Which element has the symbol Fe?","answers":["Rhodium","Europium","Holmium","Iron"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1f77othjtt6","cat":"geography","text":"What is the official currency of Saint Lucia?","answers":["Eastern Caribbean dollar","Brazilian real","Chilean peso","Mexican peso"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1f8u4rzxp1d","cat":"music","text":"Which of these operas is by Dmitri Shostakovich?","answers":["Il ritorno d'Ulisse in patria","Das Rheingold","Lady Macbeth of the Mtsensk District","Macbeth"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1wt8xwyy1zn","cat":"film","text":"Who directed the film “The Breakfast Club”?","answers":["John Hughes","Elia Kazan","Charlie Chaplin","Fritz Lang"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2a9oh34yoiq","cat":"games","text":"Which studio developed the video game “RuneScape”?","answers":["Blizzard Entertainment","Nintendo Entertainment Analysis & Development","Sonic Team","Jagex"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"16l02mdg6qd","cat":"flags","text":"Which country flies this flag?","answers":["China","Mongolia","South Korea","Japan"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/cn.svg","fact":"China is in Eastern Asia. Its capital is Beijing."},
+{"id":"1cgle26qxmm","cat":"space","text":"Which world does the moon Hermippe orbit?","answers":["Jupiter","Mars","Saturn","Eris"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1y7l80hezcl","cat":"books","text":"Which of these was written by Christopher Paolini?","answers":["Harry Potter and the Deathly Hallows","Aesop's Fables","Eragon","Beatitudes"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"qrkh2j5vja","cat":"stage","text":"Who wrote the play “Cyclops”?","answers":["Euripides","William Shakespeare","Peter Shaffer","Eugene O'Neill"],"correct":0,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"202l0pbskwl","cat":"games","text":"Which of these games was developed by Clover Studio?","answers":["Ōkami","Star Wars Jedi: Fallen Order","Dragon Age: Origins","New Super Mario Bros. Wii"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"4iifzlv43g","cat":"music","text":"Whose album is “Blackout”?","answers":["Britney Spears","The Beatles","Suzette Quintanilla","Billie Eillish"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"olv49z9k78","cat":"film","text":"Which of these films was directed by Alfred Hitchcock?","answers":["The Twilight Saga: New Moon","Diamonds Are Forever","The Untouchables","Vertigo"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1bu1ogovs08","cat":"geography","text":"What is the official currency of Ecuador?","answers":["Cuban convertible peso","United States dollar","Guyanese dollar","Panamanian balboa"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"rwlgpmcad6","cat":"maths","text":"What is the square root of 289?","answers":["18","17","20","19"],"correct":1,"source":"sums","difficulty":2},
+{"id":"267gszt6hzj","cat":"science","text":"Which element has the symbol Er?","answers":["Mendelevium","Neon","Erbium","Praseodymium"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1sitffwxdik","cat":"flags","text":"Which country flies this flag?","answers":["Jordan","Azerbaijan","Türkiye","Qatar"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/az.svg","fact":"Azerbaijan is in Western Asia. Its capital is Baku."},
+{"id":"9k9wvtzxka","cat":"books","text":"Who wrote “The Red and the Black”?","answers":["Boris Pasternak","Hitler","Stendhal","Albert Camus"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"21u7arhq7do","cat":"space","text":"Which country is the space traveller Julie Payette from?","answers":["Russia","Canada","South Korea","Germany"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"2cbn007lq12","cat":"stage","text":"Who wrote the play “Peace”?","answers":["Fernando de Rojas","Aristophanes","Sophocles","Shudraka"],"correct":1,"source":"wikidata","difficulty":3}
+]

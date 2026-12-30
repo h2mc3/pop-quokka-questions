@@ -1,0 +1,12 @@
+[
+{"id":"16j31ac72xr","cat":"sports","text":"Which football club plays home games at Elland Road?","answers":["Leicester City F.C.","Leeds United F.C.","Manchester United F.C.","Crystal Palace F.C."],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"196i5jfw8ml","cat":"history","text":"In what year did the Battle of Tours take place?","answers":["732","639","650","674"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1p0wfa0okk8","cat":"music","text":"Whose album is “Master of Reality”?","answers":["Nightwish","Iron Maiden","Black Sabbath","Pink Floyd"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"24b6s3c8rxr","cat":"games","text":"Which studio developed the video game “Final Fantasy II”?","answers":["Square","Bungie","MicroProse","CD Projekt RED"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"kmmhqkcvk7","cat":"film","text":"Which of these films was directed by Louis Leterrier?","answers":["The Birth of a Nation","Sweeney Todd: The Demon Barber of Fleet Street","Clash of the Titans","District 9"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1p1ouu23y9n","cat":"geography","text":"In which country would you find Haghtanak bridge?","answers":["Armenia","Greece","Ukraine","Spain"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1df7memlea3","cat":"brands","text":"In which country is Gucci based?","answers":["Italy","Czech Republic","Finland","Russia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1t4s4ryhn1n","cat":"flags","text":"Which country flies this flag?","answers":["Sri Lanka","India","Iran","Bhutan"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/ir.svg","fact":"Iran is in Southern Asia. Its capital is Tehran."},
+{"id":"9chpq5ic8b","cat":"motors","text":"Which company made the Chevrolet Captiva?","answers":["McLaren Automotive","Ford of Europe","Nissan","General Motors"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1rkmvt5f4s4","cat":"books","text":"Who wrote “Fantastic Beasts and Where to Find Them”?","answers":["Louisa May Alcott","J. K. Rowling","John of Patmos","Plato"],"correct":1,"source":"wikidata","difficulty":3}
+]

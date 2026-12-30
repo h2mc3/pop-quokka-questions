@@ -1,0 +1,12 @@
+[
+{"id":"1duz40xgcsl","cat":"science","text":"What is the chemical symbol for magnesium?","answers":["Ra","P","O","Mg"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1mjr7n9uxr8","cat":"geography","text":"In which country would you find Manaslu?","answers":["Israeli-occupied territories","Nepal","Austria","United Kingdom"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1uu6tadifkl","cat":"music","text":"Whose album is “All That You Can't Leave Behind”?","answers":["U2","Kylie Minogue","Queen","Eminem"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"b13q5h9333","cat":"film","text":"Who directed the film “2 Fast 2 Furious”?","answers":["Stephen Sommers","Tim Story","John Singleton","Bryan Singer"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"azoraybqkx","cat":"games","text":"Which studio developed the video game “Super Mario Sunshine”?","answers":["Nintendo Entertainment Analysis & Development","DICE","Criterion Games","Playdead"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1tfifn8lfrm","cat":"books","text":"Which of these was written by Aleksandr Solzhenitsyn?","answers":["Poetic Edda","The Gulag Archipelago","Oliver Twist","Charlie and the Chocolate Factory"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"dn6u8vqbf8","cat":"maths","text":"What number is DLXXII in Roman numerals?","answers":["530","538","572","596"],"correct":2,"source":"sums","difficulty":2},
+{"id":"5mu5d5nwrv","cat":"flags","text":"Which country flies this flag?","answers":["Bangladesh","Sri Lanka","Maldives","India"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/in.svg","fact":"India is in Southern Asia. Its capital is New Delhi."},
+{"id":"1gjj0ymrt48","cat":"space","text":"Which world does the moon S/2004 S 12 orbit?","answers":["Saturn","Makemake","Jupiter","Earth"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"6eive00ty7","cat":"stage","text":"Who wrote the music for the musical “Dreamgirls”?","answers":["Henry Krieger","Marvin Hamlisch","Marc Shaiman","Lin-Manuel Miranda"],"correct":0,"source":"wikidata","difficulty":3}
+]

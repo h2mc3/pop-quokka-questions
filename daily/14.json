@@ -1,0 +1,12 @@
+[
+{"id":"1s9nl39g56d","cat":"games","text":"Which studio developed the video game “Pac-Man”?","answers":["Treyarch","Steve Russell","Namco","Naughty Dog"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"29brf22yngb","cat":"music","text":"Who composed the opera “Tosca”?","answers":["Léo Delibes","Bedřich Smetana","Gaetano Donizetti","Giacomo Puccini"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1i8g42p60it","cat":"stage","text":"Who wrote the play “Macbeth”?","answers":["Fernando de Rojas","John Gay","William Shakespeare","Eugene O'Neill"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"9cwj51k58i","cat":"film","text":"Who directed the film “Finding Neverland”?","answers":["Jonathan Frakes","Werner Herzog","George Miller","Marc Forster"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1psan8hurk","cat":"geography","text":"What is the capital of Ireland?","answers":["Reykjavik","Riga","Dublin","Helsinki"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"rzonwcu5kp","cat":"books","text":"Which of these was written by George R. R. Martin?","answers":["Faust","Charlie and the Chocolate Factory","A Game of Thrones","Gulliver's Travels"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2ctfs82xzzt","cat":"science","text":"Which element has the symbol In?","answers":["Terbium","Indium","Seaborgium","Einsteinium"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1wbn9z8eo0c","cat":"flags","text":"Which country flies this flag?","answers":["Venezuela","Argentina","Suriname","Brazil"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/sr.svg","fact":"Suriname is in South America. Its capital is Paramaribo."},
+{"id":"1ujo5o6bt22","cat":"art","text":"Who painted “The Triumph of Death”?","answers":["Diego Velázquez","Pieter Bruegel the Elder","Ivan Kramskoi","James McNeill Whistler"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"26e6yv8b3d0","cat":"space","text":"Which world does the moon Laomedeia orbit?","answers":["Haumea","Eris","Neptune","Makemake"],"correct":2,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"x0peyz223n","cat":"maths","text":"What comes next? 9, 18, 36, 72, …","answers":["143","150","144","137"],"correct":2,"source":"sums","difficulty":1},
+{"id":"224ur7ot4vr","cat":"film","text":"Which of these films was directed by Ingmar Bergman?","answers":["Casablanca","Zodiac","As Good as It Gets","The Seventh Seal"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2bvpkmtp7a3","cat":"music","text":"Whose album is “Light Years”?","answers":["King Crimson","Kylie Minogue","Red Hot Chili Peppers","Bob Dylan"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2cnke3wpzg1","cat":"books","text":"Who wrote “Life is a Dream”?","answers":["Plato","Stephen Hawking","Johann Wolfgang von Goethe","Pedro Calderón de la Barca"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1n3t2yom1ne","cat":"games","text":"Which studio developed the video game “Deus Ex”?","answers":["Team Silent","Ion Storm","Taito","NetherRealm Studios"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"19tixef7c83","cat":"geography","text":"In which country would you find Turning Torso?","answers":["Sweden","Kuwait","Malaysia","Saudi Arabia"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1k6jiknv1oi","cat":"science","text":"What is the chemical symbol for thallium?","answers":["Li","Sm","Tl","Bi"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"3xk677wrij","cat":"art","text":"Who painted “Wanderer above the Sea of Fog”?","answers":["Édouard Manet","Johannes Vermeer","Edgar Degas","Caspar David Friedrich"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2fllwhaihdf","cat":"space","text":"Which world does the moon Loge orbit?","answers":["Eris","Neptune","Jupiter","Saturn"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"2fq9ivhfs59","cat":"stage","text":"Who wrote the play “Yerma”?","answers":["Edmond Rostand","Eugène Ionesco","Federico García Lorca","Bertolt Brecht"],"correct":2,"source":"wikidata","difficulty":3}
+]

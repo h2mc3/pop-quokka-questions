@@ -1,0 +1,12 @@
+[
+{"id":"6crj2r3sb2","cat":"sports","text":"What is the home ground of SSC Napoli?","answers":["Tottenham Hotspur Stadium","The Hawthorns","Stadio Diego Armando Maradona","Monumental Stadium, Buenos Aires"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"jjr142zmgc","cat":"maths","text":"What is 15% of 260?","answers":["33","27","32","39"],"correct":3,"source":"sums","difficulty":1},
+{"id":"25jmomgpll9","cat":"film","text":"Who directed the film “Fantastic Four”?","answers":["Tim Story","Tony Kaye","Mel Gibson","Lewis Milestone"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1dvkl5i8p76","cat":"science","text":"Which element has the symbol Th?","answers":["Helium","Ytterbium","Thorium","Palladium"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"238v46upuiy","cat":"music","text":"Which of these operas is by Bedřich Smetana?","answers":["Lucio Silla","The Bartered Bride","Das Rheingold","Andrea Chénier"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"xir7dn1hbb","cat":"games","text":"Which of these games was developed by Bethesda Game Studios?","answers":["Fallout 76","Tekken 7","Grim Fandango","Spore"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1bmfsbpxy0d","cat":"geography","text":"In which country would you find Seven Sisters?","answers":["Taiwan","Russia","Bosnia and Herzegovina","North Korea"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1z4b9mbtuos","cat":"books","text":"Which of these was written by Marcus Aurelius?","answers":["Strange Case of Dr Jekyll and Mr Hyde","The Snow Queen","Meditations","Book of Revelation"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"15aa7z77o62","cat":"art","text":"Who painted “The Storm on the Sea of Galilee”?","answers":["Théodore Géricault","Rembrandt","John Everett Millais","Paul Gauguin"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1q9ge6acz0h","cat":"stage","text":"Who wrote the play “The Crucible”?","answers":["Arthur Miller","Pedro Calderón de la Barca","August Strindberg","Bertolt Brecht"],"correct":0,"source":"wikidata","difficulty":3}
+]

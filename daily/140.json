@@ -1,0 +1,12 @@
+[
+{"id":"dolwhh36iu","cat":"science","text":"Which element has the symbol Sb?","answers":["Berkelium","Antimony","Cerium","Astatine"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1nyhc0quuc4","cat":"games","text":"Which studio developed the video game “Star Wars: The Old Republic”?","answers":["Creative Assembly","Monolith Soft Inc.","Ion Storm","Bioware"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1ni0yizooz4","cat":"film","text":"Which of these films was directed by John Huston?","answers":["The Twilight Saga: Eclipse","You Only Live Twice","Spartacus","The African Queen"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1utohtssnp0","cat":"music","text":"Which of these albums is by Guns N' Roses?","answers":["Reign in Blood","Reanimation","The Book of Souls","G N' R Lies"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"u8fe30mblu","cat":"sports","text":"What is the home ground of FK Kauno Žalgiris?","answers":["Azadi Stadium","Stadio Olimpico","Darius and Girėnas Stadium","Waldstadion"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1nnn6m21yc3","cat":"books","text":"Which of these was written by Erasmus?","answers":["Adventures of Huckleberry Finn","The Hound of the Baskervilles","In Praise of Folly","Dead Souls"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"jgo2g5gx7f","cat":"geography","text":"In which country would you find Dr. Bhupen Hazarika Bridge?","answers":["Bosnia and Herzegovina","India","Bulgaria","United States"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1iqozd0ku50","cat":"stage","text":"Who wrote the play “Nathan the Wise”?","answers":["Gotthold Ephraim Lessing","Alexander Griboyedov","Henrik Ibsen","Kalidasa"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1o7o2f92a6i","cat":"space","text":"Which world does the moon Rosalind orbit?","answers":["Earth","Saturn","Makemake","Uranus"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"12h2uzpyvtl","cat":"art","text":"Who painted “The Intervention of the Sabine Women”?","answers":["Jacques-Louis David","Hugo Simberg","Diego Velázquez","Théodore Géricault"],"correct":0,"source":"wikidata","difficulty":3}
+]

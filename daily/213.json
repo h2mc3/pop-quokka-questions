@@ -1,0 +1,12 @@
+[
+{"id":"1wje0cn1x9g","cat":"maths","text":"What is 75% of 180?","answers":["132","142","135","138"],"correct":2,"source":"sums","difficulty":1},
+{"id":"2go7tsxks78","cat":"film","text":"Which of these films was directed by Andrew Adamson?","answers":["The Fast and the Furious","The Chronicles of Narnia: The Lion, the Witch and the Wardrobe","Blade Runner","Zodiac"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"bxryjwos45","cat":"games","text":"Which of these games was developed by Santa Monica Studio?","answers":["Beyond: Two Souls","God of War","Resident Evil","Frogger"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1b1atzy2j7z","cat":"music","text":"Who composed the opera “La donna del lago”?","answers":["Michael Glinka","Engelbert Humperdinck","Gioachino Rossini","George Frideric Handel"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2f9jnphpzhd","cat":"geography","text":"Which of these countries shares a land border with Burkina Faso?","answers":["Cape Verde","Guinea","Liberia","Togo"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1xww2rs567h","cat":"sports","text":"What is the home ground of Cagliari Calcio?","answers":["Arena AufSchalke","Waldstadion","Unipol Domus","ARVI Football Arena"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"19jrsv0773t","cat":"motors","text":"Which company made the Lada Vesta?","answers":["Aston Martin Lagonda","Citroën","AvtoVAZ","Mitsubishi Motors"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"m4uicxcajl","cat":"books","text":"Who wrote “Sophie's World”?","answers":["Jostein Gaarder","Edgar Allan Poe","Virgil","Ptolemy"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"vn505b1ddn","cat":"comics","text":"Who created the comics character Jabba the Hutt?","answers":["J. M. Barrie","Naji al-Ali","George Lucas","Anakin Skywalker"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"qfteogmajf","cat":"stage","text":"Who wrote the play “Alcestis”?","answers":["August Strindberg","Euripides","Eve Ensler","Nikolai Gogol"],"correct":1,"source":"wikidata","difficulty":3}
+]

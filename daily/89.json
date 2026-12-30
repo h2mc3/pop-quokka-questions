@@ -1,0 +1,12 @@
+[
+{"id":"22w11k40axn","cat":"games","text":"Which of these games was developed by Square?","answers":["Metro: Last Light","Final Fantasy X-2","Left 4 Dead 2","Batman: Arkham Asylum"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"dzzofkhhf5","cat":"music","text":"Whose album is “Oceanborn”?","answers":["Eminem","The Jimi Hendrix Experience","Led Zeppelin","Nightwish"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"lgrrnzdqxm","cat":"geography","text":"In which country would you find Cotopaxi?","answers":["Slovakia","Japan","Philippines","Ecuador"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1t5ai2zgg81","cat":"film","text":"Who directed the film “Armageddon”?","answers":["Ingmar Bergman","Jean-Luc Godard","Michael Bay","Ridley Scott"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"z6ltmjafhz","cat":"stage","text":"Who wrote the music for the musical “Little Shop of Horrors”?","answers":["Charles Strouse","Alan Menken","Franz Schubert","Marvin Hamlisch"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1oa39ezoa12","cat":"books","text":"Who wrote “A Christmas Carol”?","answers":["Paulo Coelho","Charles Dickens","Stendhal","Fyodor Dostoyevsky"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2clqd6wpj0m","cat":"flags","text":"Which country flies this flag?","answers":["Denmark","United Kingdom","Ireland","Finland"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/gb.svg","fact":"United Kingdom is in Northern Europe. Its capital is London."},
+{"id":"20i4dfch34p","cat":"science","text":"Which element has the symbol Ac?","answers":["Actinium","Flerovium","Terbium","Helium"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"vr2nhh7wtv","cat":"art","text":"Who painted “Assumption of the Virgin”?","answers":["Kazimir Malevich","Artemisia Gentileschi","J. M. W. Turner","Titian"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"b3j838g17","cat":"space","text":"Which world does the moon Desdemona orbit?","answers":["Mars","Jupiter","Earth","Uranus"],"correct":3,"source":"wikidata","difficulty":3}
+]

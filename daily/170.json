@@ -1,0 +1,12 @@
+[
+{"id":"i0qar9c4x4","cat":"science","text":"What is the chemical symbol for cadmium?","answers":["N","Cd","Bi","Sg"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1o1zeqhh63b","cat":"games","text":"Which studio developed the video game “Contra”?","answers":["Insomniac Games","Nintendo Entertainment Analysis & Development","EA Vancouver","Konami"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"uzbircdgw7","cat":"film","text":"Who directed the film “Spider-Man 3”?","answers":["J. J. Abrams","Sam Raimi","Cameron Crowe","Harry Beaumont"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2aeqhiwjh97","cat":"geography","text":"In which country would you find Kroměříž Castle?","answers":["Russia","Czech Republic","Italy","United Kingdom"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1btze61rv9k","cat":"music","text":"Which of these operas is by Amilcare Ponchielli?","answers":["La Gioconda","Un giorno di regno","Werther","Aroldo"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1xywldscqjp","cat":"sports","text":"Which football club plays home games at Craven Cottage?","answers":["Fulham F.C.","Cagliari Calcio","Leeds United F.C.","Clube de Regatas do Flamengo"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1a4s3vpwrp5","cat":"motors","text":"Which company made the BMW X1?","answers":["Renault","BMW","Fiat S.p.A.","Škoda Auto"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"12wje0h9pnl","cat":"books","text":"Which of these was written by Walter Scott?","answers":["Père Goriot","Ivanhoe","The Three Musketeers","Old Testament"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"2180crk42re","cat":"art","text":"Who painted “The Fighting Temeraire”?","answers":["John William Waterhouse","Diego Velázquez","Ivan Kramskoi","J. M. W. Turner"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"27rh8h02su4","cat":"space","text":"Which world does the moon Euanthe orbit?","answers":["Uranus","Makemake","Jupiter","Saturn"],"correct":2,"source":"wikidata","difficulty":3}
+]

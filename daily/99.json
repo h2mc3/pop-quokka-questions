@@ -1,0 +1,12 @@
+[
+{"id":"6uvcuu8hq3","cat":"games","text":"Which studio developed the video game “Cyberpunk 2077”?","answers":["Sulake Corporation","Insomniac Games","CD Projekt RED","Sora Ltd."],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1hsy67rbqh","cat":"maths","text":"What is 12 × 8?","answers":["108","96","88","106"],"correct":1,"source":"sums","difficulty":1},
+{"id":"21rliqmpb30","cat":"film","text":"Which of these films was directed by Rob Reiner?","answers":["Modern Times","Run Lola Run","300","When Harry Met Sally"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"r251h0mk9n","cat":"music","text":"Whose album is “Powerslave”?","answers":["Iron Maiden","Linkin Park","Joy Division","Rammstein"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2fyr4rdjtai","cat":"books","text":"Which of these was written by Alexandre Dumas?","answers":["The Count of Monte Cristo","Water Margin","Ramayana","A Clockwork Orange"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"ntpumngnv","cat":"flags","text":"Which country flies this flag?","answers":["Liberia","Togo","Guinea-Bissau","Ivory Coast"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/gw.svg","fact":"Guinea-Bissau is in Western Africa. Its capital is Bissau."},
+{"id":"rxb50ij4wq","cat":"geography","text":"In which country would you find Almas Tower?","answers":["Sweden","United Arab Emirates","Malaysia","Saudi Arabia"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1jfzpviztwe","cat":"stage","text":"Who wrote the play “The Suppliants”?","answers":["Luigi Pirandello","Fernando de Rojas","Alfred Jarry","Euripides"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"165031wm9n8","cat":"space","text":"Which world does the moon Nereid orbit?","answers":["Uranus","Haumea","Neptune","Saturn"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"2ch3ss8cl3r","cat":"art","text":"Who painted “The Musicians”?","answers":["Francesco Hayez","Eugène Delacroix","Pierre-Auguste Renoir","Caravaggio"],"correct":3,"source":"wikidata","difficulty":3}
+]

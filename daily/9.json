@@ -1,0 +1,12 @@
+[
+{"id":"15iq92iybc1","cat":"geography","text":"In which country would you find Wartburg?","answers":["Slovakia","Germany","Turkey","United Kingdom"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1f0c5qamvvm","cat":"music","text":"Whose album is “The Works”?","answers":["U2","Pink Floyd","Queen","Green Day"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1p7mmna5tce","cat":"stage","text":"Who wrote the music for the musical “We Will Rock You”?","answers":["Frank Loesser","Henry Krieger","Marc Shaiman","Queen"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2bilr4zu48v","cat":"film","text":"Who directed the film “Gran Torino”?","answers":["Guillermo del Toro","Clint Eastwood","Larry Charles","Woody Allen"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"oyspfdmunw","cat":"games","text":"Which studio developed the video game “Postal 2”?","answers":["Lucasfilm Games","Running with Scissors","Sora Ltd.","Playdead"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"24eou4rcrry","cat":"maths","text":"What number is MDXX in Roman numerals?","answers":["1545","1461","1477","1520"],"correct":3,"source":"sums","difficulty":2},
+{"id":"7asi15oyyz","cat":"books","text":"Who wrote “Gulliver's Travels”?","answers":["Ptolemy","Jonathan Swift","Paulo Coelho","Shi Nai'an"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"26dy392yyy3","cat":"flags","text":"Which country flies this flag?","answers":["United Kingdom","Iceland","Lithuania","Ireland"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/is.svg","fact":"Iceland is in Northern Europe. Its capital is Reykjavik."},
+{"id":"8o5ua8eqqu","cat":"art","text":"Who painted “Judith Slaying Holofernes”?","answers":["Rembrandt","Artemisia Gentileschi","Michelangelo","Francesco Hayez"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1vo2iyhiw68","cat":"space","text":"Which country is the space traveller Ilan Ramon from?","answers":["Poland","Israel","China","Russia"],"correct":1,"source":"wikidata","difficulty":3}
+]

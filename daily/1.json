@@ -1,0 +1,12 @@
+[
+{"id":"10nzj6qpglz","cat":"science","text":"What is the chemical symbol for bromine?","answers":["Ag","Bk","Kr","Br"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"xggya7pgup","cat":"books","text":"Which of these was written by Murasaki Shikibu?","answers":["Eragon","Epistle to Titus","The Tale of Genji","Bhagavad Gita"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"etctpynbct","cat":"maths","text":"What is 5% of 340?","answers":["5","17","26","9"],"correct":1,"source":"sums","difficulty":1},
+{"id":"hpb64ivi4p","cat":"film","text":"Which of these films was directed by Fred Zinnemann?","answers":["A Man for All Seasons","Jackie Brown","Downfall","Moscow Does Not Believe in Tears"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1xvbzp4jo93","cat":"geography","text":"In which country would you find Kronborg?","answers":["Portugal","Republic of Ireland","Syria","Denmark"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"6s3ja7ql0z","cat":"music","text":"Whose album is “Loud”?","answers":["Rihanna","Adele","AC/DC","Slayer"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"so6rijk6cm","cat":"games","text":"Which studio developed the video game “God of War: Ghost of Sparta”?","answers":["Namco","Ready at Dawn","Gaijin Entertainment","Steve Russell"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"b3flo0qad","cat":"flags","text":"Which country flies this flag?","answers":["Kiribati","Palau","Marshall Islands","Micronesia"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/ki.svg","fact":"Kiribati is in Micronesia. Its capital is South Tarawa."},
+{"id":"1n61sq5b5gm","cat":"space","text":"Which world does the moon Ijiraq orbit?","answers":["Earth","Saturn","Uranus","Makemake"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"2crtj1puxqm","cat":"stage","text":"Who wrote the music for the musical “Aladdin”?","answers":["Ronan Hardiman","Alan Menken","Thomas Baker","Lin-Manuel Miranda"],"correct":1,"source":"wikidata","difficulty":3}
+]

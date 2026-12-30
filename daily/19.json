@@ -1,0 +1,12 @@
+[
+{"id":"1s4qjaz2hra","cat":"science","text":"What is the chemical symbol for seaborgium?","answers":["Pu","Md","Sg","S"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1rmf87noz8l","cat":"music","text":"Who composed the opera “Der Rosenkavalier”?","answers":["Béla Bartók","George Gershwin","Richard Strauss","Georges Bizet"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"utb0s81lmn","cat":"geography","text":"In which country would you find Ismoil Somoni Peak?","answers":["United States","China","Slovakia","Tajikistan"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"184ftf6sra7","cat":"books","text":"Which of these was written by Leo Tolstoy?","answers":["The Hunger Games","War and Peace","The Lord of the Rings","Of Mice and Men"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"29t0786nyb9","cat":"film","text":"Which of these films was directed by Pedro Almodóvar?","answers":["Amélie","The Hangover","All About My Mother","The Kid"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1dfvgmjo5t4","cat":"games","text":"Which of these games was developed by Slightly Mad Studios?","answers":["Need for Speed: Shift","Mario Kart 64","Battlefield 1","Metal Gear Solid 3: Snake Eater"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"ykl0ekksz0","cat":"stage","text":"Who wrote the play “The Taming of the Shrew”?","answers":["Pedro Calderón de la Barca","William Shakespeare","Alexander Pushkin","Christopher Marlowe"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1utjoob48a6","cat":"flags","text":"Which country flies this flag?","answers":["Saint Kitts and Nevis","Bahamas","Saint Lucia","Saint Vincent and the Grenadines"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/vc.svg","fact":"Saint Vincent and the Grenadines is in Caribbean. Its capital is Kingstown."},
+{"id":"1yryl91t44c","cat":"space","text":"Which world does the moon S/2009 S 1 orbit?","answers":["Mars","Haumea","Eris","Saturn"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"198ltgsh175","cat":"art","text":"Who painted “View of Delft”?","answers":["Jan van Eyck","Karl Bryullov","Johannes Vermeer","Pieter Bruegel the Elder"],"correct":2,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"12dh9dqk1tj","cat":"games","text":"Which studio developed the video game “Half-Life: Alyx”?","answers":["Don’t Nod","Valve Corporation","Irrational Games","Disney Online Studios Canada"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"ntewojaqn4","cat":"music","text":"Who composed the opera “William Tell”?","answers":["Gioachino Rossini","Christoph Willibald von Gluck","Bedřich Smetana","Carl Maria von Weber"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"nwb4nwv77n","cat":"geography","text":"In which country would you find Lakhta Centre?","answers":["France","Russia","Bosnia and Herzegovina","Sweden"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"14notq0qmro","cat":"film","text":"Which of these films was directed by Mike Nichols?","answers":["Rebecca","My Fair Lady","The Chronicles of Narnia: Prince Caspian","The Graduate"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1qawb9j7pza","cat":"stage","text":"Who wrote the music for the musical “The Producers”?","answers":["Darren Criss","Andrew Lippa","Jerry Bock","Mel Brooks"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1jqxxbomndg","cat":"science","text":"What is the chemical symbol for thulium?","answers":["Ni","Tm","Te","Fr"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1e55u28am4s","cat":"books","text":"Who wrote “A Farewell to Arms”?","answers":["Ernest Hemingway","Boris Pasternak","Gabriel García Márquez","Umberto Eco"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"l9cuilm6xq","cat":"brands","text":"In which country is Suzuki Motor Corporation based?","answers":["Finland","United States","Japan","Taiwan"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1f9ecl0zb2g","cat":"space","text":"Which world does the moon Surtur orbit?","answers":["Uranus","Saturn","Mars","Makemake"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"223iw5vdc35","cat":"art","text":"Who painted “Flaming June”?","answers":["Paul Gauguin","Francisco Goya","Pieter Bruegel the Elder","Frederic Leighton"],"correct":3,"source":"wikidata","difficulty":3}
+]

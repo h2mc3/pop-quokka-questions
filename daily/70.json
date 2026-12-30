@@ -1,0 +1,12 @@
+[
+{"id":"14yd2rc9rob","cat":"games","text":"Which studio developed the video game “Age of Empires II: The Age of Kings”?","answers":["Bioware","Feral Interactive","Sulake Corporation","Hidden Path Entertainment"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"8vdbrh1wu","cat":"music","text":"Whose album is “Bad”?","answers":["Michael Jackson","Pink Floyd","Miles Davis","Slayer"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"15pgrxer7l6","cat":"books","text":"Who wrote “Nineteen Eighty-Four”?","answers":["Adam Smith","George Orwell","John Green","Daniel Defoe"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1mxzg821t35","cat":"science","text":"What is the chemical symbol for arsenic?","answers":["Sc","Ru","As","Bh"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1uhoh4ucbu7","cat":"geography","text":"In which country would you find Krimml Waterfalls?","answers":["Venezuela","Uganda","Australia","Austria"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"jhzjhcllfr","cat":"film","text":"Which of these films was directed by Jan de Bont?","answers":["Speed","Apocalypto","Robin Hood","All About Eve"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"22mwsvvz4e5","cat":"maths","text":"What number is CMLXVIII in Roman numerals?","answers":["968","989","1022","1024"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1xqfsl757k5","cat":"flags","text":"Which country flies this flag?","answers":["Denmark","Latvia","Lithuania","Ireland"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/ie.svg","fact":"Ireland is in Northern Europe. Its capital is Dublin."},
+{"id":"75i768fypm","cat":"stage","text":"Who wrote the play “A Streetcar Named Desire”?","answers":["Tennessee Williams","Euripides","August Strindberg","Voltaire"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"21vqx3gh6ew","cat":"art","text":"Who painted “La velata”?","answers":["Raphael","Jan van Eyck","Francesco Hayez","John William Waterhouse"],"correct":0,"source":"wikidata","difficulty":3}
+]

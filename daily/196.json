@@ -1,0 +1,12 @@
+[
+{"id":"1qx79ns2lip","cat":"sports","text":"What is the home ground of FC Bayern Munich?","answers":["Dean Court","Allianz Arena","Estadio Monumental (Chile)","Ramón Sánchez Pizjuán Stadium"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1tb7mmb3m3b","cat":"maths","text":"What is 60% of 140?","answers":["94","97","84","70"],"correct":2,"source":"sums","difficulty":1},
+{"id":"cm6om333fo","cat":"games","text":"Which studio developed the video game “Metal Gear Solid 3: Snake Eater”?","answers":["Wargaming","Konami","Game Freak","Type‐Moon"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1lr0xwwysdf","cat":"film","text":"Who directed the film “Pride & Prejudice”?","answers":["Joe Wright","Neill Blomkamp","Paul Greengrass","John Glen"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"kt35x766i0","cat":"music","text":"Whose album is “Encore”?","answers":["Michael Jackson","Eminem","Amy Winehouse","AC/DC"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"5nrxhgwx90","cat":"books","text":"Which of these was written by Wu Cheng'en?","answers":["Of Mice and Men","Journey to the West","The Call of the Wild","Harry Potter and the Deathly Hallows"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"w9uybm4k25","cat":"geography","text":"In which country would you find Lake Ladoga?","answers":["Canada","Nicaragua","United States","Russia"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"jrmq2ma4j4","cat":"stage","text":"Who wrote the music for the musical “La Cage aux Folles”?","answers":["Frederick Loewe","Stephen Flaherty","Jerry Herman","Meredith Willson"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"ufqjh7tax6","cat":"science","text":"Which element has the symbol Cm?","answers":["Bromine","Curium","Zinc","Lead"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"n2cgtphirl","cat":"art","text":"Who painted “Old Woman Cooking Eggs”?","answers":["Edward Hopper","Édouard Manet","Gustav Klimt","Diego Velázquez"],"correct":3,"source":"wikidata","difficulty":3}
+]

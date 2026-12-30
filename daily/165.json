@@ -1,0 +1,12 @@
+[
+{"id":"1gl4j02nz8g","cat":"science","text":"What is the chemical symbol for titanium?","answers":["Db","Pa","Sb","Ti"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1lpblxuqvuh","cat":"sports","text":"What is the home ground of Athletic Club?","answers":["San Mamés Stadium","Arena AufSchalke","Mestalla Stadium","De Kuip"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"cjq8zeiloq","cat":"music","text":"Which of these albums is by AC/DC?","answers":["Back in Black","The Eminem Show","Relapse","All That You Can't Leave Behind"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"sznmzocdbp","cat":"books","text":"Which of these was written by Alexander Pushkin?","answers":["Eugene Onegin","Ramayana","Theogony","Acts of the Apostles"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"12c4hmg6kq7","cat":"film","text":"Which of these films was directed by George Roy Hill?","answers":["Stalker","Iron Man 3","Blood Diamond","Butch Cassidy and the Sundance Kid"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1zbhrz0reqb","cat":"games","text":"Which of these games was developed by Steve Russell?","answers":["Ōkami","Spacewar!","The Elder Scrolls Online","Pro Evolution Soccer 2011"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1vojk9xj8m4","cat":"geography","text":"In which country would you find Monnow Bridge?","answers":["United Kingdom","Cambodia","Italy","Bangladesh"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"5t9oj9tqia","cat":"flags","text":"Which country flies this flag?","answers":["Austria","Poland","Czechia","Slovakia"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/cz.svg","fact":"Czechia is in Central Europe. Its capital is Prague."},
+{"id":"if31763hwt","cat":"stage","text":"Who wrote the play “The Clouds”?","answers":["Octave Mirbeau","Eugène Ionesco","Aristophanes","Tom Stoppard"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"uhbzj0f6bk","cat":"art","text":"Who painted “The Concert”?","answers":["Johannes Vermeer","Edgar Degas","Michelangelo","El Greco"],"correct":0,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"d4yesaolcm","cat":"science","text":"Who is credited with discovering the element francium?","answers":["Marguerite Perey","William Crookes","Anders Gustaf Ekeberg","Jöns Jacob Berzelius"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"1sa3ymemf7n","cat":"games","text":"Which studio developed the video game “FarmVille”?","answers":["Type‐Moon","Jagex","Don’t Nod","Zynga"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1kukcc6dzu5","cat":"music","text":"Whose album is “Unknown Pleasures”?","answers":["Lordi","Tony Bennett","Basshunter","Joy Division"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"295obtlwzkk","cat":"film","text":"Who directed the film “La Strada”?","answers":["Harry Beaumont","Federico Fellini","David Lean","George Miller"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1szol19ueaj","cat":"flags","text":"Which country flies this flag?","answers":["Hungary","Czechia","Austria","Slovenia"],"correct":3,"source":"atlas","difficulty":2,"img":"flags/si.svg","fact":"Slovenia is in Central Europe. Its capital is Ljubljana."},
+{"id":"25jiazt0soq","cat":"books","text":"Which of these was written by Plato?","answers":["Jane Eyre","Crito","A Brief History of Time","The Prince"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1f2i6phnlmf","cat":"geography","text":"In which country would you find Edifício Copan?","answers":["Brazil","Australia","Germany","United Arab Emirates"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"9jxnsdizlm","cat":"space","text":"Which world does the moon Atlas orbit?","answers":["Mars","Eris","Haumea","Saturn"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1ntb9n6ibbv","cat":"comics","text":"Who created the comics character Skynet?","answers":["James Cameron","Alex Raymond","E. C. Segar","Jack Kirby"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"135rpq8e0af","cat":"stage","text":"Who wrote the play “The Trojan Women”?","answers":["Federico García Lorca","Edmond Rostand","Molière","Euripides"],"correct":3,"source":"wikidata","difficulty":3}
+]

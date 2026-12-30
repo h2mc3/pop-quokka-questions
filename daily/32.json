@@ -1,0 +1,12 @@
+[
+{"id":"j7fx21gqpu","cat":"books","text":"Who wrote “Animal Farm”?","answers":["Giovanni Boccaccio","L. Frank Baum","George Orwell","Friedrich Nietzsche"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"8blw29cq6p","cat":"maths","text":"What comes next? 4, 6, 8, 10, …","answers":["12","11","7","16"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1hfic12642e","cat":"music","text":"Who composed the opera “I puritani”?","answers":["Modest Petrovich Mussorgsky","Vincenzo Bellini","Jacques Offenbach","Engelbert Humperdinck"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"cssta09t59","cat":"film","text":"Which of these films was directed by Wolfgang Becker?","answers":["Clash of the Titans","Public Enemies","Star Wars: Episode III – Revenge of the Sith","Good Bye Lenin!"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"ek3o2gfj6s","cat":"games","text":"Which studio developed the video game “Fable”?","answers":["Midway Games","KnowWonder","Lionhead Studios","Feral Interactive"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"18x09gir57x","cat":"science","text":"Which element has the symbol Ru?","answers":["Palladium","Ruthenium","Thallium","Radon"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1vvqwyxgigs","cat":"geography","text":"Which of these countries shares a land border with Suriname?","answers":["Peru","Uruguay","Argentina","Brazil"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"rtqtnexwq4","cat":"flags","text":"Which country flies this flag?","answers":["Peru","Guyana","Ecuador","Argentina"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/ec.svg","fact":"Ecuador is in South America. Its capital is Quito."},
+{"id":"fhi6x05247","cat":"art","text":"Who painted “The Death of Socrates”?","answers":["Jacques-Louis David","J. M. W. Turner","Leonardo da Vinci","William-Adolphe Bouguereau"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1r56frssenc","cat":"space","text":"Which country is the space traveller Kathryn D. Sullivan from?","answers":["Hungary","United States","China","Germany"],"correct":1,"source":"wikidata","difficulty":3}
+]

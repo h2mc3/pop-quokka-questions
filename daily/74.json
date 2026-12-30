@@ -1,0 +1,12 @@
+[
+{"id":"8cap4bognj","cat":"books","text":"Who wrote “Book of Revelation”?","answers":["Elias Lönnrot","J. K. Rowling","Stephen Hawking","John of Patmos"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"21ochtk72wy","cat":"stage","text":"Who wrote the music for the musical “Evita”?","answers":["Jonathan Larson","Imogen Heap","Andrew Lloyd Webber","Jerome Kern"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"157aabtdxug","cat":"science","text":"Who is credited with discovering the element nickel?","answers":["Axel Fredrik Cronstedt","Andrés Manuel del Río","Albert Ghiorso","Hennig Brand"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"j967namp6g","cat":"music","text":"Whose album is “19”?","answers":["Eminem","Adele","The Beatles","AC/DC"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"18a90unw8yn","cat":"film","text":"Who directed the film “Good Bye Lenin!”?","answers":["Wolfgang Becker","Clint Eastwood","Jean-Pierre Jeunet","George Roy Hill"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"58708f1o0x","cat":"geography","text":"Which of these countries shares a land border with Uruguay?","answers":["Suriname","Venezuela","Guyana","Brazil"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"2dce3nrgndh","cat":"maths","text":"What number is MCDXXXI in Roman numerals?","answers":["1474","1431","1404","1449"],"correct":1,"source":"sums","difficulty":2},
+{"id":"11goqfmhm3l","cat":"flags","text":"Which country flies this flag?","answers":["Fiji","Papua New Guinea","Vanuatu","Solomon Islands"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/pg.svg","fact":"Papua New Guinea is in Melanesia. Its capital is Port Moresby."},
+{"id":"27bsnrlhmln","cat":"games","text":"In what year did the video game “Pokémon Yellow” first come out?","answers":["1994","1999","1995","1998"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"13n6gir4k5i","cat":"space","text":"Which world does the moon S/2004 S 7 orbit?","answers":["Haumea","Saturn","Makemake","Jupiter"],"correct":1,"source":"wikidata","difficulty":3}
+]

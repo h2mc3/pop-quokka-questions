@@ -1,0 +1,12 @@
+[
+{"id":"1fk3vztxax9","cat":"sports","text":"Which football club plays home games at Molineux Stadium?","answers":["FK Riteriai","Wolverhampton Wanderers F.C.","Inter Milan","Valencia CF"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"dm8adbq3c6","cat":"maths","text":"What comes next? 2, 4, 8, 16, …","answers":["32","26","40","39"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1hc40t8z7of","cat":"film","text":"Which of these films was directed by Brian De Palma?","answers":["The Graduate","Speed","The Untouchables","Dirty Harry"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2g13zyx8468","cat":"games","text":"Which studio developed the video game “BioShock 2”?","answers":["Quantic Dream","Naughty Dog","Playdead","2K Marin"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2c6bbo7sc3x","cat":"music","text":"Which of these albums is by Avril Lavigne?","answers":["In Through the Out Door","Angels Fall First","25","Let Go"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"f25ep4178y","cat":"geography","text":"What is the capital of Indonesia?","answers":["Bandar Seri Begawan","Jakarta","Bangkok","Manila"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"2dsvbznwb8u","cat":"books","text":"Which of these was written by Ovid?","answers":["Metamorphoses","Ivanhoe","The Tale of Genji","The Raven"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"edhtpfdevu","cat":"motors","text":"Which company made the BMW M6?","answers":["Suzuki Motor Corporation","Citroën","Porsche","BMW"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1o6m180vm6b","cat":"stage","text":"Who wrote the play “Don Carlos”?","answers":["August Strindberg","Jean-Paul Sartre","Christopher Marlowe","Friedrich Schiller"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"cxl0210mj6","cat":"art","text":"Who painted “Annunciation”?","answers":["Jean-François Millet","Pieter Bruegel the Elder","Edward Hopper","Leonardo da Vinci"],"correct":3,"source":"wikidata","difficulty":3}
+]

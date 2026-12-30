@@ -1,0 +1,12 @@
+[
+{"id":"67dhif6fg1","cat":"film","text":"Who directed the film “From Here to Eternity”?","answers":["Roland Emmerich","Fred Zinnemann","Frank Capra","Fritz Lang"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1i656zbqaa1","cat":"music","text":"Whose album is “A Girl Like Me”?","answers":["Rihanna","One Direction","Iron Maiden","AC/DC"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1g9endkv3tl","cat":"books","text":"Who wrote “Steppenwolf”?","answers":["Charles Perrault","Hermann Hesse","Honoré de Balzac","Suzanne Collins"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"mgg6apvuhd","cat":"games","text":"Which studio developed the video game “Resident Evil 4”?","answers":["Arkane Studios","Supercell","Aspyr","Capcom"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"8eco62hdqr","cat":"maths","text":"What is the square root of 484?","answers":["21","26","22","25"],"correct":2,"source":"sums","difficulty":2},
+{"id":"go0q7b6x5j","cat":"flags","text":"Which country flies this flag?","answers":["Ivory Coast","Gambia","Burkina Faso","Benin"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/ci.svg","fact":"Ivory Coast is in Western Africa. Its capital is Yamoussoukro."},
+{"id":"27m0wsnsdkx","cat":"stage","text":"Who wrote the play “Ajax”?","answers":["Pierre-Augustin de Beaumarchais","George Bernard Shaw","Sophocles","Oscar Wilde"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1wdwzlic1kz","cat":"geography","text":"In which country would you find 70 Pine Street?","answers":["China","United States","Brazil","Malaysia"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"18dxxmqbcki","cat":"space","text":"Which country is the space traveller David Scott from?","answers":["Russia","Germany","United States","South Korea"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"eelam2y9l7","cat":"art","text":"Who painted “The Death of Marat”?","answers":["Jacques-Louis David","Pablo Picasso","Hugo Simberg","Francisco Goya"],"correct":0,"source":"wikidata","difficulty":3}
+]

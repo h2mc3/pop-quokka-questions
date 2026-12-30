@@ -1,0 +1,12 @@
+[
+{"id":"wv2vfm625s","cat":"books","text":"Who wrote “Proverbs”?","answers":["Paulo Coelho","Miguel de Cervantes","Simone de Beauvoir","Solomon"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"168dzvp17we","cat":"geography","text":"In which country would you find Empire State Building?","answers":["United States","Bosnia and Herzegovina","Russia","Vietnam"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"10fs1zheduz","cat":"games","text":"Which studio developed the video game “Empire Earth”?","answers":["Naughty Dog","Cyan Worlds","Stainless Steel Studios","Halfbrick Studios"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"24i9accv918","cat":"music","text":"Who composed the opera “Orpheus in the Underworld”?","answers":["Claudio Monteverdi","Giuseppe Verdi","Jacques Offenbach","Modest Petrovich Mussorgsky"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1s8fk1wt2ah","cat":"stage","text":"Who wrote the music for the musical “The King and I”?","answers":["Richard Rodgers","Frank Wildhorn","Jerome Kern","Mitch Leigh"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1h6g6jd1s6d","cat":"film","text":"Who directed the film “Roman Holiday”?","answers":["Bryan Singer","Bill Condon","Frank Lloyd","William Wyler"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"f4bbvnw7mh","cat":"science","text":"What is the chemical symbol for protactinium?","answers":["Pa","Al","Cf","Tl"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"iuvql8mkrm","cat":"flags","text":"Which country flies this flag?","answers":["Kenya","Seychelles","Tanzania","Mauritius"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/tz.svg","fact":"Tanzania is in Eastern Africa. Its capital is Dodoma."},
+{"id":"1vvzj4p2t3v","cat":"art","text":"Who painted “Woman with a Parrot”?","answers":["Jacques-Louis David","Titian","Jean-François Millet","Gustave Courbet"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"8acxz6oct3","cat":"space","text":"Which world does the moon Skoll orbit?","answers":["Jupiter","Saturn","Uranus","Neptune"],"correct":1,"source":"wikidata","difficulty":3}
+]

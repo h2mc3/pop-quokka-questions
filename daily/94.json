@@ -1,0 +1,12 @@
+[
+{"id":"kkocsc54fn","cat":"geography","text":"In which country would you find Bastille?","answers":["France","Poland","Greece","Romania"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"zbod30239n","cat":"sports","text":"What is the home ground of S.L. Benfica?","answers":["ista-Borussia-Park","Waldstadion","Estádio da Luz","Craven Cottage"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"ih7z99s6vv","cat":"music","text":"Who composed the opera “The Pearl Fishers”?","answers":["Georges Bizet","Vincenzo Bellini","Gaetano Donizetti","Jules Massenet"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1mocz5tssk","cat":"film","text":"Who directed the film “The Lost World: Jurassic Park”?","answers":["Steven Spielberg","Darren Aronofsky","D. W. Griffith","Jane Campion"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1cccgpt21b4","cat":"books","text":"Which of these was written by Marcel Proust?","answers":["The Da Vinci Code","The Wonderful Wizard of Oz","In Search of Lost Time","Fahrenheit 451"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1c5xpaqoa7w","cat":"games","text":"Which studio developed the video game “FIFA 08”?","answers":["Nintendo","EA Vancouver","Don’t Nod","Mojang Studios"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1op3mlmmcw5","cat":"stage","text":"Who wrote the play “Lysistrata”?","answers":["Tom Stoppard","Molière","Alfred Jarry","Aristophanes"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"130mp69uqa4","cat":"maths","text":"What number is CMLXXIV in Roman numerals?","answers":["1002","993","974","1005"],"correct":2,"source":"sums","difficulty":2},
+{"id":"aivplarmu","cat":"flags","text":"Which country flies this flag?","answers":["Honduras","Costa Rica","Guatemala","Belize"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/hn.svg","fact":"Honduras is in Central America. Its capital is Tegucigalpa."},
+{"id":"1vmgajbzntb","cat":"art","text":"Who painted “Garden at Sainte-Adresse”?","answers":["Ivan Kramskoi","Eugène Delacroix","Claude Monet","Grant Wood"],"correct":2,"source":"wikidata","difficulty":3}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"13lup0xxj7h","cat":"science","text":"What is the chemical symbol for gallium?","answers":["Au","Ts","Ga","Ru"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1oxt2q8pqgo","cat":"music","text":"Who composed the opera “Dido and Aeneas”?","answers":["Camille Saint-Saëns","Francesco Cilea","Henry Purcell","Giacomo Puccini"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1z0ja0bsg88","cat":"film","text":"Who directed the film “Beetlejuice”?","answers":["Brian De Palma","Tim Burton","Pierre Morel","John Woo"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"56louc7iob","cat":"books","text":"Who wrote “The Two Towers”?","answers":["Arthur Conan Doyle","J. R. R. Tolkien","C. S. Lewis","Victor Hugo"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"7ky43yf4kj","cat":"games","text":"Which of these games was developed by Don’t Nod?","answers":["The Sims","Life Is Strange","Mario Kart DS","Second Life"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"12ccdd9hmn5","cat":"flags","text":"Which country flies this flag?","answers":["Belgium","Monaco","Liechtenstein","Luxembourg"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/mc.svg","fact":"Monaco is in Western Europe. Its capital is Monaco."},
+{"id":"coibulmedk","cat":"stage","text":"Who wrote the play “Coriolanus”?","answers":["Tom Stoppard","William Shakespeare","Aeschylus","Edward Albee"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1v4risa1pl1","cat":"brands","text":"In which country is Lamborghini based?","answers":["United Kingdom","Italy","Germany","Netherlands"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"23zyn6zgx1i","cat":"geography","text":"In which country would you find Singer Building?","answers":["United States","Azerbaijan","North Korea","Saudi Arabia"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"lnvai66a0f","cat":"art","text":"Who painted “Doni Tondo”?","answers":["Pierre-Auguste Renoir","J. M. W. Turner","Michelangelo","Kazimir Malevich"],"correct":2,"source":"wikidata","difficulty":3}
+]

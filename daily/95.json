@@ -1,0 +1,12 @@
+[
+{"id":"1max05mpmyf","cat":"music","text":"Whose album is “Deadache”?","answers":["Lordi","Taylor Swift","Iron Maiden","King Crimson"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"17wbsnh299e","cat":"sports","text":"Which football club plays home games at Ramón Sánchez Pizjuán Stadium?","answers":["Sevilla FC","Olympique Lyonnais","Burnley F.C.","1. FC Köln"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"2fme07jn02h","cat":"film","text":"Who directed the film “Rebecca”?","answers":["Jan de Bont","Sylvester Stallone","Alfred Hitchcock","Mel Gibson"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1enixt3r9po","cat":"geography","text":"Chișinău is the capital of which country?","answers":["Moldova","Russia","Ukraine","Belarus"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1wf264dxmtx","cat":"games","text":"Which of these games was developed by Bandai Namco Entertainment?","answers":["Portal","Spyro the Dragon","Tekken 7","Baldur's Gate"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2b6gapp1jog","cat":"science","text":"What is the chemical symbol for dysprosium?","answers":["Re","Fe","Dy","Mt"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"s6f9mb0aut","cat":"books","text":"Who wrote “Theogony”?","answers":["Hesiod","Dante Alighieri","Marcel Proust","Valmiki"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"29v180t1dmw","cat":"stage","text":"Who wrote the play “Electra”?","answers":["Sophocles","Tom Stoppard","Nikolai Gogol","Fernando de Rojas"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"eyr9spozlq","cat":"art","text":"Who painted “Tahitian Women on the Beach”?","answers":["Caspar David Friedrich","Paul Cézanne","Gustave Courbet","Paul Gauguin"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1s9lzxd1lxu","cat":"space","text":"Which world does the moon Kale orbit?","answers":["Saturn","Jupiter","Makemake","Haumea"],"correct":1,"source":"wikidata","difficulty":3}
+]

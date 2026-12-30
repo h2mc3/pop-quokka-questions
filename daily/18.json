@@ -1,0 +1,12 @@
+[
+{"id":"64fa2q40ue","cat":"maths","text":"What comes next? 9, 17, 25, 33, …","answers":["34","45","41","39"],"correct":2,"source":"sums","difficulty":1},
+{"id":"eu82dbg8qe","cat":"sports","text":"What is the home ground of Manchester City F.C.?","answers":["Allianz Arena","Etihad Stadium","Estádio José Alvalade","Craven Cottage"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"141eg35w66e","cat":"geography","text":"In which country would you find One World Trade Center?","answers":["United States","United Arab Emirates","France","Vietnam"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"hoh3du66n0","cat":"music","text":"Which of these albums is by Eminem?","answers":["Off the Wall","Boy","The Slim Shady LP","A Kind of Magic"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"222y74gpj49","cat":"film","text":"Which of these films was directed by Alan J. Pakula?","answers":["All the President's Men","On the Waterfront","Modern Times","Dr. No"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1jnuyc0q73c","cat":"games","text":"Which of these games was developed by Gravity Corporation?","answers":["Ragnarok Online","FIFA 09","Fallout 76","Mount & Blade"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"d47k81c15l","cat":"flags","text":"Which country flies this flag?","answers":["Guinea-Bissau","Liberia","Senegal","Togo"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/lr.svg","fact":"Liberia is in Western Africa. Its capital is Monrovia."},
+{"id":"bo8a97ygvr","cat":"science","text":"What is the chemical symbol for samarium?","answers":["Ce","Kr","Sm","Lv"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"jlm6bjw2ci","cat":"stage","text":"Who wrote the play “Mṛcchakaṭikā”?","answers":["Karel Čapek","Eugène Ionesco","Plautus","Shudraka"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"29b2r0okoea","cat":"art","text":"Who painted “The Jewish Bride”?","answers":["Johannes Vermeer","Pierre-Auguste Renoir","René Magritte","Rembrandt"],"correct":3,"source":"wikidata","difficulty":3}
+]

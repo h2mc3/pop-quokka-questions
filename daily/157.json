@@ -1,0 +1,12 @@
+[
+{"id":"2bvzte6tdki","cat":"geography","text":"In which country would you find K2?","answers":["South Africa","Indonesia","Pakistan","Ecuador"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1gc9jhpigj6","cat":"maths","text":"How many minutes are there in 1 hour and 50 minutes?","answers":["120","110","100","150"],"correct":1,"source":"sums","difficulty":1},
+{"id":"cwmxkjmlno","cat":"music","text":"Who composed the opera “Edgar”?","answers":["Gioachino Rossini","Antonín Dvořák","Modest Petrovich Mussorgsky","Giacomo Puccini"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"t14onlfbqb","cat":"film","text":"Who directed the film “Solaris”?","answers":["James Wan","Todd Phillips","Andrei Tarkovsky","George Lucas"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"jupbd0j84f","cat":"books","text":"Who wrote “The Adventures of Pinocchio”?","answers":["John Milton","Jonathan Swift","John of Patmos","Carlo Collodi"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"z1ftf2913b","cat":"games","text":"Which studio developed the video game “Command & Conquer: Red Alert”?","answers":["Linden Lab","SCS Software","Westwood Studios","Blizzard Entertainment"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"d1rgg73d16","cat":"flags","text":"Which country flies this flag?","answers":["Lesotho","Namibia","Eswatini","South Africa"],"correct":0,"source":"atlas","difficulty":2,"img":"flags/ls.svg","fact":"Lesotho is in Southern Africa. Its capital is Maseru."},
+{"id":"1f7c6p5h18n","cat":"brands","text":"In which country is Xiaomi based?","answers":["Italy","China","United States","United Kingdom"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"zrkj0msd2","cat":"sports","text":"What is the home ground of VfL Wolfsburg?","answers":["Maracanã Stadium","Unipol Domus","Volkswagen Arena","Turf Moor"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1vtwbj5krtd","cat":"stage","text":"Who wrote the play “Herakles' Children”?","answers":["John Gay","Kalidasa","Maxim Gorky","Euripides"],"correct":3,"source":"wikidata","difficulty":3}
+]

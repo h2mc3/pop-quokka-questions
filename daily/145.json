@@ -1,0 +1,12 @@
+[
+{"id":"13lc4ux05p4","cat":"books","text":"Which of these was written by Niccolò Machiavelli?","answers":["The Gulag Archipelago","The Prince","The Godfather","A Christmas Carol"],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"1fnztd8y734","cat":"maths","text":"What is 25% of 320?","answers":["88","80","93","73"],"correct":1,"source":"sums","difficulty":1},
+{"id":"qfnrzawrd4","cat":"games","text":"Which studio developed the video game “Final Fantasy X-2”?","answers":["Riot Games","Square","8-4","Gravity Corporation"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"fzhn3sl29j","cat":"film","text":"Who directed the film “The Expendables 2”?","answers":["Tom Tykwer","Simon West","Guillermo del Toro","David Lean"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"s95fmaq4dw","cat":"music","text":"Whose album is “Calling Time”?","answers":["Eminem","Suzette Quintanilla","Basshunter","Red Hot Chili Peppers"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1wxo9d3b90k","cat":"stage","text":"Who wrote the play “The Tempest”?","answers":["William Shakespeare","Rafeeq Mangalassery","Pierre Corneille","Molière"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"27hd0k5mocv","cat":"sports","text":"What is the home ground of Hamburger SV?","answers":["Volksparkstadion","San Mamés Stadium","Anfield","Unipol Domus"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1du82ikyeka","cat":"flags","text":"Which country flies this flag?","answers":["Timor-Leste","Indonesia","Singapore","Cambodia"],"correct":1,"source":"atlas","difficulty":2,"img":"flags/id.svg","fact":"Indonesia is in South-Eastern Asia. Its capital is Jakarta."},
+{"id":"22d1k3wdher","cat":"geography","text":"In which country would you find Hever Castle?","answers":["Ukraine","China","Czech Republic","United Kingdom"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1tkbulhek3h","cat":"space","text":"Which world does the moon Hiʻiaka orbit?","answers":["Makemake","Haumea","Earth","Eris"],"correct":1,"source":"wikidata","difficulty":3}
+]

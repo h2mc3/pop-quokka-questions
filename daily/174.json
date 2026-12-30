@@ -1,0 +1,12 @@
+[
+{"id":"1idie44louw","cat":"film","text":"Who directed the film “2001: A Space Odyssey”?","answers":["Fritz Lang","Pedro Almodóvar","George Cukor","Stanley Kubrick"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"ag6b27e4fs","cat":"maths","text":"What is 15 × 16?","answers":["240","255","224","250"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1ovu3ea781a","cat":"games","text":"Which of these games was developed by Rocksteady Studios?","answers":["Batman: Arkham Knight","Subway Surfers","Final Fantasy VIII","Cyberpunk 2077"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1zwg3uo5xsr","cat":"music","text":"Who composed the opera “Il corsaro”?","answers":["Antonín Dvořák","Jacques Offenbach","Béla Bartók","Giuseppe Verdi"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"sivo17eegq","cat":"science","text":"What is the chemical symbol for indium?","answers":["In","Re","F","Og"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1ob5biwn25r","cat":"geography","text":"What is the capital of Azerbaijan?","answers":["Yerevan","Beirut","Jerusalem","Baku"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"26c7iq75cmm","cat":"flags","text":"Which country flies this flag?","answers":["Luxembourg","Monaco","Belgium","Netherlands"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/be.svg","fact":"Belgium is in Western Europe. Its capital is Brussels."},
+{"id":"vij32kd3e4","cat":"brands","text":"In which country is TV Azteca based?","answers":["Czech Republic","Mexico","Taiwan","Netherlands"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"7ayqrpi9vs","cat":"books","text":"Which of these was written by Nizami Ganjavi?","answers":["The Tales of Beedle the Bard","Layla and Majnun","Père Goriot","Through the Looking-Glass"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"2ghsb17bkqw","cat":"stage","text":"Who wrote the play “Mālavikāgnimitram”?","answers":["Edward Albee","Kalidasa","Sophocles","Bertolt Brecht"],"correct":1,"source":"wikidata","difficulty":3}
+]

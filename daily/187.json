@@ -1,0 +1,12 @@
+[
+{"id":"240vmpqdovg","cat":"books","text":"Who wrote “Aeneid”?","answers":["Leo Tolstoy","Johann Wolfgang von Goethe","Turold","Virgil"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"13gel38biga","cat":"science","text":"Who is credited with discovering the element oxygen?","answers":["Carl Wilhelm Scheele","Karl Ernst Claus","Johan August Arfwedson","Charles Hatchett"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"8atluicjf2","cat":"film","text":"Who directed the film “Run Lola Run”?","answers":["Tom Tykwer","Mel Gibson","Roberto Benigni","Jonathan Frakes"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"13q3po7tgiv","cat":"games","text":"Which studio developed the video game “Dishonored”?","answers":["Obsidian Entertainment","Maxis","Arkane Studios","Nintendo Entertainment Analysis & Development"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1lzjvevkahx","cat":"music","text":"Whose album is “Confessions on a Dance Floor”?","answers":["AC/DC","Iron Maiden","Madonna","The Doors"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2cshdicoo10","cat":"geography","text":"In which country would you find Edifício Altino Arantes?","answers":["United States","South Korea","Brazil","Spain"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1cib807dfnr","cat":"flags","text":"Which country flies this flag?","answers":["Switzerland","Monaco","Luxembourg","Belgium"],"correct":2,"source":"atlas","difficulty":2,"img":"flags/lu.svg","fact":"Luxembourg is in Western Europe. Its capital is Luxembourg."},
+{"id":"v03peiytal","cat":"maths","text":"What is the square root of 400?","answers":["17","18","20","24"],"correct":2,"source":"sums","difficulty":2},
+{"id":"z87a2w6j5w","cat":"stage","text":"Who wrote the play “Hedda Gabler”?","answers":["Eve Ensler","Henrik Ibsen","Alfred Jarry","Shudraka"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"16b32f57y9g","cat":"art","text":"Who painted “Portrait of a Musician”?","answers":["Gustave Courbet","Jean-Honoré Fragonard","Leonardo da Vinci","Joseph Wright of Derby"],"correct":2,"source":"wikidata","difficulty":3}
+]
