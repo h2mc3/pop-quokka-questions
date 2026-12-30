@@ -17,5 +17,8 @@
 {"id":"z5frcai9br","cat":"brands","text":"How many pieces of bun are in a McDonald's Big Mac?","answers":["Two","Four","Three","Five"],"correct":2,"source":"tta","difficulty":2},
 {"id":"16n6fnevnsd","cat":"brands","text":"In which country is Red Stripe beer brewed?","answers":["India","Jamaica","Australia","France"],"correct":1,"source":"tta","difficulty":2},
 {"id":"21gf51ucy14","cat":"brands","text":"What type of drink is Perrier?","answers":["Wine","Beer","Water","Champagne"],"correct":2,"source":"tta","difficulty":2},
-{"id":"1v05s2jsuca","cat":"brands","text":"Which jewelry company has been celebrating the world's great love stories since 1837?","answers":["Pandora","Rolex","Tiffany","Cartier"],"correct":2,"source":"tta","difficulty":1}
+{"id":"1v05s2jsuca","cat":"brands","text":"Which jewelry company has been celebrating the world's great love stories since 1837?","answers":["Pandora","Rolex","Tiffany","Cartier"],"correct":2,"source":"tta","difficulty":1},
+{"id":"1daygrfcj96","cat":"brands","text":"Which Japanese company created the character Hello Kitty?","answers":["Studio Ghibli","Sanrio","Bandai","Sega"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1g15y8inz7k","cat":"brands","text":"What does the term 'D.B.A.' stand for in the legal industry?","answers":["Direct Business Action","Doing Business As","Digital Business Analytics","Demanding Better Accountability"],"correct":1,"source":"tta","difficulty":2},
+{"id":"g2i1hh6cob","cat":"brands","text":"In January 2018, which retail chain that kids love announced it would close about 180 stores?","answers":["Amazon","Walmart","Target","Toys \"R\" Us"],"correct":3,"source":"tta","difficulty":3}
 ]

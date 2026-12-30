@@ -1,5 +1,18 @@
 [
 {"id":"2qt2q2mly6","cat":"space","text":"Who was the first man to go to space twice?","answers":["Virgil Grissom","Neil Armstrong","Yuri Gagarin","Alan Shepard"],"correct":0,"source":"tta","difficulty":3},
 {"id":"1o956ahkkqn","cat":"space","text":"What is the name of the space telescope that was placed in Earth's orbit in 1990?","answers":["Hubble","Kepler","Spitzer","Planck"],"correct":0,"source":"tta","difficulty":1},
-{"id":"21flior14hu","cat":"space","text":"Which dwarf planet, discovered in 2005, prompted astronomers to redefine 'planet' and reclassify Pluto?","answers":["Makemake","Eris","Ceres","Haumea"],"correct":1,"source":"tta","difficulty":2}
+{"id":"21flior14hu","cat":"space","text":"Which dwarf planet, discovered in 2005, prompted astronomers to redefine 'planet' and reclassify Pluto?","answers":["Makemake","Eris","Ceres","Haumea"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1vn2ft01g00","cat":"space","text":"What is the name of the constellation that is commonly known as 'Big Bear'?","answers":["Leo Major","Ursa Major","Canis Major","Cygnus Major"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1efj0ootvtu","cat":"space","text":"What celestial object was the first for humankind to set foot on?","answers":["Halley's Comet","The Sun","Mars","The Moon"],"correct":3,"source":"tta","difficulty":1},
+{"id":"1wpsnvqrsfm","cat":"space","text":"What is the approximate age of the universe?","answers":["13.8 thousand years","13.8 billion years","13.8 million years","13.8 quadrillion years"],"correct":1,"source":"tta","difficulty":3},
+{"id":"14tdc47ckdt","cat":"space","text":"Which American space shuttle broke apart while re-entering the atmosphere in 2003?","answers":["Challenger","Discovery","Columbia","Atlantis"],"correct":2,"source":"tta","difficulty":1},
+{"id":"li5uij48s","cat":"space","text":"What is Selenology the study of?","answers":["The moon","Mars","Salt","The Sun"],"correct":0,"source":"tta","difficulty":3},
+{"id":"4wt4qp95v0","cat":"space","text":"Through how many degrees does the Earth rotate each hour?","answers":["30","10","15","24"],"correct":2,"source":"tta","difficulty":3},
+{"id":"29c3jyfmlfs","cat":"space","text":"What is the name of the first space station launched into orbit in 1971?","answers":["ISS","Mir","Salyut 1","Skylab"],"correct":2,"source":"tta","difficulty":2},
+{"id":"db2e1ypew0","cat":"space","text":"Which star is nearest the Earth?","answers":["Sirius","Proxima Centauri","Sol","Polaris"],"correct":2,"source":"tta","difficulty":2},
+{"id":"ks1kegu3k3","cat":"space","text":"In what year was Pluto demoted to a dwarf planet?","answers":["1973","1930","1995","2006"],"correct":3,"source":"tta","difficulty":2},
+{"id":"2cktjhqt6ox","cat":"space","text":"In which year did Neil Armstrong first step onto the Moon?","answers":["1973","1967","1971","1969"],"correct":3,"source":"tta","difficulty":2},
+{"id":"7tqrccx9hw","cat":"space","text":"Who was the first person to notice \"canals\" on Mars?","answers":["John Herschel","Giovanni Schiaparelli","Galileo Galilei","Christiaan Huygens"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1jzrkgd5vbt","cat":"space","text":"What is the Latin word for 'mountain' that follows Olympus and Pavonis in the names of Martian volcanoes?","answers":["Alpus","Patera","Mons","Volcanus"],"correct":2,"source":"tta","difficulty":2},
+{"id":"82kdfiyv3e","cat":"space","text":"What concept is measured by a light year?","answers":["Mass","Time","Distance","Brightness"],"correct":2,"source":"tta","difficulty":2}
 ]

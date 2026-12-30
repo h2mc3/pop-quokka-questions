@@ -182,5 +182,21 @@
 {"id":"jseh1hzg48","cat":"maths","text":"Which of these is against the rules of mathematics?","answers":["Subtracting zero","Adding zero","Dividing by zero","Multiplying by zero"],"correct":2,"source":"tta","difficulty":2},
 {"id":"2a1fvaqe2rd","cat":"maths","text":"Who proved Fermat's Last Theorem?","answers":["Srinivasa Ramanujan","Carl Friedrich Gauss","Andrew Wiles","Leonhard Euler"],"correct":2,"source":"opentdb","difficulty":1},
 {"id":"1814qicyezf","cat":"maths","text":"How many degrees are there in a circle?","answers":["3.14","1","100","360"],"correct":3,"source":"tta","difficulty":1},
-{"id":"7xbkibv5xq","cat":"maths","text":"Which term refers to objects or lines that are side by side and will never intersect?","answers":["Parallel","Diagonal","Convergent","Perpendicular"],"correct":0,"source":"tta","difficulty":1}
+{"id":"7xbkibv5xq","cat":"maths","text":"Which term refers to objects or lines that are side by side and will never intersect?","answers":["Parallel","Diagonal","Convergent","Perpendicular"],"correct":0,"source":"tta","difficulty":1},
+{"id":"1a2tpsq816r","cat":"maths","text":"What is 75% of 40?","answers":["18","22","30","42"],"correct":2,"source":"sums","difficulty":1},
+{"id":"1jr9ypw5k9h","cat":"maths","text":"What is 25% of 160?","answers":["31","40","30","52"],"correct":1,"source":"sums","difficulty":1},
+{"id":"2868p9edo1y","cat":"maths","text":"What number is MDCCCXXXIV in Roman numerals?","answers":["1834","1836","1885","1864"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1abq9xnmeln","cat":"maths","text":"What is 59 in binary?","answers":["111011","111100","111101","111010"],"correct":0,"source":"sums","difficulty":3},
+{"id":"3ug9baoxwy","cat":"maths","text":"What number is MCDXCVIII in Roman numerals?","answers":["1498","1547","1551","1520"],"correct":0,"source":"sums","difficulty":2},
+{"id":"bw041q5fsc","cat":"maths","text":"What is 15% of 280?","answers":["34","41","42","32"],"correct":2,"source":"sums","difficulty":1},
+{"id":"2cjzac1xjuq","cat":"maths","text":"What comes next? 9, 18, 27, 36, …","answers":["44","45","38","49"],"correct":1,"source":"sums","difficulty":1},
+{"id":"3qygho8ojq","cat":"maths","text":"What number is CMLXXXIII in Roman numerals?","answers":["983","950","964","941"],"correct":0,"source":"sums","difficulty":2},
+{"id":"21g3ygb859o","cat":"maths","text":"What is 40% of 240?","answers":["96","106","105","95"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1ee2rsoybc","cat":"maths","text":"What is 20% of 360?","answers":["85","80","72","74"],"correct":2,"source":"sums","difficulty":1},
+{"id":"2cmofefn1jf","cat":"maths","text":"What number is MCCLXXVIII in Roman numerals?","answers":["1269","1278","1270","1293"],"correct":1,"source":"sums","difficulty":2},
+{"id":"26aitem32hb","cat":"maths","text":"What number is MCCCXII in Roman numerals?","answers":["1289","1312","1316","1282"],"correct":1,"source":"sums","difficulty":2},
+{"id":"llz4iu3uhm","cat":"maths","text":"What is 16 × 7?","answers":["122","112","105","128"],"correct":1,"source":"sums","difficulty":1},
+{"id":"1ng1xso2iwi","cat":"maths","text":"What comes next? 5, 13, 21, 29, …","answers":["42","43","37","46"],"correct":2,"source":"sums","difficulty":1},
+{"id":"mwnkkv4m4p","cat":"maths","text":"What number is MDCCXXVI in Roman numerals?","answers":["1726","1707","1745","1780"],"correct":0,"source":"sums","difficulty":2},
+{"id":"29pkr5kwljm","cat":"maths","text":"What number is CMXCIII in Roman numerals?","answers":["993","997","1049","979"],"correct":0,"source":"sums","difficulty":2}
 ]

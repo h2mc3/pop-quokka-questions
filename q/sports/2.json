@@ -39,5 +39,6 @@
 {"id":"24g3dc28onc","cat":"sports","text":"What type of bicycle combines features of a road bike with those of a mountain bike, and uses no electricity?","answers":["an electric bike","a recumbent bike","a hybrid bicycle","a tandem bike"],"correct":2,"source":"tta","difficulty":2},
 {"id":"16a807ahddt","cat":"sports","text":"Who was the first boxer to defeat Lennox Lewis in a professional bout?","answers":["Frank Bruno","Oliver McCall","Alex Brush","Mike Tyson"],"correct":1,"source":"tta","difficulty":3},
 {"id":"1u99w8dfcr0","cat":"sports","text":"In which sport might you encounter the Cyclops system?","answers":["Tennis","Soccer","Badminton","Volleyball"],"correct":0,"source":"tta","difficulty":2},
-{"id":"26wswpb5vzr","cat":"sports","text":"What is the 'perfect score' in a game of Ten Pin Bowling?","answers":["300","330","240","200"],"correct":0,"source":"tta","difficulty":2}
+{"id":"26wswpb5vzr","cat":"sports","text":"What is the 'perfect score' in a game of Ten Pin Bowling?","answers":["300","330","240","200"],"correct":0,"source":"tta","difficulty":2},
+{"id":"xvkwubydd1","cat":"sports","text":"Which football club plays home games at London Stadium?","answers":["Nea Salamis Famagusta FC","SV Werder Bremen","Valencia CF","West Ham United F.C."],"correct":3,"source":"wikidata","difficulty":1}
 ]
