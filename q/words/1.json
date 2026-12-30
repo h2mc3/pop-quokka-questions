@@ -163,5 +163,8 @@
 {"id":"1r6tit1helh","cat":"words","text":"What language do the locals speak in Bogota?","answers":["English","Italian","Bengali","Spanish"],"correct":3,"source":"tta","difficulty":2},
 {"id":"1gnk6jnvl77","cat":"words","text":"Which European capital's name comes from the Irish for 'black pool'?","answers":["Oslo","Budapest","Lisbon","Dublin"],"correct":3,"source":"tta","difficulty":3},
 {"id":"271uj0kqxrz","cat":"words","text":"Which country's name means \"land of the free\"?","answers":["Vietnam","Thailand","Cambodia","Laos"],"correct":1,"source":"tta","difficulty":3},
-{"id":"ftwjd6e8dx","cat":"words","text":"What US city's name means 'straits' or 'channel'?","answers":["New York","Boston","Detroit","Los Angeles"],"correct":2,"source":"tta","difficulty":2}
+{"id":"ftwjd6e8dx","cat":"words","text":"What US city's name means 'straits' or 'channel'?","answers":["New York","Boston","Detroit","Los Angeles"],"correct":2,"source":"tta","difficulty":2},
+{"id":"v4s5e8h57d","cat":"words","text":"What does El Salvador mean?","answers":["The Superior","The Good","The Sacred","The Savior"],"correct":3,"source":"tta","difficulty":2},
+{"id":"18wffbplhmc","cat":"words","text":"What is the Spanish word for 'shoe'?","answers":["calcetín","sandalia","bota","zapato"],"correct":3,"source":"tta","difficulty":1},
+{"id":"1dh62gw8jya","cat":"words","text":"What metal corresponds to the Spanish term \"plata\"?","answers":["Iron","Silver","Gold","Copper"],"correct":1,"source":"tta","difficulty":3}
 ]

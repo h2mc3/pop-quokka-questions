@@ -84,5 +84,7 @@
 {"id":"1l3vydx4pke","cat":"motors","text":"Who won the 2010 Abu Dhabi Grand Prix in Formula 1?","answers":["Fernando Alonso","Sebastian Vettel","Lewis Hamilton","Mark Webber"],"correct":1,"source":"f1","difficulty":3,"fact":"They were driving for Red Bull."},
 {"id":"11sgoeshyaw","cat":"motors","text":"In 2014, over 6 million General Motors vehicles were recalled due to what critical flaw?","answers":["Breaking fuel lines","Malfunctioning gas pedal","Faulty brake pads","Faulty ignition switch"],"correct":3,"source":"opentdb","difficulty":3},
 {"id":"d4v7gcel7c","cat":"motors","text":"The snowmobile was invented by Canadian Joseph-Armand Bombardier in 1937.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
-{"id":"nt5a204vm1","cat":"motors","text":"Which of the following vehicles from Ford is named after a WW2 Fighter Plane?","answers":["Galaxy","Mustang","Ranger","Explorer"],"correct":1,"source":"opentdb","difficulty":1}
+{"id":"nt5a204vm1","cat":"motors","text":"Which of the following vehicles from Ford is named after a WW2 Fighter Plane?","answers":["Galaxy","Mustang","Ranger","Explorer"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"19sdbf1vxv6","cat":"motors","text":"Which car manufacturer offered the Torino and the Tempo?","answers":["Ford","Honda","Toyota","Chevrolet"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1kkpxi6gx8m","cat":"motors","text":"Which of these is a model of car made by Renault?","answers":["Focus","Model S","Accord","Espace"],"correct":3,"source":"tta","difficulty":2}
 ]

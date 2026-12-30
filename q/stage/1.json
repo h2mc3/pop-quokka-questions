@@ -34,5 +34,8 @@
 {"id":"1pi6bzfgbyx","cat":"stage","text":"Which member of the Rolling Stones married Mandy Smith in 1989?","answers":["Brian Jones","Mick Jagger","Keith Richards","Bill Wyman"],"correct":3,"source":"tta","difficulty":3},
 {"id":"3jowmdk7ja","cat":"stage","text":"Which famous musical features the song 'I Feel Pretty'?","answers":["The Sound of Music","West Side Story","Grease","Oklahoma!"],"correct":1,"source":"tta","difficulty":3},
 {"id":"1j72cxo2ndd","cat":"stage","text":"Which author wrote 'Endgame'?","answers":["Nikolai Gogol","Samuel Beckett","Jonathan Swift","Oscar Wilde"],"correct":1,"source":"tta","difficulty":3},
-{"id":"9mbv1wq2pp","cat":"stage","text":"Which Oscar-winning actress is the mother of actress Kate Hudson?","answers":["Cher","Sally Field","Goldie Hawn","Diane Keaton"],"correct":2,"source":"tta","difficulty":2}
+{"id":"9mbv1wq2pp","cat":"stage","text":"Which Oscar-winning actress is the mother of actress Kate Hudson?","answers":["Cher","Sally Field","Goldie Hawn","Diane Keaton"],"correct":2,"source":"tta","difficulty":2},
+{"id":"2f8w0ea5tly","cat":"stage","text":"Which song from a musical begins with the lyrics: \"Theodosia writes me a letter every day...\"?","answers":["\"I Dreamed a Dream\" - Les Misérables","\"Wait for It\" - Hamilton","\"Defying Gravity\" - Wicked","\"Edelweiss\" - The Sound of Music"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1y1dmgtyi4g","cat":"stage","text":"In which musical did Rowan Atkinson play the role of Fagin on the London stage?","answers":["The Phantom of the Opera","Matilda","Oliver!","Les Misérables"],"correct":2,"source":"tta","difficulty":3},
+{"id":"ghgtwb2b3g","cat":"stage","text":"Which conjunction follows 'fa' in the lyric of a song from 'The Sound of Music'?","answers":["Mi","So","La","Do"],"correct":1,"source":"tta","difficulty":2}
 ]

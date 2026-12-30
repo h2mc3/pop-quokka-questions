@@ -27,5 +27,7 @@
 {"id":"277l4nq7gjw","cat":"brands","text":"Where was Budweiser first brewed?","answers":["St. Louis","Prague","Munich","New Orleans"],"correct":0,"source":"tta","difficulty":3},
 {"id":"ov1v9lpv5d","cat":"brands","text":"Which fondant-filled chocolate egg from Cadbury is sold in the UK only between New Year and Easter?","answers":["Mini Eggs","Creme Egg","Caramel egg","Flake egg"],"correct":1,"source":"tta","difficulty":1},
 {"id":"5u6vry8cdv","cat":"brands","text":"Which shipbuilding company constructed the Titanic?","answers":["John Brown & Company","Harland & Wolff","Vickers","Cammell Laird"],"correct":1,"source":"tta","difficulty":3},
-{"id":"12re6hfe2f9","cat":"brands","text":"In 1610, what firm shipped tea to Europe for the first time?","answers":["British East India Company","Portuguese East India Company","Dutch East India Company","French East India Company"],"correct":2,"source":"tta","difficulty":2}
+{"id":"12re6hfe2f9","cat":"brands","text":"In 1610, what firm shipped tea to Europe for the first time?","answers":["British East India Company","Portuguese East India Company","Dutch East India Company","French East India Company"],"correct":2,"source":"tta","difficulty":2},
+{"id":"hg3guuxnj2","cat":"brands","text":"Which company, with a name formed by contracting the Danish words for 'play well', was founded by carpenter Ole Kirk Christiansen in 1932?","answers":["Playmobil","Mattel","Lego","Nintendo"],"correct":2,"source":"tta","difficulty":2},
+{"id":"16762ir4odv","cat":"brands","text":"What is the term for a business that has the exclusive right to supply a good or service in a given area?","answers":["Oligopoly","Price Discrimination","Price Fixing","Monopoly"],"correct":3,"source":"tta","difficulty":2}
 ]

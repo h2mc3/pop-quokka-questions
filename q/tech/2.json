@@ -1,4 +1,9 @@
 [
 {"id":"1z653ydjpe0","cat":"tech","text":"When was the first MRI scan of a human being?","answers":["2003","1977","1954","1990"],"correct":1,"source":"tta","difficulty":3},
-{"id":"4fzsx86jxi","cat":"tech","text":"In which year was the first commercial jet flight?","answers":["1928","1952","1944","1936"],"correct":1,"source":"tta","difficulty":3}
+{"id":"4fzsx86jxi","cat":"tech","text":"In which year was the first commercial jet flight?","answers":["1928","1952","1944","1936"],"correct":1,"source":"tta","difficulty":3},
+{"id":"27gt0kfv4lt","cat":"tech","text":"Which Nintendo handheld console hosted the first Pokémon games in 1996?","answers":["Game Boy","Nintendo DS","Game Boy Advance","Sega Game Gear"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1ayd1mr1cui","cat":"tech","text":"What is used by submarines to observe the surface from a concealed position?","answers":["Episcope","Stroboscope","Periscope","Stethoscope"],"correct":2,"source":"tta","difficulty":1},
+{"id":"myigjhs1sv","cat":"tech","text":"Which programming language was developed by Sun Microsystems in 1995?","answers":["Python","Solaris OS","C++","Java"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"16ibf6gb6xe","cat":"tech","text":"The programming language \"Python\" is based off a modified version of \"JavaScript\".","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"13y3frpo9jo","cat":"tech","text":"What is the name of Layer 7 of the OSI model?","answers":["Application","Session","Network","Present"],"correct":0,"source":"opentdb","difficulty":1}
 ]

@@ -43,5 +43,19 @@
 {"id":"oy0sxkgzud","cat":"tv","text":"Adam Scott and Britt Lower star in which 2022 TV dark comedy?","answers":["Severance","Shantaram","The Queens Gambit","Slow Horses"],"correct":0,"source":"tta","difficulty":3},
 {"id":"hzn930ye8f","cat":"tv","text":"Which eighties sitcom featured Tom Hanks in drag on a regular basis?","answers":["Cheers","Taxi","Bosom Buddies","Happy Days"],"correct":2,"source":"tta","difficulty":3},
 {"id":"20j8wr98bl5","cat":"tv","text":"Which long running sci-fi program was first aired in November 1963?","answers":["Dr Who","The Twilight Zone","Star Trek","Battlestar Galactica"],"correct":0,"source":"tta","difficulty":2},
-{"id":"1umbojjfwgw","cat":"tv","text":"Which channel or service first aired “10 Things I Hate About You”?","answers":["Freeform","Syndication","Channel 4","Paramount+ with Showtime"],"correct":0,"source":"tvmaze","difficulty":3}
+{"id":"1umbojjfwgw","cat":"tv","text":"Which channel or service first aired “10 Things I Hate About You”?","answers":["Freeform","Syndication","Channel 4","Paramount+ with Showtime"],"correct":0,"source":"tvmaze","difficulty":3},
+{"id":"d6k4479ges","cat":"tv","text":"Which channel or service first aired “Bates Motel”?","answers":["Comedy Central","A&E","TNT","Channel 4"],"correct":1,"source":"tvmaze","difficulty":3},
+{"id":"7syfzk2nea","cat":"tv","text":"In which year did the show 'Friends' first air?","answers":["1984","1999","1994","1989"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1ll8ol7xzry","cat":"tv","text":"In what year did “The Tonight Show with Jay Leno” first air?","answers":["1992","2001","1995","2005"],"correct":0,"source":"tvmaze","difficulty":2},
+{"id":"5tdjr6gafr","cat":"tv","text":"In what year did “Melrose Place” first air?","answers":["1995","1992","1991","1979"],"correct":1,"source":"tvmaze","difficulty":2},
+{"id":"jostatcg10","cat":"tv","text":"Which actor has had roles in both Brooklyn Nine-Nine and Terminator Salvation?","answers":["Hugo Weaving","Richard Harris","Terry Crews","Anthony Quinn"],"correct":2,"source":"tta","difficulty":3},
+{"id":"13sgmzpnbon","cat":"tv","text":"Which channel or service first aired “Little People, Big World”?","answers":["TLC","IFC","CBC","Cinemax"],"correct":0,"source":"tvmaze","difficulty":3},
+{"id":"1x58ol1hcdp","cat":"tv","text":"Which 2004-2009 TV series features the robotic Cylons attempting to exterminate humanity?","answers":["Stargate SG-1","Firefly","Star Trek: Voyager","Battlestar Galactica"],"correct":3,"source":"tta","difficulty":3},
+{"id":"aorp2lea11","cat":"tv","text":"On which TV series did Alyson Hannigan play a geek-turned-witch?","answers":["Supernatural","Buffy the Vampire Slayer","Sabrina, the Teenage Witch","Charmed"],"correct":1,"source":"tta","difficulty":3},
+{"id":"23c0b2iwsti","cat":"tv","text":"Which Hollywood actor has featured in TV shows including The Sopranos and Boardwalk Empire?","answers":["Christopher Lee","Steve Buscemi","Arnold Schwarzenegger","Anthony Hopkins"],"correct":1,"source":"tta","difficulty":2},
+{"id":"2c5nc854moy","cat":"tv","text":"In what year did “The Astronaut Wives Club” first air?","answers":["2015","2009","2013","2010"],"correct":0,"source":"tvmaze","difficulty":2},
+{"id":"mnjt4gwklk","cat":"tv","text":"In what year did “The West Wing” first air?","answers":["1998","1999","2001","2003"],"correct":1,"source":"tvmaze","difficulty":2},
+{"id":"mdji25zkw3","cat":"tv","text":"Which actor played Lex Luthor in 'Superman Returns' and Frank Underwood in the US 'House of Cards'?","answers":["John Turturro","Russell Crowe","Jean-Claude Van Damme","Kevin Spacey"],"correct":3,"source":"tta","difficulty":2},
+{"id":"1rns8b1b94m","cat":"tv","text":"In what year did “Life on Mars” first air?","answers":["2003","2004","2008","2005"],"correct":2,"source":"tvmaze","difficulty":2},
+{"id":"227zuwjwdqt","cat":"tv","text":"Which channel or service first aired “So You Think You Can Dance”?","answers":["Oxygen True Crime","Animal Planet","FOX","Sky Showcase"],"correct":2,"source":"tvmaze","difficulty":3}
 ]
