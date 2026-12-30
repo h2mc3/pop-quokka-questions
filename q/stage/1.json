@@ -1,0 +1,11 @@
+[
+{"id":"1kb47tlwgjr","cat":"stage","text":"Which TV chef wrote an autobiography titled \"Humble Pie\"?","answers":["Jamie Oliver","Antony Worrall Thompson","Gordon Ramsay","Ainsley Harriott"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"19snymp0enq","cat":"stage","text":"In what year did \"Bob Ross\" die?","answers":["1997","1995","1986","1989"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"1ln9h7ltfzi","cat":"stage","text":"Named after a character he played in a 1969 film, what is the name of the ski resort in Utah that Robert Redford bought in 1968?","answers":["Sundance","Booker","Turner","Woodward"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"2eo57xovud6","cat":"stage","text":"Which musician was the partner of performance artist Laurie Anderson for 21 years?","answers":["Bob Dylan","Jimi Hendrix","Lou Reed","David Bowie"],"correct":2,"source":"tta","difficulty":2},
+{"id":"227e8dqtwvi","cat":"stage","text":"What was Elvis Presley's wife's name?","answers":["Glady","Priscilla","Francesca","Lisa Marie"],"correct":1,"source":"tta","difficulty":1},
+{"id":"kumb4zphsb","cat":"stage","text":"Which of the following characters does not appear in Shakespeare's 'A Midsummer Night's Dream'?","answers":["Brutus","Hermia","Oberon","Puck"],"correct":0,"source":"tta","difficulty":3},
+{"id":"ir5fzlyo4y","cat":"stage","text":"From the musical \"Annie Get Your Gun\", what was Ethel Merman's signature song about life on the stage?","answers":["\"All That Jazz\"","\"I Got Rhythm\"","\"There's No Business Like Show Business\"","\"Defying Gravity\""],"correct":2,"source":"tta","difficulty":2},
+{"id":"b0ss5bbf0p","cat":"stage","text":"Which Broadway musical includes characters named Kenickie, Frenchie, and Betty Rizzo?","answers":["Chicago","Cats","Grease","Les Misérables"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1d9jceb9nxa","cat":"stage","text":"In the 1961 musical, 'West Side Story', which two characters lead the warring gangs in New York City?","answers":["Doc and Officer Krupke","Anita and Chino","Tony and Maria","Riff and Bernardo"],"correct":3,"source":"tta","difficulty":1}
+]

@@ -175,5 +175,6 @@
 {"id":"22wy3k3bk3d","cat":"myth","text":"Which Roman god of doorways and passages is the two headed deity from which we get the name of one of our months?","answers":["Janus","Jupiter","Mars","Neptune"],"correct":0,"source":"tta","difficulty":2},
 {"id":"h1lnfu17qu","cat":"myth","text":"In Greek mythology, which god did Marsyas challenges to a music contest?","answers":["Poseidon","Zeus","Apollo","Ares"],"correct":2,"source":"tta","difficulty":3},
 {"id":"itlmb8khvv","cat":"myth","text":"In Greek mythology, what kind of monster is an offspring of a woman and a bull?","answers":["The centaur","The minotaur","The chimera","The gorgon"],"correct":1,"source":"tta","difficulty":3},
-{"id":"2fri4rsvp3n","cat":"myth","text":"Which Ancient Greek mythological creature was a winged horse?","answers":["Pegasus","Centaur","Gorgon","Griffin"],"correct":0,"source":"tta","difficulty":1}
+{"id":"2fri4rsvp3n","cat":"myth","text":"Which Ancient Greek mythological creature was a winged horse?","answers":["Pegasus","Centaur","Gorgon","Griffin"],"correct":0,"source":"tta","difficulty":1},
+{"id":"19b8m6gb7ch","cat":"myth","text":"What is the name of the Aztec god of death?","answers":["Huitzilopochtli","Mictlantecuhtli","Tlaloc","Quetzalcoatl"],"correct":1,"source":"tta","difficulty":3}
 ]

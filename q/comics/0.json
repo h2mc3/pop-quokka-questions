@@ -155,5 +155,20 @@
 {"id":"szrh95jz0n","cat":"comics","text":"This Marvel superhero is often called \"The man without fear\".","answers":["Daredevil","Thor","Wolverine","Hulk"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"1jfwcu5jj3p","cat":"comics","text":"When was the Garfield comic first published?","answers":["1973","1988","1982","1978"],"correct":3,"source":"opentdb","difficulty":3},
 {"id":"21ewphgt4xu","cat":"comics","text":"Which planet did Superman come from?","answers":["Avalon","Krypton","Starhaven","Xolnar"],"correct":1,"source":"opentdb","difficulty":1},
-{"id":"nd0j8c79qx","cat":"comics","text":"Who was the inspiration for Cuthbert Calculus in the Tintin series?","answers":["J. Cecil Maby","Will Morris","Jacques Piccard","Auguste Picard"],"correct":3,"source":"opentdb","difficulty":2}
+{"id":"nd0j8c79qx","cat":"comics","text":"Who was the inspiration for Cuthbert Calculus in the Tintin series?","answers":["J. Cecil Maby","Will Morris","Jacques Piccard","Auguste Picard"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"88ohvjthue","cat":"comics","text":"Which author wrote 'The Sandman'?","answers":["Douglas Adams","H. P. Lovecraft","Stephen King","Neil Gaiman"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1o39qjlo897","cat":"comics","text":"Which actor plays the role of Bucky Barnes in the Marvel Cinematic Universe?","answers":["Jeff Goldblum","Sebastian Stan","Stellan Skarsgård","John Slattery"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1ckast263e3","cat":"comics","text":"Which actress has starred in both Batman v Superman: Dawn of Justice and American Hustle?","answers":["Emma Thompson","Amy Adams","Kirsten Dunst","Penélope Cruz"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1ql0x3o16wg","cat":"comics","text":"Barry Allen, the Flash, protects which fictional city in DC Comics?","answers":["Central City","Gotham City","Metropolis","Star City"],"correct":0,"source":"tta","difficulty":2},
+{"id":"125x3h8nl91","cat":"comics","text":"Which actor played the role of Lucius Fox in Christopher Nolan's Batman trilogy?","answers":["Liam Neeson","Arnold Schwarzenegger","Christopher Lee","Morgan Freeman"],"correct":3,"source":"tta","difficulty":2},
+{"id":"2ca38yf62s8","cat":"comics","text":"Which fictional metal is Captain America's shield made from?","answers":["Adamantium","Vibranium","Uru","Mithril"],"correct":1,"source":"tta","difficulty":2},
+{"id":"mw3ka9zvvm","cat":"comics","text":"The role of Shuri in the Marvel Cinematic Universe is played by which actor?","answers":["Zendaya","Letitia Wright","Marisa Tomei","Karen Gillan"],"correct":1,"source":"tta","difficulty":3},
+{"id":"csbc8r9hu8","cat":"comics","text":"In which year was Monsters, Inc. first released in the cinema?","answers":["1992","1998","2001","1995"],"correct":2,"source":"tta","difficulty":3},
+{"id":"13b9ca6p2va","cat":"comics","text":"In which year was Beauty and the Beast released?","answers":["1991","1983","1995","1987"],"correct":0,"source":"tta","difficulty":3},
+{"id":"ac83crv075","cat":"comics","text":"Jake Gyllenhaal plays the role of which character in the Marvel Cinematic Universe?","answers":["James \"Rhodey\" Rhodes","Quentin Beck","Dr. Hank Pym","Obadiah Stane"],"correct":1,"source":"tta","difficulty":3},
+{"id":"19a86741r9d","cat":"comics","text":"What is the name of the villain in the Disney film The Hunchback of Notre Dame?","answers":["Hades","Gaston","Frollo","Jafar"],"correct":2,"source":"tta","difficulty":2},
+{"id":"kfu345k5zc","cat":"comics","text":"What is the name of the villain in Aladdin?","answers":["Ursula","Jafar","Maleficent","Hades"],"correct":1,"source":"tta","difficulty":2},
+{"id":"mdoxe12009","cat":"comics","text":"Which actor plays the role of Nick Fury in the Marvel Cinematic Universe?","answers":["Paul Rudd","Samuel L. Jackson","Tom Hiddleston","Clark Gregg"],"correct":1,"source":"tta","difficulty":1},
+{"id":"t0p4xbgbjb","cat":"comics","text":"In the Marvel Cinematic Universe, which character is played by Gwyneth Paltrow?","answers":["Eitri","Valkyrie","Pepper Potts","Wanda Maximoff"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1wpuimn82n","cat":"comics","text":"What is the name of the villain in Pinocchio?","answers":["Maleficent","Stromboli","The Evil Queen","Ursula"],"correct":1,"source":"tta","difficulty":2}
 ]

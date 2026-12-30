@@ -1,0 +1,5 @@
+[
+{"id":"1d5a7pvf8rd","cat":"pokemon","text":"What type is Nosepass?","answers":["Grass","Rock","Psychic","Ghost"],"correct":1,"source":"pokeapi","difficulty":2},
+{"id":"202dua32xno","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Meditite","Volbeat","Shedinja","Makuhita"],"correct":3,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/296.png","fact":"Makuhita is Fighting type."},
+{"id":"ebvmxiyqq3","cat":"pokemon","text":"What type is Makuhita?","answers":["Fighting","Poison","Fairy","Ghost"],"correct":0,"source":"pokeapi","difficulty":2}
+]

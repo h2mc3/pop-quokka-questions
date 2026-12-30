@@ -182,5 +182,17 @@
 {"id":"2bt7qq1kb44","cat":"brands","text":"What company produces a topical ointment called VapoRub to help with coughs?","answers":["Pfizer","Bayer","Johnson & Johnson","Vicks"],"correct":3,"source":"tta","difficulty":2},
 {"id":"66tkhaqu5v","cat":"brands","text":"'Think big' is a slogan associated with which technology brand?","answers":["IMAX","Motorola","Sony","Nokia"],"correct":0,"source":"tta","difficulty":2},
 {"id":"5637g0raef","cat":"brands","text":"Which animal would you associate with the Japan Airlines logo?","answers":["Crane","Crocodile","Butterfly","Moose"],"correct":0,"source":"tta","difficulty":2},
-{"id":"6rybvitcqv","cat":"brands","text":"The rise in what figure is the best measure of an economy's overall health?","answers":["GDP","Inflation Rate","Unemployment Rate","Exchange Rate"],"correct":0,"source":"tta","difficulty":2}
+{"id":"6rybvitcqv","cat":"brands","text":"The rise in what figure is the best measure of an economy's overall health?","answers":["GDP","Inflation Rate","Unemployment Rate","Exchange Rate"],"correct":0,"source":"tta","difficulty":2},
+{"id":"26te2hhl6u0","cat":"brands","text":"Which rapper launched their \"Sean John\" fashion line in 1998?","answers":["P. Diddy","Snoop Dogg","Jay Z","Kanye West"],"correct":0,"source":"tta","difficulty":3},
+{"id":"2aryfmm4hsf","cat":"brands","text":"What is the brand name under which Boston lawyer Marcus Urann marketed cranberry sauce in 1912?","answers":["Minute Maid","Land o' Lakes","Florida's Natural","Ocean Spray"],"correct":3,"source":"tta","difficulty":2},
+{"id":"vzqmy0jfjk","cat":"brands","text":"Which longtime Kellogg's mascot is now promoting chocolate and cinnamon versions of his favorite flakes?","answers":["Count Chocula","Tony the Tiger","Toucan Sam","Snap, Crackle, and Pop"],"correct":1,"source":"tta","difficulty":2},
+{"id":"xhmpdgjnwn","cat":"brands","text":"Which fast food is known for a menu that mainly contains fried chicken?","answers":["Burger King","Wendy's","McDonald's","KFC"],"correct":3,"source":"tta","difficulty":1},
+{"id":"1rj96ppv43n","cat":"brands","text":"Which Italian hazelnut chocolate candy is sold in a gold foil wrapper?","answers":["Toblerone","Lindor","Mon Chéri","Ferrero Rocher"],"correct":3,"source":"tta","difficulty":2},
+{"id":"2e536g1nsdr","cat":"brands","text":"Which Italian confectionery company makes Tic Tac mints?","answers":["Haribo","Perugina","Lindt","Ferrero"],"correct":3,"source":"tta","difficulty":2},
+{"id":"qd8085i4gs","cat":"brands","text":"Which sportswear company uses three stripes as its logo?","answers":["Adidas","Puma","Nike","Reebok"],"correct":0,"source":"tta","difficulty":1},
+{"id":"21zyrmur3iw","cat":"brands","text":"If you're killing a goomba, what game are you playing?","answers":["Zelda","Halo","Call of Duty","Super Mario Bros."],"correct":3,"source":"tta","difficulty":3},
+{"id":"c74du8bxf6","cat":"brands","text":"Which brand is known for its two-strap cork-footbed sandals?","answers":["Nike","Adidas","Birkenstock","Puma"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1howodbfkb9","cat":"brands","text":"What company made the first color arcade game?","answers":["Sony","Atari","Sega","Nintendo"],"correct":1,"source":"tta","difficulty":3},
+{"id":"6jaqhxwwxf","cat":"brands","text":"Which London insurance market began life in a coffee house?","answers":["Bank of England","London Stock Exchange","Lloyd's of London","Barings Bank"],"correct":2,"source":"tta","difficulty":3},
+{"id":"1c5wox5mw81","cat":"brands","text":"Which U.S. state has the largest sub-national economy in the world?","answers":["California","Florida","New York","Texas"],"correct":0,"source":"tta","difficulty":2}
 ]
