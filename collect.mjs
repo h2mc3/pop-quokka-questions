@@ -33,6 +33,18 @@ var NAMED = {
 	quot: "\"",
 	apos: "'",
 	nbsp: " ",
+	ograve: "ò",
+	agrave: "à",
+	igrave: "ì",
+	ugrave: "ù",
+	euml: "ë",
+	iuml: "ï",
+	icirc: "î",
+	ucirc: "û",
+	Aring: "Å",
+	Oslash: "Ø",
+	aelig: "æ",
+	szlig: "ß",
 	eacute: "é",
 	egrave: "è",
 	ouml: "ö",
@@ -779,7 +791,7 @@ var wikidata = {
 	gap: 12e3,
 	cats: [...new Set(TOPICS.map((t) => t.cat))],
 	async get(want) {
-		const cat = want.find((c) => this.cats.includes(c)) ?? pick(this.cats);
+		const cat = pick(want.filter((c) => this.cats.includes(c)).slice(0, 12)) ?? pick(this.cats);
 		const t = pick(TOPICS.filter((x) => x.cat === cat)), rows = await rowsFor(t);
 		return rows.length < 6 ? [] : askFrom(t, rows);
 	}
@@ -832,14 +844,14 @@ function fromMostRead(list) {
 		x: a.extract ?? "",
 		img: a.thumbnail?.source
 	})).filter((a) => a.t && a.d && a.d.length > 12 && !/–\s?20\d\d\)/.test(a.d) && !/^(Deaths in|List of|Wikipedia|Main Page|Special|\d{4})/.test(a.t) && !GRIM.test(a.t + a.d + a.x) && !/disambiguation|topics referred/i.test(a.d));
-	const type = (d) => /(actor|actress|singer|rapper|musician|politician|footballer|player|businessm|born)/.test(d) ? "p" : /(film|series|television|season)/.test(d) ? "s" : "o";
-	return ok.filter((a) => !a.t.toLowerCase().split(/[^\p{L}]+/u).some((w) => w.length > 3 && a.d.toLowerCase().includes(w))).map((a) => {
+	const type = (d) => /\((born|\d{4}[–-]\d{4}\))|(actor|actress|singer|rapper|musician|politician|footballer|player|businessm|born)/.test(d) ? "p" : /(film|series|television|season)/.test(d) ? "s" : "o";
+	return ok.filter((a) => ok.filter((o) => type(o.d) === type(a.d)).length > 3 && !a.t.toLowerCase().split(/[^\p{L}]+/u).some((w) => w.length > 3 && a.d.toLowerCase().includes(w))).map((a) => {
 		const like = ok.filter((o) => type(o.d) === type(a.d) && o.d !== a.d);
 		return {
 			cat: "news",
 			text: `Lots of people are looking this up. Who or what is it? “${cap(a.d)}”`,
 			correct: a.t,
-			wrong: others([a, ...like.length >= 3 ? like : ok.filter((o) => o.d !== a.d)], a, (o) => o.t),
+			wrong: others([a, ...like], a, (o) => o.t),
 			fact: a.x.split(/(?<=[a-z)]\.)\s/)[0],
 			difficulty: 2
 		};
@@ -977,7 +989,7 @@ var food = (id, name, host, key) => ({
 			});
 			const area = m.strArea;
 			if (area && !(area in CUISINE) && !n.includes(area)) {
-				const word = adj.includes(area) || /(ish|ese|an|ch)$/.test(area) && !/(Japan|Sudan|Pakistan|Iran|Oman|Jordan)$/.test(area);
+				const word = adj.includes(area) || /(ish|ese|an|ch|Filipino|Greek|Thai|Dutch)$/.test(area) && !/(Japan|Sudan|Pakistan|Iran|Oman|Jordan)$/.test(area);
 				out.push({
 					cat: "food",
 					text: word ? `${n} belongs to which cuisine?` : `Which country is the dish ${n} from?`,
@@ -1200,7 +1212,7 @@ var artic = {
 	gap: 25e3,
 	cats: ["art"],
 	async get() {
-		const rows = ((await getJson(`https://api.artic.edu/api/v1/artworks/search?query[term][is_public_domain]=true&fields=title,artist_title,image_id,date_display,artwork_type_title&limit=60&page=${1 + rand(12)}`)).data ?? []).filter((a) => a.image_id && a.artist_title);
+		const rows = ((await getJson(`https://api.artic.edu/api/v1/artworks/search?query[term][is_public_domain]=true&fields=title,artist_title,image_id,date_display,artwork_type_title&limit=60&page=${1 + rand(12)}`)).data ?? []).filter((a) => a.image_id && a.artist_title?.includes(" "));
 		return rows.slice(0, 16).map((a) => ({
 			cat: "art",
 			text: "Who made this artwork?",
@@ -1270,7 +1282,9 @@ var media = [
 		gap: 2e4,
 		cats: ["words"],
 		async get() {
-			return (await Promise.allSettled(sample(WORDS, 6).map((w) => getJson(`https://api.dictionaryapi.dev/api/v2/entries/en/${w}`)))).flatMap((r) => r.status === "fulfilled" && r.value[0] ? [r.value[0]] : []).flatMap((e) => {
+			const all = await Promise.allSettled(sample(WORDS, 6).map((w) => getJson(`https://api.dictionaryapi.dev/api/v2/entries/en/${w}`))), got = all.flatMap((r) => r.status === "fulfilled" && r.value[0] ? [r.value[0]] : []);
+			if (!got.length) throw all[0].reason ?? /* @__PURE__ */ new Error("no entries");
+			return got.flatMap((e) => {
 				const def = (e.meanings?.[0])?.definitions?.[0]?.definition;
 				if (!def || def.length > 150 || def.toLowerCase().includes(e.word.slice(0, 5))) return [];
 				return [{
@@ -1364,6 +1378,33 @@ var ALL_CATS = Object.keys({
 // src/questions/shared.ts
 /** Day 0 of the daily challenge */
 var DAY_ONE = Date.UTC(2026, 11, 30) / 864e5;
+// collector/fit.ts
+var CRUDE = /\b(porn\w*|fuck\w*|brainfuck|\w*shit|bitch\w*|nipples?|orgasms?|sluts?|slutty|whores?|blow ?jobs?|raped?|hentai|penis|boobs?|cunt|sexual\w*|genitals?|venereology|orgy)\b/i;
+/** The last word on what gets in, whatever the source. Also applied to what is already there, so a new rule cleans up behind itself. */
+function fit(q) {
+	if (CRUDE.test([
+		q.text,
+		...q.answers,
+		q.fact ?? ""
+	].join(" "))) return false;
+	if (q.source === "artic" && q.answers.some((a) => !a.includes(" "))) return false;
+	if (q.source === "mealdb" && /^Which country is the dish/.test(q.text) && [
+		"Filipino",
+		"Argentine",
+		"Emirati",
+		"Kiwi",
+		"Greek",
+		"Thai",
+		"Dutch"
+	].includes(q.answers[q.correct])) return false;
+	const goes = q.text.match(/^Which of these goes into an? (.+)\?$/);
+	if (goes) {
+		const n = goes[1].toLowerCase();
+		if (q.answers[q.correct].toLowerCase().split(/[^\p{L}]+/u).some((w) => w.length > 3 && n.includes(w.replace(/e?s$/, "")))) return false;
+	}
+	if (q.source === "trending" && /\((born|\d{4}[–-]\d{4}\))/.test(q.text)) return q.answers.every((a) => !/\d|\b(film|series|season|game|album|life of|Part|Doctor Doom)\b/i.test(a));
+	return true;
+}
 // collector/store.ts
 /** Files kept per category; past this the oldest make way. News goes stale quickly, so it keeps few. */
 var FILES = (c) => c === "news" ? 4 : 30;
@@ -1378,6 +1419,7 @@ var Store = class {
 	keys = /* @__PURE__ */ new Set();
 	touched = /* @__PURE__ */ new Set();
 	added = 0;
+	removed = 0;
 	constructor(dir) {
 		this.dir = dir;
 		const f = path.join(dir, "index.json");
@@ -1394,7 +1436,13 @@ var Store = class {
 		for (const c of ALL_CATS) {
 			const x = this.index.cats[c];
 			if (x) for (let n = x.from; n <= x.to; n++) {
-				const l = this.read(`q/${c}/${n}.json`);
+				const was = this.read(`q/${c}/${n}.json`), l = was.filter(fit);
+				was.forEach((q) => this.know(q));
+				if (l.length < was.length) {
+					x.n -= was.length - l.length;
+					this.removed += was.length - l.length;
+					this.write(`q/${c}/${n}.json`, lines(l));
+				}
 				l.forEach((q) => this.know(q));
 				if (n === x.to) this.last.set(c, l);
 			}
@@ -1427,7 +1475,7 @@ var Store = class {
 	add(list) {
 		let n = 0;
 		for (const q of list) {
-			if (this.ids.has(q.id) || this.keys.has(key(q))) continue;
+			if (this.ids.has(q.id) || this.keys.has(key(q)) || !fit(q)) continue;
 			this.know(q);
 			const c = this.index.cats[q.cat] ??= {
 				from: 0,
@@ -1471,7 +1519,7 @@ var Store = class {
 	planDays(pool, ahead = 60) {
 		const by = /* @__PURE__ */ new Map(), rest = [];
 		for (const q of shuffle(pool)) {
-			if (this.ids.has(q.id) || this.keys.has(key(q))) continue;
+			if (this.ids.has(q.id) || this.keys.has(key(q)) || !fit(q)) continue;
 			if (q.img?.startsWith("http") || q.audio || q.cat === "news" || q.answers.length !== 4) rest.push(q);
 			else by.set(q.cat, [...by.get(q.cat) ?? [], q]);
 		}
@@ -1518,7 +1566,7 @@ await Promise.all(SOURCES.map(async (s) => {
 	};
 	ran[s.id] = r;
 	let fails = 0, dry = 0, why = "", go = 0;
-	while (Date.now() < end && fails < 3 && dry < 6 && !(s.offline && go++ >= 4)) {
+	while (Date.now() < end && fails < 3 && dry < 15 && !(s.offline && go++ >= 4)) {
 		try {
 			let list = (await s.get(store.want())).map((x) => make(x, s.id)).filter((q) => !!q);
 			if (store.daysAhead < 60) {
@@ -1544,6 +1592,6 @@ await Promise.all(SOURCES.map(async (s) => {
 }));
 for (const q of held.length ? store.planDays(held) : []) ran[q.source].added += store.add([q]);
 store.save(ran);
-console.log(`${store.index.total} questions, daily challenges ready for ${store.daysAhead} days ahead`);
+console.log(`${store.index.total} questions, ${store.removed} removed as unfit, daily challenges ready for ${store.daysAhead} days ahead`);
 process.exit(0);
 export {};
