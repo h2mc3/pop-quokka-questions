@@ -1,142 +1,142 @@
 {
  "v": 1,
- "updated": 1798643741951,
- "total": 14471,
+ "updated": 1798646549958,
+ "total": 17011,
  "cats": {
   "general": {
    "from": 0,
    "to": 3,
-   "n": 602
+   "n": 792
   },
   "history": {
    "from": 0,
-   "to": 3,
-   "n": 744
+   "to": 4,
+   "n": 942
   },
   "science": {
    "from": 0,
-   "to": 1,
-   "n": 393
+   "to": 2,
+   "n": 504
   },
   "space": {
    "from": 0,
    "to": 0,
-   "n": 145
+   "n": 162
   },
   "nature": {
    "from": 0,
    "to": 5,
-   "n": 1048
+   "n": 1166
   },
   "food": {
    "from": 0,
-   "to": 12,
-   "n": 2352
+   "to": 13,
+   "n": 2676
   },
   "film": {
    "from": 0,
    "to": 2,
-   "n": 460
+   "n": 590
   },
   "tv": {
    "from": 0,
    "to": 7,
-   "n": 1432
+   "n": 1578
   },
   "music": {
    "from": 0,
-   "to": 2,
-   "n": 427
+   "to": 3,
+   "n": 688
   },
   "books": {
    "from": 0,
-   "to": 1,
-   "n": 379
+   "to": 2,
+   "n": 571
   },
   "art": {
    "from": 0,
-   "to": 1,
-   "n": 369
+   "to": 2,
+   "n": 491
   },
   "sports": {
    "from": 0,
    "to": 1,
-   "n": 324
+   "n": 378
   },
   "motors": {
    "from": 0,
    "to": 4,
-   "n": 879
+   "n": 985
   },
   "games": {
    "from": 0,
    "to": 1,
-   "n": 283
+   "n": 362
   },
   "anime": {
    "from": 0,
-   "to": 0,
-   "n": 196
+   "to": 1,
+   "n": 206
   },
   "pokemon": {
    "from": 0,
    "to": 6,
-   "n": 1203
+   "n": 1387
   },
   "tech": {
    "from": 0,
    "to": 1,
-   "n": 238
+   "n": 254
   },
   "myth": {
    "from": 0,
    "to": 0,
-   "n": 178
+   "n": 185
   },
   "words": {
    "from": 0,
    "to": 1,
-   "n": 287
+   "n": 315
   },
   "politics": {
    "from": 0,
-   "to": 0,
-   "n": 196
+   "to": 1,
+   "n": 218
   },
   "stage": {
    "from": 0,
    "to": 1,
-   "n": 209
+   "n": 218
   },
   "comics": {
    "from": 0,
    "to": 0,
-   "n": 172
+   "n": 197
   },
   "brands": {
    "from": 0,
-   "to": 0,
-   "n": 196
+   "to": 1,
+   "n": 205
   },
   "geography": {
    "from": 0,
-   "to": 3,
-   "n": 718
+   "to": 4,
+   "n": 825
   },
   "flags": {
    "from": 0,
    "to": 0,
-   "n": 171
+   "n": 180
   },
   "maths": {
    "from": 0,
    "to": 1,
-   "n": 278
+   "n": 316
   },
   "tunes": {
    "from": 0,
    "to": 2,
-   "n": 500
+   "n": 528
   },
   "news": {
    "from": 0,
@@ -150,48 +150,48 @@
    "name": "Pocket Atlas",
    "site": "github.com/mledoze/countries",
    "licence": "ODbL, flags MIT",
-   "count": 523,
-   "last": 1798643741951
+   "count": 573,
+   "last": 1798646549958
   },
   {
    "id": "sums",
    "name": "Number Cruncher",
    "site": "Made by our own script",
    "licence": "Original",
-   "count": 189,
-   "last": 1798643741951
+   "count": 217,
+   "last": 1798646549958
   },
   {
    "id": "opentdb",
    "name": "Open Trivia Database",
    "site": "opentdb.com",
    "licence": "CC BY-SA 4.0",
-   "count": 1483,
-   "last": 1798643741951
+   "count": 2045,
+   "last": 1798646549958
   },
   {
    "id": "tta",
    "name": "The Trivia API",
    "site": "the-trivia-api.com",
    "licence": "CC BY-NC 4.0",
-   "count": 3204,
-   "last": 1798643741951
+   "count": 4096,
+   "last": 1798646549958
   },
   {
    "id": "wikidata",
    "name": "Wikidata",
    "site": "wikidata.org",
    "licence": "CC0",
-   "count": 1434,
-   "last": 1798643741951
+   "count": 1606,
+   "last": 1798646549958
   },
   {
    "id": "otd",
    "name": "Wikipedia: On this day",
    "site": "en.wikipedia.org",
    "licence": "CC BY-SA 4.0",
-   "count": 512,
-   "last": 1798643741951
+   "count": 633,
+   "last": 1798646549958
   },
   {
    "id": "trending",
@@ -199,47 +199,47 @@
    "site": "en.wikipedia.org",
    "licence": "CC BY-SA 4.0",
    "count": 96,
-   "last": 1798643741951
+   "last": 1798646549958
   },
   {
    "id": "pokeapi",
    "name": "PokéAPI",
    "site": "pokeapi.co",
    "licence": "Free API",
-   "count": 1196,
-   "last": 1798643741951
+   "count": 1380,
+   "last": 1798646549958
   },
   {
    "id": "mealdb",
    "name": "TheMealDB",
    "site": "themealdb.com",
    "licence": "Free API",
-   "count": 1356,
-   "last": 1798643741951
+   "count": 1531,
+   "last": 1798646549958
   },
   {
    "id": "cocktaildb",
    "name": "TheCocktailDB",
    "site": "thecocktaildb.com",
    "licence": "Free API",
-   "count": 933,
-   "last": 1798643741951
+   "count": 1018,
+   "last": 1798646549958
   },
   {
    "id": "tvmaze",
    "name": "TVmaze",
    "site": "tvmaze.com",
    "licence": "CC BY-SA 4.0",
-   "count": 1301,
-   "last": 1798643741951
+   "count": 1389,
+   "last": 1798646549958
   },
   {
    "id": "inat",
    "name": "iNaturalist",
    "site": "inaturalist.org",
    "licence": "Photos CC0 or CC BY",
-   "count": 752,
-   "last": 1798643741951
+   "count": 804,
+   "last": 1798646549958
   },
   {
    "id": "jikan",
@@ -254,8 +254,8 @@
    "name": "Jolpica F1",
    "site": "jolpi.ca",
    "licence": "Free API",
-   "count": 714,
-   "last": 1798643741951
+   "count": 817,
+   "last": 1798646549958
   },
   {
    "id": "met",
@@ -271,15 +271,15 @@
    "site": "artic.edu",
    "licence": "CC0",
    "count": 223,
-   "last": 1798643741951
+   "last": 1798646549958
   },
   {
    "id": "itunes",
    "name": "iTunes previews",
    "site": "itunes.apple.com",
    "licence": "Previews courtesy of iTunes",
-   "count": 503,
-   "last": 1798643741951
+   "count": 531,
+   "last": 1798646549958
   },
   {
    "id": "dict",
@@ -300,52 +300,52 @@
  ],
  "latest": [
   {
-   "cat": "food",
-   "source": "mealdb"
+   "cat": "comics",
+   "source": "tta"
   },
   {
-   "cat": "food",
-   "source": "mealdb"
+   "cat": "film",
+   "source": "tta"
   },
   {
-   "cat": "food",
-   "source": "mealdb"
+   "cat": "film",
+   "source": "tta"
   },
   {
-   "cat": "food",
-   "source": "mealdb"
+   "cat": "film",
+   "source": "tta"
   },
   {
-   "cat": "food",
-   "source": "mealdb"
+   "cat": "tv",
+   "source": "tta"
   },
   {
-   "cat": "food",
-   "source": "mealdb"
+   "cat": "nature",
+   "source": "tta"
   },
   {
-   "cat": "food",
-   "source": "mealdb"
+   "cat": "film",
+   "source": "tta"
   },
   {
-   "cat": "food",
-   "source": "mealdb"
+   "cat": "film",
+   "source": "tta"
   },
   {
-   "cat": "food",
-   "source": "cocktaildb"
+   "cat": "stage",
+   "source": "tta"
   },
   {
-   "cat": "food",
-   "source": "cocktaildb"
+   "cat": "film",
+   "source": "tta"
   },
   {
-   "cat": "food",
-   "source": "cocktaildb"
+   "cat": "film",
+   "source": "tta"
   },
   {
-   "cat": "food",
-   "source": "cocktaildb"
+   "cat": "stage",
+   "source": "tta"
   }
  ],
  "log": [
@@ -376,6 +376,10 @@
   [
    1798643741951,
    2829
+  ],
+  [
+   1798646549958,
+   2540
   ]
  ],
  "daily": 217

@@ -176,5 +176,12 @@
 {"id":"h1lnfu17qu","cat":"myth","text":"In Greek mythology, which god did Marsyas challenges to a music contest?","answers":["Poseidon","Zeus","Apollo","Ares"],"correct":2,"source":"tta","difficulty":3},
 {"id":"itlmb8khvv","cat":"myth","text":"In Greek mythology, what kind of monster is an offspring of a woman and a bull?","answers":["The centaur","The minotaur","The chimera","The gorgon"],"correct":1,"source":"tta","difficulty":3},
 {"id":"2fri4rsvp3n","cat":"myth","text":"Which Ancient Greek mythological creature was a winged horse?","answers":["Pegasus","Centaur","Gorgon","Griffin"],"correct":0,"source":"tta","difficulty":1},
-{"id":"19b8m6gb7ch","cat":"myth","text":"What is the name of the Aztec god of death?","answers":["Huitzilopochtli","Mictlantecuhtli","Tlaloc","Quetzalcoatl"],"correct":1,"source":"tta","difficulty":3}
+{"id":"19b8m6gb7ch","cat":"myth","text":"What is the name of the Aztec god of death?","answers":["Huitzilopochtli","Mictlantecuhtli","Tlaloc","Quetzalcoatl"],"correct":1,"source":"tta","difficulty":3},
+{"id":"288n47x1lme","cat":"myth","text":"In Greek mythology, Carina represents the keel, Puppis represents the stern, and Vela represents the sails of which mythological ship captained by Jason?","answers":["The Pequod","The Endeavor","The Titanic","The Argo"],"correct":3,"source":"tta","difficulty":1},
+{"id":"17utlgz4j18","cat":"myth","text":"Which ancient Mesopotamian civilization wrote the 'Hymn to Ninkasi', a poem to the beer goddess?","answers":["The Sumerians","The Hittites","The Babylonians","The Phoenicians"],"correct":0,"source":"tta","difficulty":2},
+{"id":"28b3x0n2lbe","cat":"myth","text":"In Greek mythology, who was doomed to carry the heavens on his shoulders?","answers":["Hercules","Atlas","Cronus","Poseidon"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1s0hvbj4hp","cat":"myth","text":"In Greek mythology, why did Tithonus age and wither, despite being granted eternal life?","answers":["He angered the gods","He was not granted eternal youth","He refused to eat","He became sick"],"correct":1,"source":"tta","difficulty":3},
+{"id":"20jn767uhei","cat":"myth","text":"What is the name of the Aztec rain god?","answers":["Quetzalcoatl","Ehecatl","Huitzilopochtli","Tlaloc"],"correct":3,"source":"tta","difficulty":3},
+{"id":"txxmwnwyds","cat":"myth","text":"Which Aztec deity was the mother of the sun god Huitzilopochtli?","answers":["Tlaloc","Quetzalcoatl","Tezcatlipoca","Coatlicue"],"correct":3,"source":"tta","difficulty":3},
+{"id":"jjge0kn7nl","cat":"myth","text":"Which author wrote 'Kalevala'?","answers":["Aleksandr Solzhenitsyn","Elias Lönnrot","Agatha Christie","Astrid Lindgren"],"correct":1,"source":"tta","difficulty":3}
 ]

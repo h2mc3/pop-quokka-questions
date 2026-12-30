@@ -194,5 +194,9 @@
 {"id":"260mjj8k9la","cat":"anime","text":"In the \"Kagerou Daze\" series, Shintaro Kisaragi is prominently shown with the color red.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":3},
 {"id":"1dj0bue3xo2","cat":"anime","text":"In \"One Piece\", what does \"the Pirate King\" mean to the captain of the Straw Hat Pirates?","answers":["Friendship","Promise","Freedom","Adventure"],"correct":2,"source":"opentdb","difficulty":3},
 {"id":"1btmhx4z5hp","cat":"anime","text":"What song plays in the ending credits of the anime \"Ergo Proxy\"?","answers":["Paranoid Android","Mad World","Sadistic Summer","Bittersweet Symphony"],"correct":0,"source":"opentdb","difficulty":2},
-{"id":"1o26cjq9uvd","cat":"anime","text":"Who is the main heroine of the anime, Full Metal Panic!","answers":["Melissa Mao","Teletha Testarossa","Kaname Chidori","Kyoko Tokiwa"],"correct":2,"source":"opentdb","difficulty":1}
+{"id":"1o26cjq9uvd","cat":"anime","text":"Who is the main heroine of the anime, Full Metal Panic!","answers":["Melissa Mao","Teletha Testarossa","Kaname Chidori","Kyoko Tokiwa"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"26vjpbhaiyv","cat":"anime","text":"In \"The Melancholy of Haruhi Suzumiya\" series, the SOS Brigade club leader is unknowingly treated as a(n) __ by her peers.","answers":["Time Traveler","Esper","Alien","God"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"1i73jlqdm73","cat":"anime","text":"What anime studio was in charge of the hit anime \"Made in Abyss\"?","answers":["Studio 3hz","Trigger","8bit","Kinema Citrus"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"1f279hry31o","cat":"anime","text":"Which band name isn't a Stand in \"JoJo's Bizarre Adventure\"?","answers":["Survivor","Red Hot Chili Peppers","Green Day","AC/DC"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"8hb2f87hz3","cat":"anime","text":"The name of the attack \"Kamehameha\" in Dragon Ball Z was named after a famous king of Hawaii.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1}
 ]

@@ -192,5 +192,11 @@
 {"id":"24t3sne0hlh","cat":"science","text":"What is Sociology the study of?","answers":["nematodes","society","bones","the preparation of books and manuscripts"],"correct":1,"source":"tta","difficulty":1},
 {"id":"yhro4v5hkk","cat":"science","text":"What is the name of the strong alkaline solution frequently used in soap making and drain cleaning?","answers":["Bye","Dye","Lye","Rye"],"correct":2,"source":"tta","difficulty":2},
 {"id":"1cfrca1g2ow","cat":"science","text":"What is the approximate radius of the Earth?","answers":["637 km","6,371 km","63,710 km","63 km"],"correct":1,"source":"tta","difficulty":2},
-{"id":"1ks6qcr9htp","cat":"science","text":"Which volcanic island erupted in 1883 with a blast heard nearly 3,000 miles away, one of the loudest sounds ever recorded?","answers":["Mount Vesuvius","Mount Tambora","Mount St. Helens","Krakatoa"],"correct":3,"source":"tta","difficulty":3}
+{"id":"1ks6qcr9htp","cat":"science","text":"Which volcanic island erupted in 1883 with a blast heard nearly 3,000 miles away, one of the loudest sounds ever recorded?","answers":["Mount Vesuvius","Mount Tambora","Mount St. Helens","Krakatoa"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1vogl39r8bs","cat":"science","text":"Sound can travel through a vacuum.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"3p75xqqrkz","cat":"science","text":"What is the unit of electrical capacitance?","answers":["Henry","Gauss","Watt","Farad"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"23qovbrjluy","cat":"science","text":"Which of these is used to show that Earth spins on an axis?","answers":["Tectonic Plates","Sundial","Polaris","Foucault Pendulum"],"correct":3,"source":"opentdb","difficulty":3},
+{"id":"gm9weou278","cat":"science","text":"The \"Gympie Stinger\" is the deadliest plant in the world.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"xk37bcxasl","cat":"science","text":"On which mission did the Space Shuttle Columbia break up upon re-entry?","answers":["STS-61-C","STS-107","STS-51-L","STS-109"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"l478ombdzf","cat":"science","text":"Coulrophobia is the irrational fear of what?","answers":["Tunnels","Clowns","Needles","Cemeteries"],"correct":1,"source":"opentdb","difficulty":3}
 ]

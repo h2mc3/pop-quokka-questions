@@ -194,5 +194,9 @@
 {"id":"c74du8bxf6","cat":"brands","text":"Which brand is known for its two-strap cork-footbed sandals?","answers":["Nike","Adidas","Birkenstock","Puma"],"correct":2,"source":"tta","difficulty":2},
 {"id":"1howodbfkb9","cat":"brands","text":"What company made the first color arcade game?","answers":["Sony","Atari","Sega","Nintendo"],"correct":1,"source":"tta","difficulty":3},
 {"id":"6jaqhxwwxf","cat":"brands","text":"Which London insurance market began life in a coffee house?","answers":["Bank of England","London Stock Exchange","Lloyd's of London","Barings Bank"],"correct":2,"source":"tta","difficulty":3},
-{"id":"1c5wox5mw81","cat":"brands","text":"Which U.S. state has the largest sub-national economy in the world?","answers":["California","Florida","New York","Texas"],"correct":0,"source":"tta","difficulty":2}
+{"id":"1c5wox5mw81","cat":"brands","text":"Which U.S. state has the largest sub-national economy in the world?","answers":["California","Florida","New York","Texas"],"correct":0,"source":"tta","difficulty":2},
+{"id":"2beku30utc3","cat":"brands","text":"Which Italian hazelnut liqueur is named after a legendary hermit monk of Piedmont?","answers":["Absinthe","Frangelico","Moscatel","Disaronno"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1woeh6cqhi2","cat":"brands","text":"According to an ad slogan, what brand says, '\"Nothin' says lovin' like something from the oven\"'?","answers":["Pillsbury","Kraft","General Mills","Nestle"],"correct":0,"source":"tta","difficulty":1},
+{"id":"139l0o0awvi","cat":"brands","text":"Which Nordic country is home to Nokia, which began as a paper mill in 1865?","answers":["Finland","Sweden","Norway","Denmark"],"correct":0,"source":"tta","difficulty":2},
+{"id":"14z3zz8n5i","cat":"brands","text":"Which fabric used in jeans is also the name of a Crayola blue crayon?","answers":["Silk","Cotton","Denim","Wool"],"correct":2,"source":"tta","difficulty":2}
 ]

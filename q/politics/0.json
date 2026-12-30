@@ -194,5 +194,9 @@
 {"id":"1xrb94el5cp","cat":"politics","text":"How did UN Secretary-General Dag Hammarskjöld die in September 1961?","answers":["Of a heart attack","In a car accident","In a shipwreck","In a plane crash"],"correct":3,"source":"tta","difficulty":3},
 {"id":"10rpnruqqv2","cat":"politics","text":"What man-made waterway did the 1979 Israel-Egypt Peace Treaty allow Israel access to?","answers":["The Panama Canal","The Grand Canal","The Kiel Canal","The Suez Canal"],"correct":3,"source":"tta","difficulty":2},
 {"id":"2e2e9hnond7","cat":"politics","text":"Which former US president used \"Let's Make America Great Again\" as his campaign slogan before Donald Trump's campaign?","answers":["Jimmy Carter","Ronald Reagan","Richard Nixon","Gerald Ford"],"correct":1,"source":"opentdb","difficulty":2},
-{"id":"bpowqbl0c4","cat":"politics","text":"Which of these countries is an absolute monarchy?","answers":["Mexico","China","Brazil","Saudi Arabia"],"correct":3,"source":"tta","difficulty":2}
+{"id":"bpowqbl0c4","cat":"politics","text":"Which of these countries is an absolute monarchy?","answers":["Mexico","China","Brazil","Saudi Arabia"],"correct":3,"source":"tta","difficulty":2},
+{"id":"33x7r0detn","cat":"politics","text":"According to the United States Constitution, how old must a person be to be elected President of the United States?","answers":["30","40","35","45"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"1ifeu70397c","cat":"politics","text":"When was Israel created?","answers":["1940","1956","1961","1948"],"correct":3,"source":"tta","difficulty":2},
+{"id":"125ijhwawua","cat":"politics","text":"When did the United States enact the Marshall Plan?","answers":["1966","1890","1948","2002"],"correct":2,"source":"tta","difficulty":2},
+{"id":"xvlacdghys","cat":"politics","text":"Which country did the Soviet Union invade in 1968 to end the 'Prague Spring' reforms?","answers":["Poland","Hungary","Yugoslavia","Czechoslovakia"],"correct":3,"source":"tta","difficulty":3}
 ]
