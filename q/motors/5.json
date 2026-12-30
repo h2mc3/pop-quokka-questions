@@ -86,5 +86,8 @@
 {"id":"d4v7gcel7c","cat":"motors","text":"The snowmobile was invented by Canadian Joseph-Armand Bombardier in 1937.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"nt5a204vm1","cat":"motors","text":"Which of the following vehicles from Ford is named after a WW2 Fighter Plane?","answers":["Galaxy","Mustang","Ranger","Explorer"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"19sdbf1vxv6","cat":"motors","text":"Which car manufacturer offered the Torino and the Tempo?","answers":["Ford","Honda","Toyota","Chevrolet"],"correct":0,"source":"tta","difficulty":2},
-{"id":"1kkpxi6gx8m","cat":"motors","text":"Which of these is a model of car made by Renault?","answers":["Focus","Model S","Accord","Espace"],"correct":3,"source":"tta","difficulty":2}
+{"id":"1kkpxi6gx8m","cat":"motors","text":"Which of these is a model of car made by Renault?","answers":["Focus","Model S","Accord","Espace"],"correct":3,"source":"tta","difficulty":2},
+{"id":"uguhmwk6sy","cat":"motors","text":"Which company made the Chevrolet Caprice?","answers":["Suzuki Motor Corporation","General Motors","Honda","Fiat S.p.A."],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1medoldy27u","cat":"motors","text":"Which company made the Lada Samara?","answers":["General Motors","Mercedes-Benz Group","AvtoVAZ","Audi AG"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"ejen0xu3x9","cat":"motors","text":"Which company made the Mercedes-Benz CLK GTR?","answers":["SSC North America","HWA AG","Mazda","Kia"],"correct":1,"source":"wikidata","difficulty":2}
 ]

@@ -30,5 +30,8 @@
 {"id":"1akeu5wtfou","cat":"space","text":"Nicolaus Copernicus, famous for his theory that the sun was at the center of the solar system, was born in which country in 1473?","answers":["Poland","Germany","Italy","France"],"correct":0,"source":"tta","difficulty":2},
 {"id":"18al4qcrz0b","cat":"space","text":"Which launch site sent Sputnik 1 into orbit in 1957?","answers":["Baikonur Cosmodrome","Plesetsk Cosmodrome","Kennedy Space Center","Vandenberg Space Force Base"],"correct":0,"source":"tta","difficulty":3},
 {"id":"iuh1cimdw9","cat":"space","text":"Which planet has the longest orbit around the sun?","answers":["Neptune","Jupiter","Uranus","Saturn"],"correct":0,"source":"tta","difficulty":2},
-{"id":"r17o746ino","cat":"space","text":"What was the name of NASA's first rover to operate on Mars, landing in 1997?","answers":["Opportunity","Sojourner","Spirit","Curiosity"],"correct":1,"source":"tta","difficulty":2}
+{"id":"r17o746ino","cat":"space","text":"What was the name of NASA's first rover to operate on Mars, landing in 1997?","answers":["Opportunity","Sojourner","Spirit","Curiosity"],"correct":1,"source":"tta","difficulty":2},
+{"id":"k52fc82dhc","cat":"space","text":"SpaceX's Falcon 9 rocket burns kerosene with which element, carried on board as a super-cooled liquid?","answers":["Methane","Oxygen","Nitrogen","Hydrogen"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1d9ov5ioe46","cat":"space","text":"Which photograph, taken from lunar orbit in 1968 by astronaut William Anders, shows our home planet above the Moon's horizon?","answers":["Earthrise","Blue Marble","Pale Blue Dot","Pillars of Creation"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1z8hxyo0dtd","cat":"space","text":"Which astrophysicist discovered the first radio pulsar in 1967 as a graduate student?","answers":["Martin Ryle","Antony Hewish","Fred Hoyle","Jocelyn Bell Burnell"],"correct":3,"source":"tta","difficulty":3}
 ]

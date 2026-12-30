@@ -5,5 +5,8 @@
 {"id":"1ayd1mr1cui","cat":"tech","text":"What is used by submarines to observe the surface from a concealed position?","answers":["Episcope","Stroboscope","Periscope","Stethoscope"],"correct":2,"source":"tta","difficulty":1},
 {"id":"myigjhs1sv","cat":"tech","text":"Which programming language was developed by Sun Microsystems in 1995?","answers":["Python","Solaris OS","C++","Java"],"correct":3,"source":"opentdb","difficulty":2},
 {"id":"16ibf6gb6xe","cat":"tech","text":"The programming language \"Python\" is based off a modified version of \"JavaScript\".","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1},
-{"id":"13y3frpo9jo","cat":"tech","text":"What is the name of Layer 7 of the OSI model?","answers":["Application","Session","Network","Present"],"correct":0,"source":"opentdb","difficulty":1}
+{"id":"13y3frpo9jo","cat":"tech","text":"What is the name of Layer 7 of the OSI model?","answers":["Application","Session","Network","Present"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"1md84c731wa","cat":"tech","text":"What unit was used to measure the strength of early lasers?","answers":["Wahls","Gillettes","Brauns","Remingtons"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1icfgqqa9hd","cat":"tech","text":"What does HTML stand for?","answers":["Hypertext Markup Language","Hypertext Transfer Model","Hardware Technology Marker Language","High Tech Machine Language"],"correct":0,"source":"tta","difficulty":3},
+{"id":"zu9ijdbg3v","cat":"tech","text":"Who patented the gramophone in 1887, using flat discs instead of cylinders?","answers":["Thomas Edison","Guglielmo Marconi","Emile Berliner","Alexander Graham Bell"],"correct":2,"source":"tta","difficulty":3}
 ]

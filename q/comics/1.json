@@ -52,5 +52,9 @@
 {"id":"uyq4s3it5v","cat":"comics","text":"In the Marvel Cinematic Universe, which character is played by Benicio Del Toro?","answers":["The Collector","Howard Stark","Groot","Alexander Pierce"],"correct":0,"source":"tta","difficulty":2},
 {"id":"1ybhrn7kmbl","cat":"comics","text":"In the Marvel Cinematic Universe, which character is played by Karen Gillan?","answers":["Shuri","Nebula","Pepper Potts","Eitri"],"correct":1,"source":"tta","difficulty":3},
 {"id":"3omq54a3ou","cat":"comics","text":"Which actor played the role of Superman's adoptive father in Batman v Superman: Dawn of Justice and Man of Steel?","answers":["George Clooney","Dwayne Johnson","Kevin Costner","Gérard Depardieu"],"correct":2,"source":"tta","difficulty":3},
-{"id":"xcbv3d7koq","cat":"comics","text":"Which director directed Batman Begins?","answers":["Woody Allen","Martin Scorsese","Steven Spielberg","Christopher Nolan"],"correct":3,"source":"tta","difficulty":2}
+{"id":"xcbv3d7koq","cat":"comics","text":"Which director directed Batman Begins?","answers":["Woody Allen","Martin Scorsese","Steven Spielberg","Christopher Nolan"],"correct":3,"source":"tta","difficulty":2},
+{"id":"e262c9vnaz","cat":"comics","text":"Which X-Men character, real name Anna Marie, married Gambit in the comics?","answers":["Rogue","Storm","Jean Grey","Kitty Pryde"],"correct":0,"source":"tta","difficulty":2},
+{"id":"ewyq9oqcgl","cat":"comics","text":"Which actor played the role of T'Challa in the Marvel Cinematic Universe?","answers":["Robert Downey Jr.","Chadwick Boseman","Clark Gregg","Benedict Wong"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1kg0djdfs3g","cat":"comics","text":"Which animator co-created Mickey Mouse with Walt Disney?","answers":["Walter Lantz","Max Fleischer","Ub Iwerks","Chuck Jones"],"correct":2,"source":"tta","difficulty":3},
+{"id":"1thd3f2f61v","cat":"comics","text":"In the Marvel Cinematic Universe, which character is played by Natalie Portman?","answers":["Jane Foster","Gamora","Agent Maria Hill","Thena"],"correct":0,"source":"tta","difficulty":2}
 ]

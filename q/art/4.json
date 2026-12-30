@@ -1,0 +1,8 @@
+[
+{"id":"20nbifonfzx","cat":"art","text":"Who painted this?","answers":["Piet Mondrian","Albrecht Altdorfer","Francesco Melzi","Jean-Léon Gérôme"],"correct":3,"source":"wikidata","difficulty":3,"img":"https://commons.wikimedia.org/wiki/Special:FilePath/Cleopatra%20and%20Caesar%20by%20Jean-Leon-Gerome.jpg?width=640","fact":"This is Cleopatra and Caesar."},
+{"id":"1k8rclxn04c","cat":"art","text":"What is the name of the sculpture by Rodin that portrays Paolo and Francesca, lovers from the Middle Ages?","answers":["The Separation","The Burghers of Calais","The Embrace","The Kiss"],"correct":3,"source":"tta","difficulty":3},
+{"id":"11m5kfligym","cat":"art","text":"What art movement was Maurice de Vlaminck part of, known for its bold use of color?","answers":["Impressionism","Fauvism","Surrealism","Cubism"],"correct":1,"source":"tta","difficulty":3},
+{"id":"m45gtzs3bv","cat":"art","text":"What is the word for a method of watercolor painting prepared with a more gluey base, producing a less transparent effect?","answers":["Fresco","Impasto","Collage","Gouache"],"correct":3,"source":"tta","difficulty":3},
+{"id":"27b6huqi98v","cat":"art","text":"Which artist painted \"The Arnolfini Portrait\"?","answers":["Sandro Botticelli","Jan van Eyck","Salvador Dalí","Cassius Marcellus Coolidge"],"correct":1,"source":"tta","difficulty":3},
+{"id":"g0xeufvekq","cat":"art","text":"The painting \"The Grand Odalisque\" by Jean Auguste Dominique Ingres is a part of which art movement?","answers":["Baroque","High Renaissance","Neoclassicism","Dutch Golden Age"],"correct":2,"source":"tta","difficulty":3}
+]

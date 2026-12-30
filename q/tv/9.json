@@ -57,5 +57,13 @@
 {"id":"mnjt4gwklk","cat":"tv","text":"In what year did “The West Wing” first air?","answers":["1998","1999","2001","2003"],"correct":1,"source":"tvmaze","difficulty":2},
 {"id":"mdji25zkw3","cat":"tv","text":"Which actor played Lex Luthor in 'Superman Returns' and Frank Underwood in the US 'House of Cards'?","answers":["John Turturro","Russell Crowe","Jean-Claude Van Damme","Kevin Spacey"],"correct":3,"source":"tta","difficulty":2},
 {"id":"1rns8b1b94m","cat":"tv","text":"In what year did “Life on Mars” first air?","answers":["2003","2004","2008","2005"],"correct":2,"source":"tvmaze","difficulty":2},
-{"id":"227zuwjwdqt","cat":"tv","text":"Which channel or service first aired “So You Think You Can Dance”?","answers":["Oxygen True Crime","Animal Planet","FOX","Sky Showcase"],"correct":2,"source":"tvmaze","difficulty":3}
+{"id":"227zuwjwdqt","cat":"tv","text":"Which channel or service first aired “So You Think You Can Dance”?","answers":["Oxygen True Crime","Animal Planet","FOX","Sky Showcase"],"correct":2,"source":"tvmaze","difficulty":3},
+{"id":"2cpokyg0ucf","cat":"tv","text":"In what year did “VICE” first air?","answers":["2014","2013","2018","2007"],"correct":1,"source":"tvmaze","difficulty":2},
+{"id":"22qbfg0nom0","cat":"tv","text":"What type of animal is Disney's Bambi?","answers":["Elephant","Wolf","Deer","Mouse"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"kjo750sz9x","cat":"tv","text":"When did the last episode of \"Futurama\" air before returning in 2023?","answers":["September 4, 2013","December 25, 2010","March 28, 1999","November 4, 2021"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"9hivgz59kw","cat":"tv","text":"In The Simpsons, which war did Seymour Skinner serve in the USA Army as a Green Beret?","answers":["Cold War","World War 1","Vietnam War","World War 2"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"190n1pr49g7","cat":"tv","text":"Wendy O. Koopa appeared in the Super Mario DIC Cartoons, but what was she known as?","answers":["Honey Pie","Sweetie Pie","Wendy Pie","Kootie Pie"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"21j7lzsrbwi","cat":"tv","text":"In the \"Star Wars\" universe, what species is Grand Admiral Thrawn?","answers":["Gungans","Chiss","Pantorans","Twi'lek"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"hnm7dpzz9w","cat":"tv","text":"What was the name of the computer in TV's Wonder Woman?","answers":["IRAC","OPAL","HAL","TRON"],"correct":0,"source":"tta","difficulty":3},
+{"id":"1eqkhmkhuxa","cat":"tv","text":"Which cartoon theme song begins with the lyrics: \"ARE YE READY, KIDS?\"?","answers":["Pokémon","SpongeBob SquarePants","Rugrats","The Simpsons"],"correct":1,"source":"tta","difficulty":1}
 ]

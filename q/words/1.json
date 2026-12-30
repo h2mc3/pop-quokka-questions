@@ -166,5 +166,12 @@
 {"id":"ftwjd6e8dx","cat":"words","text":"What US city's name means 'straits' or 'channel'?","answers":["New York","Boston","Detroit","Los Angeles"],"correct":2,"source":"tta","difficulty":2},
 {"id":"v4s5e8h57d","cat":"words","text":"What does El Salvador mean?","answers":["The Superior","The Good","The Sacred","The Savior"],"correct":3,"source":"tta","difficulty":2},
 {"id":"18wffbplhmc","cat":"words","text":"What is the Spanish word for 'shoe'?","answers":["calcetín","sandalia","bota","zapato"],"correct":3,"source":"tta","difficulty":1},
-{"id":"1dh62gw8jya","cat":"words","text":"What metal corresponds to the Spanish term \"plata\"?","answers":["Iron","Silver","Gold","Copper"],"correct":1,"source":"tta","difficulty":3}
+{"id":"1dh62gw8jya","cat":"words","text":"What metal corresponds to the Spanish term \"plata\"?","answers":["Iron","Silver","Gold","Copper"],"correct":1,"source":"tta","difficulty":3},
+{"id":"86lopourgv","cat":"words","text":"Which of these medical terms comes from an Ancient Greek word meaning \"without sensation\"?","answers":["Paralysis","Anesthesia","Amnesia","Hypnosis"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1i4i9osgvxe","cat":"words","text":"What French verb, involving liquor and a match, is the last step in preparing Steak Diane?","answers":["Sauté","Al denté","Flambé","Brulée"],"correct":2,"source":"tta","difficulty":3},
+{"id":"2g17lf5z5hb","cat":"words","text":"What does the Russian word 'vodka' literally mean?","answers":["Little water","Water of life","Clear spirit","Strong water"],"correct":0,"source":"tta","difficulty":2},
+{"id":"g2novpxy66","cat":"words","text":"Which Chilean author wrote The House of the Spirits?","answers":["Pablo Neruda","Gabriel Garcia Marquez","Isabel Allende","Jorge Luis Borges"],"correct":2,"source":"tta","difficulty":2},
+{"id":"vef1bghlf4","cat":"words","text":"Which of these words means \"to treat someone like a celebrity\"?","answers":["Tigerize","Pantherize","Hyenize","Lionize"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1lg2lbpujco","cat":"words","text":"In which book does 'Alonso Quijano' appear?","answers":["The Neverending Story","Orlando Furioso","The Diary of a Chambermaid","Don Quixote"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1n5svg8y8kw","cat":"words","text":"What was the official language of the Holy Roman Empire?","answers":["Sanskrit","German","Greek","Latin"],"correct":3,"source":"tta","difficulty":2}
 ]

@@ -192,5 +192,6 @@
 {"id":"eihy8gbb27","cat":"myth","text":"In Greek mythology, what does eating ambrosia grant?","answers":["Immortality","Shape-shifting","Prophecy","Invisibility"],"correct":0,"source":"tta","difficulty":2},
 {"id":"vz9iqpgeud","cat":"myth","text":"Which city did Romulus and Remus found, according to tradition, in 753 BC?","answers":["Corinth","Carthage","Athens","Rome"],"correct":3,"source":"tta","difficulty":3},
 {"id":"2f2agvyxsm1","cat":"myth","text":"What is the name of the Norse goddess of love and beauty?","answers":["Freyr","Frigg","Freyja","Idun"],"correct":2,"source":"tta","difficulty":3},
-{"id":"ay7a16pz2z","cat":"myth","text":"What was the name of the Aztec god of the wind?","answers":["Quetzalcoatl","Tlaloc","Ehecatl","Huitzilopochtli"],"correct":2,"source":"tta","difficulty":3}
+{"id":"ay7a16pz2z","cat":"myth","text":"What was the name of the Aztec god of the wind?","answers":["Quetzalcoatl","Tlaloc","Ehecatl","Huitzilopochtli"],"correct":2,"source":"tta","difficulty":3},
+{"id":"1bvext9kb94","cat":"myth","text":"At which ancient Greek sanctuary did the priestess known as the Pythia deliver prophecies?","answers":["Epidaurus","Olympia","Dodona","Delphi"],"correct":3,"source":"tta","difficulty":2}
 ]
