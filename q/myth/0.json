@@ -160,5 +160,20 @@
 {"id":"ly8yacieru","cat":"myth","text":"In Greek mythology, who were Achilles' parents?","answers":["Hera and Zeus","Perseus and Persephone","Daedalus and Penelope","Peleus and Thetis"],"correct":3,"source":"tta","difficulty":3},
 {"id":"hja6zlfaik","cat":"myth","text":"Who is the Greek equivalent of the Roman god Pluto?","answers":["Apollo","Hades","Ares","Poseidon"],"correct":1,"source":"tta","difficulty":3},
 {"id":"1l7noyjiyhs","cat":"myth","text":"Who is the god of weather and lightning in Greek mythology?","answers":["Zeus","Thor","Poseidon","Apollo"],"correct":0,"source":"tta","difficulty":2},
-{"id":"1c1dutbl95o","cat":"myth","text":"Who was the Ancient Egyptian moon god?","answers":["Re","Anubis","Horus","Khonsu"],"correct":3,"source":"tta","difficulty":3}
+{"id":"1c1dutbl95o","cat":"myth","text":"Who was the Ancient Egyptian moon god?","answers":["Re","Anubis","Horus","Khonsu"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1s1iawba1rm","cat":"myth","text":"In Greek myth, what happened if you looked a Gorgon in the eye?","answers":["You went blind","You lost your voice","You fell in love","You turned to stone"],"correct":3,"source":"tta","difficulty":1},
+{"id":"1ombilzvf01","cat":"myth","text":"Which Norse god of thunder wields the hammer Mjölnir?","answers":["Thor","Odin","Heimdall","Baldur"],"correct":0,"source":"tta","difficulty":1},
+{"id":"vkp2hi5lir","cat":"myth","text":"In Egyptian mythology, who was Horus' mother?","answers":["Set","Bastet","Ammit","Isis"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1sqwa23iyoo","cat":"myth","text":"Who is the Greek equivalent of the Roman god Cupid?","answers":["Dionysus","Themis","Hermes","Eros"],"correct":3,"source":"tta","difficulty":3},
+{"id":"aq81xl3hxa","cat":"myth","text":"Who is the Greek muse of dance and choral song?","answers":["Calliope","Thalia","Clio","Terpsichore"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1fkfqniq2wo","cat":"myth","text":"In Egyptian mythology, who is the god of the underworld?","answers":["Ra","Isis","Osiris","Horus"],"correct":2,"source":"tta","difficulty":2},
+{"id":"16saga3rwgb","cat":"myth","text":"In Greek mythology, who solved the riddle of the Sphinx?","answers":["Jason","Perseus","Hercules","Oedipus"],"correct":3,"source":"tta","difficulty":2},
+{"id":"184tz7013h0","cat":"myth","text":"Which ancient Egyptian goddess of love, music and motherhood was often depicted with cow horns?","answers":["Anubis","Set","Isis","Hathor"],"correct":3,"source":"tta","difficulty":3},
+{"id":"25qq6r8jj9u","cat":"myth","text":"In Greek mythology, who did Paris abduct to cause the Trojan war?","answers":["Penelope","Medea","Helen","Ariadne"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1cn1vlxerjw","cat":"myth","text":"Who is the Norse god of justice?","answers":["Forseti","Baldur","Odin","Thor"],"correct":0,"source":"tta","difficulty":3},
+{"id":"19c58s2n1no","cat":"myth","text":"In Greek mythology, who was Jason's wife?","answers":["Helen","Persephone","Arachne","Medea"],"correct":3,"source":"tta","difficulty":3},
+{"id":"22wy3k3bk3d","cat":"myth","text":"Which Roman god of doorways and passages is the two headed deity from which we get the name of one of our months?","answers":["Janus","Jupiter","Mars","Neptune"],"correct":0,"source":"tta","difficulty":2},
+{"id":"h1lnfu17qu","cat":"myth","text":"In Greek mythology, which god did Marsyas challenges to a music contest?","answers":["Poseidon","Zeus","Apollo","Ares"],"correct":2,"source":"tta","difficulty":3},
+{"id":"itlmb8khvv","cat":"myth","text":"In Greek mythology, what kind of monster is an offspring of a woman and a bull?","answers":["The centaur","The minotaur","The chimera","The gorgon"],"correct":1,"source":"tta","difficulty":3},
+{"id":"2fri4rsvp3n","cat":"myth","text":"Which Ancient Greek mythological creature was a winged horse?","answers":["Pegasus","Centaur","Gorgon","Griffin"],"correct":0,"source":"tta","difficulty":1}
 ]

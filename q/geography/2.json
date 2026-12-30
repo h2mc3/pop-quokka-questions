@@ -1,0 +1,20 @@
+[
+{"id":"kirb3or97o","cat":"geography","text":"London is the capital of which country?","answers":["Norway","United Kingdom","Iceland","Denmark"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1a3je9x3mzx","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Republic of the Congo","Armenia","Eritrea","Jordan"],"correct":0,"source":"atlas","difficulty":1,"fact":"Republic of the Congo covers about 342,000 km²."},
+{"id":"1g9v5dge616","cat":"geography","text":"What is the capital of Niger?","answers":["Yamoussoukro","Dakar","Bamako","Niamey"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"7kc6xodpoa","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Malawi","Cuba","El Salvador","Australia"],"correct":3,"source":"atlas","difficulty":1,"fact":"Australia covers about 7,692,024 km²."},
+{"id":"2cr2og5dtaj","cat":"geography","text":"What is the capital of the Republic of the Congo?","answers":["São Tomé","Libreville","Brazzaville","N'Djamena"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"93y77avvp2","cat":"geography","text":"Which of these countries is the largest by area?","answers":["India","Libya","Thailand","Mauritania"],"correct":0,"source":"atlas","difficulty":1,"fact":"India covers about 3,287,590 km²."},
+{"id":"1cqytl5hhjg","cat":"geography","text":"Which of these countries shares a land border with Panama?","answers":["Colombia","Nicaragua","El Salvador","Honduras"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"rumdsofsjs","cat":"geography","text":"Which of these countries shares a land border with Niger?","answers":["Liberia","Cape Verde","Nigeria","Guinea-Bissau"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"28k7gy3fe8j","cat":"geography","text":"Which of these countries shares a land border with Kuwait?","answers":["Azerbaijan","Oman","Iraq","Syria"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1k1xfi49h1d","cat":"geography","text":"What is the capital of Estonia?","answers":["Reykjavik","Riga","Tallinn","Helsinki"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"2aplditygfb","cat":"geography","text":"What is the capital of Malawi?","answers":["Djibouti","Lilongwe","Nairobi","Victoria"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"56vqzyxcw6","cat":"geography","text":"What is the capital of Eritrea?","answers":["Asmara","Maputo","Nairobi","Antananarivo"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1yf9pnqf9pr","cat":"geography","text":"Dakar is the capital of which country?","answers":["Mauritania","Sierra Leone","Mali","Senegal"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"gzt3hzuj9p","cat":"geography","text":"Luanda is the capital of which country?","answers":["Angola","Central African Republic","Cameroon","Chad"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1yi4g3wg0gf","cat":"geography","text":"Which of these countries shares a land border with Ghana?","answers":["Nigeria","Guinea-Bissau","Guinea","Togo"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"wdd6kbpyr7","cat":"geography","text":"Which of these countries shares a land border with Zimbabwe?","answers":["Somalia","Botswana","Tanzania","Uganda"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"10jzs1zyjlu","cat":"geography","text":"What is the capital of Sudan?","answers":["Cairo","Rabat","Khartoum","Algiers"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"wiegi8phsn","cat":"geography","text":"Moroni is the capital of which country?","answers":["Comoros","Tanzania","Zimbabwe","Eritrea"],"correct":0,"source":"atlas","difficulty":2}
+]

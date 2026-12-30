@@ -1,0 +1,6 @@
+[
+{"id":"1s5tqcz3lg1","cat":"tv","text":"Which channel or service first aired “The Daily Show with Jon Stewart”?","answers":["USA Network","Syfy","Comedy Central","Paramount+ with Showtime"],"correct":2,"source":"tvmaze","difficulty":3},
+{"id":"1ga2013jtxk","cat":"tv","text":"Which channel or service first aired “Extant”?","answers":["CBS","AMC","Lionsgate+","Hulu"],"correct":0,"source":"tvmaze","difficulty":3},
+{"id":"e1dm8c8eh0","cat":"tv","text":"In what year did “Forever” first air?","answers":["2011","2016","2014","2008"],"correct":2,"source":"tvmaze","difficulty":2},
+{"id":"nztlpqktuq","cat":"tv","text":"Which channel or service first aired “Orange Is the New Black”?","answers":["CBS","Disney+","CTV Sci-Fi Channel","Netflix"],"correct":3,"source":"tvmaze","difficulty":3}
+]
