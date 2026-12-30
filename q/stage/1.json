@@ -26,5 +26,13 @@
 {"id":"27f75izulvo","cat":"stage","text":"The Sound of Music was released in which year?","answers":["1965","1959","1953","1971"],"correct":0,"source":"tta","difficulty":3},
 {"id":"215xpofq4l","cat":"stage","text":"Which British playwright wrote the 1982 play 'Top Girls'?","answers":["Caryl Churchill","Phyllida Lloyd","Enemy of the state","Sarah Kane"],"correct":0,"source":"tta","difficulty":3},
 {"id":"1quyvqlfcst","cat":"stage","text":"Which author wrote 'Salome'?","answers":["Oscar Wilde","G. K. Chesterton","Charles Dickens","Alphonse Daudet"],"correct":0,"source":"tta","difficulty":3},
-{"id":"19ykz5z5rt9","cat":"stage","text":"Which popular musical features the music of ABBA?","answers":["Les Misérables","West Side Story","Mamma Mia!","Grease"],"correct":2,"source":"tta","difficulty":1}
+{"id":"19ykz5z5rt9","cat":"stage","text":"Which popular musical features the music of ABBA?","answers":["Les Misérables","West Side Story","Mamma Mia!","Grease"],"correct":2,"source":"tta","difficulty":1},
+{"id":"266xa7kc8yr","cat":"stage","text":"Which Agatha Christie play has run continuously in London's West End since 1952?","answers":["Witness for the Prosecution","Black Coffee","The Mousetrap","Spider's Web"],"correct":2,"source":"tta","difficulty":2},
+{"id":"j2i1kzuqyk","cat":"stage","text":"Which song from the musical 'South Pacific' begins with the lyrics 'We got sunlight on the sand, we got moonlight on the sea'?","answers":["\"There's Nothing Like A Dame\"","\"Some Enchanted Evening\"","\"I'm Gonna Wash That Man Right Outa My Hair\"","\"Bali Ha'i\""],"correct":0,"source":"tta","difficulty":3},
+{"id":"27zts3rkumh","cat":"stage","text":"Which age is depicted in the musical \"Hair\"?","answers":["Aquarius","Libra","Pisces","Cancer"],"correct":0,"source":"tta","difficulty":2},
+{"id":"193j3gd7i6j","cat":"stage","text":"In which classic ballet do Prince Siegfried and Odette drown themselves at the end?","answers":["Romeo and Juliet","Swan Lake","The Nutcracker","Sleeping Beauty"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1pi6bzfgbyx","cat":"stage","text":"Which member of the Rolling Stones married Mandy Smith in 1989?","answers":["Brian Jones","Mick Jagger","Keith Richards","Bill Wyman"],"correct":3,"source":"tta","difficulty":3},
+{"id":"3jowmdk7ja","cat":"stage","text":"Which famous musical features the song 'I Feel Pretty'?","answers":["The Sound of Music","West Side Story","Grease","Oklahoma!"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1j72cxo2ndd","cat":"stage","text":"Which author wrote 'Endgame'?","answers":["Nikolai Gogol","Samuel Beckett","Jonathan Swift","Oscar Wilde"],"correct":1,"source":"tta","difficulty":3},
+{"id":"9mbv1wq2pp","cat":"stage","text":"Which Oscar-winning actress is the mother of actress Kate Hudson?","answers":["Cher","Sally Field","Goldie Hawn","Diane Keaton"],"correct":2,"source":"tta","difficulty":2}
 ]

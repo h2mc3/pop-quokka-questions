@@ -1,0 +1,8 @@
+[
+{"id":"22lqpjdjvad","cat":"film","text":"Who played the role of James Bond in Casino Royale?","answers":["Daniel Craig","Sean Connery","Roger Moore","George Lazenby"],"correct":0,"source":"tta","difficulty":1},
+{"id":"1lskp23fg1z","cat":"film","text":"Who played the role of James Bond in You Only Live Twice?","answers":["Sean Connery","George Lazenby","Daniel Craig","Timothy Dalton"],"correct":0,"source":"tta","difficulty":3},
+{"id":"1o6l52s66oa","cat":"film","text":"In which 1973 film does Yul Brynner play a robotic cowboy who malfunctions and goes on a killing spree?","answers":["Coma","Soylent Green","Westworld","Logan's Run"],"correct":2,"source":"tta","difficulty":2},
+{"id":"c58msp89q6","cat":"film","text":"Which 1972 film features the famous musical duel Dueling Banjos?","answers":["Easy Rider","Straw Dogs","Deliverance","Midnight Cowboy"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1wk5eswtcky","cat":"film","text":"In 2009, which world leader was portrayed on-screen by Morgan Freeman?","answers":["Mahatma Gandhi","Nelson Mandela","Barack Obama","Winston Churchill"],"correct":1,"source":"tta","difficulty":1},
+{"id":"2bkpvve5cl2","cat":"film","text":"Which actor played the role of Ratso Rizzo in Midnight Cowboy?","answers":["Malcolm McDowell","Dennis Hopper","Al Pacino","Dustin Hoffman"],"correct":3,"source":"tta","difficulty":3}
+]

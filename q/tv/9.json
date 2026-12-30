@@ -30,5 +30,18 @@
 {"id":"158o94wsrst","cat":"tv","text":"Which of these characters live in a pineapple under the sea in the cartoon \"SpongeBob SquarePants\".","answers":["Squidward Tentacles","SpongeBob SquarePants","Mr. Krabs","Patrick Star"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"14itwxt55t9","cat":"tv","text":"In what year did the anime adaptation of \"March Comes In Like A Lion\" air?","answers":["2015","2017","2018","2016"],"correct":3,"source":"opentdb","difficulty":2},
 {"id":"1ld2sxbvzg6","cat":"tv","text":"Who was the villain of ''The Lion King''?","answers":["Fred","Scar","Jafar","Vada"],"correct":1,"source":"opentdb","difficulty":1},
-{"id":"14gwt2sx6ys","cat":"tv","text":"In the show \"Foster's Home For Imaginary Friends\", which character had an obsession with basketball?","answers":["Wilt","Mac","Coco","Cheese"],"correct":0,"source":"opentdb","difficulty":1}
+{"id":"14gwt2sx6ys","cat":"tv","text":"In the show \"Foster's Home For Imaginary Friends\", which character had an obsession with basketball?","answers":["Wilt","Mac","Coco","Cheese"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"273fddapnm","cat":"tv","text":"Which channel or service first aired “Young Dracula”?","answers":["CBBC","Lifetime","NBC","Investigation Discovery"],"correct":0,"source":"tvmaze","difficulty":3},
+{"id":"1amesm7lid1","cat":"tv","text":"In what year did “Dawson's Creek” first air?","answers":["2002","1998","2000","1994"],"correct":1,"source":"tvmaze","difficulty":2},
+{"id":"1l09uf3pcwt","cat":"tv","text":"Which channel or service first aired “The Big C”?","answers":["CTV","Paramount+","Paramount+ with Showtime","FX"],"correct":2,"source":"tvmaze","difficulty":3},
+{"id":"1okr2ib9c8z","cat":"tv","text":"In what year did “The O.C.” first air?","answers":["2009","1999","1997","2003"],"correct":3,"source":"tvmaze","difficulty":2},
+{"id":"1j9u8k1qbhe","cat":"tv","text":"In what year did “Naked and Afraid: Uncensored” first air?","answers":["2007","2013","2014","2015"],"correct":1,"source":"tvmaze","difficulty":2},
+{"id":"1uug0113o3p","cat":"tv","text":"In what year did “Where on Earth is Carmen Sandiego?” first air?","answers":["1991","1984","1986","1994"],"correct":3,"source":"tvmaze","difficulty":2},
+{"id":"1ktw4cnceet","cat":"tv","text":"Which Spice Girl made a guest appearance in an episode of Sex and the City?","answers":["Baby Spice","Ginger Spice","Posh Spice","Scary Spice"],"correct":1,"source":"tta","difficulty":3},
+{"id":"10ghku1p7w2","cat":"tv","text":"Which member of the Monty Python comedy team has travelled extensively, making programmes such as 'Pole to Pole' and 'Around the World in 80 Days'?","answers":["Michael Palin","Eric Idle","John Cleese","Terry Gilliam"],"correct":0,"source":"tta","difficulty":3},
+{"id":"27739lv47x2","cat":"tv","text":"What is the name of the character played by Eric McCormack on the show 'Will & Grace'?","answers":["Mark Wilson","Will Truman","Will Buckland","Jack McFarland"],"correct":1,"source":"tta","difficulty":3},
+{"id":"oy0sxkgzud","cat":"tv","text":"Adam Scott and Britt Lower star in which 2022 TV dark comedy?","answers":["Severance","Shantaram","The Queens Gambit","Slow Horses"],"correct":0,"source":"tta","difficulty":3},
+{"id":"hzn930ye8f","cat":"tv","text":"Which eighties sitcom featured Tom Hanks in drag on a regular basis?","answers":["Cheers","Taxi","Bosom Buddies","Happy Days"],"correct":2,"source":"tta","difficulty":3},
+{"id":"20j8wr98bl5","cat":"tv","text":"Which long running sci-fi program was first aired in November 1963?","answers":["Dr Who","The Twilight Zone","Star Trek","Battlestar Galactica"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1umbojjfwgw","cat":"tv","text":"Which channel or service first aired “10 Things I Hate About You”?","answers":["Freeform","Syndication","Channel 4","Paramount+ with Showtime"],"correct":0,"source":"tvmaze","difficulty":3}
 ]

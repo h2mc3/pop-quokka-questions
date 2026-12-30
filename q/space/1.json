@@ -22,5 +22,10 @@
 {"id":"1hpdv088ejy","cat":"space","text":"Whose facsimile signature is on the plaque left on the Moon by Apollo 11, alongside the astronauts'?","answers":["Lyndon B. Johnson","Richard Nixon","Dwight Eisenhower","John F. Kennedy"],"correct":1,"source":"tta","difficulty":2},
 {"id":"ei9wc22u","cat":"space","text":"Which space shuttle exploded shortly after launch in 1986?","answers":["Endeavour","Atlantis","Challenger","Discovery"],"correct":2,"source":"tta","difficulty":2},
 {"id":"1ztl9bo24mq","cat":"space","text":"What constellation is represented by scales?","answers":["Libra","Aries","Scorpio","Gemini"],"correct":0,"source":"tta","difficulty":2},
-{"id":"2ercdxv1b30","cat":"space","text":"What was the 1986 Giotto probe designed to study?","answers":["Mars","Halley's Comet","The Moon","Venus"],"correct":1,"source":"tta","difficulty":3}
+{"id":"2ercdxv1b30","cat":"space","text":"What was the 1986 Giotto probe designed to study?","answers":["Mars","Halley's Comet","The Moon","Venus"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1wujiw2kfkh","cat":"space","text":"In space talk, what do the initials FTL stand for?","answers":["Field Transform Loop","Far Telescopic Light","Faster Than Light","Feasible To Live"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1b3tdyf6hym","cat":"space","text":"What happened on 20 July 1969?","answers":["The assassination of John F. Kennedy","The first crewed Moon landing","The invention of the internet","The end of World War II"],"correct":1,"source":"tta","difficulty":2},
+{"id":"fbwqdanxqw","cat":"space","text":"Which geographical location was the first word spoken on the moon?","answers":["Atlanta","Dallas","Austin","Houston"],"correct":3,"source":"tta","difficulty":2},
+{"id":"19zjgg73gyx","cat":"space","text":"In which US state is NASA's Johnson Space Center?","answers":["California","Florida","Michigan","Texas"],"correct":3,"source":"tta","difficulty":1},
+{"id":"1akeu5wtfou","cat":"space","text":"Nicolaus Copernicus, famous for his theory that the sun was at the center of the solar system, was born in which country in 1473?","answers":["Poland","Germany","Italy","France"],"correct":0,"source":"tta","difficulty":2}
 ]

@@ -154,5 +154,14 @@
 {"id":"25nteurk6mu","cat":"words","text":"Which pasta's name means 'Barley'?","answers":["Orzo","Pastina","Bavette","Strozzapreti"],"correct":0,"source":"tta","difficulty":3},
 {"id":"1tzh0fukax8","cat":"words","text":"Which pasta's name means 'Elbows'?","answers":["Rotelle","Bigoli","Campanelle","Gomiti"],"correct":3,"source":"tta","difficulty":3},
 {"id":"xsbfipwbig","cat":"words","text":"Which word, borrowed from Spanish, means \"insane\"?","answers":["Fiesta","Loco","Amigo","Churro"],"correct":1,"source":"tta","difficulty":2},
-{"id":"26er6zfdl1h","cat":"words","text":"If your dander is up, what emotion are you feeling?","answers":["Anger","Sadness","Fear","Happiness"],"correct":0,"source":"tta","difficulty":3}
+{"id":"26er6zfdl1h","cat":"words","text":"If your dander is up, what emotion are you feeling?","answers":["Anger","Sadness","Fear","Happiness"],"correct":0,"source":"tta","difficulty":3},
+{"id":"11ylu6lb94c","cat":"words","text":"Which author wrote 'Love in the Time of Cholera'?","answers":["Søren Kierkegaard","Gabriel García Márquez","Voltaire","Ivan Turgenev"],"correct":1,"source":"tta","difficulty":3},
+{"id":"21u454y0hu7","cat":"words","text":"What writing system was used by the Ancient Egyptians?","answers":["Cuneiform","Runes","Hieroglyphs","Braille"],"correct":2,"source":"tta","difficulty":1},
+{"id":"gal7qjlhw5","cat":"words","text":"Which cooking term stems from the French word for coal?","answers":["Bain Marie","Roast","Braise","Sautée"],"correct":2,"source":"tta","difficulty":2},
+{"id":"5wkmkzakf0","cat":"words","text":"What is the French term for appetizers that are served before the meal?","answers":["Croquettes","Tapas","À la carte","Hors d'oeuvres"],"correct":3,"source":"tta","difficulty":1},
+{"id":"6u96408j1p","cat":"words","text":"What is the official language of Egypt?","answers":["Egyptian","Arabic","Hebrew","Italian"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1r6tit1helh","cat":"words","text":"What language do the locals speak in Bogota?","answers":["English","Italian","Bengali","Spanish"],"correct":3,"source":"tta","difficulty":2},
+{"id":"1gnk6jnvl77","cat":"words","text":"Which European capital's name comes from the Irish for 'black pool'?","answers":["Oslo","Budapest","Lisbon","Dublin"],"correct":3,"source":"tta","difficulty":3},
+{"id":"271uj0kqxrz","cat":"words","text":"Which country's name means \"land of the free\"?","answers":["Vietnam","Thailand","Cambodia","Laos"],"correct":1,"source":"tta","difficulty":3},
+{"id":"ftwjd6e8dx","cat":"words","text":"What US city's name means 'straits' or 'channel'?","answers":["New York","Boston","Detroit","Los Angeles"],"correct":2,"source":"tta","difficulty":2}
 ]

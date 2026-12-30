@@ -190,5 +190,7 @@
 {"id":"oltyzswwob","cat":"myth","text":"Which Greek sanctuary, home to the omphalos stone, was believed to be the centre of the world?","answers":["Eleusis","Dodona","Olympia","Delphi"],"correct":3,"source":"tta","difficulty":2},
 {"id":"19er24sbl1q","cat":"myth","text":"Which wine god's orgiastic worship was suppressed by the Roman Senate in the 180s BC?","answers":["Hermes","Bacchus","Zeus","Apollo"],"correct":1,"source":"tta","difficulty":3},
 {"id":"eihy8gbb27","cat":"myth","text":"In Greek mythology, what does eating ambrosia grant?","answers":["Immortality","Shape-shifting","Prophecy","Invisibility"],"correct":0,"source":"tta","difficulty":2},
-{"id":"vz9iqpgeud","cat":"myth","text":"Which city did Romulus and Remus found, according to tradition, in 753 BC?","answers":["Corinth","Carthage","Athens","Rome"],"correct":3,"source":"tta","difficulty":3}
+{"id":"vz9iqpgeud","cat":"myth","text":"Which city did Romulus and Remus found, according to tradition, in 753 BC?","answers":["Corinth","Carthage","Athens","Rome"],"correct":3,"source":"tta","difficulty":3},
+{"id":"2f2agvyxsm1","cat":"myth","text":"What is the name of the Norse goddess of love and beauty?","answers":["Freyr","Frigg","Freyja","Idun"],"correct":2,"source":"tta","difficulty":3},
+{"id":"ay7a16pz2z","cat":"myth","text":"What was the name of the Aztec god of the wind?","answers":["Quetzalcoatl","Tlaloc","Ehecatl","Huitzilopochtli"],"correct":2,"source":"tta","difficulty":3}
 ]

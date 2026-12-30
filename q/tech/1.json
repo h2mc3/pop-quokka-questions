@@ -197,5 +197,6 @@
 {"id":"rhjuc885os","cat":"tech","text":".at is the top-level domain for what country?","answers":["Austria","Australia","Angola","Argentina"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"226ipaoenid","cat":"tech","text":"In computing, what does LAN stand for?","answers":["Light Access Node","Local Area Network","Long Antenna Node","Land Address Navigation"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"175v2vziob4","cat":"tech","text":"FLAC stands for \"Free Lossless Audio Condenser\"'","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
-{"id":"145bicq9qal","cat":"tech","text":"What type of structures are used to conduct a water stream across a valley?","answers":["Aqueducts","Canals","Pipelines","Trenches"],"correct":0,"source":"tta","difficulty":3}
+{"id":"145bicq9qal","cat":"tech","text":"What type of structures are used to conduct a water stream across a valley?","answers":["Aqueducts","Canals","Pipelines","Trenches"],"correct":0,"source":"tta","difficulty":3},
+{"id":"1u95ld2sz1w","cat":"tech","text":"What does the acronym 'ROM' stand for in computers?","answers":["Real Orchestration Mode","Read Only Memory","Random Object Medium","Rare Ownership Modifications"],"correct":1,"source":"tta","difficulty":2}
 ]

@@ -128,5 +128,6 @@
 {"id":"yphjkuk3ov","cat":"science","text":"Approximately what percentage of Earth's atmosphere is Oxygen?","answers":["78%","54%","7%","21%"],"correct":3,"source":"opentdb","difficulty":2},
 {"id":"1k5ilxf9y02","cat":"science","text":"What is the standard atomic weight of a Plutonium nucleus?","answers":["128","244","481","94"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"uosr6zykt5","cat":"science","text":"Not including false teeth; A human has two sets of teeth in their lifetime.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
-{"id":"1qf7spgxixg","cat":"science","text":"Which moon is the only satellite in our solar system to possess a dense atmosphere?","answers":["Callisto","Europa","Titan","Miranda"],"correct":2,"source":"opentdb","difficulty":3}
+{"id":"1qf7spgxixg","cat":"science","text":"Which moon is the only satellite in our solar system to possess a dense atmosphere?","answers":["Callisto","Europa","Titan","Miranda"],"correct":2,"source":"opentdb","difficulty":3},
+{"id":"1xeqzljnq8h","cat":"science","text":"Which tree's scientific genus name, Theobroma, means 'food of the gods'?","answers":["Tea","Coffee","Vanilla","Cacao"],"correct":3,"source":"tta","difficulty":3}
 ]
