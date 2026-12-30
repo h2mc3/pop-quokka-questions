@@ -1,0 +1,9 @@
+[
+{"id":"15lz15czvyz","cat":"film","text":"In 'Home Alone 2' which city was Kevin lost in?","answers":["Paris","Chicago","New York","London"],"correct":2,"source":"tta","difficulty":2},
+{"id":"xpi8906bo7","cat":"film","text":"In which year was Good Will Hunting released?","answers":["2001","1997","1989","1993"],"correct":1,"source":"tta","difficulty":3},
+{"id":"dt793b6fj4","cat":"film","text":"Who won the Academy Award for Best Actor for playing Maximus Decimus Meridius in Gladiator?","answers":["Javier Bardem","Ed Harris","Russell Crowe","Tom Hanks"],"correct":2,"source":"tta","difficulty":2},
+{"id":"p5k22lp426","cat":"film","text":"Who won the Academy Award for Best Actress for playing The Queen in The Queen?","answers":["Meryl Streep","Judi Dench","Penélope Cruz","Helen Mirren"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1umgc53dgk9","cat":"film","text":"What caused the gremlins in the movie Gremlins to become evil?","answers":["Eating after midnight","Hearing The Macarena","Sunlight","Magnetic fields"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1txvqmz2vul","cat":"film","text":"Which director directed Harry Potter and the Chamber of Secrets?","answers":["Martin Scorsese","Steven Spielberg","Chris Columbus","Woody Allen"],"correct":2,"source":"tta","difficulty":3},
+{"id":"1m3iq8thho8","cat":"film","text":"Who played the role of James Bond in The Living Daylights?","answers":["Timothy Dalton","George Lazenby","Sean Connery","Roger Moore"],"correct":0,"source":"tta","difficulty":3}
+]

@@ -1,0 +1,10 @@
+[
+{"id":"9ocn8nhcv0","cat":"sports","text":"Which of these medals is NOT awarded at the Olympic games?","answers":["Bronze","Gold","Copper","Silver"],"correct":2,"source":"tta","difficulty":1},
+{"id":"24y4xdnl9o0","cat":"sports","text":"What color is the 8 ball in pool?","answers":["Black","White","Yellow","Red"],"correct":0,"source":"tta","difficulty":1},
+{"id":"ssk20yn18h","cat":"sports","text":"With which sport is Billie Jean King associated?","answers":["Badminton","Cycling","Tennis","Volleyball"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1ei2bfvumsp","cat":"sports","text":"Which sport is played at The Masters?","answers":["Cycling","American Football","Golf","Soccer"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1r5oukl2rcg","cat":"sports","text":"What do the five rings on the Olympic flag represent?","answers":["The 5 founding countries of the modern Olympics","The 5 city states of ancient Greece","The 5 Continents","The 5 events of the ancient Olympics"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1e58rqv5en6","cat":"sports","text":"Which city became the first in Asia to host the Summer Olympics, in 1964?","answers":["Osaka","Tokyo","Beijing","Seoul"],"correct":1,"source":"tta","difficulty":1},
+{"id":"78af3setw0","cat":"sports","text":"What sport is Scotland widely considered to be the home of?","answers":["Rugby","Tennis","Cricket","Golf"],"correct":3,"source":"tta","difficulty":2},
+{"id":"p785lo4ub2","cat":"sports","text":"Which item is NOT used for rhythmic gymnastics?","answers":["Crowbar","Rope","Ribbon","Hoop"],"correct":0,"source":"tta","difficulty":2}
+]

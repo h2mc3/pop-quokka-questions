@@ -1,0 +1,14 @@
+[
+{"id":"cwaf8vmh16","cat":"books","text":"Which author wrote 'A Journey to the Center of the Earth'?","answers":["Edgar Rice Burroughs","Alphonse Daudet","Jules Verne","Victor Hugo"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1s3svm4u5dy","cat":"books","text":"Which book contains the character 'Stephen Maturin'?","answers":["Master and Commander","The Thin Man","Gone With the Wind","Heart of Darkness"],"correct":0,"source":"tta","difficulty":3},
+{"id":"66zg8z6aml","cat":"books","text":"Which author wrote 'The Great Gatsby'?","answers":["F. Scott Fitzgerald","James Fenimore Cooper","Donna Leon","Robert A. Heinlein"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1t64i79ims3","cat":"books","text":"Which author wrote 'Sophie's World'?","answers":["Jostein Gaarder","G. K. Chesterton","Jules Verne","J. R. R. Tolkien"],"correct":0,"source":"tta","difficulty":3},
+{"id":"1nzcaj7ljbn","cat":"books","text":"Which book contains the character 'Seymour Glass'?","answers":["Nine Stories","The Metamorphosis","Blood Meridian","Portnoy's Complaint"],"correct":0,"source":"tta","difficulty":3},
+{"id":"18pad533iu2","cat":"books","text":"Which author wrote 'Too Much Happiness'?","answers":["Alphonse Daudet","Ivan Turgenev","E. T. A. Hoffmann","Alice Munro"],"correct":3,"source":"tta","difficulty":3},
+{"id":"vwsxdnolf1","cat":"books","text":"Which author wrote 'The Dark Tower'?","answers":["Stephen King","Edgar Allan Poe","Jack Vance","H. P. Lovecraft"],"correct":0,"source":"tta","difficulty":2},
+{"id":"15ao7qipls","cat":"books","text":"Which author wrote 'Breakfast at Tiffany's'?","answers":["Robert Jordan","Philip K. Dick","Truman Capote","Isabel Allende"],"correct":2,"source":"tta","difficulty":3},
+{"id":"7kzm429lam","cat":"books","text":"Which book contains the character 'Atticus Finch'?","answers":["The Wind in the Willows","The Age of Innocence","To Kill A Mockingbird","Winnie the Pooh"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1qveu8y1yv","cat":"books","text":"Which author wrote 'The Queen of Spades'?","answers":["Henryk Sienkiewicz","Leo Tolstoy","Nikolai Gogol","Alexander Pushkin"],"correct":3,"source":"tta","difficulty":3},
+{"id":"18p6g0r90ma","cat":"books","text":"Which author wrote 'Bleak House'?","answers":["Oscar Wilde","Joseph Conrad","Henryk Sienkiewicz","Charles Dickens"],"correct":3,"source":"tta","difficulty":2},
+{"id":"245tgurtgjy","cat":"books","text":"Which famous book begins with the line \"On January 6, 1482, the people of Paris were awakened by the tumultuous clanging of all the bells in the city\"?","answers":["A Tale of Two Cities","Les Miserables","The Hunchback of Notre-Dame","The Count of Monte Cristo"],"correct":2,"source":"tta","difficulty":2}
+]
