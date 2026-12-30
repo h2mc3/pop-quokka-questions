@@ -189,5 +189,6 @@
 {"id":"2g5vq26vl27","cat":"myth","text":"What is the name of the Viking practice of sacrificing prisoners to their gods?","answers":["Blót","Flägen","Odinskón","Midsommar"],"correct":0,"source":"tta","difficulty":3},
 {"id":"oltyzswwob","cat":"myth","text":"Which Greek sanctuary, home to the omphalos stone, was believed to be the centre of the world?","answers":["Eleusis","Dodona","Olympia","Delphi"],"correct":3,"source":"tta","difficulty":2},
 {"id":"19er24sbl1q","cat":"myth","text":"Which wine god's orgiastic worship was suppressed by the Roman Senate in the 180s BC?","answers":["Hermes","Bacchus","Zeus","Apollo"],"correct":1,"source":"tta","difficulty":3},
-{"id":"eihy8gbb27","cat":"myth","text":"In Greek mythology, what does eating ambrosia grant?","answers":["Immortality","Shape-shifting","Prophecy","Invisibility"],"correct":0,"source":"tta","difficulty":2}
+{"id":"eihy8gbb27","cat":"myth","text":"In Greek mythology, what does eating ambrosia grant?","answers":["Immortality","Shape-shifting","Prophecy","Invisibility"],"correct":0,"source":"tta","difficulty":2},
+{"id":"vz9iqpgeud","cat":"myth","text":"Which city did Romulus and Remus found, according to tradition, in 753 BC?","answers":["Corinth","Carthage","Athens","Rome"],"correct":3,"source":"tta","difficulty":3}
 ]

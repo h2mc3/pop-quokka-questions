@@ -40,5 +40,21 @@
 {"id":"16a807ahddt","cat":"sports","text":"Who was the first boxer to defeat Lennox Lewis in a professional bout?","answers":["Frank Bruno","Oliver McCall","Alex Brush","Mike Tyson"],"correct":1,"source":"tta","difficulty":3},
 {"id":"1u99w8dfcr0","cat":"sports","text":"In which sport might you encounter the Cyclops system?","answers":["Tennis","Soccer","Badminton","Volleyball"],"correct":0,"source":"tta","difficulty":2},
 {"id":"26wswpb5vzr","cat":"sports","text":"What is the 'perfect score' in a game of Ten Pin Bowling?","answers":["300","330","240","200"],"correct":0,"source":"tta","difficulty":2},
-{"id":"xvkwubydd1","cat":"sports","text":"Which football club plays home games at London Stadium?","answers":["Nea Salamis Famagusta FC","SV Werder Bremen","Valencia CF","West Ham United F.C."],"correct":3,"source":"wikidata","difficulty":1}
+{"id":"xvkwubydd1","cat":"sports","text":"Which football club plays home games at London Stadium?","answers":["Nea Salamis Famagusta FC","SV Werder Bremen","Valencia CF","West Ham United F.C."],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1x70p491dua","cat":"sports","text":"Which team won 2014 FIFA World Cup in Brazil?","answers":["Brazil","Argentina","Germany","Netherlands"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"i9h6osvsf","cat":"sports","text":"What is the nickname of Northampton town's rugby union club?","answers":["Saints","Wasps","Harlequins","Saracens"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"yxm3j51m3c","cat":"sports","text":"Which year was the third Super Bowl held?","answers":["1971","1969","1970","1968"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"227pzaf3ve0","cat":"sports","text":"With which team did Michael Schumacher make his Formula One debut at the 1991 Belgian Grand Prix?","answers":["Mercedes","Benetton","Jordan","Ferrari"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"1a038yzir6h","cat":"sports","text":"Who is Manchester United's top premier league goal scorer?","answers":["Sir Bobby Charlton","David Beckham","Wayne Rooney","Ryan Giggs"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"krf9z1sic7","cat":"sports","text":"What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?","answers":["7 - 1","0 - 1","16 - 0","3 - 4"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"2ckm3zipvnq","cat":"sports","text":"Josh Mansour is part of what NRL team?","answers":["Penrith Panthers","Sydney Roosters","Melbourne Storm","North Queensland Cowboys"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"1uzf5w61qs7","cat":"sports","text":"What was Sir Donald Bradman's batting average in test matches?","answers":["44.78","99.94","100","69.51"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"7g4g7bzun3","cat":"sports","text":"Edson Arantes do Nascimento is the full name of which legendary football player?","answers":["Ronaldinho","Zico","Pelé","Romário"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"2ayk3xgtzr1","cat":"sports","text":"Which sport is NOT traditionally played during the Mongolian Naadam festival?","answers":["Archery","Horse-Racing","Wrestling","American Football"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"108tsxzg78u","cat":"sports","text":"Which of the following player scored a hat-trick during their Manchester United debut?","answers":["Wayne Rooney","David Beckham","Cristiano Ronaldo","Robin Van Persie"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"12eu6ulgtpm","cat":"sports","text":"Which football club plays home games at Etihad Stadium?","answers":["Beşiktaş J.K.","Manchester City F.C.","Torino FC","Persepolis F.C."],"correct":1,"source":"wikidata","difficulty":1},
+{"id":"u0g9rsr9ny","cat":"sports","text":"Tennis was once known as Racquetball.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"7ppww03010","cat":"sports","text":"Which of these NHL teams originally played in Atlanta?","answers":["Minnesota Wild","Vancouver Canucks","St. Louis Blues","Calgary Flames"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"ix05pi7jil","cat":"sports","text":"Who won the 1998 Daytona 500?","answers":["John Anderson","Dale Earnhardt","Michael Walltrip","Jeff Gordon"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"1u4ghs6wo6l","cat":"sports","text":"The first episode of WWF Monday Night RAW aired on January 11, 1990.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2}
 ]

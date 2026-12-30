@@ -26,5 +26,12 @@
 {"id":"j9g5bxlbb0","cat":"comics","text":"Elizabeth Olsen plays the role of which character in the Marvel Cinematic Universe?","answers":["Wanda Maximoff","The Ancient One","Valkyrie","Carol Danvers"],"correct":0,"source":"tta","difficulty":2},
 {"id":"2bt8iu9uq63","cat":"comics","text":"Which actor plays the role of Drax the Destroyer in the Marvel Cinematic Universe?","answers":["Paul Bettany","Paul Rudd","Jeremy Renner","Dave Bautista"],"correct":3,"source":"tta","difficulty":2},
 {"id":"10jaoxzk4sr","cat":"comics","text":"Who plays the role of Hawkeye in the Marvel Cinematic Universe?","answers":["Chris Hemsworth","Jeremy Renner","Benedict Wong","Don Cheadle"],"correct":1,"source":"tta","difficulty":2},
-{"id":"4jrmghdte2","cat":"comics","text":"In which comic strip is the insecure boy, Linus van Pelt, found?","answers":["Calvin and Hobbes","Garfield","Dilbert","Peanuts"],"correct":3,"source":"tta","difficulty":3}
+{"id":"4jrmghdte2","cat":"comics","text":"In which comic strip is the insecure boy, Linus van Pelt, found?","answers":["Calvin and Hobbes","Garfield","Dilbert","Peanuts"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1wjlsu3xujp","cat":"comics","text":"Which actor played Batman in the Dark Knight trilogy?","answers":["Christian Bale","Donald Sutherland","Dan Aykroyd","Keanu Reeves"],"correct":0,"source":"tta","difficulty":1},
+{"id":"16cqmc71ubx","cat":"comics","text":"The role of J. Jonah Jameson in the Marvel Cinematic Universe is played by which actor?","answers":["Chiwetel Ejiofor","J.K. Simmons","Michael Douglas","Chris Evans"],"correct":1,"source":"tta","difficulty":3},
+{"id":"f2xd6ns3f4","cat":"comics","text":"Spider-Man's alter ego Peter Parker works as a photographer for which newspaper?","answers":["The New York Times","The Gotham Gazette","The Daily Planet","The Daily Bugle"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1fz3kj4w3sz","cat":"comics","text":"Which director directed Batman Returns?","answers":["Woody Allen","Martin Scorsese","Steven Spielberg","Tim Burton"],"correct":3,"source":"tta","difficulty":3},
+{"id":"2fb4soulnu0","cat":"comics","text":"Tilda Swinton plays the role of which character in the Marvel Cinematic Universe?","answers":["Rocket Raccoon","The Ancient One","Agent Peggy Carter","Valkyrie"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1toa83wdw6j","cat":"comics","text":"From which 1942 animated film is a skunk named Flower?","answers":["Snow White","Cinderella","Peter Pan","Bambi"],"correct":3,"source":"tta","difficulty":2},
+{"id":"pafxeaku8l","cat":"comics","text":"Tessa Thompson plays the role of which character in the Marvel Cinematic Universe?","answers":["Thena","Agent Peggy Carter","Valkyrie","Jane Foster"],"correct":2,"source":"tta","difficulty":2}
 ]

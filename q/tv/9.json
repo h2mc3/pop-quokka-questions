@@ -1,0 +1,9 @@
+[
+{"id":"2d6yz8c21dv","cat":"tv","text":"Which channel or service first aired “Pawnography”?","answers":["History","A&E","Lifetime","Disney XD"],"correct":0,"source":"tvmaze","difficulty":3},
+{"id":"k13hk9ckzp","cat":"tv","text":"Which channel or service first aired “Fawlty Towers”?","answers":["HBO Max","BBC Two","TLC","Freeform"],"correct":1,"source":"tvmaze","difficulty":3},
+{"id":"14v7pwo0huk","cat":"tv","text":"In what year did “Battle Creek” first air?","answers":["2011","2020","2015","2021"],"correct":2,"source":"tvmaze","difficulty":2},
+{"id":"lxfj32c2ei","cat":"tv","text":"Which channel or service first aired “90210”?","answers":["Atom.com","The CW","Syndication","BBC iPlayer"],"correct":1,"source":"tvmaze","difficulty":3},
+{"id":"fdemwxrdvf","cat":"tv","text":"In what year did “Boy Meets World” first air?","answers":["1989","1984","1978","1993"],"correct":3,"source":"tvmaze","difficulty":2},
+{"id":"10tjpwgm2vm","cat":"tv","text":"Which channel or service first aired “Burn Notice”?","answers":["STARZ","ITV1","USA Network","HBO Max"],"correct":2,"source":"tvmaze","difficulty":3},
+{"id":"jrf1g1k78q","cat":"tv","text":"In what year did “Cupcake Wars” first air?","answers":["2010","2005","2009","2004"],"correct":0,"source":"tvmaze","difficulty":2}
+]
