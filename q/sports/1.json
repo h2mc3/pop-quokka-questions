@@ -6,5 +6,7 @@
 {"id":"1r5oukl2rcg","cat":"sports","text":"What do the five rings on the Olympic flag represent?","answers":["The 5 founding countries of the modern Olympics","The 5 city states of ancient Greece","The 5 Continents","The 5 events of the ancient Olympics"],"correct":2,"source":"tta","difficulty":2},
 {"id":"1e58rqv5en6","cat":"sports","text":"Which city became the first in Asia to host the Summer Olympics, in 1964?","answers":["Osaka","Tokyo","Beijing","Seoul"],"correct":1,"source":"tta","difficulty":1},
 {"id":"78af3setw0","cat":"sports","text":"What sport is Scotland widely considered to be the home of?","answers":["Rugby","Tennis","Cricket","Golf"],"correct":3,"source":"tta","difficulty":2},
-{"id":"p785lo4ub2","cat":"sports","text":"Which item is NOT used for rhythmic gymnastics?","answers":["Crowbar","Rope","Ribbon","Hoop"],"correct":0,"source":"tta","difficulty":2}
+{"id":"p785lo4ub2","cat":"sports","text":"Which item is NOT used for rhythmic gymnastics?","answers":["Crowbar","Rope","Ribbon","Hoop"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1zak1nt4sks","cat":"sports","text":"Which football club plays home games at Neo Química Arena?","answers":["1. FC Köln","Juventus FC","Galatasaray S.K.","S.C. Corinthians Paulista"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"172b49qev2i","cat":"sports","text":"Which football club plays home games at Stadio Renzo Barbera?","answers":["Paris Saint-Germain FC","SV Werder Bremen","Clube de Regatas do Flamengo","Palermo F.C."],"correct":3,"source":"wikidata","difficulty":1}
 ]

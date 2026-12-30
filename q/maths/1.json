@@ -1,0 +1,20 @@
+[
+{"id":"1z4wh2tp4l4","cat":"maths","text":"What number is MCXV in Roman numerals?","answers":["1114","1078","1145","1115"],"correct":3,"source":"sums","difficulty":2},
+{"id":"299fdokj59f","cat":"maths","text":"What number is DXLVI in Roman numerals?","answers":["528","514","546","589"],"correct":2,"source":"sums","difficulty":2},
+{"id":"14ge59bxfjp","cat":"maths","text":"What comes next? 5, 8, 11, 14, …","answers":["17","20","24","25"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1325fsb6x5f","cat":"maths","text":"What is 17 × 17?","answers":["306","289","299","272"],"correct":1,"source":"sums","difficulty":1},
+{"id":"1wrec8lc71v","cat":"maths","text":"What number is CCLXXXIII in Roman numerals?","answers":["283","290","267","329"],"correct":0,"source":"sums","difficulty":2},
+{"id":"zxzgjko2sb","cat":"maths","text":"What is 30% of 240?","answers":["80","66","72","85"],"correct":2,"source":"sums","difficulty":1},
+{"id":"221ys32lpm2","cat":"maths","text":"Which of these is a prime number?","answers":["63","99","93","83"],"correct":3,"source":"sums","difficulty":2},
+{"id":"ktd9ahypml","cat":"maths","text":"What is 23 in binary?","answers":["10110","11000","10111","11001"],"correct":2,"source":"sums","difficulty":3},
+{"id":"3b5np6j4uz","cat":"maths","text":"What is 38 in binary?","answers":["101000","100111","100101","100110"],"correct":3,"source":"sums","difficulty":3},
+{"id":"qnh4fg8ruq","cat":"maths","text":"What is 49 in binary?","answers":["110010","110001","110011","110000"],"correct":1,"source":"sums","difficulty":3},
+{"id":"14pbavfxa0o","cat":"maths","text":"What is 9 × 9?","answers":["81","91","72","90"],"correct":0,"source":"sums","difficulty":1},
+{"id":"2avc3vog9at","cat":"maths","text":"What number is MDCCCXXI in Roman numerals?","answers":["1803","1821","1869","1820"],"correct":1,"source":"sums","difficulty":2},
+{"id":"12xm82a22y8","cat":"maths","text":"What number is MCCXVII in Roman numerals?","answers":["1217","1276","1260","1220"],"correct":0,"source":"sums","difficulty":2},
+{"id":"28svm3s21f2","cat":"maths","text":"What is 40% of 120?","answers":["62","48","42","53"],"correct":1,"source":"sums","difficulty":1},
+{"id":"b5q6ykknia","cat":"maths","text":"What number is CDLXXIII in Roman numerals?","answers":["473","493","446","475"],"correct":0,"source":"sums","difficulty":2},
+{"id":"13wyngb5olu","cat":"maths","text":"What is 25% of 100?","answers":["23","35","25","28"],"correct":2,"source":"sums","difficulty":1},
+{"id":"117h2jl2y55","cat":"maths","text":"What is 60% of 220?","answers":["141","132","140","144"],"correct":1,"source":"sums","difficulty":1},
+{"id":"1r8bvoqizsg","cat":"maths","text":"What is 16 in binary?","answers":["10000","1111","10010","10001"],"correct":0,"source":"sums","difficulty":3}
+]

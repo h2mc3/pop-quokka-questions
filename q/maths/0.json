@@ -196,5 +196,7 @@
 {"id":"yea1588azy","cat":"maths","text":"What number is CDXLIII in Roman numerals?","answers":["463","443","440","496"],"correct":1,"source":"sums","difficulty":2},
 {"id":"1oyrpq4a28k","cat":"maths","text":"What is 30% of 220?","answers":["59","76","61","66"],"correct":3,"source":"sums","difficulty":1},
 {"id":"2buz1ivf08h","cat":"maths","text":"What number is MCMXXVII in Roman numerals?","answers":["1962","1927","1981","1938"],"correct":1,"source":"sums","difficulty":2},
-{"id":"176ubpkykkk","cat":"maths","text":"Which of these people was a mathematician who made prolific discoveries in calculus and graph theory?","answers":["Leonhard Euler","Nicolaus Copernicus","Charles Babbage","Rasputin"],"correct":0,"source":"tta","difficulty":2}
+{"id":"176ubpkykkk","cat":"maths","text":"Which of these people was a mathematician who made prolific discoveries in calculus and graph theory?","answers":["Leonhard Euler","Nicolaus Copernicus","Charles Babbage","Rasputin"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1q53ei4nkkp","cat":"maths","text":"What number is MDCLXXIV in Roman numerals?","answers":["1729","1685","1674","1728"],"correct":2,"source":"sums","difficulty":2},
+{"id":"20e6v0kx1np","cat":"maths","text":"What comes next? 7, 15, 23, 31, …","answers":["43","48","44","39"],"correct":3,"source":"sums","difficulty":1}
 ]
