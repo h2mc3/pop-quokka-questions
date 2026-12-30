@@ -52,5 +52,17 @@
 {"id":"2fskujlcetc","cat":"tech","text":"For what does GPS stand?","answers":["Global Positioning System","Geographic Pole Stabilizer","Global Portioning Station","Geographic Positioning Station"],"correct":0,"source":"tta","difficulty":2},
 {"id":"x4al8bsn6s","cat":"tech","text":"What was the name of the domestic videocassette tape recorder system introduced by Sony in 1975?","answers":["VHS","Laserdisc","Video 2000","Betamax"],"correct":3,"source":"tta","difficulty":3},
 {"id":"eypfve6kfs","cat":"tech","text":"In HVAC what do the letters AC stand for?","answers":["Allergen correction","Air conditioning","Asbestos control","Audio capabilities"],"correct":1,"source":"tta","difficulty":3},
-{"id":"kvgds3mjic","cat":"tech","text":"As of 2023, what is the most used web browser?","answers":["Microsoft Edge","Google Chrome","Mozilla Firefox","Safari"],"correct":1,"source":"tta","difficulty":2}
+{"id":"kvgds3mjic","cat":"tech","text":"As of 2023, what is the most used web browser?","answers":["Microsoft Edge","Google Chrome","Mozilla Firefox","Safari"],"correct":1,"source":"tta","difficulty":2},
+{"id":"12ndgjte29m","cat":"tech","text":"What decimal number does the binary number \"1010\" represent?","answers":["11","10","8","12"],"correct":1,"source":"tta","difficulty":1},
+{"id":"fdfkybc8mk","cat":"tech","text":"Which particles are emitted by cathode ray tubes?","answers":["Ions","Electrons","Bosons","Neutrons"],"correct":1,"source":"tta","difficulty":2},
+{"id":"xxtbzhy52s","cat":"tech","text":"What type of oven did Percy Spencer invent after a magnetron melted his candy bar?","answers":["A convection oven","A microwave","A toaster oven","A slow cooker"],"correct":1,"source":"tta","difficulty":2},
+{"id":"kvj5d32e3e","cat":"tech","text":"How many beams of light are used to record a hologram?","answers":["Three","Four","Two","Five"],"correct":2,"source":"tta","difficulty":3},
+{"id":"2axuypx2dyx","cat":"tech","text":"What does LCD stand for?","answers":["Light Crystal Display","Liquid Cathode Display","Liquid Crystal Display","Low Current Diode"],"correct":2,"source":"tta","difficulty":1},
+{"id":"1gg3sywajnx","cat":"tech","text":"In which year was the first video uploaded to YouTube?","answers":["2009","2013","2005","2001"],"correct":2,"source":"tta","difficulty":3},
+{"id":"1uwp9rjve6m","cat":"tech","text":"When was the first mobile phone conversation?","answers":["1949","1973","1963","1984"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1p9nrq18aey","cat":"tech","text":"In which year was the first permanent artificial heart implanted in a patient?","answers":["2001","1967","1982","1991"],"correct":2,"source":"tta","difficulty":3},
+{"id":"xfv3iyecfr","cat":"tech","text":"When was the first SMS message sent?","answers":["1997","1987","2002","1992"],"correct":3,"source":"tta","difficulty":3},
+{"id":"ed44gglst3","cat":"tech","text":"For what does USB stand?","answers":["Uniform Serial Bus","Universal Serial Bus","Unified Speed Bus","Ultra-high Speed Bus"],"correct":1,"source":"tta","difficulty":2},
+{"id":"ej994sjc89","cat":"tech","text":"What is a unit of computer memory equal to 1024 bytes?","answers":["Terabyte","Megabyte","Gigabyte","Kilobyte"],"correct":3,"source":"tta","difficulty":2},
+{"id":"28wobj78626","cat":"tech","text":"Which of these technologies was invented most recently: Kodachrome, television, the atomic bomb or the laser?","answers":["Laser","Television","Kodachrome","Atomic bomb"],"correct":0,"source":"tta","difficulty":2}
 ]

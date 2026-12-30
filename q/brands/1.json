@@ -3,5 +3,11 @@
 {"id":"1hta8jrlrgx","cat":"brands","text":"Which Fender guitar, introduced in 1954, became Jimi Hendrix's signature instrument?","answers":["Telecaster","Flying V","Stratocaster","Les Paul"],"correct":2,"source":"tta","difficulty":2},
 {"id":"1mec0mmtln9","cat":"brands","text":"In 1978, an Australian surfer founded which brand of cozy, sheepskin-lined boots and slippers?","answers":["UGGs","Converse","Birkenstocks","Crocs"],"correct":0,"source":"tta","difficulty":2},
 {"id":"3pp6gmjknt","cat":"brands","text":"What is the name that Hans Wilsdorf coined for his brand of Swiss luxury watches in 1908, whose meaning is still unknown?","answers":["Rolex","Omega","Cartier","Breitling"],"correct":0,"source":"tta","difficulty":3},
-{"id":"27ohsphbowx","cat":"brands","text":"Which computer company was set up by Steven Jobs and Stephen Wozniak?","answers":["Microsoft","Apple","Google","Blackberry"],"correct":1,"source":"tta","difficulty":1}
+{"id":"27ohsphbowx","cat":"brands","text":"Which computer company was set up by Steven Jobs and Stephen Wozniak?","answers":["Microsoft","Apple","Google","Blackberry"],"correct":1,"source":"tta","difficulty":1},
+{"id":"1t8dh529yi0","cat":"brands","text":"Which airline is the flag carrier of Russia?","answers":["Turkish Airlines","TAP Air Portugal","Lufthansa","Aeroflot"],"correct":3,"source":"tta","difficulty":2},
+{"id":"doozhxz7jc","cat":"brands","text":"What does the HP stand for in HP sauce?","answers":["Highly Preserved","Houses Of Parliament","Home Produce","Hot Pickle"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1oixm0nutgo","cat":"brands","text":"What type of whiskey is Old Rip Van Winkle, a brand made in Kentucky?","answers":["Scotch","Irish whiskey","Bourbon","Rye"],"correct":2,"source":"tta","difficulty":2},
+{"id":"54wfzkyk5i","cat":"brands","text":"Which energy drink brand was adapted from a Thai tonic called Krating Daeng?","answers":["Lucozade","Monster Energy","Rockstar","Red Bull"],"correct":3,"source":"tta","difficulty":3},
+{"id":"2x7n67kmhm","cat":"brands","text":"Which animation studio began life as the computer graphics division of Lucasfilm?","answers":["Illumination","DreamWorks Animation","Pixar","Blue Sky Studios"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1fjotetnrw3","cat":"brands","text":"Which famous tech company was founded in the garage of Steve Jobs' childhood home?","answers":["HP","Apple","Google","Microsoft"],"correct":1,"source":"tta","difficulty":1}
 ]

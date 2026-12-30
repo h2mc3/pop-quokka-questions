@@ -115,5 +115,19 @@
 {"id":"1tgxl8sak5w","cat":"words","text":"What is another word for a prevarication?","answers":["A Mistake","A Lie","A Disaster","An Accident"],"correct":1,"source":"tta","difficulty":3},
 {"id":"9kyxjzmeq5","cat":"words","text":"Which odd-sounding word is an alternative name for the # symbol?","answers":["Obelus","Interrobang","Octothorpe","Pilcrow"],"correct":2,"source":"tta","difficulty":3},
 {"id":"jps0wckbuw","cat":"words","text":"Which traditional dialect of U.S. Chinatowns is largely being replaced by Mandarin?","answers":["Mandarin","Hakka","Cantonese","Hokkien"],"correct":2,"source":"tta","difficulty":2},
-{"id":"ejv7pvpsql","cat":"words","text":"In language, 'me' is which type of pronoun?","answers":["Second person","Third person","First person","Plural"],"correct":2,"source":"tta","difficulty":2}
+{"id":"ejv7pvpsql","cat":"words","text":"In language, 'me' is which type of pronoun?","answers":["Second person","Third person","First person","Plural"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1mlsvy1626a","cat":"words","text":"What's the opposite of the orient?","answers":["The Meridian","The Tropics","The Antipodes","The Occident"],"correct":3,"source":"tta","difficulty":2},
+{"id":"2cjb7xu9bvc","cat":"words","text":"The titles Czar and Kaiser both come from the name of which Roman?","answers":["Constantine","Julius Caesar","Nero","Augustus"],"correct":1,"source":"tta","difficulty":2},
+{"id":"dqox964266","cat":"words","text":"The pasta bucatini has what meaning in Italian?","answers":["Corkscrews","Little holes","homemade","Small thimbles"],"correct":1,"source":"tta","difficulty":3},
+{"id":"ffv1kattij","cat":"words","text":"Which pasta's name means 'little spindles'?","answers":["Bavette","Strozzapreti","Penne","Fusilli"],"correct":3,"source":"tta","difficulty":3},
+{"id":"297gfzehsw5","cat":"words","text":"What do Americans call an Aubergine?","answers":["Zucchini","Squash","Rutabaga","Eggplant"],"correct":3,"source":"tta","difficulty":2},
+{"id":"1q6t8o7nxzs","cat":"words","text":"Which American state's name is Spanish for \"flowered\" or \"flowery land\"?","answers":["Texas","Florida","California","Kansas"],"correct":1,"source":"tta","difficulty":2},
+{"id":"2722zzyshns","cat":"words","text":"What does the name of the martial art judo literally mean in English?","answers":["The empty hand","The gentle way","The art of war","The way of the sword"],"correct":1,"source":"tta","difficulty":1},
+{"id":"1v0sc29qr99","cat":"words","text":"Which pasta's name means 'Pens'?","answers":["Orecchiette","Penne","Fusilli","Ravioli"],"correct":1,"source":"tta","difficulty":2},
+{"id":"bxfyuh0is5","cat":"words","text":"Which letters indicate that a French wine is sweet?","answers":["DOUX","TART","SVIN","POUT"],"correct":0,"source":"tta","difficulty":3},
+{"id":"2deb1wsedgk","cat":"words","text":"What was the official language of the Ottoman Empire?","answers":["Ottoman Greek","Ottoman Arabic","Ottoman Persian","Ottoman Turkish"],"correct":3,"source":"tta","difficulty":2},
+{"id":"35gidmchhc","cat":"words","text":"What is Etymology the study of?","answers":["The skull","The age of trees","Word origins","Dust in the atmosphere and its effects"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1yh65pmaub","cat":"words","text":"What are the earliest pictorial symbols used by the Egyptians to represent writing called?","answers":["Hieroglyphics","Alphabet","Runes","Cuneiform"],"correct":0,"source":"tta","difficulty":2},
+{"id":"ovh9flfktw","cat":"words","text":"What was the primary language of the Aztecs?","answers":["Nahuatl","Mixtec","Mayan","Otomi"],"correct":0,"source":"tta","difficulty":3},
+{"id":"hnmuthqkxc","cat":"words","text":"The word 'xylophone' comes from the Greek words for which two things?","answers":["Wood and sound","Wood and tone","Multiple and sound","Multiple and tone"],"correct":0,"source":"tta","difficulty":2}
 ]

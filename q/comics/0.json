@@ -195,5 +195,8 @@
 {"id":"26vgvl29ihk","cat":"comics","text":"Which actor has had roles in films including Batman v Superman: Dawn of Justice and The Untouchables?","answers":["Dwayne Johnson","Kevin Costner","Gérard Depardieu","Shah Rukh Khan"],"correct":1,"source":"tta","difficulty":3},
 {"id":"4ptc6am7r","cat":"comics","text":"In which year was The Lion King released?","answers":["1990","1998","1986","1994"],"correct":3,"source":"tta","difficulty":2},
 {"id":"rxi267e62f","cat":"comics","text":"Which actress played the role of Storm in the X-Men series of films?","answers":["Salma Hayek","Halle Berry","Rachel Weisz","Frances Fisher"],"correct":1,"source":"tta","difficulty":3},
-{"id":"293zjod4etn","cat":"comics","text":"Who plays the role of Obadiah Stane in the Marvel Cinematic Universe?","answers":["Jeff Bridges","Clark Gregg","Paul Rudd","Sebastian Stan"],"correct":0,"source":"tta","difficulty":3}
+{"id":"293zjod4etn","cat":"comics","text":"Who plays the role of Obadiah Stane in the Marvel Cinematic Universe?","answers":["Jeff Bridges","Clark Gregg","Paul Rudd","Sebastian Stan"],"correct":0,"source":"tta","difficulty":3},
+{"id":"1f87rirdh3n","cat":"comics","text":"Which actor has starred in films including One Flew Over the Cuckoo's Nest and Batman Returns?","answers":["Danny DeVito","Ben Kingsley","Kiefer Sutherland","Michael Douglas"],"correct":0,"source":"tta","difficulty":3},
+{"id":"jtp7nk6zy1","cat":"comics","text":"What is the name of the beautiful princess in Sleeping Beauty?","answers":["Rapunzel","Aurora","Belle","Cinderella"],"correct":1,"source":"tta","difficulty":2},
+{"id":"67amewc68z","cat":"comics","text":"Name the movie that matches the following plot summary: 'An aspiring musician enters the Land of the Dead to find his great-great-grandfather, a legendary singer.'","answers":["The Usual Suspects","Coco","Gone Girl","Aliens"],"correct":1,"source":"tta","difficulty":2}
 ]

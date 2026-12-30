@@ -183,5 +183,10 @@
 {"id":"1s0hvbj4hp","cat":"myth","text":"In Greek mythology, why did Tithonus age and wither, despite being granted eternal life?","answers":["He angered the gods","He was not granted eternal youth","He refused to eat","He became sick"],"correct":1,"source":"tta","difficulty":3},
 {"id":"20jn767uhei","cat":"myth","text":"What is the name of the Aztec rain god?","answers":["Quetzalcoatl","Ehecatl","Huitzilopochtli","Tlaloc"],"correct":3,"source":"tta","difficulty":3},
 {"id":"txxmwnwyds","cat":"myth","text":"Which Aztec deity was the mother of the sun god Huitzilopochtli?","answers":["Tlaloc","Quetzalcoatl","Tezcatlipoca","Coatlicue"],"correct":3,"source":"tta","difficulty":3},
-{"id":"jjge0kn7nl","cat":"myth","text":"Which author wrote 'Kalevala'?","answers":["Aleksandr Solzhenitsyn","Elias Lönnrot","Agatha Christie","Astrid Lindgren"],"correct":1,"source":"tta","difficulty":3}
+{"id":"jjge0kn7nl","cat":"myth","text":"Which author wrote 'Kalevala'?","answers":["Aleksandr Solzhenitsyn","Elias Lönnrot","Agatha Christie","Astrid Lindgren"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1sdhk3ptne5","cat":"myth","text":"Which conflict of legend was ignited by Paris and Helen?","answers":["The Napoleonic Wars","The Trojan War","The Punic Wars","The Crusades"],"correct":1,"source":"tta","difficulty":1},
+{"id":"zeusavyzup","cat":"myth","text":"In whose honor were the Ancient Olympics held?","answers":["Ares","Poseidon","Hades","Zeus"],"correct":3,"source":"tta","difficulty":2},
+{"id":"2g5vq26vl27","cat":"myth","text":"What is the name of the Viking practice of sacrificing prisoners to their gods?","answers":["Blót","Flägen","Odinskón","Midsommar"],"correct":0,"source":"tta","difficulty":3},
+{"id":"oltyzswwob","cat":"myth","text":"Which Greek sanctuary, home to the omphalos stone, was believed to be the centre of the world?","answers":["Eleusis","Dodona","Olympia","Delphi"],"correct":3,"source":"tta","difficulty":2},
+{"id":"19er24sbl1q","cat":"myth","text":"Which wine god's orgiastic worship was suppressed by the Roman Senate in the 180s BC?","answers":["Hermes","Bacchus","Zeus","Apollo"],"correct":1,"source":"tta","difficulty":3}
 ]

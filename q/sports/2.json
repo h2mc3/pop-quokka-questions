@@ -1,0 +1,13 @@
+[
+{"id":"835sqhcxoe","cat":"sports","text":"In the world of sport what has the maximum dimensions of 60 metres by 30 metres?","answers":["A Tennis Court","A Football Pitch","A Rugby Pitch","An Ice Skating Rink"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1zvbkpdzjx6","cat":"sports","text":"Which Formula 1 driver switched teams in the middle of the 2017 season?","answers":["Jolyon Palmer","Daniil Kvyat","Carlos Sainz Jr.","Rio Haryanto"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"1d2mmz6cbp7","cat":"sports","text":"What is the exact length of one non-curved part in Lane 1 of an Olympic Track?","answers":["109.36yd","100m","100yd","84.39m"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"1m1t3ij9g7v","cat":"sports","text":"At which bridge does the annual Oxford and Cambridge boat race start?","answers":["Battersea","Hammersmith","Putney","Vauxhall"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"uw6jdtdegl","cat":"sports","text":"Which of these NHL teams have never moved since their inception?","answers":["Carolina Hurricanes","New Jersey Devils","St. Louis Blues","Dallas Stars"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"9duuadvnnx","cat":"sports","text":"In what sport does Fanny Chmelar compete for Germany?","answers":["Skiing","Gymnastics","Swimming","Showjumping"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"b57mzrvau","cat":"sports","text":"Which of these English football clubs is based in Liverpool?","answers":["Everton","West Ham United","Crystal Palace","Arsenal"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"1zdeikxtn2d","cat":"sports","text":"Who did Steven Gerrard win the Champions League with?","answers":["Real Madrid","Man City","Liverpool","Chelsea"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"9kn7xljxkp","cat":"sports","text":"Which of the following pitchers was named National League Rookie of the Year for the 2013 season?","answers":["Jose Fernandez","Matt Harvey","Jacob deGrom","Shelby Miller"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"2eycxj3a6n0","cat":"sports","text":"Who is Manchester United's leading appearance maker?","answers":["Wayne Rooney","Eric Cantona","Ryan Giggs","David Beckham"],"correct":2,"source":"opentdb","difficulty":3},
+{"id":"yv9dvhki14","cat":"sports","text":"Which professional wrestler fell from the rafters to his death during a live Pay-Per-View event in 1999?","answers":["Al Snow","Lex Luger","Owen Hart","Chris Benoit"],"correct":2,"source":"opentdb","difficulty":2}
+]
