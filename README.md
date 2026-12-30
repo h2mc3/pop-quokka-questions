@@ -1,6 +1,6 @@
-# Pop Quokka questions
+# Wild Guess Live questions
 
-The shared question collection for the Pop Quokka trivia game. GitHub Actions runs `collect.mjs` twice an hour, and the app reads the files directly.
+The shared question collection for the Wild Guess Live trivia game. GitHub Actions runs `collect.mjs` twice an hour, and the app reads the files directly.
 
 - `index.json` lists what there is.
 - `q/<category>/<number>.json` holds up to 200 questions each. New ones go in the last file.
