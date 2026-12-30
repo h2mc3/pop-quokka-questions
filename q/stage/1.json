@@ -25,5 +25,6 @@
 {"id":"pezw0iqkcy","cat":"stage","text":"Which author wrote 'The Importance of Being Earnest'?","answers":["Oscar Wilde","Alphonse Daudet","Charles Dickens","G. K. Chesterton"],"correct":0,"source":"tta","difficulty":2},
 {"id":"27f75izulvo","cat":"stage","text":"The Sound of Music was released in which year?","answers":["1965","1959","1953","1971"],"correct":0,"source":"tta","difficulty":3},
 {"id":"215xpofq4l","cat":"stage","text":"Which British playwright wrote the 1982 play 'Top Girls'?","answers":["Caryl Churchill","Phyllida Lloyd","Enemy of the state","Sarah Kane"],"correct":0,"source":"tta","difficulty":3},
-{"id":"1quyvqlfcst","cat":"stage","text":"Which author wrote 'Salome'?","answers":["Oscar Wilde","G. K. Chesterton","Charles Dickens","Alphonse Daudet"],"correct":0,"source":"tta","difficulty":3}
+{"id":"1quyvqlfcst","cat":"stage","text":"Which author wrote 'Salome'?","answers":["Oscar Wilde","G. K. Chesterton","Charles Dickens","Alphonse Daudet"],"correct":0,"source":"tta","difficulty":3},
+{"id":"19ykz5z5rt9","cat":"stage","text":"Which popular musical features the music of ABBA?","answers":["Les Misérables","West Side Story","Mamma Mia!","Grease"],"correct":2,"source":"tta","difficulty":1}
 ]

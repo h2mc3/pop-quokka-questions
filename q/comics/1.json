@@ -33,5 +33,12 @@
 {"id":"1fz3kj4w3sz","cat":"comics","text":"Which director directed Batman Returns?","answers":["Woody Allen","Martin Scorsese","Steven Spielberg","Tim Burton"],"correct":3,"source":"tta","difficulty":3},
 {"id":"2fb4soulnu0","cat":"comics","text":"Tilda Swinton plays the role of which character in the Marvel Cinematic Universe?","answers":["Rocket Raccoon","The Ancient One","Agent Peggy Carter","Valkyrie"],"correct":1,"source":"tta","difficulty":2},
 {"id":"1toa83wdw6j","cat":"comics","text":"From which 1942 animated film is a skunk named Flower?","answers":["Snow White","Cinderella","Peter Pan","Bambi"],"correct":3,"source":"tta","difficulty":2},
-{"id":"pafxeaku8l","cat":"comics","text":"Tessa Thompson plays the role of which character in the Marvel Cinematic Universe?","answers":["Thena","Agent Peggy Carter","Valkyrie","Jane Foster"],"correct":2,"source":"tta","difficulty":2}
+{"id":"pafxeaku8l","cat":"comics","text":"Tessa Thompson plays the role of which character in the Marvel Cinematic Universe?","answers":["Thena","Agent Peggy Carter","Valkyrie","Jane Foster"],"correct":2,"source":"tta","difficulty":2},
+{"id":"mar0flbwm8","cat":"comics","text":"In which year was Up first released in the cinema?","answers":["2011","2009","2013","2007"],"correct":1,"source":"tta","difficulty":3},
+{"id":"2cnbqaa4ta3","cat":"comics","text":"Mark Ruffalo plays the role of which character in the Marvel Cinematic Universe?","answers":["Odin","Karl Mordo","Ned Leeds","Dr. Bruce Banner"],"correct":3,"source":"tta","difficulty":2},
+{"id":"y348mq1bx6","cat":"comics","text":"Which actor plays the role of Michelle \"MJ\" Jones-Watson in the Marvel Cinematic Universe?","answers":["Elizabeth Olsen","Hayley Atwell","Zendaya","Karen Gillan"],"correct":2,"source":"tta","difficulty":2},
+{"id":"dgky5wwpxd","cat":"comics","text":"Which cartoon rabbit did Walt Disney create in 1927, before Mickey Mouse?","answers":["Bugs Bunny","Peter Rabbit","Oswald the Lucky Rabbit","Roger Rabbit"],"correct":2,"source":"tta","difficulty":2},
+{"id":"15bcwl2mvx9","cat":"comics","text":"Which director made the Evil Dead films before launching the Spider-Man film series with Tobey Maguire in 2002?","answers":["Tim Burton","Sam Raimi","Sam Mendes","Peter Jackson"],"correct":1,"source":"tta","difficulty":2},
+{"id":"13rjiuwo5lw","cat":"comics","text":"In which country is Eurodisney?","answers":["The UK","Austria","France","Germany"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1q2g89ueuwg","cat":"comics","text":"What is the result of the mathematical operation obtained by subtracting the number of Snow White's dwarfs from the original title number of 'Disney Dalmatians'?","answers":["89","91","94","97"],"correct":2,"source":"tta","difficulty":3}
 ]

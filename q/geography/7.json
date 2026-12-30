@@ -1,0 +1,10 @@
+[
+{"id":"vmy2yxse5s","cat":"geography","text":"In which country is Normandy?","answers":["Luxembourg","Belgium","Andorra","France"],"correct":3,"source":"tta","difficulty":2},
+{"id":"243ozj3u3u","cat":"geography","text":"Brazzaville is the capital city of which country?","answers":["Republic of the Congo","Moldova","Tonga","Central African Republic"],"correct":0,"source":"tta","difficulty":3},
+{"id":"18lwhveqv7v","cat":"geography","text":"James Bay, located in Ontario and Quebec, is the southern arm of which larger bay?","answers":["Erie Bay","Superior Bay","Hudson Bay","Georgian Bay"],"correct":2,"source":"tta","difficulty":2},
+{"id":"bahf7vwivk","cat":"geography","text":"What is the capital city of Slovenia?","answers":["Reykjavik","Yaounde","Ljubljana","Sarajevo"],"correct":2,"source":"tta","difficulty":3},
+{"id":"eafhcmhesh","cat":"geography","text":"On what island is Pearl Harbour?","answers":["Maui","Hawaii","Kauai","Oahu"],"correct":3,"source":"tta","difficulty":3},
+{"id":"125d4204a06","cat":"geography","text":"Which is the largest state by area in the country whose capital is Canberra?","answers":["Western Australia","Queensland","New South Wales","South Australia"],"correct":0,"source":"tta","difficulty":3},
+{"id":"1q9byza4ga3","cat":"geography","text":"In which country would you find the UNESCO World Heritage site of Stonehenge?","answers":["England","Italy","Belgium","France"],"correct":0,"source":"tta","difficulty":1},
+{"id":"1zygridtn48","cat":"geography","text":"Which U.S. state has a Volcanoes National Park that includes the summit of a 13,677-foot high volcano?","answers":["Alaska","California","Washington","Hawaii"],"correct":3,"source":"tta","difficulty":2}
+]

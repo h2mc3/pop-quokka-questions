@@ -35,5 +35,18 @@
 {"id":"64neo7igth","cat":"maths","text":"What number is CCXVI in Roman numerals?","answers":["250","187","214","216"],"correct":3,"source":"sums","difficulty":2},
 {"id":"57cgch85am","cat":"maths","text":"What is 16 × 11?","answers":["176","186","165","192"],"correct":0,"source":"sums","difficulty":1},
 {"id":"1zrtafpbvkt","cat":"maths","text":"Which of these numbers is not a factor of 15?","answers":["3","4","1","5"],"correct":1,"source":"tta","difficulty":2},
-{"id":"y50jyukl8","cat":"maths","text":"What is the Roman numeral for fifty?","answers":["L","J","H","R"],"correct":0,"source":"tta","difficulty":2}
+{"id":"y50jyukl8","cat":"maths","text":"What is the Roman numeral for fifty?","answers":["L","J","H","R"],"correct":0,"source":"tta","difficulty":2},
+{"id":"2b6d5e9cm7e","cat":"maths","text":"What is 40% of 360?","answers":["157","148","144","145"],"correct":2,"source":"sums","difficulty":1},
+{"id":"bdt0xzje3n","cat":"maths","text":"What number is DXLI in Roman numerals?","answers":["485","526","541","519"],"correct":2,"source":"sums","difficulty":2},
+{"id":"3o1qegngb0","cat":"maths","text":"What comes next? 8, 18, 28, 38, …","answers":["44","55","51","48"],"correct":3,"source":"sums","difficulty":1},
+{"id":"26ied3db9fm","cat":"maths","text":"What number is MCCXLI in Roman numerals?","answers":["1255","1254","1241","1203"],"correct":2,"source":"sums","difficulty":2},
+{"id":"16t12ts35bt","cat":"maths","text":"What is 12 × 16?","answers":["176","192","204","202"],"correct":1,"source":"sums","difficulty":1},
+{"id":"ptlzxajiq0","cat":"maths","text":"What is 8 × 7?","answers":["66","56","49","64"],"correct":1,"source":"sums","difficulty":1},
+{"id":"mgongkmymv","cat":"maths","text":"What is 25% of 80?","answers":["20","22","16","10"],"correct":0,"source":"sums","difficulty":1},
+{"id":"69kkmciqvm","cat":"maths","text":"What is 10 × 17?","answers":["170","153","168","180"],"correct":0,"source":"sums","difficulty":1},
+{"id":"150ygpduom3","cat":"maths","text":"What is 30% of 120?","answers":["33","29","45","36"],"correct":3,"source":"sums","difficulty":1},
+{"id":"78y6kn5b3g","cat":"maths","text":"What number is CLXXIX in Roman numerals?","answers":["221","166","119","179"],"correct":3,"source":"sums","difficulty":2},
+{"id":"2db1bo1fpim","cat":"maths","text":"What number is MLXXVIII in Roman numerals?","answers":["1078","1138","1088","1055"],"correct":0,"source":"sums","difficulty":2},
+{"id":"22srpj534ee","cat":"maths","text":"What is the distance from the center of a circle to its perimeter?","answers":["Diameter","Secant","Tangent","Radius"],"correct":3,"source":"tta","difficulty":2},
+{"id":"2al5a70na7i","cat":"maths","text":"How many sides does a Mobius strip have?","answers":["None","Three","One","Two"],"correct":2,"source":"tta","difficulty":2}
 ]

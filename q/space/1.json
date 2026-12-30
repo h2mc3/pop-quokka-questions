@@ -20,5 +20,7 @@
 {"id":"25aeqyg2vkh","cat":"space","text":"What is the unit used to measure the distance a photon travels in a vacuum in one year?","answers":["A parsec","A kilometer","A meter","A light-year"],"correct":3,"source":"tta","difficulty":1},
 {"id":"17go9jsu4gc","cat":"space","text":"What are Kohoutek and Shoemaker-Levy 9 examples of?","answers":["asteroids","comets","satellites","meteors"],"correct":1,"source":"tta","difficulty":2},
 {"id":"1hpdv088ejy","cat":"space","text":"Whose facsimile signature is on the plaque left on the Moon by Apollo 11, alongside the astronauts'?","answers":["Lyndon B. Johnson","Richard Nixon","Dwight Eisenhower","John F. Kennedy"],"correct":1,"source":"tta","difficulty":2},
-{"id":"ei9wc22u","cat":"space","text":"Which space shuttle exploded shortly after launch in 1986?","answers":["Endeavour","Atlantis","Challenger","Discovery"],"correct":2,"source":"tta","difficulty":2}
+{"id":"ei9wc22u","cat":"space","text":"Which space shuttle exploded shortly after launch in 1986?","answers":["Endeavour","Atlantis","Challenger","Discovery"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1ztl9bo24mq","cat":"space","text":"What constellation is represented by scales?","answers":["Libra","Aries","Scorpio","Gemini"],"correct":0,"source":"tta","difficulty":2},
+{"id":"2ercdxv1b30","cat":"space","text":"What was the 1986 Giotto probe designed to study?","answers":["Mars","Halley's Comet","The Moon","Venus"],"correct":1,"source":"tta","difficulty":3}
 ]

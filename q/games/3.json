@@ -1,0 +1,13 @@
+[
+{"id":"1or2brae5r3","cat":"games","text":"\"Resident Evil 7\" is the first first-person Resident Evil game.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"10rutbeolch","cat":"games","text":"In the game \"Super Hang-On\" which is the top speed WITH the use of turbo?","answers":["286 km/h","320 km/h","280 km/h","324 km/h"],"correct":3,"source":"opentdb","difficulty":3},
+{"id":"1h0ybub1hcb","cat":"games","text":"How many dots are on a single die?","answers":["15","18","24","21"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"18ejnj0gkes","cat":"games","text":"Which of these games was developed by Capcom?","answers":["Alice: Madness Returns","Sonic the Hedgehog 2","Battlefield 1942","Devil May Cry 4"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2bz5k0opqu","cat":"games","text":"Which of these games was developed by DICE?","answers":["Super Mario 64","The Witcher","Metal Gear Solid 3: Snake Eater","Battlefield V"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"17cjmmqp0vu","cat":"games","text":"Which of these games was developed by EA Vancouver?","answers":["Tomb Raider","Left 4 Dead 2","FIFA 12","Metroid"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1c4qqp3z25u","cat":"games","text":"Which of these games was developed by CD Projekt RED?","answers":["Super Mario Bros. 3","Silent Hill 2","The Witcher 3: Wild Hunt","Metal Gear Solid 2: Sons of Liberty"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"3s00g7f8ul","cat":"games","text":"Which of these games was developed by Nintendo Entertainment Analysis & Development?","answers":["Deltarune","Super Mario 64","Crash Bandicoot 2: Cortex Strikes Back","Postal 2"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1th5cxed89t","cat":"games","text":"Which studio developed the video game “Mario Kart 8”?","answers":["Nintendo Entertainment Analysis & Development","Telltale Games","Retro Studios","Rare Ltd."],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1ecpo6pge8i","cat":"games","text":"Which of these games was developed by Nintendo Entertainment Analysis & Development?","answers":["Metal Gear Solid","God of War: Chains of Olympus","Cossacks: European Wars","Splatoon"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1nappf2omif","cat":"games","text":"Which of these games was developed by Bungie?","answers":["Battlefield 3","God of War","Call of Duty: Black Ops II","Halo: Reach"],"correct":3,"source":"wikidata","difficulty":2}
+]

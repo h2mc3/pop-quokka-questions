@@ -149,5 +149,10 @@
 {"id":"yrwn3og6yk","cat":"words","text":"In phonetics, which of these is an example of a nasal sound?","answers":["The n in 'no'","The g in 'green'","The v in 'village'","The d in 'door'"],"correct":0,"source":"tta","difficulty":3},
 {"id":"e6udvj4um9","cat":"words","text":"What does the 4-letter abbreviation RSVP stand for?","answers":["Répondez S'il Vous Plaît","Request Some Vacation Plans","Respond Soon Via Phone","Rester Sans Vôtre Poisson"],"correct":0,"source":"tta","difficulty":2},
 {"id":"2f8g5yyw36q","cat":"words","text":"What is the Latin term for \"the arm\"?","answers":["Bracchium","Caput","Pedis","Oculus"],"correct":0,"source":"tta","difficulty":3},
-{"id":"1lihshcy6md","cat":"words","text":"What is the Spanish word for \"thank you\"?","answers":["Hola","Por favor","Gracias","Adios"],"correct":2,"source":"tta","difficulty":2}
+{"id":"1lihshcy6md","cat":"words","text":"What is the Spanish word for \"thank you\"?","answers":["Hola","Por favor","Gracias","Adios"],"correct":2,"source":"tta","difficulty":2},
+{"id":"7bio4cpuqh","cat":"words","text":"How did chocolate get its name?","answers":["A Swiss mountain village","The Spanish imitation of an Aztec word","A Latin word meaning 'sweet'","A Portuguese explorer's surname"],"correct":1,"source":"tta","difficulty":2},
+{"id":"25nteurk6mu","cat":"words","text":"Which pasta's name means 'Barley'?","answers":["Orzo","Pastina","Bavette","Strozzapreti"],"correct":0,"source":"tta","difficulty":3},
+{"id":"1tzh0fukax8","cat":"words","text":"Which pasta's name means 'Elbows'?","answers":["Rotelle","Bigoli","Campanelle","Gomiti"],"correct":3,"source":"tta","difficulty":3},
+{"id":"xsbfipwbig","cat":"words","text":"Which word, borrowed from Spanish, means \"insane\"?","answers":["Fiesta","Loco","Amigo","Churro"],"correct":1,"source":"tta","difficulty":2},
+{"id":"26er6zfdl1h","cat":"words","text":"If your dander is up, what emotion are you feeling?","answers":["Anger","Sadness","Fear","Happiness"],"correct":0,"source":"tta","difficulty":3}
 ]

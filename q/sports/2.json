@@ -56,5 +56,11 @@
 {"id":"u0g9rsr9ny","cat":"sports","text":"Tennis was once known as Racquetball.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
 {"id":"7ppww03010","cat":"sports","text":"Which of these NHL teams originally played in Atlanta?","answers":["Minnesota Wild","Vancouver Canucks","St. Louis Blues","Calgary Flames"],"correct":3,"source":"opentdb","difficulty":1},
 {"id":"ix05pi7jil","cat":"sports","text":"Who won the 1998 Daytona 500?","answers":["John Anderson","Dale Earnhardt","Michael Walltrip","Jeff Gordon"],"correct":1,"source":"opentdb","difficulty":3},
-{"id":"1u4ghs6wo6l","cat":"sports","text":"The first episode of WWF Monday Night RAW aired on January 11, 1990.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2}
+{"id":"1u4ghs6wo6l","cat":"sports","text":"The first episode of WWF Monday Night RAW aired on January 11, 1990.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"136x5jbnfpv","cat":"sports","text":"Which Formula One driver was nicknamed 'The Professor'?","answers":["Ayrton Senna","Emerson Fittipaldi","Niki Lauda","Alain Prost"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"1agmgrt6c8k","cat":"sports","text":"In 2008, Usain Bolt set the world record for the 100 meters with one shoelace untied.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"1ubd8bes18o","cat":"sports","text":"Which country produced football players such as Cafu, Roberto Carlos and Pelé?","answers":["Brazil","Argentina","Spain","Portugal"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"5w21z38zs5","cat":"sports","text":"Which country won the 2018 FIFA World Cup hosted in Russia?","answers":["Belgium","France","England","Croatia"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"1lj4ui2ksip","cat":"sports","text":"In a game of snooker, what colour ball is worth 3 points?","answers":["Blue","Brown","Yellow","Green"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"2gejwrp9fb2","cat":"sports","text":"Which of these teams has Jaromir Jagr not played for?","answers":["New York Islanders","Calgary Flames","New Jersey Devils","Dallas Stars"],"correct":0,"source":"opentdb","difficulty":1}
 ]

@@ -23,5 +23,7 @@
 {"id":"g2i1hh6cob","cat":"brands","text":"In January 2018, which retail chain that kids love announced it would close about 180 stores?","answers":["Amazon","Walmart","Target","Toys \"R\" Us"],"correct":3,"source":"tta","difficulty":3},
 {"id":"oza7vemxf4","cat":"brands","text":"In which country is Adidas AG based?","answers":["South Korea","Taiwan","Germany","Dutch Republic"],"correct":2,"source":"wikidata","difficulty":2},
 {"id":"giganw5pxt","cat":"brands","text":"What was the major economic revolution that started in the 18th century?","answers":["The Enlightenment","The Industrial Revolution","The American Revolution","The French Revolution"],"correct":1,"source":"tta","difficulty":2},
-{"id":"h2ba1bitkr","cat":"brands","text":"Who founded Adidas AG?","answers":["Liu Chuanzhi","Michio Suzuki","Rudolf Dassler","Adolf Dassler"],"correct":3,"source":"wikidata","difficulty":1}
+{"id":"h2ba1bitkr","cat":"brands","text":"Who founded Adidas AG?","answers":["Liu Chuanzhi","Michio Suzuki","Rudolf Dassler","Adolf Dassler"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"277l4nq7gjw","cat":"brands","text":"Where was Budweiser first brewed?","answers":["St. Louis","Prague","Munich","New Orleans"],"correct":0,"source":"tta","difficulty":3},
+{"id":"ov1v9lpv5d","cat":"brands","text":"Which fondant-filled chocolate egg from Cadbury is sold in the UK only between New Year and Easter?","answers":["Mini Eggs","Creme Egg","Caramel egg","Flake egg"],"correct":1,"source":"tta","difficulty":1}
 ]
