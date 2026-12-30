@@ -451,7 +451,11 @@ var OTDB = {
 	comics: [29],
 	anime: [31]
 };
-var first = (want, have) => want.find((c) => have.includes(c)) ?? have[Math.floor(Math.random() * have.length)];
+/** Leans towards the shortest categories but reaches them all. Always taking the shortest gets stuck once a site has nothing new for it. */
+var needed = (want, have) => {
+	const l = want.filter((c) => have.includes(c));
+	return l[Math.floor(Math.random() ** 2 * l.length)] ?? have[0];
+};
 var otdb = {
 	id: "opentdb",
 	name: "Open Trivia Database",
@@ -460,7 +464,7 @@ var otdb = {
 	gap: 7e3,
 	cats: Object.keys(OTDB),
 	async get(want) {
-		const cat = first(want, this.cats), ids = OTDB[cat], id = ids[Math.floor(Math.random() * ids.length)];
+		const cat = needed(want, this.cats), ids = OTDB[cat], id = ids[Math.floor(Math.random() * ids.length)];
 		for (const n of [30, 10]) {
 			const r = await getJson(`https://opentdb.com/api.php?amount=${n}&category=${id}`);
 			if (r.response_code === 0) return r.results.map((q) => ({
@@ -514,7 +518,7 @@ var quizzes = [otdb, {
 	gap: 9e3,
 	cats: Object.keys(TTA),
 	async get(want) {
-		return (await getJson(`https://the-trivia-api.com/v2/questions?limit=50&categories=${TTA[first(want, this.cats)]}`)).filter((q) => !q.type || q.type === "text_choice").map((q) => {
+		return (await getJson(`https://the-trivia-api.com/v2/questions?limit=50&categories=${TTA[needed(want, this.cats)]}`)).filter((q) => !q.type || q.type === "text_choice").map((q) => {
 			const tags = q.tags ?? [];
 			return {
 				cat: TAGS.find(([re]) => tags.some((t) => re.test(t)))?.[1] ?? TTA_HOME[q.category] ?? "general",
