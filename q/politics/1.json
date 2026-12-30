@@ -48,5 +48,16 @@
 {"id":"1n5ybddofu","cat":"politics","text":"Who was the 22nd president of the USA, in term during the period 1885–1889?","answers":["Thomas Jefferson","Warren Harding","Grover Cleveland","Chester Arthur"],"correct":2,"source":"tta","difficulty":3},
 {"id":"21s2qeyhn6g","cat":"politics","text":"Who was the 15th president of the USA, in term during the period 1857–1861?","answers":["James Buchanan","Woodrow Wilson","Rutherford B. Hayes","Abraham Lincoln"],"correct":0,"source":"tta","difficulty":3},
 {"id":"1193k63lx62","cat":"politics","text":"In which year did the European Union (EU) form?","answers":["1953","1973","1993","1933"],"correct":2,"source":"tta","difficulty":2},
-{"id":"9npokw9js1","cat":"politics","text":"When was the first black US President elected?","answers":["2004","2012","2000","2008"],"correct":3,"source":"tta","difficulty":2}
+{"id":"9npokw9js1","cat":"politics","text":"When was the first black US President elected?","answers":["2004","2012","2000","2008"],"correct":3,"source":"tta","difficulty":2},
+{"id":"y1foorhyac","cat":"politics","text":"Which international agreement phased out the chemicals that were destroying the ozone layer?","answers":["Montreal Protocol","Kyoto Protocol","Basel Convention","Paris Agreement"],"correct":0,"source":"tta","difficulty":3},
+{"id":"1epw0wd8q3o","cat":"politics","text":"Which chemical compounds, responsible for breaking down the ozone layer, were the subject of a 1987 treaty?","answers":["NFCs","CFCs","HFCs","OFCs"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1cn7eh6x29f","cat":"politics","text":"What treaties ended the Napoleonic wars?","answers":["Treaties of Berlin","Treaties of Vienna","Treaties of Paris","Treaties of London"],"correct":2,"source":"tta","difficulty":3},
+{"id":"1p68ih3fcnf","cat":"politics","text":"Who became the first president of Kenya when it became a republic in 1964?","answers":["Oginga Odinga","Tom Mboya","Jomo Kenyatta","Daniel arap Moi"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1z4qjozuhzb","cat":"politics","text":"When did the Weimar Republic of Germany get replaced by the Third Reich?","answers":["1955","1919","1933","1945"],"correct":2,"source":"tta","difficulty":3},
+{"id":"czpehof2uf","cat":"politics","text":"Who was the first president of Mexico?","answers":["Vicente Fox","Benito Juarez","Porfirio Diaz","Guadalupe Victoria"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1maqtbk22n6","cat":"politics","text":"Which superpower opposed the United States during the Cold War?","answers":["Soviet Union","France","Egypt","Japan"],"correct":0,"source":"tta","difficulty":1},
+{"id":"1m986bpzs95","cat":"politics","text":"Which Russian Empress came to power after overthrowing her husband?","answers":["Catherine the First","Mary the 1st","Elizabeth the First","Catherine the Great"],"correct":3,"source":"tta","difficulty":2},
+{"id":"jtu0sxmp2q","cat":"politics","text":"What United States president was in office during the civil war?","answers":["John F Kennedy","John Quincy Adams","Abraham Lincoln","George Washington"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1cmzgb1a3wk","cat":"politics","text":"In which year did the Gulf War begin?","answers":["1983","1990","1999","1971"],"correct":1,"source":"tta","difficulty":3},
+{"id":"15ig0vkonxy","cat":"politics","text":"Which country was suspended from the G8 in 2014?","answers":["Canada","Japan","France","Russia"],"correct":3,"source":"tta","difficulty":2}
 ]

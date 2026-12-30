@@ -20,5 +20,7 @@
 {"id":"1d4l4qu5c0m","cat":"stage","text":"Which director of the film \"Moulin Rouge!\" brought his hit production of \"La boheme\" to Broadway in 2002?","answers":["Baz Luhrmann","Steven Spielberg","Darren Aronofsky","Christopher Nolan"],"correct":0,"source":"tta","difficulty":2},
 {"id":"6svobqvucq","cat":"stage","text":"Donald J. Trump's Middle Name is...","answers":["Jeff","Jerald","Jason","John"],"correct":3,"source":"opentdb","difficulty":2},
 {"id":"qsdbmhjlyk","cat":"stage","text":"Nikki Diamond portrayed which Gladiator in the 1992 TV show \"Gladiators\"?","answers":["Scorpio","Falcon","Nightshade","Jet"],"correct":0,"source":"opentdb","difficulty":2},
-{"id":"b6u8t2azgy","cat":"stage","text":"Which composer wrote the song 'There's No Business Like Show Business'?","answers":["Irving Berlin","Andrew Lloyd Webber","George Gershwin","Stephen Sondheim"],"correct":0,"source":"tta","difficulty":3}
+{"id":"b6u8t2azgy","cat":"stage","text":"Which composer wrote the song 'There's No Business Like Show Business'?","answers":["Irving Berlin","Andrew Lloyd Webber","George Gershwin","Stephen Sondheim"],"correct":0,"source":"tta","difficulty":3},
+{"id":"67hseynaa2","cat":"stage","text":"Which author wrote 'Richard III'?","answers":["Enid Blyton","Arthur C. Clarke","William Shakespeare","Isaac Newton"],"correct":2,"source":"tta","difficulty":3},
+{"id":"pezw0iqkcy","cat":"stage","text":"Which author wrote 'The Importance of Being Earnest'?","answers":["Oscar Wilde","Alphonse Daudet","Charles Dickens","G. K. Chesterton"],"correct":0,"source":"tta","difficulty":2}
 ]

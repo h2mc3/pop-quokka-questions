@@ -129,5 +129,16 @@
 {"id":"35gidmchhc","cat":"words","text":"What is Etymology the study of?","answers":["The skull","The age of trees","Word origins","Dust in the atmosphere and its effects"],"correct":2,"source":"tta","difficulty":2},
 {"id":"1yh65pmaub","cat":"words","text":"What are the earliest pictorial symbols used by the Egyptians to represent writing called?","answers":["Hieroglyphics","Alphabet","Runes","Cuneiform"],"correct":0,"source":"tta","difficulty":2},
 {"id":"ovh9flfktw","cat":"words","text":"What was the primary language of the Aztecs?","answers":["Nahuatl","Mixtec","Mayan","Otomi"],"correct":0,"source":"tta","difficulty":3},
-{"id":"hnmuthqkxc","cat":"words","text":"The word 'xylophone' comes from the Greek words for which two things?","answers":["Wood and sound","Wood and tone","Multiple and sound","Multiple and tone"],"correct":0,"source":"tta","difficulty":2}
+{"id":"hnmuthqkxc","cat":"words","text":"The word 'xylophone' comes from the Greek words for which two things?","answers":["Wood and sound","Wood and tone","Multiple and sound","Multiple and tone"],"correct":0,"source":"tta","difficulty":2},
+{"id":"29ovuh2s4bs","cat":"words","text":"The pasta tortellini has what meaning in Italian?","answers":["Little wheels","Bibs","Large reeds","Small little pies"],"correct":3,"source":"tta","difficulty":2},
+{"id":"14qgnno0w3p","cat":"words","text":"In cooking does the French term 'en croute' mean?","answers":["Wrapped in pastry","Served with melted cheese","Stuffed with meat","Eaten raw"],"correct":0,"source":"tta","difficulty":2},
+{"id":"9tr47oegjx","cat":"words","text":"Which pasta's name means 'Little wheels'?","answers":["Gemelli","Orzo","Rotelle","Tagliatelle"],"correct":2,"source":"tta","difficulty":2},
+{"id":"aweuwgno7n","cat":"words","text":"Which well known fruit juice drink brand's name is the Maori phrase for 'good health'?","answers":["Tropicana","Sunny Delight","Rubicon","Kia Ora"],"correct":3,"source":"tta","difficulty":2},
+{"id":"abwxx1d6a8","cat":"words","text":"What is the French word for an edible mushroom?","answers":["Baguette","Oeuf","Truffel","Champignon"],"correct":3,"source":"tta","difficulty":2},
+{"id":"240aapv4yr8","cat":"words","text":"The pasta ditalini has what meaning in Italian?","answers":["Small thimbles","Little ears","Butterflies","Elbows"],"correct":0,"source":"tta","difficulty":3},
+{"id":"v5lzcoxruu","cat":"words","text":"What name, meaning 'shore', today refers to the southeastern coastline of France?","answers":["The Coastline","The Mediterranean","The Riviera","The Promenade"],"correct":2,"source":"tta","difficulty":2},
+{"id":"u69ak7arbs","cat":"words","text":"Which pasta's name means 'Rings'?","answers":["Gomiti","Ravioli","Penne","Anelli"],"correct":3,"source":"tta","difficulty":3},
+{"id":"h75muouex3","cat":"words","text":"What is the English translation of the French word \"poisson\"?","answers":["Vegetables","Meat","Fish","Fruit"],"correct":2,"source":"tta","difficulty":2},
+{"id":"vie7jnfi5","cat":"words","text":"Which book contains the character 'Florentino Ariza'?","answers":["Love in the Time of Cholera","Portnoy's Complaint","Tinker, Tailor, Soldier, Spy","Pale Fire"],"correct":0,"source":"tta","difficulty":3},
+{"id":"hvpwpvy2x9","cat":"words","text":"In what sport did the word 'crestfallen' originate?","answers":["Horse Racing","Cockfighting","Tennis","Rugby"],"correct":1,"source":"tta","difficulty":3}
 ]

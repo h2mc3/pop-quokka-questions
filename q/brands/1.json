@@ -9,5 +9,13 @@
 {"id":"1oixm0nutgo","cat":"brands","text":"What type of whiskey is Old Rip Van Winkle, a brand made in Kentucky?","answers":["Scotch","Irish whiskey","Bourbon","Rye"],"correct":2,"source":"tta","difficulty":2},
 {"id":"54wfzkyk5i","cat":"brands","text":"Which energy drink brand was adapted from a Thai tonic called Krating Daeng?","answers":["Lucozade","Monster Energy","Rockstar","Red Bull"],"correct":3,"source":"tta","difficulty":3},
 {"id":"2x7n67kmhm","cat":"brands","text":"Which animation studio began life as the computer graphics division of Lucasfilm?","answers":["Illumination","DreamWorks Animation","Pixar","Blue Sky Studios"],"correct":2,"source":"tta","difficulty":2},
-{"id":"1fjotetnrw3","cat":"brands","text":"Which famous tech company was founded in the garage of Steve Jobs' childhood home?","answers":["HP","Apple","Google","Microsoft"],"correct":1,"source":"tta","difficulty":1}
+{"id":"1fjotetnrw3","cat":"brands","text":"Which famous tech company was founded in the garage of Steve Jobs' childhood home?","answers":["HP","Apple","Google","Microsoft"],"correct":1,"source":"tta","difficulty":1},
+{"id":"198b1xpfsh1","cat":"brands","text":"Which Italian company created the hazelnut spread Nutella?","answers":["Ferrero","Parmalat","Lavazza","Barilla"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1rchqqfurq","cat":"brands","text":"Which fast-food chain's famous fried chicken recipe is said to be a closely guarded secret of 11 herbs and spices?","answers":["Popeyes","Bojangles","Church's","KFC"],"correct":3,"source":"tta","difficulty":2},
+{"id":"1m04e5kavbr","cat":"brands","text":"Which fast casual restaurant chain is named after a type of chili?","answers":["Qdoba","Chipotle","Moe's Southwest Grill","Taco Bell"],"correct":1,"source":"tta","difficulty":2},
+{"id":"2etqy8vizcq","cat":"brands","text":"What does the acronym \"NES\" stand for?","answers":["Near Energy Source","Nebulous Endocrine Station","Nintendo Entertainment System","Natural Emitting Screen"],"correct":2,"source":"tta","difficulty":2},
+{"id":"z5frcai9br","cat":"brands","text":"How many pieces of bun are in a McDonald's Big Mac?","answers":["Two","Four","Three","Five"],"correct":2,"source":"tta","difficulty":2},
+{"id":"16n6fnevnsd","cat":"brands","text":"In which country is Red Stripe beer brewed?","answers":["India","Jamaica","Australia","France"],"correct":1,"source":"tta","difficulty":2},
+{"id":"21gf51ucy14","cat":"brands","text":"What type of drink is Perrier?","answers":["Wine","Beer","Water","Champagne"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1v05s2jsuca","cat":"brands","text":"Which jewelry company has been celebrating the world's great love stories since 1837?","answers":["Pandora","Rolex","Tiffany","Cartier"],"correct":2,"source":"tta","difficulty":1}
 ]

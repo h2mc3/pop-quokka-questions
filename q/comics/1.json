@@ -10,5 +10,8 @@
 {"id":"26z8x7dw6pn","cat":"comics","text":"What is the name of the comic book company whose comics feature Spiderman?","answers":["Marvel","Wonder","Image","DC"],"correct":0,"source":"tta","difficulty":1},
 {"id":"1elpyvpahku","cat":"comics","text":"Which actor has featured in films including Batman Begins and Lucy?","answers":["Christopher Lee","Liam Neeson","Arnold Schwarzenegger","Morgan Freeman"],"correct":3,"source":"tta","difficulty":3},
 {"id":"20py3k8avuc","cat":"comics","text":"Which of these quotes is from the film 'Marvel’s The Avengers'?","answers":["\"They call me Mister Tibbs!\"","\"I'm gonna make him an offer he can't refuse.\"","\"I am big! It's the pictures that got small.\"","\"That’s my secret, Captain: I’m always angry.\""],"correct":3,"source":"tta","difficulty":2},
-{"id":"nt0uufw5ld","cat":"comics","text":"Which actress has appeared in both Batman & Robin and Kill Bill Volume 1?","answers":["Penélope Cruz","Uma Thurman","Kirsten Dunst","Kristin Scott Thomas"],"correct":1,"source":"tta","difficulty":2}
+{"id":"nt0uufw5ld","cat":"comics","text":"Which actress has appeared in both Batman & Robin and Kill Bill Volume 1?","answers":["Penélope Cruz","Uma Thurman","Kirsten Dunst","Kristin Scott Thomas"],"correct":1,"source":"tta","difficulty":2},
+{"id":"24i92a5475x","cat":"comics","text":"Which tortilla chip brand was invented at a restaurant in Disneyland?","answers":["Doritos","Tostitos","Fritos","Cheetos"],"correct":0,"source":"tta","difficulty":2},
+{"id":"20ul9b30te1","cat":"comics","text":"Which actor has starred in both Harry Potter and Batman Begins?","answers":["George Clooney","James Franco","Gary Oldman","Laurence Fishburne"],"correct":2,"source":"tta","difficulty":2},
+{"id":"17g4elycs4a","cat":"comics","text":"Bradley Cooper plays the role of which character in the Marvel Cinematic Universe?","answers":["Dr. Bruce Banner","Rocket Raccoon","Ned Leeds","Drax the Destroyer"],"correct":1,"source":"tta","difficulty":2}
 ]
