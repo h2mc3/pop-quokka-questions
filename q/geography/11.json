@@ -1,5 +1,9 @@
 [
 {"id":"2252xx0k686","cat":"geography","text":"Which of these countries shares a land border with Benin?","answers":["Sierra Leone","Ghana","Cape Verde","Togo"],"correct":3,"source":"atlas","difficulty":2},
 {"id":"qutqxl2j8i","cat":"geography","text":"What is the capital of Syria?","answers":["Sana'a","Damascus","Ankara","Yerevan"],"correct":1,"source":"atlas","difficulty":2},
-{"id":"8mrpkwh89i","cat":"geography","text":"Which of these countries shares a land border with the DR Congo?","answers":["Equatorial Guinea","South Sudan","São Tomé and Príncipe","Cameroon"],"correct":1,"source":"atlas","difficulty":2}
+{"id":"8mrpkwh89i","cat":"geography","text":"Which of these countries shares a land border with the DR Congo?","answers":["Equatorial Guinea","South Sudan","São Tomé and Príncipe","Cameroon"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"2eyv3639ols","cat":"geography","text":"Yamoussoukro is the capital of which country?","answers":["Togo","Nigeria","Ivory Coast","Sierra Leone"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"w7kqmj7k9w","cat":"geography","text":"Which of these countries shares a land border with Uganda?","answers":["Mauritius","Kenya","Burundi","Mozambique"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1g2outmgp8r","cat":"geography","text":"Which of these countries shares a land border with Myanmar?","answers":["Bangladesh","Malaysia","Philippines","Singapore"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"203c8ae6ivu","cat":"geography","text":"Which of these countries shares a land border with Croatia?","answers":["Romania","Montenegro","Bulgaria","Albania"],"correct":1,"source":"atlas","difficulty":2}
 ]

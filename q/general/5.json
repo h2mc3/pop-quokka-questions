@@ -99,5 +99,10 @@
 {"id":"25vrvn4uvhv","cat":"general","text":"What is \"dabbing\"?","answers":["A language","A sport","A medical procedure","A dance"],"correct":3,"source":"opentdb","difficulty":1},
 {"id":"12cemc9i169","cat":"general","text":"Which religious association, founded in 1899, places Bibles in hotel rooms?","answers":["Gideons International","Red Cross","Jehovah's Witnesses","Salvation Army"],"correct":0,"source":"tta","difficulty":1},
 {"id":"4e74vkv9e2","cat":"general","text":"Which city is home to ALA Moana, also known as \"the world's largest open-air shopping center\"?","answers":["Honolulu","Tokyo","Los Angeles","New York City"],"correct":0,"source":"tta","difficulty":2},
-{"id":"1wmjk3qd4p3","cat":"general","text":"The New York Times slogan is, “All the News That’s Fit to…”","answers":["Read","Look","Digest","Print"],"correct":3,"source":"opentdb","difficulty":1}
+{"id":"1wmjk3qd4p3","cat":"general","text":"The New York Times slogan is, “All the News That’s Fit to…”","answers":["Read","Look","Digest","Print"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"1svphlx1zzw","cat":"general","text":"In a standard Gregorian calendar, how many months begin with the letter 'J'?","answers":["Four","Two","Three","Five"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"19lh8t4vy7h","cat":"general","text":"The early part of which decade, did the Goth Subculture begin?","answers":["1990s","2000s","1970s","1980s"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"26qrfha12x2","cat":"general","text":"What is the romanized Chinese word for \"airplane\"?","answers":["Zongxian","Qiche","Huojian","Feiji"],"correct":3,"source":"opentdb","difficulty":3},
+{"id":"sy94rijvm3","cat":"general","text":"What is the name of the extra pedal on a manual or standard transmission car?","answers":["Clutch","Parking Brake","Booster","Shifter"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"12md0eh1qiu","cat":"general","text":"Which product did Nokia, the telecommunications company, originally sell?","answers":["Processors","Paper","Phones","Computers"],"correct":1,"source":"opentdb","difficulty":3}
 ]

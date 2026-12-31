@@ -163,5 +163,9 @@
 {"id":"120hgszii0g","cat":"games","text":"Which of these games was developed by Nintendo Entertainment Analysis & Development?","answers":["Wii Sports","Batman: Arkham Origins","Subway Surfers","Dragon Age: Inquisition"],"correct":0,"source":"wikidata","difficulty":2},
 {"id":"ve8guxy72u","cat":"games","text":"In what year did the video game “Civilization” first come out?","answers":["1991","2006","2005","1977"],"correct":0,"source":"wikidata","difficulty":2},
 {"id":"1ome68ywz9t","cat":"games","text":"Which of these games was developed by EA Vancouver?","answers":["Warcraft III: Reign of Chaos","FIFA 14","Ōkami","Final Fantasy X"],"correct":1,"source":"wikidata","difficulty":2},
-{"id":"4b8nv8i6vf","cat":"games","text":"Which of these games was developed by EA Vancouver?","answers":["Pokémon Crystal","FIFA 17","Minecraft Dungeons","Spyro 2: Ripto's Rage!"],"correct":1,"source":"wikidata","difficulty":2}
+{"id":"4b8nv8i6vf","cat":"games","text":"Which of these games was developed by EA Vancouver?","answers":["Pokémon Crystal","FIFA 17","Minecraft Dungeons","Spyro 2: Ripto's Rage!"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"14xpz5r655","cat":"games","text":"Which of these games was developed by Garena?","answers":["Final Fantasy XII","45","Civilization","Donkey Kong Country"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"270dnukq06a","cat":"games","text":"Which studio developed the video game “Tomb Raider III”?","answers":["Ion Storm","Core Design","Rare Ltd.","Gaijin Entertainment"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"rv6u5fcblc","cat":"games","text":"Which of these games was developed by Insomniac Games?","answers":["Far Cry 6","Spyro 2: Ripto's Rage!","Postal 2","Final Fantasy V"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"23bdn892qh3","cat":"games","text":"Which studio developed the video game “The Legend of Zelda: Link's Awakening”?","answers":["Wargaming","5pb. Inc.","Nintendo Entertainment Analysis & Development","Lucasfilm Games"],"correct":2,"source":"wikidata","difficulty":2}
 ]

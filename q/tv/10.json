@@ -15,5 +15,8 @@
 {"id":"1hggb1aas01","cat":"tv","text":"In what year did “Dirty Jobs” first air?","answers":["2003","2005","2009","1998"],"correct":0,"source":"tvmaze","difficulty":2},
 {"id":"botx689ddy","cat":"tv","text":"Which show is this? Television icon Jack Klugman is the crusading and headstrong medical examiner Dr. Quincy, the distinguished role that earned him 4 Emmy nominations.","answers":["Power Rangers","Geordie Shore","Quincy, M.E.","Friday Night Lights"],"correct":2,"source":"tvmaze","difficulty":2},
 {"id":"1pvrz406vfb","cat":"tv","text":"Which show is this? It's up to Eddie and his friends to reform Sibuna in order to stop an ancient curse from being unleashed. But when teachers and even friends are not what they seem, who can be trusted?","answers":["The Inbetweeners","Comedy Bang! Bang!","House of Anubis","Dawson's Creek"],"correct":2,"source":"tvmaze","difficulty":2},
-{"id":"l24z8cg7ds","cat":"tv","text":"In what year did “The Firm” first air?","answers":["2014","2008","2012","2015"],"correct":2,"source":"tvmaze","difficulty":2}
+{"id":"l24z8cg7ds","cat":"tv","text":"In what year did “The Firm” first air?","answers":["2014","2008","2012","2015"],"correct":2,"source":"tvmaze","difficulty":2},
+{"id":"64wk7o9emj","cat":"tv","text":"The author behind the acclaimed novel \"Leaving Las Vegas\" also wrote an episode of Rugrats.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"1kj0qhieg2q","cat":"tv","text":"Klingons once had a period of Democracy in their history, they referred to it as the \"Dark Times\".","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"1kanvstoewa","cat":"tv","text":"In what year did \"The Big Bang Theory\" debut on CBS?","answers":["2009","2007","2006","2008"],"correct":1,"source":"opentdb","difficulty":2}
 ]
