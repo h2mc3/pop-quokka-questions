@@ -184,5 +184,6 @@
 {"id":"aek0lkl64h","cat":"words","text":"What is the meaning of \"Honolulu\"?","answers":["Trading Post","Bright Sun","Sheltered harbor","Golden Shores"],"correct":2,"source":"tta","difficulty":3},
 {"id":"dc43espi01","cat":"words","text":"Which pop group took their name from the Arabic word for black?","answers":["Salar","Aswad","Jawab","Abrah"],"correct":1,"source":"tta","difficulty":3},
 {"id":"1pidk2941fm","cat":"words","text":"Which Chilean poet won the Nobel Prize in Literature in 1971?","answers":["Jorge Luis Borges","Octavio Paz","Gabriela Mistral","Pablo Neruda"],"correct":3,"source":"tta","difficulty":3},
-{"id":"12w3e0axqzx","cat":"words","text":"The language 'Hausa' belongs to which language family?","answers":["Afroasiatic","Austronesian","Niger–Congo","Sino-Tibetan"],"correct":0,"source":"tta","difficulty":3}
+{"id":"12w3e0axqzx","cat":"words","text":"The language 'Hausa' belongs to which language family?","answers":["Afroasiatic","Austronesian","Niger–Congo","Sino-Tibetan"],"correct":0,"source":"tta","difficulty":3},
+{"id":"avuioz5o6","cat":"words","text":"Which book contains the character 'Aureliano Buendia'?","answers":["One Hundred Years of Solitude","The English Patient","The Sound and the Fury","Under the Volcano"],"correct":0,"source":"tta","difficulty":3}
 ]

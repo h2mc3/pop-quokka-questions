@@ -187,5 +187,11 @@
 {"id":"16anpb0nu72","cat":"geography","text":"Which of these countries shares a land border with Israel?","answers":["Saudi Arabia","Oman","Lebanon","Kuwait"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"1u3wwdvlz9k","cat":"geography","text":"Which of these countries shares a land border with Argentina?","answers":["Colombia","Uruguay","Suriname","Guyana"],"correct":1,"source":"atlas","difficulty":2},
 {"id":"28obajh31mz","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Suriname","Equatorial Guinea","Oman","Latvia"],"correct":2,"source":"atlas","difficulty":1,"fact":"Oman covers about 309,500 km²."},
-{"id":"19wkfwegn09","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Dominican Republic","Estonia","Bhutan","Czechia"],"correct":3,"source":"atlas","difficulty":1,"fact":"Czechia covers about 78,865 km²."}
+{"id":"19wkfwegn09","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Dominican Republic","Estonia","Bhutan","Czechia"],"correct":3,"source":"atlas","difficulty":1,"fact":"Czechia covers about 78,865 km²."},
+{"id":"l1j4uv64j","cat":"geography","text":"Which of these countries shares a land border with Somalia?","answers":["Madagascar","Rwanda","Kenya","Mauritius"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"l4hg8bu127","cat":"geography","text":"Which of these countries shares a land border with Togo?","answers":["Guinea","Burkina Faso","Mauritania","Guinea-Bissau"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"rbi38u93x6","cat":"geography","text":"Which of these countries shares a land border with Laos?","answers":["Philippines","Brunei","Thailand","Timor-Leste"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"ljhkhmmhx9","cat":"geography","text":"Which of these countries shares a land border with Chad?","answers":["São Tomé and Príncipe","DR Congo","Nigeria","Republic of the Congo"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"21rj78l3j8t","cat":"geography","text":"Which of these countries shares a land border with Mexico?","answers":["Guatemala","Colombia","Dominican Republic","Bolivia"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"ka01v89495","cat":"geography","text":"Which of these countries shares a land border with Türkiye?","answers":["Bahrain","Georgia","Jordan","Lebanon"],"correct":1,"source":"atlas","difficulty":2}
 ]

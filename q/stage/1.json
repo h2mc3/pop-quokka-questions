@@ -42,5 +42,6 @@
 {"id":"15yka27dwq6","cat":"stage","text":"What play, set in Tuscumbia, Alabama and at the Perkins Institute for the blind, tells the story of Helen Keller's life?","answers":["Death of a Salesman","The Glass Menagerie","A Raisin in the Sun","The Miracle Worker"],"correct":3,"source":"tta","difficulty":3},
 {"id":"b48omr9nlc","cat":"stage","text":"What is the name of the opera that features the characters Escamillo, a bullfighter; Mercedes, a gypsy girl; and Don Jose, a soldier?","answers":["Carmen","The Barber of Seville","Madama Butterfly","La Traviata"],"correct":0,"source":"tta","difficulty":3},
 {"id":"m56eju0fa2","cat":"stage","text":"Which 2002 film won Catherine Zeta-Jones the Oscar for Best Supporting Actress?","answers":["The Lord of the Rings: The Two Towers","Gangs of New York","The Pianist","Chicago"],"correct":3,"source":"tta","difficulty":3},
-{"id":"boghqbviyx","cat":"stage","text":"Which author wrote 'Intrigue and Love'?","answers":["Agatha Christie","Rainer Maria Rilke","Sebastian Brant","Friedrich Schiller"],"correct":3,"source":"tta","difficulty":3}
+{"id":"boghqbviyx","cat":"stage","text":"Which author wrote 'Intrigue and Love'?","answers":["Agatha Christie","Rainer Maria Rilke","Sebastian Brant","Friedrich Schiller"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1r5f0tizn3i","cat":"stage","text":"Who wrote the \"Threepenny\" opera?","answers":["Robert Wilson","Bertolt Brecht","Maurice Maeterlinck","Giuseppe Verdi"],"correct":1,"source":"tta","difficulty":3}
 ]
