@@ -33,5 +33,8 @@
 {"id":"r17o746ino","cat":"space","text":"What was the name of NASA's first rover to operate on Mars, landing in 1997?","answers":["Opportunity","Sojourner","Spirit","Curiosity"],"correct":1,"source":"tta","difficulty":2},
 {"id":"k52fc82dhc","cat":"space","text":"SpaceX's Falcon 9 rocket burns kerosene with which element, carried on board as a super-cooled liquid?","answers":["Methane","Oxygen","Nitrogen","Hydrogen"],"correct":1,"source":"tta","difficulty":2},
 {"id":"1d9ov5ioe46","cat":"space","text":"Which photograph, taken from lunar orbit in 1968 by astronaut William Anders, shows our home planet above the Moon's horizon?","answers":["Earthrise","Blue Marble","Pale Blue Dot","Pillars of Creation"],"correct":0,"source":"tta","difficulty":2},
-{"id":"1z8hxyo0dtd","cat":"space","text":"Which astrophysicist discovered the first radio pulsar in 1967 as a graduate student?","answers":["Martin Ryle","Antony Hewish","Fred Hoyle","Jocelyn Bell Burnell"],"correct":3,"source":"tta","difficulty":3}
+{"id":"1z8hxyo0dtd","cat":"space","text":"Which astrophysicist discovered the first radio pulsar in 1967 as a graduate student?","answers":["Martin Ryle","Antony Hewish","Fred Hoyle","Jocelyn Bell Burnell"],"correct":3,"source":"tta","difficulty":3},
+{"id":"vz5nnd4xb6","cat":"space","text":"What is the most widely accepted theory for the creation of the universe?","answers":["Steady State","Oscillating Model","Big Bang","Eternal Inflation"],"correct":2,"source":"tta","difficulty":1},
+{"id":"2d72ojey983","cat":"space","text":"What is Helioseismology the study of?","answers":["vibrations and oscillations in the Sun","the Moon","the origin of life","earthquakes"],"correct":0,"source":"tta","difficulty":2},
+{"id":"eq8ud4mkdt","cat":"space","text":"Which Apollo 17 commander was the last person to walk on the Moon?","answers":["Eugene Cernan","Pete Conrad","David Scott","Alan Shepard"],"correct":0,"source":"tta","difficulty":2}
 ]

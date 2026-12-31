@@ -10,5 +10,7 @@
 {"id":"1icfgqqa9hd","cat":"tech","text":"What does HTML stand for?","answers":["Hypertext Markup Language","Hypertext Transfer Model","Hardware Technology Marker Language","High Tech Machine Language"],"correct":0,"source":"tta","difficulty":3},
 {"id":"zu9ijdbg3v","cat":"tech","text":"Who patented the gramophone in 1887, using flat discs instead of cylinders?","answers":["Thomas Edison","Guglielmo Marconi","Emile Berliner","Alexander Graham Bell"],"correct":2,"source":"tta","difficulty":3},
 {"id":"1yqoojk11s6","cat":"tech","text":"The acronym \"RIP\" stands for which of these?","answers":["Routing Information Protocol","Regular Interval Processes","Routine Inspection Protocol","Runtime Instance Processes"],"correct":0,"source":"opentdb","difficulty":3},
-{"id":"yonlpynz2e","cat":"tech","text":"What did the name of the Tor Anonymity Network orignially stand for?","answers":["The Orange Router","The Onion Router","The Ominous Router","The Only Router"],"correct":1,"source":"opentdb","difficulty":2}
+{"id":"yonlpynz2e","cat":"tech","text":"What did the name of the Tor Anonymity Network orignially stand for?","answers":["The Orange Router","The Onion Router","The Ominous Router","The Only Router"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"2bav25jrkyy","cat":"tech","text":"Who is considered the inventor of the first commercially practical light bulb?","answers":["Rudolf Diesel","Johannes Gutenberg","John Fowler","Thomas Edison"],"correct":3,"source":"tta","difficulty":1},
+{"id":"1lv9753rcdc","cat":"tech","text":"In which year was the digital camera invented?","answers":["1963","1957","1969","1975"],"correct":3,"source":"tta","difficulty":3}
 ]

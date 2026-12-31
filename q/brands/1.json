@@ -32,5 +32,6 @@
 {"id":"16762ir4odv","cat":"brands","text":"What is the term for a business that has the exclusive right to supply a good or service in a given area?","answers":["Oligopoly","Price Discrimination","Price Fixing","Monopoly"],"correct":3,"source":"tta","difficulty":2},
 {"id":"1akgycie2oz","cat":"brands","text":"Which fast-food chain did Ray Kroc begin franchising in 1954 and later buy outright from its founders?","answers":["Wendy's","KFC","Burger King","McDonald's"],"correct":3,"source":"tta","difficulty":2},
 {"id":"ydz7x06zn7","cat":"brands","text":"Which lemon-lime soft drink originally contained the mood-stabilizing drug lithium citrate?","answers":["Sprite","7 Up","Mountain Dew","Squirt"],"correct":1,"source":"tta","difficulty":3},
-{"id":"ld63z17kwx","cat":"brands","text":"What service did Netflix originally offer when it was founded in 1997?","answers":["TV production","Streaming video","Blu-ray sales","DVD rentals by mail"],"correct":3,"source":"tta","difficulty":1}
+{"id":"ld63z17kwx","cat":"brands","text":"What service did Netflix originally offer when it was founded in 1997?","answers":["TV production","Streaming video","Blu-ray sales","DVD rentals by mail"],"correct":3,"source":"tta","difficulty":1},
+{"id":"2btrv2luhtq","cat":"brands","text":"Which aircraft manufacturer produced the Spitfire?","answers":["Supermarine","De Havilland","Avro","Boeing"],"correct":0,"source":"tta","difficulty":3}
 ]

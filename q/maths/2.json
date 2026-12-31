@@ -127,5 +127,21 @@
 {"id":"iy2xc87bpe","cat":"maths","text":"What is 29 in binary?","answers":["11111","11100","11101","11110"],"correct":2,"source":"sums","difficulty":3},
 {"id":"1cn7oism02w","cat":"maths","text":"What is 6 × 18?","answers":["90","118","108","114"],"correct":2,"source":"sums","difficulty":1},
 {"id":"q2agvmkvk6","cat":"maths","text":"What number is CCXLIII in Roman numerals?","answers":["243","295","221","299"],"correct":0,"source":"sums","difficulty":2},
-{"id":"1ze9x1306cn","cat":"maths","text":"What is 14 × 14?","answers":["182","206","210","196"],"correct":3,"source":"sums","difficulty":1}
+{"id":"1ze9x1306cn","cat":"maths","text":"What is 14 × 14?","answers":["182","206","210","196"],"correct":3,"source":"sums","difficulty":1},
+{"id":"tlmwxl1ivt","cat":"maths","text":"What is 60% of 200?","answers":["128","111","120","117"],"correct":2,"source":"sums","difficulty":1},
+{"id":"gd829dt44i","cat":"maths","text":"What is 11 × 10?","answers":["120","121","110","100"],"correct":2,"source":"sums","difficulty":1},
+{"id":"22nd0080028","cat":"maths","text":"What number is DCCI in Roman numerals?","answers":["673","663","754","701"],"correct":3,"source":"sums","difficulty":2},
+{"id":"von6ezdj6b","cat":"maths","text":"What number is MCDXXIII in Roman numerals?","answers":["1382","1439","1423","1383"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1ixqd14gq6i","cat":"maths","text":"What is 18 × 19?","answers":["323","342","352","360"],"correct":1,"source":"sums","difficulty":1},
+{"id":"ucu8z637md","cat":"maths","text":"What number is DCXXIII in Roman numerals?","answers":["639","680","618","623"],"correct":3,"source":"sums","difficulty":2},
+{"id":"1iwnt0w1if2","cat":"maths","text":"What number is MCXLVII in Roman numerals?","answers":["1202","1137","1184","1147"],"correct":3,"source":"sums","difficulty":2},
+{"id":"eqlbs72p4d","cat":"maths","text":"What is 20% of 240?","answers":["54","56","48","57"],"correct":2,"source":"sums","difficulty":1},
+{"id":"19wy7yieg6w","cat":"maths","text":"What number is MCMXXXIV in Roman numerals?","answers":["1934","1908","1970","1880"],"correct":0,"source":"sums","difficulty":2},
+{"id":"10f9s3m1866","cat":"maths","text":"What is 75% of 60?","answers":["32","52","36","45"],"correct":3,"source":"sums","difficulty":1},
+{"id":"1vajnc4zehg","cat":"maths","text":"What number is MCXXV in Roman numerals?","answers":["1125","1154","1146","1134"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1caxsjacz4k","cat":"maths","text":"What number is MDCCCLVII in Roman numerals?","answers":["1884","1901","1857","1802"],"correct":2,"source":"sums","difficulty":2},
+{"id":"23pmkahjvkz","cat":"maths","text":"What is 7 × 10?","answers":["60","80","70","77"],"correct":2,"source":"sums","difficulty":1},
+{"id":"gcsku72yn5","cat":"maths","text":"What is 25% of 200?","answers":["42","43","53","50"],"correct":3,"source":"sums","difficulty":1},
+{"id":"rd1ymnu60j","cat":"maths","text":"What number is MDXXXI in Roman numerals?","answers":["1531","1575","1545","1488"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1o5ohmjzp4h","cat":"maths","text":"What number is DCLXXX in Roman numerals?","answers":["675","666","694","680"],"correct":3,"source":"sums","difficulty":2}
 ]
