@@ -54,5 +54,16 @@
 {"id":"ddzc7qt2jj","cat":"science","text":"On what part of the body is an 'LTK procedure' performed?","answers":["Eyes","Brain","Heart","Lips"],"correct":0,"source":"tta","difficulty":3},
 {"id":"1fjhn6xgtqm","cat":"science","text":"Which of the following blood vessels carries deoxygenated blood?","answers":["Aorta","Pulmonary Vein","Coronary Artery","Pulmonary Artery"],"correct":3,"source":"opentdb","difficulty":1},
 {"id":"2al4vytkq2t","cat":"science","text":"Water always boils at 100°C, 212°F, 373.15K, no matter where you are.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1},
-{"id":"123wow23vrj","cat":"science","text":"Which element has the symbol Zr?","answers":["Thallium","Astatine","Osmium","Zirconium"],"correct":3,"source":"wikidata","difficulty":2}
+{"id":"123wow23vrj","cat":"science","text":"Which element has the symbol Zr?","answers":["Thallium","Astatine","Osmium","Zirconium"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"17ebhyipq5y","cat":"science","text":"What is the symbol for Iron?","answers":["Fe","In","Ir","Fr"],"correct":0,"source":"tta","difficulty":2},
+{"id":"byf7n6nel6","cat":"science","text":"Which is NOT part of the water cycle?","answers":["Adherence","Percolation","Precipitation","Evaporation"],"correct":0,"source":"tta","difficulty":2},
+{"id":"24396m7zbsq","cat":"science","text":"What is the common name for sodium hypochlorite?","answers":["Chloroform","Bleach","Caustic soda","QuickSilver"],"correct":1,"source":"tta","difficulty":3},
+{"id":"k0b8yp1zt7","cat":"science","text":"Which gas, produced by bacteria, forms the holes in Swiss cheese?","answers":["Methane","Nitrogen","Carbon dioxide","Oxygen"],"correct":2,"source":"tta","difficulty":2},
+{"id":"e97f3zwzbd","cat":"science","text":"Which is NOT a unit of temperature?","answers":["Siemens","Kelvin","Celsius","Fahrenheit"],"correct":0,"source":"tta","difficulty":1},
+{"id":"245xnu3bs28","cat":"science","text":"What is the bending of light when it enters a different medium?","answers":["Refraction","Convection","Reflection","Ablation"],"correct":0,"source":"tta","difficulty":2},
+{"id":"20rqg0ncc7g","cat":"science","text":"What is Audiology the study of?","answers":["Bees","Rocks","Hearing","The spread of diseases"],"correct":2,"source":"tta","difficulty":2},
+{"id":"y80g15lizy","cat":"science","text":"People who experience swelling, pain and redness in their joints may have what disease?","answers":["Herpes zoster","Typhus","Arthritis","Tonsillitis"],"correct":2,"source":"tta","difficulty":1},
+{"id":"1ziws1qub18","cat":"science","text":"What is the word for a thread used in surgery to tie a bleeding blood vessel?","answers":["Ligature","Splint","Tourniquet","Cannula"],"correct":0,"source":"tta","difficulty":3},
+{"id":"2c84pjpfo16","cat":"science","text":"Which plant has bright yellow blossoms that turn into round, fluffy seed heads?","answers":["Dandelion","Aster","Lily","Common flax"],"correct":0,"source":"tta","difficulty":2},
+{"id":"jpi6lfp45","cat":"science","text":"What is the chemical sodium chloride often used for?","answers":["It is used in nuclear reactors, as a neutron moderator.","It is used in thermometers, thermostats, barometers","It is used to relieve pain.","It is commonly used as a condiment and food preservative."],"correct":3,"source":"tta","difficulty":2}
 ]

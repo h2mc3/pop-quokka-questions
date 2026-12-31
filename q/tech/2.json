@@ -37,5 +37,6 @@
 {"id":"u6xnltzqqm","cat":"tech","text":"What is radar primarily used for?","answers":["Detecting objects","Generating electricity","Amplifying sound","Measuring temperature"],"correct":0,"source":"tta","difficulty":1},
 {"id":"21h114ejx14","cat":"tech","text":"In \"Hexadecimal\", what color would be displayed from the color code? \"#00FF00\"?","answers":["Yellow","Green","Red","Blue"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"13k3jeus4ac","cat":"tech","text":"Which music file-sharing service was sued by the Recording Industry Association of America in 1999?","answers":["Grokster","Napster","LimeWire","Kazaa"],"correct":1,"source":"tta","difficulty":2},
-{"id":"20qlzuu9e32","cat":"tech","text":"It's not possible to format a write-protected DVD-R Hard Disk.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2}
+{"id":"20qlzuu9e32","cat":"tech","text":"It's not possible to format a write-protected DVD-R Hard Disk.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"224whfukfm0","cat":"tech","text":"Which road safety device did Percy Shaw patent in 1934?","answers":["Traffic light","Speed bump","Zebra crossing","Cat's eye"],"correct":3,"source":"tta","difficulty":3}
 ]

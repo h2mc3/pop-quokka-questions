@@ -133,5 +133,20 @@
 {"id":"1llpwmjfa08","cat":"maths","text":"What number is DCCCLXVIII in Roman numerals?","answers":["855","825","868","879"],"correct":2,"source":"sums","difficulty":2},
 {"id":"xyiwc9v1oc","cat":"maths","text":"What number is MCCXXXVII in Roman numerals?","answers":["1272","1237","1271","1258"],"correct":1,"source":"sums","difficulty":2},
 {"id":"1fmnisv8pvm","cat":"maths","text":"What number is DCCCLXXX in Roman numerals?","answers":["880","875","853","837"],"correct":0,"source":"sums","difficulty":2},
-{"id":"1k5s7mqofbe","cat":"maths","text":"What number is CCCXXXV in Roman numerals?","answers":["335","308","381","326"],"correct":0,"source":"sums","difficulty":2}
+{"id":"1k5s7mqofbe","cat":"maths","text":"What number is CCCXXXV in Roman numerals?","answers":["335","308","381","326"],"correct":0,"source":"sums","difficulty":2},
+{"id":"cktjxqhane","cat":"maths","text":"What number is CDIX in Roman numerals?","answers":["409","354","352","469"],"correct":0,"source":"sums","difficulty":2},
+{"id":"29ktv5j7gfi","cat":"maths","text":"What number is CDXCVII in Roman numerals?","answers":["527","437","482","497"],"correct":3,"source":"sums","difficulty":2},
+{"id":"2fxekebofgl","cat":"maths","text":"What is 25% of 120?","answers":["30","22","24","16"],"correct":0,"source":"sums","difficulty":1},
+{"id":"148y4n2u82n","cat":"maths","text":"What number is CCXI in Roman numerals?","answers":["259","211","154","219"],"correct":1,"source":"sums","difficulty":2},
+{"id":"1aqz1oxv1pc","cat":"maths","text":"What number is DCCCLXXV in Roman numerals?","answers":["909","875","849","873"],"correct":1,"source":"sums","difficulty":2},
+{"id":"ahr5s7631c","cat":"maths","text":"What number is CDXL in Roman numerals?","answers":["461","471","462","440"],"correct":3,"source":"sums","difficulty":2},
+{"id":"58o1nyqghf","cat":"maths","text":"What comes next? 7, 16, 25, 34, …","answers":["35","52","43","40"],"correct":2,"source":"sums","difficulty":1},
+{"id":"ap6j2dynd","cat":"maths","text":"What number is CCL in Roman numerals?","answers":["221","227","265","250"],"correct":3,"source":"sums","difficulty":2},
+{"id":"x38nge00rp","cat":"maths","text":"What number is CLXX in Roman numerals?","answers":["170","151","179","216"],"correct":0,"source":"sums","difficulty":2},
+{"id":"13xgepc8nzv","cat":"maths","text":"What number is MCDXXXV in Roman numerals?","answers":["1443","1435","1433","1418"],"correct":1,"source":"sums","difficulty":2},
+{"id":"2ew6fq4vgf2","cat":"maths","text":"What number is MXIII in Roman numerals?","answers":["978","1018","1006","1013"],"correct":3,"source":"sums","difficulty":2},
+{"id":"1k815dkyfqi","cat":"maths","text":"What is 15 × 14?","answers":["225","196","220","210"],"correct":3,"source":"sums","difficulty":1},
+{"id":"4u8k1r8aen","cat":"maths","text":"What number is MDXXI in Roman numerals?","answers":["1489","1521","1530","1495"],"correct":1,"source":"sums","difficulty":2},
+{"id":"8p4zjxxno7","cat":"maths","text":"What number is CCCXXIX in Roman numerals?","answers":["329","308","299","284"],"correct":0,"source":"sums","difficulty":2},
+{"id":"40dl3m4y","cat":"maths","text":"What is the name of a triangle with two sides of equal length?","answers":["Scalene triangle","Rectangle","Isosceles triangle","Equilateral triangle"],"correct":2,"source":"tta","difficulty":2}
 ]

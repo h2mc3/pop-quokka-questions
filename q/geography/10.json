@@ -164,5 +164,18 @@
 {"id":"2b4bqwa42ss","cat":"geography","text":"Which of these countries shares a land border with Venezuela?","answers":["Colombia","Argentina","Suriname","Uruguay"],"correct":0,"source":"atlas","difficulty":2},
 {"id":"201q0tub8mu","cat":"geography","text":"Which of these countries shares a land border with Mexico?","answers":["Brazil","Costa Rica","United States","Uruguay"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"18lmcx8cr0e","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Switzerland","Malawi","Uruguay","Guinea-Bissau"],"correct":2,"source":"atlas","difficulty":1,"fact":"Uruguay covers about 181,034 km²."},
-{"id":"qrq705w0fd","cat":"geography","text":"Which of these is NOT a real tectonic plate?","answers":["North American Plate","Atlantic Plate","Eurasian Plate","Nazca Plate"],"correct":1,"source":"opentdb","difficulty":3}
+{"id":"qrq705w0fd","cat":"geography","text":"Which of these is NOT a real tectonic plate?","answers":["North American Plate","Atlantic Plate","Eurasian Plate","Nazca Plate"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"n5gnb4mala","cat":"geography","text":"Which of these countries shares a land border with Senegal?","answers":["Sierra Leone","Cape Verde","Nigeria","Mali"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"17gj444ei2v","cat":"geography","text":"Which of these countries shares a land border with Switzerland?","answers":["Belgium","Netherlands","Luxembourg","Italy"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"yhqdz8snjq","cat":"geography","text":"Which of these countries shares a land border with the DR Congo?","answers":["Burundi","Gabon","Chad","São Tomé and Príncipe"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1k54jvfjum5","cat":"geography","text":"Which of these countries shares a land border with Mozambique?","answers":["Somalia","Djibouti","Mauritius","Zimbabwe"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"6uckxwslwx","cat":"geography","text":"Which of these countries shares a land border with Paraguay?","answers":["Peru","Ecuador","Brazil","Chile"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"yxm0bxt3fh","cat":"geography","text":"Which of these countries shares a land border with Luxembourg?","answers":["Switzerland","Netherlands","France","Liechtenstein"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"qa78z86kob","cat":"geography","text":"Which of these countries shares a land border with Guyana?","answers":["Colombia","Suriname","Chile","Bolivia"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"j43wfy9xjo","cat":"geography","text":"Which of these countries shares a land border with Israel?","answers":["Jordan","United Arab Emirates","Qatar","Azerbaijan"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"29q3h4yty09","cat":"geography","text":"Which of these countries shares a land border with Switzerland?","answers":["France","Belgium","Netherlands","Luxembourg"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"nnajucnrjv","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Kyrgyzstan","Sierra Leone","Austria","Gabon"],"correct":3,"source":"atlas","difficulty":1,"fact":"Gabon covers about 267,668 km²."},
+{"id":"23zfq93fczr","cat":"geography","text":"Which of these countries shares a land border with the Republic of the Congo?","answers":["Equatorial Guinea","Chad","Angola","South Sudan"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"lrxp29h12v","cat":"geography","text":"Ouagadougou is the capital of which country?","answers":["Burkina Faso","Mali","Guinea-Bissau","Nigeria"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1yrkz8aadzf","cat":"geography","text":"Which of these countries shares a land border with Bulgaria?","answers":["Montenegro","Bosnia and Herzegovina","North Macedonia","Albania"],"correct":2,"source":"atlas","difficulty":2}
 ]
