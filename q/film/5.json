@@ -124,5 +124,11 @@
 {"id":"1ptkgpdq0f7","cat":"film","text":"Which actress has appeared in films including Traffic and Eternals?","answers":["Keira Knightley","Salma Hayek","Rachel Weisz","Frances Fisher"],"correct":1,"source":"tta","difficulty":3},
 {"id":"gcatfuaj3m","cat":"film","text":"Who played the role of James Bond in Diamonds Are Forever?","answers":["Roger Moore","Pierce Brosnan","Sean Connery","George Lazenby"],"correct":2,"source":"tta","difficulty":3},
 {"id":"1qdln1oovyx","cat":"film","text":"The movie \"The Rocky Horror Picture Show\" (1975) opens with giant floating lips singing the opening song","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
-{"id":"efm9x7nl9e","cat":"film","text":"What film did James Cameron's Avatar dethrone as the highest-grossing film ever?","answers":["Gone with the Wind","Titanic","Star Wars","Jaws"],"correct":1,"source":"opentdb","difficulty":2}
+{"id":"efm9x7nl9e","cat":"film","text":"What film did James Cameron's Avatar dethrone as the highest-grossing film ever?","answers":["Gone with the Wind","Titanic","Star Wars","Jaws"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"1czctc40lmw","cat":"film","text":"In the original Star Wars trilogy, David Prowse was the actor who physically portrayed Darth Vader.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"5s2k75kioh","cat":"film","text":"Which movie did NOT feature the late actor John Candy?","answers":["Planes Trains and Automobiles","Home Alone","Ghostbusters","Little Shop Of Horrors"],"correct":2,"source":"opentdb","difficulty":3},
+{"id":"1u5ldds1b4p","cat":"film","text":"What was the wifi password given to Stephen Strange in Doctor Strange?","answers":["Ancient","Chakra","Peace","Shambala"],"correct":3,"source":"opentdb","difficulty":3},
+{"id":"1hdpligrev4","cat":"film","text":"Who starred in the film 1973 movie \"Enter The Dragon\"?","answers":["Yun-Fat Chow","Bruce Lee","Jet Li","Jackie Chan"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"jmzu9hu7p0","cat":"film","text":"What is the name of the queen's pet in A Bug's Life?","answers":["Aphie","Hopper","Flik","Dot"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"13o3f1goy1q","cat":"film","text":"This trope refers to minor characters that are killed off to show how a monster works.","answers":["Expendables","Cannon Fodder","Red Shirt","Minions"],"correct":2,"source":"opentdb","difficulty":2}
 ]

@@ -95,5 +95,10 @@
 {"id":"1jionxc1xtk","cat":"motors","text":"Which company made the Presidential state car?","answers":["HWA AG","Cadillac","Volkswagen Group","Daimler-Benz AG"],"correct":1,"source":"wikidata","difficulty":2},
 {"id":"2bkurqmmuq7","cat":"motors","text":"Which company made the Toyota 86?","answers":["Peugeot","Škoda Auto","GAZ","Subaru"],"correct":3,"source":"wikidata","difficulty":2},
 {"id":"1n18onhybuz","cat":"motors","text":"Which company made the Daewoo Nubira?","answers":["Daimler-Benz AG","Cadillac","Subaru","General Motors"],"correct":3,"source":"wikidata","difficulty":2},
-{"id":"23vp8ogeswj","cat":"motors","text":"Which company made the Schwimmwagen?","answers":["Fiat S.p.A.","GM Korea","DeLorean Motor Company","Volkswagen Group"],"correct":3,"source":"wikidata","difficulty":2}
+{"id":"23vp8ogeswj","cat":"motors","text":"Which company made the Schwimmwagen?","answers":["Fiat S.p.A.","GM Korea","DeLorean Motor Company","Volkswagen Group"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1jf63bff0iw","cat":"motors","text":"Which company made the Chevrolet Express?","answers":["General Motors","Fiat","Tata Motors Limited","Fiat S.p.A."],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"zak95jghfs","cat":"motors","text":"Which company made the Morris Minor?","answers":["Stellantis Europe","Dodge","British Motor Corporation","Volkswagen Commercial Vehicles"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"129dqh3f9dh","cat":"motors","text":"Which company made the UAZ-469?","answers":["Saab Automobile","UAZ","Tesla","Ford of Britain"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1n2yl8zgib3","cat":"motors","text":"Which company made the BMW X2?","answers":["SSC North America","Volkswagen Commercial Vehicles","BMW","British Motor Corporation"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1swkooecjx1","cat":"motors","text":"Which company made the Moskvich 2141?","answers":["Tesla","Tata Motors Limited","Moskvitch","Volkswagen"],"correct":2,"source":"wikidata","difficulty":2}
 ]

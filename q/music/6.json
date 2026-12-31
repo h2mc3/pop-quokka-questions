@@ -194,5 +194,9 @@
 {"id":"24agp75wvfb","cat":"music","text":"Which singer was featured in Swedish producer Avicii's song \"Wake Me Up\"?","answers":["John Legend","Aloe Blacc","CeeLo Green","Pharrell Williams"],"correct":1,"source":"opentdb","difficulty":2},
 {"id":"c2f3ecjpno","cat":"music","text":"What Led Zeppelin album contains \"Stairway to Heaven\"?","answers":["Led Zeppelin IV","Led Zeppelin III","Houses of the Holy","Physical Graffiti"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"14t5fc4lkff","cat":"music","text":"Which band had hits in 1972 with the songs \"Baby I'm A Want You\", \"Everything I Own\" and \"The Guitar Man\"","answers":["America","Bread","Chicago","Smokie"],"correct":1,"source":"opentdb","difficulty":2},
-{"id":"17xld608aso","cat":"music","text":"What is the name of the song by Beyoncé and Alejandro Fernández released in 2007?","answers":["La ultima vez","Amor Gitano","Hasta Dondes Estes","Rocket"],"correct":1,"source":"opentdb","difficulty":3}
+{"id":"17xld608aso","cat":"music","text":"What is the name of the song by Beyoncé and Alejandro Fernández released in 2007?","answers":["La ultima vez","Amor Gitano","Hasta Dondes Estes","Rocket"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"b96nwu4o62","cat":"music","text":"Leonard Bernstein and Herbert von Karajan were famous in which job?","answers":["Singer","Conductor","Pianist","Composer"],"correct":1,"source":"tta","difficulty":1},
+{"id":"2df2evzjei9","cat":"music","text":"Which heavy metal band from the United States released the studio album 'Iowa'?","answers":["Limp Bizkit","Slipknot","Disturbed","Korn"],"correct":1,"source":"tta","difficulty":3},
+{"id":"19av7rxu3mf","cat":"music","text":"Which singer released the album 'Goodbye Yellow Brick Road'?","answers":["Phil Collins","Elton John","Sting","Rod Stewart"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1bnbrdyzjlw","cat":"music","text":"Which American rock band released the song 'Break On Through'?","answers":["Jefferson Airplane","The Animals","The Byrds","The Doors"],"correct":3,"source":"tta","difficulty":3}
 ]

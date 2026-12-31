@@ -110,5 +110,13 @@
 {"id":"11kkydqrnly","cat":"books","text":"In which book does 'Lady Catherine de Bourgh' appear?","answers":["Ship of Fools","The Fault in Our Stars","War and Peace","Pride and Prejudice"],"correct":3,"source":"tta","difficulty":3},
 {"id":"1g061lqv5cd","cat":"books","text":"Which author wrote 'L'Ingénu'?","answers":["Stendhal","Isabel Allende","Voltaire","Paulo Coelho"],"correct":2,"source":"tta","difficulty":3},
 {"id":"1tnnj4ppcv7","cat":"books","text":"Which piece of written work starts with the line 'In a hole in the ground there lived a hobbit.'?","answers":["Charlotte's Web","Alice's Adventures in Wonderland","The Hobbit","Bluebeard"],"correct":2,"source":"tta","difficulty":1},
-{"id":"rqgynccd9z","cat":"books","text":"Which author wrote 'The A.B.C. Murders'?","answers":["Lewis Carroll","Agatha Christie","Robert Louis Stevenson","Charles Dickens"],"correct":1,"source":"tta","difficulty":3}
+{"id":"rqgynccd9z","cat":"books","text":"Which author wrote 'The A.B.C. Murders'?","answers":["Lewis Carroll","Agatha Christie","Robert Louis Stevenson","Charles Dickens"],"correct":1,"source":"tta","difficulty":3},
+{"id":"pmdr78p9q8","cat":"books","text":"Name the Shakespeare play from this plot summary: \"Urged on by his wife, a man murders his king in order to take his place\".","answers":["Macbeth","Romeo & Juliet","Richard III","Hamlet"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1b9hc3glbv0","cat":"books","text":"Which author wrote 'The Three Musketeers'?","answers":["Gustave Flaubert","Anatole France","Charles Perrault","Alexandre Dumas"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1t58ruswmqi","cat":"books","text":"Which author wrote 'Martin Eden'?","answers":["Frederik Pohl","Jack London","James Fenimore Cooper","Edgar Rice Burroughs"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1ooyeyd5ufb","cat":"books","text":"Which author wrote 'The Tell-Tale Heart'?","answers":["Nathaniel Hawthorne","Edgar Allan Poe","Stephen King","Mario Puzo"],"correct":1,"source":"tta","difficulty":3},
+{"id":"14dv0ywy0ly","cat":"books","text":"In P.G. Wodehouse's novels, what is the job that Jeeves has?","answers":["Valet","Assassin","Chef","Doctor"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1zfo2pfw7fv","cat":"books","text":"Which author wrote 'The Final Problem'?","answers":["Oscar Wilde","Agatha Christie","Arthur Conan Doyle","George Orwell"],"correct":2,"source":"tta","difficulty":3},
+{"id":"15zbhkc52vw","cat":"books","text":"Which author wrote 'Charlotte's Web'?","answers":["Robert Jordan","Philip K. Dick","Isabel Allende","E. B. White"],"correct":3,"source":"tta","difficulty":3},
+{"id":"29pzvtn7vqn","cat":"books","text":"Which naval force did Cervantes help supply with provisions?","answers":["The French Navy","The British Navy","The Spanish Armada","The Roman Navy"],"correct":2,"source":"tta","difficulty":3}
 ]

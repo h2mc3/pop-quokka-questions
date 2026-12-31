@@ -4,5 +4,12 @@
 {"id":"1ki5r3sd2v6","cat":"science","text":"Stars consist mainly of hydrogen and which other gas?","answers":["Argon","Oxygen","Helium","Nitrogen"],"correct":2,"source":"opentdb","difficulty":1},
 {"id":"xgvnyo5tzw","cat":"science","text":"What is the thin, outermost layer of the Earth?","answers":["Exosphere","Crust","Outer Core","Mantle"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"1q1komcri79","cat":"science","text":"Which of the following is NOT a word used to describe an earthquake?","answers":["Foreshock","Temblor","Drop-slide","Strike-slip"],"correct":2,"source":"opentdb","difficulty":3},
-{"id":"1ghlbizgxlq","cat":"science","text":"Great Whites sometimes perform the bump-and-bite attack (a test bite) on victims.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1}
+{"id":"1ghlbizgxlq","cat":"science","text":"Great Whites sometimes perform the bump-and-bite attack (a test bite) on victims.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"t1i7eg6o4y","cat":"science","text":"Enthalpy is a measure of the energy that is not available for work during a thermodynamic process.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"1z1ea8tv0ef","cat":"science","text":"What part of the brain takes its name from the Greek for seahorse?","answers":["Amygdala","Hippocampus","Thalamus","Cerebellum"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"own6efgof1","cat":"science","text":"A plant that has a life cycle for more than a year is known as an annual.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"co1l4uj2k6","cat":"science","text":"How many objects are equivalent to one mole?","answers":["6.002 x 10^23","6.022 x 10^22","6.002 x 10^22","6.022 x 10^23"],"correct":3,"source":"opentdb","difficulty":3},
+{"id":"1z72m3x3l4j","cat":"science","text":"How many legs is it biologically impossible for a centipede to have?","answers":["74","50","100","26"],"correct":2,"source":"opentdb","difficulty":3},
+{"id":"1bx4wkih700","cat":"science","text":"How many moons does Pluto have?","answers":["Three","One","Two","Five"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"1bafwws40k","cat":"science","text":"Hippopotomonstrosesquippedaliophobia is the irrational fear of long words.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2}
 ]

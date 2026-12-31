@@ -143,5 +143,18 @@
 {"id":"23pmkahjvkz","cat":"maths","text":"What is 7 × 10?","answers":["60","80","70","77"],"correct":2,"source":"sums","difficulty":1},
 {"id":"gcsku72yn5","cat":"maths","text":"What is 25% of 200?","answers":["42","43","53","50"],"correct":3,"source":"sums","difficulty":1},
 {"id":"rd1ymnu60j","cat":"maths","text":"What number is MDXXXI in Roman numerals?","answers":["1531","1575","1545","1488"],"correct":0,"source":"sums","difficulty":2},
-{"id":"1o5ohmjzp4h","cat":"maths","text":"What number is DCLXXX in Roman numerals?","answers":["675","666","694","680"],"correct":3,"source":"sums","difficulty":2}
+{"id":"1o5ohmjzp4h","cat":"maths","text":"What number is DCLXXX in Roman numerals?","answers":["675","666","694","680"],"correct":3,"source":"sums","difficulty":2},
+{"id":"17lcpzz914v","cat":"maths","text":"What number is MCMXVII in Roman numerals?","answers":["1861","1944","1917","1886"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1v3bu413f7d","cat":"maths","text":"What number is CCCLXXXIII in Roman numerals?","answers":["389","383","378","384"],"correct":1,"source":"sums","difficulty":2},
+{"id":"bacwi2rleq","cat":"maths","text":"What is 20% of 220?","answers":["31","44","36","56"],"correct":1,"source":"sums","difficulty":1},
+{"id":"ervzpohjvg","cat":"maths","text":"What is 17 × 19?","answers":["304","340","333","323"],"correct":3,"source":"sums","difficulty":1},
+{"id":"kejvv83ns1","cat":"maths","text":"What is 16 × 18?","answers":["288","270","298","304"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1g2ke4z2m3b","cat":"maths","text":"What is 30% of 360?","answers":["104","121","97","108"],"correct":3,"source":"sums","difficulty":1},
+{"id":"1f68bdneub2","cat":"maths","text":"What is 60% of 300?","answers":["177","176","190","180"],"correct":3,"source":"sums","difficulty":1},
+{"id":"3ajd86p3he","cat":"maths","text":"What is 20% of 200?","answers":["39","44","45","40"],"correct":3,"source":"sums","difficulty":1},
+{"id":"46qjpobg6j","cat":"maths","text":"What number is MXXXI in Roman numerals?","answers":["1065","984","1074","1031"],"correct":3,"source":"sums","difficulty":2},
+{"id":"1s3darvfw08","cat":"maths","text":"What is 8 × 13?","answers":["112","91","104","114"],"correct":2,"source":"sums","difficulty":1},
+{"id":"1l905hbghm9","cat":"maths","text":"What is 7 × 8?","answers":["48","66","56","63"],"correct":2,"source":"sums","difficulty":1},
+{"id":"1g6orzr9tgb","cat":"maths","text":"What number is CMIX in Roman numerals?","answers":["854","909","877","965"],"correct":1,"source":"sums","difficulty":2},
+{"id":"gi1hzzhg85","cat":"maths","text":"What number is MCCCXC in Roman numerals?","answers":["1433","1356","1390","1391"],"correct":2,"source":"sums","difficulty":2}
 ]

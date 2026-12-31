@@ -181,5 +181,11 @@
 {"id":"1nup3g1mnrr","cat":"games","text":"Which of these games was developed by Square?","answers":["BioShock 2","Chrono Trigger","Mario Kart Wii","Travian"],"correct":1,"source":"wikidata","difficulty":2},
 {"id":"2dkh7ep8oze","cat":"games","text":"Which studio developed the video game “Dinosaur Game”?","answers":["Google","5pb. Inc.","Clover Studio","King"],"correct":0,"source":"wikidata","difficulty":2},
 {"id":"he6vwajz1c","cat":"games","text":"Which of these games was developed by Disney Online Studios Canada?","answers":["FIFA 07","Club Penguin","Heavy Rain","Halo: Reach"],"correct":1,"source":"wikidata","difficulty":2},
-{"id":"77xww7kkfk","cat":"games","text":"Which studio developed the video game “Super Mario RPG”?","answers":["Capcom","Square","JoWooD Entertainment","Quantic Dream"],"correct":1,"source":"wikidata","difficulty":2}
+{"id":"77xww7kkfk","cat":"games","text":"Which studio developed the video game “Super Mario RPG”?","answers":["Capcom","Square","JoWooD Entertainment","Quantic Dream"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"fbmbdstvg0","cat":"games","text":"In what year did the video game “Final Fantasy” first come out?","answers":["1987","1974","1999","1986"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1m7yllmw4rc","cat":"games","text":"In what year did the video game “BioShock” first come out?","answers":["2007","2001","2010","2008"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"a5zh8v5ioo","cat":"games","text":"In what year did the video game “Far Cry 5” first come out?","answers":["2015","2019","2018","2013"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"8gzjtyf5yb","cat":"games","text":"In what year did the video game “Halo 3” first come out?","answers":["2010","2011","2012","2007"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"n7swdbkz68","cat":"games","text":"In what year did the video game “No Man's Sky” first come out?","answers":["2019","2016","2018","2015"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1uyzuwuyzih","cat":"games","text":"In what year did the video game “Spider-Man” first come out?","answers":["2023","2018","2021","2024"],"correct":1,"source":"wikidata","difficulty":2}
 ]

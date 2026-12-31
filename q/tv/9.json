@@ -126,5 +126,6 @@
 {"id":"1f7fb2lrlk","cat":"tv","text":"Who played the sun baby in the original run of Teletubbies?","answers":["Lisa Brockwell","Pui Fan Lee","Jessica Smith","Sue Monroe"],"correct":2,"source":"opentdb","difficulty":3},
 {"id":"29w7yjduksl","cat":"tv","text":"The first half-hour CGI cartoon, ReBoot, aired on which year?","answers":["1999","1994","1993","1998"],"correct":1,"source":"opentdb","difficulty":2},
 {"id":"22b2egf7h5d","cat":"tv","text":"In Supernatural, what's is Sam's brothers name?","answers":["Mike","Steve","Dave","Dean"],"correct":3,"source":"opentdb","difficulty":1},
-{"id":"2gh7ylub6ut","cat":"tv","text":"In the TV series \"Person of Interest\", who plays the character \"Harold Finch\"?","answers":["Kevin Chapman","Jim Caviezel","Taraji P. Henson","Michael Emerson"],"correct":3,"source":"opentdb","difficulty":2}
+{"id":"2gh7ylub6ut","cat":"tv","text":"In the TV series \"Person of Interest\", who plays the character \"Harold Finch\"?","answers":["Kevin Chapman","Jim Caviezel","Taraji P. Henson","Michael Emerson"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"tdlpg5iwyz","cat":"tv","text":"Which channel or service first aired “Cold Case”?","answers":["Investigation Discovery","Syfy","CBS","FX"],"correct":2,"source":"tvmaze","difficulty":3}
 ]

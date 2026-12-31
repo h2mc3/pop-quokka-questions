@@ -12,5 +12,13 @@
 {"id":"1yqoojk11s6","cat":"tech","text":"The acronym \"RIP\" stands for which of these?","answers":["Routing Information Protocol","Regular Interval Processes","Routine Inspection Protocol","Runtime Instance Processes"],"correct":0,"source":"opentdb","difficulty":3},
 {"id":"yonlpynz2e","cat":"tech","text":"What did the name of the Tor Anonymity Network orignially stand for?","answers":["The Orange Router","The Onion Router","The Ominous Router","The Only Router"],"correct":1,"source":"opentdb","difficulty":2},
 {"id":"2bav25jrkyy","cat":"tech","text":"Who is considered the inventor of the first commercially practical light bulb?","answers":["Rudolf Diesel","Johannes Gutenberg","John Fowler","Thomas Edison"],"correct":3,"source":"tta","difficulty":1},
-{"id":"1lv9753rcdc","cat":"tech","text":"In which year was the digital camera invented?","answers":["1963","1957","1969","1975"],"correct":3,"source":"tta","difficulty":3}
+{"id":"1lv9753rcdc","cat":"tech","text":"In which year was the digital camera invented?","answers":["1963","1957","1969","1975"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1wffph2ytpb","cat":"tech","text":"The Python programming language gets its name from the British comedy group \"Monty Python.\"","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"1vvr6of0bo9","cat":"tech","text":"According to the International System of Units, how many bytes are in a kilobyte of RAM?","answers":["500","512","1000","1024"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"27yetnbwffy","cat":"tech","text":"What is the name of the process that sends one qubit of information using two bits of classical information?","answers":["Quantum Entanglement","Quantum Teleportation","Quantum Programming","Super Dense Coding"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"6bz9i2yt74","cat":"tech","text":"Which operating system was released first?","answers":["OS/2","Mac OS","Windows","Linux"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"nya295vqi4","cat":"tech","text":"What was the name of the first Bulgarian personal computer?","answers":["IZOT 1030","Pravetz 82","Pravetz 8D","IMKO-1"],"correct":3,"source":"opentdb","difficulty":3},
+{"id":"20glxmeyxo3","cat":"tech","text":"Whistler was the codename of this Microsoft Operating System.","answers":["Windows 95","Windows 7","Windows 2000","Windows XP"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"79z48fb4yf","cat":"tech","text":"Which of the following computer components can be built using only NAND gates?","answers":["CPU","ALU","Register","RAM"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"2cwi396k6m5","cat":"tech","text":"In CSS, which of these values CANNOT be used with the \"position\" property?","answers":["static","absolute","relative","center"],"correct":3,"source":"opentdb","difficulty":2}
 ]

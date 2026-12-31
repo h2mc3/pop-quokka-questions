@@ -39,5 +39,13 @@
 {"id":"6yurmxm9jk","cat":"general","text":"Which of the following is not another name for the eggplant?","answers":["Melongene","Brinjal","Guinea Squash","Potimarron"],"correct":3,"source":"opentdb","difficulty":3},
 {"id":"2055a8raudl","cat":"general","text":"The disease cancer in itself is not contagious.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"2cbqi54xopu","cat":"general","text":"What is Cuba's official, most widely spoken language?","answers":["Italian","Portuguese","Spanish","French"],"correct":2,"source":"opentdb","difficulty":1},
-{"id":"pwygnp83nt","cat":"general","text":"Which one of these is not a typical European sword design?","answers":["Scimitar","Flamberge","Ulfberht","Falchion"],"correct":0,"source":"opentdb","difficulty":1}
+{"id":"pwygnp83nt","cat":"general","text":"Which one of these is not a typical European sword design?","answers":["Scimitar","Flamberge","Ulfberht","Falchion"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"1kal0pcflf8","cat":"general","text":"When did the website \"Facebook\" launch?","answers":["2003","2006","2005","2004"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"2fucxfgzbar","cat":"general","text":"What is the Zodiac symbol for Gemini?","answers":["Maiden","Twins","Fish","Scales"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"jhzjilc8l","cat":"general","text":"This is the correct spelling of \"Supercalifragilisticexpialidocious\".","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":3},
+{"id":"9uoc1bpweu","cat":"general","text":"Which of the following is the IATA code for Manchester Airport?","answers":["LHR","EGLL","EGCC","MAN"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"1qmieq6jp6q","cat":"general","text":"The word \"aprosexia\" means which of the following?","answers":["The inability to concentrate on anything","The inability to make decisions","The inability to stand up","A feverish desire to rip one's clothes off"],"correct":0,"source":"opentdb","difficulty":3},
+{"id":"mzf2g2rqpb","cat":"general","text":"Which of the following card games revolves around numbers and basic math?","answers":["Munchkin","Go Fish","Twister","Uno"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"kcdbvafc7g","cat":"general","text":"In which fast food chain can you order a Jamocha Shake?","answers":["Wendy's","Arby's","McDonald's","Burger King"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"11xg0tk2og2","cat":"general","text":"Which mountain has the highest peak in Africa?","answers":["Mount Kenya, Kenya","Mount Kilimanjaro, Tanzania","Mount Stanley, DR Congo/Uganda","Mount Speke, Uganda"],"correct":1,"source":"opentdb","difficulty":2}
 ]
