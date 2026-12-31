@@ -177,5 +177,15 @@
 {"id":"nnajucnrjv","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Kyrgyzstan","Sierra Leone","Austria","Gabon"],"correct":3,"source":"atlas","difficulty":1,"fact":"Gabon covers about 267,668 km²."},
 {"id":"23zfq93fczr","cat":"geography","text":"Which of these countries shares a land border with the Republic of the Congo?","answers":["Equatorial Guinea","Chad","Angola","South Sudan"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"lrxp29h12v","cat":"geography","text":"Ouagadougou is the capital of which country?","answers":["Burkina Faso","Mali","Guinea-Bissau","Nigeria"],"correct":0,"source":"atlas","difficulty":2},
-{"id":"1yrkz8aadzf","cat":"geography","text":"Which of these countries shares a land border with Bulgaria?","answers":["Montenegro","Bosnia and Herzegovina","North Macedonia","Albania"],"correct":2,"source":"atlas","difficulty":2}
+{"id":"1yrkz8aadzf","cat":"geography","text":"Which of these countries shares a land border with Bulgaria?","answers":["Montenegro","Bosnia and Herzegovina","North Macedonia","Albania"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"4hj0zirfc3","cat":"geography","text":"Which of these countries shares a land border with Morocco?","answers":["Sudan","Tunisia","Egypt","Algeria"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"fu61lfq86h","cat":"geography","text":"Which of these countries shares a land border with Pakistan?","answers":["Afghanistan","Maldives","Bangladesh","Bhutan"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"2c5tfixw2ky","cat":"geography","text":"Which of these countries shares a land border with Croatia?","answers":["Bulgaria","Albania","Romania","Slovenia"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"83n00nnoz2","cat":"geography","text":"Which of these countries shares a land border with the Central African Republic?","answers":["Angola","Gabon","Equatorial Guinea","Cameroon"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1e3r74wege7","cat":"geography","text":"Lilongwe is the capital of which country?","answers":["Mozambique","Rwanda","Malawi","Zambia"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"gzlqk5kxnv","cat":"geography","text":"What is the capital of Uganda?","answers":["Kampala","Maputo","Victoria","Dodoma"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"16anpb0nu72","cat":"geography","text":"Which of these countries shares a land border with Israel?","answers":["Saudi Arabia","Oman","Lebanon","Kuwait"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1u3wwdvlz9k","cat":"geography","text":"Which of these countries shares a land border with Argentina?","answers":["Colombia","Uruguay","Suriname","Guyana"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"28obajh31mz","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Suriname","Equatorial Guinea","Oman","Latvia"],"correct":2,"source":"atlas","difficulty":1,"fact":"Oman covers about 309,500 km²."},
+{"id":"19wkfwegn09","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Dominican Republic","Estonia","Bhutan","Czechia"],"correct":3,"source":"atlas","difficulty":1,"fact":"Czechia covers about 78,865 km²."}
 ]

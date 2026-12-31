@@ -96,5 +96,7 @@
 {"id":"n45urpf1o8","cat":"general","text":"What is the most-visited website out of these options?","answers":["Google","YouTube","Wikipedia","Facebook"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"2bzbgm8y24k","cat":"general","text":"What was the soft drink Pepsi originally introduced as?","answers":["Brad's Drink","Pepsin Syrup","Carolina Cola","Pepsin Pop"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"jd4t23uh9e","cat":"general","text":"How many letters are in the English alphabet?","answers":["30","5","17","26"],"correct":3,"source":"opentdb","difficulty":1},
-{"id":"25vrvn4uvhv","cat":"general","text":"What is \"dabbing\"?","answers":["A language","A sport","A medical procedure","A dance"],"correct":3,"source":"opentdb","difficulty":1}
+{"id":"25vrvn4uvhv","cat":"general","text":"What is \"dabbing\"?","answers":["A language","A sport","A medical procedure","A dance"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"12cemc9i169","cat":"general","text":"Which religious association, founded in 1899, places Bibles in hotel rooms?","answers":["Gideons International","Red Cross","Jehovah's Witnesses","Salvation Army"],"correct":0,"source":"tta","difficulty":1},
+{"id":"4e74vkv9e2","cat":"general","text":"Which city is home to ALA Moana, also known as \"the world's largest open-air shopping center\"?","answers":["Honolulu","Tokyo","Los Angeles","New York City"],"correct":0,"source":"tta","difficulty":2}
 ]

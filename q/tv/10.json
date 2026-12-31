@@ -5,5 +5,10 @@
 {"id":"svngp5hp0k","cat":"tv","text":"An episode of \"The Simpsons\" is dedicated to Moe Szyslak's bar rag.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"18qkj55vebp","cat":"tv","text":"In Star Trek, what is the name of Spock's father?","answers":["T'Pal","Surak","Sarek","Tuvok"],"correct":2,"source":"opentdb","difficulty":3},
 {"id":"iccc1c4dor","cat":"tv","text":"The HBO series \"Game of Thrones\" is based on which series of books?","answers":["Harry Potter","The Wheel of Time","A Song of Ice and Fire","The Notebook"],"correct":2,"source":"opentdb","difficulty":1},
-{"id":"f7mwxekbm","cat":"tv","text":"Which boxing personality was one of the presenters in the 1999 revival of It's a Knockout?","answers":["Joe Fraiser","Frank Bruno","Henry Cooper","Muhammad Ali"],"correct":1,"source":"opentdb","difficulty":2}
+{"id":"f7mwxekbm","cat":"tv","text":"Which boxing personality was one of the presenters in the 1999 revival of It's a Knockout?","answers":["Joe Fraiser","Frank Bruno","Henry Cooper","Muhammad Ali"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"rxbpeaeuw","cat":"tv","text":"In what year did “Sanjay and Craig” first air?","answers":["2013","2016","2018","2010"],"correct":0,"source":"tvmaze","difficulty":2},
+{"id":"h5tzltzn3q","cat":"tv","text":"Which channel or service first aired “The Firm”?","answers":["FX","NBC","Channel 4","History"],"correct":1,"source":"tvmaze","difficulty":3},
+{"id":"1sxzr6wwo1u","cat":"tv","text":"In what year did “Eggheads” first air?","answers":["2007","2003","2008","2000"],"correct":1,"source":"tvmaze","difficulty":2},
+{"id":"1rod11ww3ks","cat":"tv","text":"Which channel or service first aired “Dirty Jobs”?","answers":["truTV","Discovery","Investigation Discovery","Oxygen True Crime"],"correct":1,"source":"tvmaze","difficulty":3},
+{"id":"1mo44ov8k34","cat":"tv","text":"Which channel or service first aired “Eggheads”?","answers":["BBC Two","The WB","CTV","BBC One"],"correct":0,"source":"tvmaze","difficulty":3}
 ]
