@@ -82,5 +82,6 @@
 {"id":"1j49bl7sgem","cat":"general","text":"Which of these fast-food chains is NOT mainly known to sell pizza?","answers":["Domino's","Little Caesars","Wendy's","Papa John's"],"correct":2,"source":"opentdb","difficulty":1},
 {"id":"28gwcz71rzt","cat":"general","text":"Is a dog a mammal?","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"28q5fjahxqj","cat":"general","text":"Which of these banks are NOT authorized to issue currency notes in Hong Kong?","answers":["HSBC","OCBC","Standard Chartered","Bank of China"],"correct":1,"source":"opentdb","difficulty":3},
-{"id":"1vdwu9ku2dn","cat":"general","text":"To which language family does Kazakh belong?","answers":["Uralic","Turkic","Indo-European","Mongolic"],"correct":1,"source":"opentdb","difficulty":3}
+{"id":"1vdwu9ku2dn","cat":"general","text":"To which language family does Kazakh belong?","answers":["Uralic","Turkic","Indo-European","Mongolic"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"j8oilu7tvg","cat":"general","text":"The commercial UK channel ITV stands for \"International Television\".","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2}
 ]

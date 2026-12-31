@@ -7,5 +7,18 @@
 {"id":"19s0rlnd2yn","cat":"geography","text":"On which continent/s is the entire country of Spain specifically located when taking into account all of its territory?","answers":["Europe, Africa and Asia","Europe and Asia","Europe and Africa","Europe"],"correct":2,"source":"opentdb","difficulty":2},
 {"id":"5l1h8qfa92","cat":"geography","text":"Which is not a country in Africa?","answers":["Guyana","Somalia","Liberia","Senegal"],"correct":0,"source":"opentdb","difficulty":3},
 {"id":"1l6dkdt8pvz","cat":"geography","text":"What is the northernmost human settlement with year round inhabitants?","answers":["McMurdo Station, Antarctica","Honningsvåg, Norway","Nagurskoye, Russia","Alert, Canada"],"correct":3,"source":"opentdb","difficulty":2},
-{"id":"cmykp0cmv","cat":"geography","text":"What is the right way to spell the capital of Hungary?","answers":["Budapest","Bhudapest","Boodapest","Budapast"],"correct":0,"source":"opentdb","difficulty":2}
+{"id":"cmykp0cmv","cat":"geography","text":"What is the right way to spell the capital of Hungary?","answers":["Budapest","Bhudapest","Boodapest","Budapast"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"24oafsgr1b7","cat":"geography","text":"Which of these countries shares a land border with Thailand?","answers":["Singapore","Timor-Leste","Cambodia","Vietnam"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1at9pm8lig7","cat":"geography","text":"Kampala is the capital of which country?","answers":["Eritrea","Zimbabwe","Uganda","Malawi"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"su3wt9su58","cat":"geography","text":"Which of these countries shares a land border with Bosnia and Herzegovina?","answers":["Bulgaria","Romania","North Macedonia","Serbia"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"20cwfystfd2","cat":"geography","text":"Which of these countries shares a land border with Senegal?","answers":["Gambia","Nigeria","Niger","Cape Verde"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"el7wfrnyoj","cat":"geography","text":"What is the capital of Togo?","answers":["Accra","Lomé","Bissau","Porto-Novo"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1cshu9zpjh4","cat":"geography","text":"Which of these countries shares a land border with Uganda?","answers":["Madagascar","Tanzania","Eritrea","Somalia"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"blotzeio90","cat":"geography","text":"Which of these countries shares a land border with Lithuania?","answers":["Norway","Estonia","Poland","Ireland"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1aexskrs31x","cat":"geography","text":"What is the capital of Germany?","answers":["Brussels","Paris","Berlin","Luxembourg"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1vkdcg0qig5","cat":"geography","text":"Which of these countries shares a land border with Poland?","answers":["Slovenia","Hungary","Ukraine","Austria"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"hpa7uw60ke","cat":"geography","text":"Which of these countries shares a land border with Mauritania?","answers":["Guinea-Bissau","Benin","Senegal","Sierra Leone"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"6xrolq4f1x","cat":"geography","text":"Which of these countries shares a land border with Niger?","answers":["Algeria","Senegal","Togo","Sierra Leone"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"13eaixrjr38","cat":"geography","text":"Which of these countries shares a land border with Egypt?","answers":["Libya","Morocco","Tunisia","Algeria"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"13m42s3iy6h","cat":"geography","text":"Which of these countries is the largest by area?","answers":["United Kingdom","Moldova","Nepal","Netherlands"],"correct":0,"source":"atlas","difficulty":1,"fact":"United Kingdom covers about 242,900 km²."}
 ]

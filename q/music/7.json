@@ -115,5 +115,9 @@
 {"id":"pvbt70xx8b","cat":"music","text":"Who is the frontman of the band 30 Seconds to Mars?","answers":["Mike Shinoda","Jared Leto","Matthew Bellamy","Gerard Way"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"235jtzg66vu","cat":"music","text":"What year was Weezer's album \"Pinkerton\" released?","answers":["1990","1994","2001","1996"],"correct":3,"source":"opentdb","difficulty":2},
 {"id":"10f4ppquaqf","cat":"music","text":"Which iconic album cover features the pulsar waves of CP 1919 placed in the center of the cover?","answers":["The Velvet Underground & Nico","Unknown Pleasures","The Dark Side of the Moon","London Calling"],"correct":1,"source":"opentdb","difficulty":3},
-{"id":"2f3xaati054","cat":"music","text":"Where did the British Boy Band \"Bros\" come from?","answers":["Aldershot","Bagshot","Camberley","Guildford"],"correct":2,"source":"opentdb","difficulty":2}
+{"id":"2f3xaati054","cat":"music","text":"Where did the British Boy Band \"Bros\" come from?","answers":["Aldershot","Bagshot","Camberley","Guildford"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"1e820g20kfm","cat":"music","text":"Who was walking like an Egyptian in 1981?","answers":["The Bangles","The Connells","The Ocean Blue","R.E.M."],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"28l2smz2zhr","cat":"music","text":"What year was Huun Huur Tu's album Altai Sayan Tandy-Uula released?","answers":["1993","2010","2006","2004"],"correct":3,"source":"opentdb","difficulty":3},
+{"id":"1tyydi2b8wm","cat":"music","text":"In which year was the Megadeth album \"Peace Sells... but Who's Buying?\" released?","answers":["1979","1983","1986","1987"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"wa9rcrrsiv","cat":"music","text":"Where does \"Gasolina\" rapper Daddy Yankee originate from?","answers":["Spain","Cuba","Mexico","Puerto Rico"],"correct":3,"source":"opentdb","difficulty":2}
 ]
