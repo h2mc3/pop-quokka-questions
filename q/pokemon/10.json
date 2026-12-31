@@ -11,5 +11,9 @@
 {"id":"21ih3q9dcpw","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Unfezant","Drilbur","Roggenrola","Gigalith"],"correct":2,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/524.png","fact":"Roggenrola is Rock type."},
 {"id":"wcp89c9wsr","cat":"pokemon","text":"What type is Roggenrola?","answers":["Normal","Psychic","Rock","Bug"],"correct":2,"source":"pokeapi","difficulty":2},
 {"id":"2cvc6r913xa","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Charmeleon","Ekans","Sandslash","Beedrill"],"correct":0,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png","fact":"Charmeleon is Fire type."},
-{"id":"19smkllvic2","cat":"pokemon","text":"What type is Charmeleon?","answers":["Electric","Fire","Fighting","Ground"],"correct":1,"source":"pokeapi","difficulty":2}
+{"id":"19smkllvic2","cat":"pokemon","text":"What type is Charmeleon?","answers":["Electric","Fire","Fighting","Ground"],"correct":1,"source":"pokeapi","difficulty":2},
+{"id":"1ubp1zulnos","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Wartortle","Metapod","Arbok","Charizard"],"correct":0,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png","fact":"Wartortle is Water type."},
+{"id":"t45h23q9w7","cat":"pokemon","text":"What type is Wartortle?","answers":["Steel","Poison","Ice","Water"],"correct":3,"source":"pokeapi","difficulty":2},
+{"id":"bh8hd8x0u5","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Fearow","Wartortle","Charizard","Spearow"],"correct":2,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png","fact":"Charizard is Fire and Flying type."},
+{"id":"13ddgb7bahn","cat":"pokemon","text":"What type is Charizard?","answers":["Dragon / Flying","Fire / Flying","Grass / Fire","Normal / Fire"],"correct":1,"source":"pokeapi","difficulty":2}
 ]

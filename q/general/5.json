@@ -88,5 +88,6 @@
 {"id":"1d8dn091sja","cat":"general","text":"The sum of all the numbers on a roulette wheel is 666.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"xujg41d3b4","cat":"general","text":"What is the name of the Jewish New Year?","answers":["Rosh Hashanah","Succoss","Elul","New Year"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"11bx1jg0jzm","cat":"general","text":"Who founded the Khan Academy?","answers":["Ben Khan","Kitt Khan","Adel Khan","Sal Khan"],"correct":3,"source":"opentdb","difficulty":3},
-{"id":"1gjtepkbdpq","cat":"general","text":"Which skyscraper, once the world's tallest, hangs a 660-tonne steel sphere inside to counter typhoon sway?","answers":["Willis Tower","Taipei 101","Petronas Towers","Shanghai Tower"],"correct":1,"source":"tta","difficulty":2}
+{"id":"1gjtepkbdpq","cat":"general","text":"Which skyscraper, once the world's tallest, hangs a 660-tonne steel sphere inside to counter typhoon sway?","answers":["Willis Tower","Taipei 101","Petronas Towers","Shanghai Tower"],"correct":1,"source":"tta","difficulty":2},
+{"id":"kbdt1oyn53","cat":"general","text":"What is the French word for \"hat\"?","answers":["Casque","Chapeau","Écharpe","Bonnet"],"correct":1,"source":"opentdb","difficulty":1}
 ]

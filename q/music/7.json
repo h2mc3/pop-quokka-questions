@@ -159,5 +159,7 @@
 {"id":"1ze1yezmtg9","cat":"music","text":"Which American roots rock band released the studio album 'Cosmo's Factory'?","answers":["The Byrds","Buffalo Springfield","Creedence Clearwater Revival","The Band"],"correct":2,"source":"tta","difficulty":3},
 {"id":"lfj0yqo6a","cat":"music","text":"Which composer's hearing began to deteriorate in his late twenties, leading to almost complete deafness?","answers":["Mozart","Bruckner","Stravinsky","Beethoven"],"correct":3,"source":"tta","difficulty":2},
 {"id":"qp2176xv5i","cat":"music","text":"In which present-day country was Wolfgang Amadeus Mozart born?","answers":["Austria","Germany","Italy","Hungary"],"correct":0,"source":"tta","difficulty":2},
-{"id":"1ndeo5gs4gz","cat":"music","text":"Which artist lit up the stage with a medley of hits including \"Man! I Feel Like A Woman!\" at the American Music Awards?","answers":["LeAnn Rimes","Shania Twain","Reba McEntire","Faith Hill"],"correct":1,"source":"tta","difficulty":2}
+{"id":"1ndeo5gs4gz","cat":"music","text":"Which artist lit up the stage with a medley of hits including \"Man! I Feel Like A Woman!\" at the American Music Awards?","answers":["LeAnn Rimes","Shania Twain","Reba McEntire","Faith Hill"],"correct":1,"source":"tta","difficulty":2},
+{"id":"10fefj5m0e6","cat":"music","text":"Who performed the guitar solo on Michael Jackson's hit \"Beat It\"?","answers":["Steve Vai","Eddie Van Halen","Zakk Wylde","Kirk Hammett"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"24kdglrx13u","cat":"music","text":"Who was the original drummer for The Beatles?","answers":["Pete Best","Tommy Moore","Ringo Starr","Stuart Sutcliffe"],"correct":1,"source":"opentdb","difficulty":3}
 ]

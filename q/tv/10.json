@@ -1,5 +1,6 @@
 [
 {"id":"6af66kfsjh","cat":"tv","text":"In the television show \"Lazy Town\", who is the actor of Robbie Rotten?","answers":["Magnús Scheving","Stefán Stefánsson","Adam Sandler","Stephen Carl"],"correct":1,"source":"opentdb","difficulty":2},
 {"id":"1u3ytukn1mw","cat":"tv","text":"Which of the following figures did NOT have a cameo on \"The Drew Carey Show\" (1995-2004)?","answers":["\"Weird Al\" Yankovic","Donald Trump","Bill Cosby","Daffy Duck"],"correct":2,"source":"opentdb","difficulty":2},
-{"id":"2coo31mqqca","cat":"tv","text":"In what year did “Manhattan” first air?","answers":["2014","2011","2019","2010"],"correct":0,"source":"tvmaze","difficulty":2}
+{"id":"2coo31mqqca","cat":"tv","text":"In what year did “Manhattan” first air?","answers":["2014","2011","2019","2010"],"correct":0,"source":"tvmaze","difficulty":2},
+{"id":"svngp5hp0k","cat":"tv","text":"An episode of \"The Simpsons\" is dedicated to Moe Szyslak's bar rag.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2}
 ]

@@ -72,5 +72,19 @@
 {"id":"1l6thheijun","cat":"geography","text":"Which of these countries shares a land border with Mali?","answers":["Cape Verde","Gambia","Guinea","Togo"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"13nr34ahp2","cat":"geography","text":"What is the capital of Austria?","answers":["Prague","Ljubljana","Vienna","Bratislava"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"a6gtn3ydk8","cat":"geography","text":"Kinshasa is the capital of which country?","answers":["Chad","DR Congo","Gabon","Angola"],"correct":1,"source":"atlas","difficulty":2},
-{"id":"10hjv971gkc","cat":"geography","text":"Which of these countries shares a land border with Greece?","answers":["Italy","Albania","Andorra","Malta"],"correct":1,"source":"atlas","difficulty":2}
+{"id":"10hjv971gkc","cat":"geography","text":"Which of these countries shares a land border with Greece?","answers":["Italy","Albania","Andorra","Malta"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"26mcbojkh9v","cat":"geography","text":"Which of these countries shares a land border with Albania?","answers":["Serbia","North Macedonia","Croatia","Romania"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1aejfdxof63","cat":"geography","text":"Addis Ababa is the capital of which country?","answers":["Seychelles","Ethiopia","Uganda","Zambia"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1dju7wimkqu","cat":"geography","text":"What is the capital of Portugal?","answers":["Lisbon","Valletta","City of San Marino","Rome"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"ay7bt6mnek","cat":"geography","text":"Which of these countries shares a land border with Vietnam?","answers":["Malaysia","China","Brunei","Myanmar"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"27sv3t5eisn","cat":"geography","text":"Which of these countries shares a land border with Myanmar?","answers":["Indonesia","Cambodia","Brunei","Laos"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"7glycqh71z","cat":"geography","text":"Which of these countries shares a land border with Zambia?","answers":["Uganda","Ethiopia","Burundi","Mozambique"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1k91k8qi5ey","cat":"geography","text":"Guyana is in which continent?","answers":["South America","North America","Asia","Africa"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"1l9tl3vh5or","cat":"geography","text":"How many timezones does Russia have?","answers":["16","6","24","11"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"1gjmhpj11u4","cat":"geography","text":"The Svalbard Archipelago is a dependency of which country?","answers":["Denmark","Russia","Iceland","Norway"],"correct":3,"source":"opentdb","difficulty":3},
+{"id":"26360qtx5j3","cat":"geography","text":"Montreal is in which Canadian province?","answers":["Ontario","Quebec","Nova Scotia","Alberta"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"f5cyym43ie","cat":"geography","text":"What is the capital of the American state of Arizona?","answers":["Phoenix","Montgomery","Tallahassee","Raleigh"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"lyq3jtc464","cat":"geography","text":"Which of the following geographic features is a ring-shaped coral reef, island, or series of islets?","answers":["Delta","Atoll","Peninsula","Isthmus"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"24d3fn8rk93","cat":"geography","text":"The prefix Sino- (As in Sino-American) is used to refer to what nationality?","answers":["Chinese","Japanese","Russian","Indian"],"correct":0,"source":"opentdb","difficulty":3},
+{"id":"1xgaxtu6kqe","cat":"geography","text":"\"Mongolia\" was a part of the now non-existent U.S.S.R.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2}
 ]
