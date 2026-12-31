@@ -61,5 +61,9 @@
 {"id":"1cvvwhrj5yv","cat":"comics","text":"Which actress has played roles including Galadriel in The Lord of the Rings and Hela in Thor: Ragnarok?","answers":["Natalie Portman","Cate Blanchett","Kate Winslet","Helen Mirren"],"correct":1,"source":"tta","difficulty":2},
 {"id":"8o7k9upmvq","cat":"comics","text":"Which pop star composed the songs for the 1994 film 'The Lion King'?","answers":["Paul McCartney","Elton John","Michael Jackson","Paul Simon"],"correct":1,"source":"tta","difficulty":2},
 {"id":"1jr8eoa2hhv","cat":"comics","text":"Which actress has featured in films including Guardians of the Galaxy and 101 Dalmatians?","answers":["Naomi Watts","Kristin Scott Thomas","Penélope Cruz","Glenn Close"],"correct":3,"source":"tta","difficulty":3},
-{"id":"kxkenp7vk0","cat":"comics","text":"What is the name of the witch in Snow White and the Seven Dwarfs?","answers":["The Wicked Witch","Maleficent","The Lady of the Lake","The Evil Queen"],"correct":3,"source":"tta","difficulty":3}
+{"id":"kxkenp7vk0","cat":"comics","text":"What is the name of the witch in Snow White and the Seven Dwarfs?","answers":["The Wicked Witch","Maleficent","The Lady of the Lake","The Evil Queen"],"correct":3,"source":"tta","difficulty":3},
+{"id":"13fgfy42fi5","cat":"comics","text":"1955 saw the first ever Disneyland open in which U.S. state?","answers":["California","Ohio","Florida","Texas"],"correct":0,"source":"tta","difficulty":2},
+{"id":"21zl9lrzowh","cat":"comics","text":"In the Marvel Cinematic Universe, which character is played by Clark Gregg?","answers":["Wong","Nick Fury","Agent Phil Coulson","Dr. Bruce Banner"],"correct":2,"source":"tta","difficulty":3},
+{"id":"xjnd0pev9v","cat":"comics","text":"Who plays the role of Star Lord in the Marvel Cinematic Universe?","answers":["Tom Hiddleston","Chris Pratt","Tom Holland","Anthony Hopkins"],"correct":1,"source":"tta","difficulty":2},
+{"id":"2t3cmnt7sd","cat":"comics","text":"What was the name of the second 'Pirates of the Caribbean' movie?","answers":["At World's End","On Stranger Tides","Dead Man's Chest","Curse of the Black Pearl"],"correct":2,"source":"tta","difficulty":2}
 ]

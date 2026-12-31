@@ -28,5 +28,9 @@
 {"id":"eq6q40g15u","cat":"science","text":"Which of the following is a major muscle of the back?","answers":["Triquetrum","Trapezium","Trapezius","Trapezoid"],"correct":2,"source":"opentdb","difficulty":3},
 {"id":"2dtcol2wkq0","cat":"science","text":"In quantum physics, which of these theorised sub-atomic particles has yet to be observed?","answers":["Z boson","Graviton","Gluon","Tau neutrino"],"correct":1,"source":"opentdb","difficulty":3},
 {"id":"29jkz4c3dd3","cat":"science","text":"Rhinoplasty is a surgical procedure on what part of the human body?","answers":["Ears","Chin","Nose","Neck"],"correct":2,"source":"opentdb","difficulty":1},
-{"id":"1vbbj74bi6e","cat":"science","text":"In the Scoville scale, what is the hottest chemical?","answers":["Tinyatoxin","Resiniferatoxin","Dihydrocapsaicin","Capsaicin"],"correct":1,"source":"opentdb","difficulty":3}
+{"id":"1vbbj74bi6e","cat":"science","text":"In the Scoville scale, what is the hottest chemical?","answers":["Tinyatoxin","Resiniferatoxin","Dihydrocapsaicin","Capsaicin"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"1hs9lrh5ino","cat":"science","text":"Which element has the symbol Lr?","answers":["Argon","Lutetium","Lawrencium","Tennessine"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"44omby5b1o","cat":"science","text":"What part of the body produces insulin?","answers":["Kidney","Stomach","Pancreas","Liver"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"28yl52zsjfz","cat":"science","text":"An average human can go two weeks without water.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"1sw27cz021o","cat":"science","text":"Deuterium is an isotope of which element?","answers":["Nitrogen","Neon","Helium","Hydrogen"],"correct":3,"source":"opentdb","difficulty":2}
 ]

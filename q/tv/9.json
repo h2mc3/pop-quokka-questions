@@ -134,5 +134,11 @@
 {"id":"203sgse3qvl","cat":"tv","text":"Which channel or service first aired “The Tonight Show with Jay Leno”?","answers":["NBC","TLC","Cartoon Network","Channel 4"],"correct":0,"source":"tvmaze","difficulty":3},
 {"id":"270isr6hdjo","cat":"tv","text":"Which channel or service first aired “The Practice”?","answers":["U&W","USA Network","ABC","Paramount+ with Showtime"],"correct":2,"source":"tvmaze","difficulty":3},
 {"id":"9n4mtkb9st","cat":"tv","text":"In \"SpongeBob SquarePants\", what is the name of Sandy Cheek's place of residence?","answers":["Sandy's Bubble","\"The Dome\"","Auquatic Reseach Centre","Sandy's Treedome"],"correct":3,"source":"opentdb","difficulty":2},
-{"id":"9kzm0n8f8s","cat":"tv","text":"In \"The Amazing World of Gumball\", who is the principal of Elmore Junior High?","answers":["Principal Simeon","Principal Brawn","Principal Brown","Principal Small"],"correct":2,"source":"opentdb","difficulty":2}
+{"id":"9kzm0n8f8s","cat":"tv","text":"In \"The Amazing World of Gumball\", who is the principal of Elmore Junior High?","answers":["Principal Simeon","Principal Brawn","Principal Brown","Principal Small"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"i0tjmaunm0","cat":"tv","text":"Which channel or service first aired “Kroll Show”?","answers":["Sky Showcase","Comedy Central","TNT","UPN"],"correct":1,"source":"tvmaze","difficulty":3},
+{"id":"80vodupg47","cat":"tv","text":"In what year did “Luck” first air?","answers":["2012","2013","2007","2018"],"correct":0,"source":"tvmaze","difficulty":2},
+{"id":"bk6b2k8bis","cat":"tv","text":"In which popular American TV series would you find the character Jesse Pinkman?","answers":["Brooklyn 99","American Vandals","Breaking Bad","SpongeBob Squarepants"],"correct":2,"source":"tta","difficulty":3},
+{"id":"2bo2j3g8d7v","cat":"tv","text":"Which South Park character is known for regularly experiencing excruciating deaths?","answers":["Stan","Kenny","Cartman","Kyle"],"correct":1,"source":"tta","difficulty":2},
+{"id":"p9t4ycadm2","cat":"tv","text":"Which fictional holiday from the TV sitcom Seinfeld replaces the Christmas tree with an unadorned aluminum pole?","answers":["Kwanzaa","Hanukkah","Saturnalia","Festivus"],"correct":3,"source":"tta","difficulty":2},
+{"id":"1s38igo4jiw","cat":"tv","text":"Which actor garnered an Emmy award for playing the fastidious character Felix?","answers":["Spencer Tracy","Tony Randall","Jack Lemmon","Walter Matthau"],"correct":1,"source":"tta","difficulty":2}
 ]

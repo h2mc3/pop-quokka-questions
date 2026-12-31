@@ -117,5 +117,7 @@
 {"id":"lltclhhi9q","cat":"motors","text":"Which company made the Chevrolet Equinox?","answers":["Renault","General Motors","Volkswagen Commercial Vehicles","Stellantis Europe"],"correct":1,"source":"wikidata","difficulty":2},
 {"id":"1etmkva6b0m","cat":"motors","text":"Which company made the BMW 328?","answers":["DeLorean Motor Company","BMW","HWA AG","Audi AG"],"correct":1,"source":"wikidata","difficulty":2},
 {"id":"26da8hiwtkx","cat":"motors","text":"Which company made the Chevrolet Trax?","answers":["Subaru","Citroën","Bugatti Automobili","General Motors"],"correct":3,"source":"wikidata","difficulty":2},
-{"id":"1mo34zq16v4","cat":"motors","text":"Which company made the Holden Commodore?","answers":["Gumpert","General Motors","Cadillac","Dodge"],"correct":1,"source":"wikidata","difficulty":2}
+{"id":"1mo34zq16v4","cat":"motors","text":"Which company made the Holden Commodore?","answers":["Gumpert","General Motors","Cadillac","Dodge"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"19i4eisp2nq","cat":"motors","text":"Which company made the Kia Carens?","answers":["Kia","Lamborghini","GM Korea","Volkswagen"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1whqsmdlpe4","cat":"motors","text":"Which company made the Daewoo Nexia?","answers":["Mazda","General Motors","GAZ","SEAT"],"correct":1,"source":"wikidata","difficulty":2}
 ]
