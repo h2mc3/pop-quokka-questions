@@ -32,5 +32,8 @@
 {"id":"1hs9lrh5ino","cat":"science","text":"Which element has the symbol Lr?","answers":["Argon","Lutetium","Lawrencium","Tennessine"],"correct":2,"source":"wikidata","difficulty":2},
 {"id":"44omby5b1o","cat":"science","text":"What part of the body produces insulin?","answers":["Kidney","Stomach","Pancreas","Liver"],"correct":2,"source":"opentdb","difficulty":2},
 {"id":"28yl52zsjfz","cat":"science","text":"An average human can go two weeks without water.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1},
-{"id":"1sw27cz021o","cat":"science","text":"Deuterium is an isotope of which element?","answers":["Nitrogen","Neon","Helium","Hydrogen"],"correct":3,"source":"opentdb","difficulty":2}
+{"id":"1sw27cz021o","cat":"science","text":"Deuterium is an isotope of which element?","answers":["Nitrogen","Neon","Helium","Hydrogen"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"1bj5lhm6f48","cat":"science","text":"Approximately how long is a year on Uranus?","answers":["109 Earth years","62 Earth years","84 Earth years","47 Earth years"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"1wyvcpa5ln8","cat":"science","text":"What is the Linnean name of the domestic apple tree?","answers":["Malus americana","Malus pumila","Appelus delectica","Pomus domestica"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"27qepwos4yt","cat":"science","text":"What is the chemical makeup of water?","answers":["H","CO2","C12H6O2","H20"],"correct":3,"source":"opentdb","difficulty":1}
 ]

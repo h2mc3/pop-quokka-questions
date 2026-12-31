@@ -75,5 +75,12 @@
 {"id":"d9fex4kxpc","cat":"general","text":"The term \"Spam\" came before the food product \"Spam\".","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
 {"id":"jt9rb6k0jl","cat":"general","text":"What is the name of Poland in Polish?","answers":["Pupcia","Polska","Póland","Polszka"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"1pkcyopus3v","cat":"general","text":"Out of these four buildings, which one is the tallest, with a height of 1,483 ft (451.9 m)?","answers":["Al Hamra Tower, Kuwait","Trump Intl. Hotel & Tower, United States","Petronas Twin Towers, Malaysia","Zifeng Tower, China"],"correct":2,"source":"opentdb","difficulty":2},
-{"id":"2945l20thzw","cat":"general","text":"\"Typewriter\" is the longest word that can be typed using only the first row on a QWERTY keyboard.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2}
+{"id":"2945l20thzw","cat":"general","text":"\"Typewriter\" is the longest word that can be typed using only the first row on a QWERTY keyboard.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"iq8wtye8ku","cat":"general","text":"\"Santa Claus\" is a variety of melon.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"129d77odyec","cat":"general","text":"Instant mashed potatoes were invented by Canadian Edward Asselbergs in 1962.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"21hbm2i174e","cat":"general","text":"Bob and Mike Bryan were well known brothers in which sport?","answers":["Tennis","Football","Basketball","Baseball"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"1j49bl7sgem","cat":"general","text":"Which of these fast-food chains is NOT mainly known to sell pizza?","answers":["Domino's","Little Caesars","Wendy's","Papa John's"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"28gwcz71rzt","cat":"general","text":"Is a dog a mammal?","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"28q5fjahxqj","cat":"general","text":"Which of these banks are NOT authorized to issue currency notes in Hong Kong?","answers":["HSBC","OCBC","Standard Chartered","Bank of China"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"1vdwu9ku2dn","cat":"general","text":"To which language family does Kazakh belong?","answers":["Uralic","Turkic","Indo-European","Mongolic"],"correct":1,"source":"opentdb","difficulty":3}
 ]

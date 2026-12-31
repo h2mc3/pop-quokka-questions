@@ -90,5 +90,12 @@
 {"id":"1hpeee5767k","cat":"music","text":"In what year was the smash hit song \"Scatman's World\" released?","answers":["1996","1993","1994","1995"],"correct":3,"source":"opentdb","difficulty":2},
 {"id":"t68mnyeubd","cat":"music","text":"Who was the most streamed artist on Spotify in 2019?","answers":["Ariana Grande","Drake","Post Malone","Billie Eilish"],"correct":2,"source":"opentdb","difficulty":1},
 {"id":"xcvnmh2npr","cat":"music","text":"\"The Genius\" is the original and secondary name of which Wu-Tang Clan member?","answers":["Ghostface Killah","GZA","Ol' Dirty Bastard","Raekwon the Chef"],"correct":1,"source":"opentdb","difficulty":2},
-{"id":"xdfots7a15","cat":"music","text":"Whose albums included \"Back in Black\" and \"Ballbreaker\"?","answers":["Metallica","Black Sabbath","Iron Maiden","AC/DC"],"correct":3,"source":"opentdb","difficulty":1}
+{"id":"xdfots7a15","cat":"music","text":"Whose albums included \"Back in Black\" and \"Ballbreaker\"?","answers":["Metallica","Black Sabbath","Iron Maiden","AC/DC"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"1bs4nmbbg44","cat":"music","text":"Which band released the album \"Sonic Highways\" in 2014?","answers":["The Flaming Lips","Coldplay","Foo Fighters","Nickelback"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"1sdtf56rrr4","cat":"music","text":"Who is the lead singer of Foo Fighters?","answers":["Dave Mustaine","James Hetfield","Dave Grohl","Little Red Riding Hood"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"2cac2ijzic5","cat":"music","text":"Who had a 1976 hit with the song 'You Make Me Feel Like Dancing'?","answers":["Andy Gibb","Billy Joel","Leo Sayer","Elton John"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"yydoeh8owu","cat":"music","text":"What is rapper Drake's real name?","answers":["Andre Young","Aubrey Graham","Shaun Carter","Dwayne Carter"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"27li9ajnzp2","cat":"music","text":"In an orchestra, what is the lowest member of the brass family?","answers":["Tuba","Trombone","Bassoon","Contrabass"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"11f15u574zx","cat":"music","text":"What was the title of Sakamoto Kyu's song \"Ue o Muite Arukou\" (I Look Up As I Walk) changed to in the United States?","answers":["Takoyaki","Oden","Sukiyaki","Sushi"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"8q90uiixol","cat":"music","text":"The band, HEALTH, is called HEALTH because they wanted to choose an everyday word for the band name.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2}
 ]

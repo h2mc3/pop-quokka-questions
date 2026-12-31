@@ -148,5 +148,10 @@
 {"id":"hb2vs2sgra","cat":"film","text":"Name the movie that matches the following plot summary: 'A girl with her own sense of justice decides to help those around her and discovers love.'","answers":["The Matrix","Warrior","Raging Bull","Amélie"],"correct":3,"source":"tta","difficulty":2},
 {"id":"1dseug7aelj","cat":"film","text":"Which actor has starred in both Django Unchained and Dreamgirls?","answers":["Jamie Foxx","Timothy Spall","Warwick Davis","Hugo Weaving"],"correct":0,"source":"tta","difficulty":2},
 {"id":"158o6gf1lfm","cat":"film","text":"Who directed Marvel's Avengers Endgame?","answers":["Zack Synder","Kevin Feige","The Russo Brothers","Josh Whedon"],"correct":2,"source":"opentdb","difficulty":1},
-{"id":"2bpishxlo6p","cat":"film","text":"Who directed the Kill Bill movies?","answers":["Arnold Schwarzenegger","Stanley Kubrick","Quentin Tarantino","David Lean"],"correct":2,"source":"opentdb","difficulty":1}
+{"id":"2bpishxlo6p","cat":"film","text":"Who directed the Kill Bill movies?","answers":["Arnold Schwarzenegger","Stanley Kubrick","Quentin Tarantino","David Lean"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"1msseav6c8h","cat":"film","text":"Which iconic character is featured in movies such as \"The Enforcer\", \"Sudden Impact\", and \"The Dead Pool\"?","answers":["Indiana Jones","James Bond","Harry Potter","Dirty Harry"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"1b99c7gfrnh","cat":"film","text":"Which actor and martial artist starred as Colonel Guile in the 1994 action film adaptation of Street Fighter?","answers":["Scott Adkins","Jean-Claude Van Damme","Chuck Norris","Steven Seagal"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"1uzvhhei3f1","cat":"film","text":"After India, which country produces the second most movies per year?","answers":["China","France","Nigeria","United States"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"1an9wcsn0r6","cat":"film","text":"Who plays Alice in the Resident Evil movies?","answers":["Milla Jovovich","Madison Derpe","Kim Demp","Milla Johnson"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"1okgkmp07df","cat":"film","text":"According to \"Star Wars\" lore, which planet does Obi-Wan Kenobi come from?","answers":["Tatooine","Naboo","Stewjon","Alderaan"],"correct":2,"source":"opentdb","difficulty":3}
 ]

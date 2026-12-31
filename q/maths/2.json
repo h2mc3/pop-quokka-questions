@@ -193,5 +193,10 @@
 {"id":"20ip71ftdi","cat":"maths","text":"What number is MCCCXCVI in Roman numerals?","answers":["1424","1338","1344","1396"],"correct":3,"source":"sums","difficulty":2},
 {"id":"23ps9pbqdwq","cat":"maths","text":"What number is LXXVI in Roman numerals?","answers":["76","104","43","82"],"correct":0,"source":"sums","difficulty":2},
 {"id":"1shvsz7ny1g","cat":"maths","text":"What number is DCCCLXXIV in Roman numerals?","answers":["874","886","920","847"],"correct":0,"source":"sums","difficulty":2},
-{"id":"21103xyiplh","cat":"maths","text":"What number is CCLI in Roman numerals?","answers":["302","251","309","308"],"correct":1,"source":"sums","difficulty":2}
+{"id":"21103xyiplh","cat":"maths","text":"What number is CCLI in Roman numerals?","answers":["302","251","309","308"],"correct":1,"source":"sums","difficulty":2},
+{"id":"15jx91qc4ls","cat":"maths","text":"What number is MDCXCIII in Roman numerals?","answers":["1660","1688","1662","1693"],"correct":3,"source":"sums","difficulty":2},
+{"id":"23rmqg3z53e","cat":"maths","text":"What is 9 × 12?","answers":["117","96","108","118"],"correct":2,"source":"sums","difficulty":1},
+{"id":"yyfayt384v","cat":"maths","text":"What number is CCXXIV in Roman numerals?","answers":["215","224","240","264"],"correct":1,"source":"sums","difficulty":2},
+{"id":"14bmoz8p5in","cat":"maths","text":"What number is MDCCCVI in Roman numerals?","answers":["1810","1806","1762","1781"],"correct":1,"source":"sums","difficulty":2},
+{"id":"12dqdmmzyr1","cat":"maths","text":"What comes next? 5, 9, 13, 17, …","answers":["20","26","21","15"],"correct":2,"source":"sums","difficulty":1}
 ]

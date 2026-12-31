@@ -1,22 +1,22 @@
 {
  "v": 1,
- "updated": 1798693644985,
- "total": 27694,
+ "updated": 1798697131474,
+ "total": 27912,
  "cats": {
   "general": {
    "from": 0,
    "to": 5,
-   "n": 1077
+   "n": 1084
   },
   "history": {
    "from": 0,
-   "to": 14,
-   "n": 2978
+   "to": 15,
+   "n": 3036
   },
   "science": {
    "from": 0,
    "to": 4,
-   "n": 833
+   "n": 836
   },
   "space": {
    "from": 0,
@@ -26,7 +26,7 @@
   "nature": {
    "from": 0,
    "to": 9,
-   "n": 1922
+   "n": 1930
   },
   "food": {
    "from": 0,
@@ -36,27 +36,27 @@
   "film": {
    "from": 0,
    "to": 5,
-   "n": 1150
+   "n": 1155
   },
   "tv": {
    "from": 0,
    "to": 9,
-   "n": 1942
+   "n": 1962
   },
   "music": {
    "from": 0,
    "to": 7,
-   "n": 1491
+   "n": 1498
   },
   "books": {
    "from": 0,
    "to": 5,
-   "n": 1120
+   "n": 1135
   },
   "art": {
    "from": 0,
    "to": 4,
-   "n": 927
+   "n": 941
   },
   "sports": {
    "from": 0,
@@ -66,12 +66,12 @@
   "motors": {
    "from": 0,
    "to": 5,
-   "n": 1121
+   "n": 1122
   },
   "games": {
    "from": 0,
    "to": 4,
-   "n": 919
+   "n": 950
   },
   "anime": {
    "from": 0,
@@ -81,7 +81,7 @@
   "pokemon": {
    "from": 0,
    "to": 9,
-   "n": 1981
+   "n": 1993
   },
   "tech": {
    "from": 0,
@@ -121,7 +121,7 @@
   "geography": {
    "from": 0,
    "to": 9,
-   "n": 1966
+   "n": 1986
   },
   "flags": {
    "from": 0,
@@ -130,13 +130,13 @@
   },
   "maths": {
    "from": 0,
-   "to": 2,
-   "n": 595
+   "to": 3,
+   "n": 608
   },
   "tunes": {
    "from": 0,
    "to": 3,
-   "n": 679
+   "n": 683
   },
   "news": {
    "from": 0,
@@ -150,24 +150,24 @@
    "name": "Pocket Atlas",
    "site": "github.com/mledoze/countries",
    "licence": "ODbL, flags MIT",
-   "count": 853,
-   "last": 1798693644985
+   "count": 868,
+   "last": 1798697131474
   },
   {
    "id": "sums",
    "name": "Number Cruncher",
    "site": "Made by our own script",
    "licence": "Original",
-   "count": 476,
-   "last": 1798693644985
+   "count": 489,
+   "last": 1798697131474
   },
   {
    "id": "opentdb",
    "name": "Open Trivia Database",
    "site": "opentdb.com",
    "licence": "CC BY-SA 4.0",
-   "count": 4170,
-   "last": 1798693644985
+   "count": 4248,
+   "last": 1798697131474
   },
   {
    "id": "tta",
@@ -175,23 +175,23 @@
    "site": "the-trivia-api.com",
    "licence": "CC BY-NC 4.0",
    "count": 7761,
-   "last": 1798693644985
+   "last": 1798697131474
   },
   {
    "id": "wikidata",
    "name": "Wikidata",
    "site": "wikidata.org",
    "licence": "CC0",
-   "count": 2412,
-   "last": 1798693644985
+   "count": 2448,
+   "last": 1798697131474
   },
   {
    "id": "otd",
    "name": "Wikipedia: On this day",
    "site": "en.wikipedia.org",
    "licence": "CC BY-SA 4.0",
-   "count": 2068,
-   "last": 1798693644985
+   "count": 2120,
+   "last": 1798697131474
   },
   {
    "id": "trending",
@@ -199,15 +199,15 @@
    "site": "en.wikipedia.org",
    "licence": "CC BY-SA 4.0",
    "count": 110,
-   "last": 1798693644985
+   "last": 1798697131474
   },
   {
    "id": "pokeapi",
    "name": "PokéAPI",
    "site": "pokeapi.co",
    "licence": "Free API",
-   "count": 1974,
-   "last": 1798693644985
+   "count": 1986,
+   "last": 1798697131474
   },
   {
    "id": "mealdb",
@@ -215,7 +215,7 @@
    "site": "themealdb.com",
    "licence": "Free API",
    "count": 1962,
-   "last": 1798693644985
+   "last": 1798697131474
   },
   {
    "id": "cocktaildb",
@@ -223,7 +223,7 @@
    "site": "thecocktaildb.com",
    "licence": "Free API",
    "count": 1233,
-   "last": 1798693644985
+   "last": 1798697131474
   },
   {
    "id": "tvmaze",
@@ -231,15 +231,15 @@
    "site": "tvmaze.com",
    "licence": "CC BY-SA 4.0",
    "count": 1583,
-   "last": 1798693644985
+   "last": 1798697131474
   },
   {
    "id": "inat",
    "name": "iNaturalist",
    "site": "inaturalist.org",
    "licence": "Photos CC0 or CC BY",
-   "count": 1258,
-   "last": 1798693644985
+   "count": 1266,
+   "last": 1798697131474
   },
   {
    "id": "jikan",
@@ -255,7 +255,7 @@
    "site": "jolpi.ca",
    "licence": "Free API",
    "count": 877,
-   "last": 1798693644985
+   "last": 1798697131474
   },
   {
    "id": "met",
@@ -271,15 +271,15 @@
    "site": "artic.edu",
    "licence": "CC0",
    "count": 223,
-   "last": 1798693644985
+   "last": 1798697131474
   },
   {
    "id": "itunes",
    "name": "iTunes previews",
    "site": "itunes.apple.com",
    "licence": "Previews courtesy of iTunes",
-   "count": 682,
-   "last": 1798693644985
+   "count": 686,
+   "last": 1798697131474
   },
   {
    "id": "dict",
@@ -300,52 +300,52 @@
  ],
  "latest": [
   {
-   "cat": "tunes",
-   "source": "itunes"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "tunes",
-   "source": "itunes"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "general",
-   "source": "opentdb"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "general",
-   "source": "opentdb"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "general",
-   "source": "opentdb"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "general",
-   "source": "opentdb"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "general",
-   "source": "opentdb"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "general",
-   "source": "opentdb"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
    "cat": "science",
    "source": "opentdb"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "pokemon",
+   "source": "pokeapi"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "pokemon",
+   "source": "pokeapi"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "pokemon",
+   "source": "pokeapi"
   }
  ],
  "log": [
@@ -432,6 +432,10 @@
   [
    1798693644985,
    415
+  ],
+  [
+   1798697131474,
+   218
   ]
  ],
  "daily": 217
