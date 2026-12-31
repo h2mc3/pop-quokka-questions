@@ -161,5 +161,10 @@
 {"id":"qp2176xv5i","cat":"music","text":"In which present-day country was Wolfgang Amadeus Mozart born?","answers":["Austria","Germany","Italy","Hungary"],"correct":0,"source":"tta","difficulty":2},
 {"id":"1ndeo5gs4gz","cat":"music","text":"Which artist lit up the stage with a medley of hits including \"Man! I Feel Like A Woman!\" at the American Music Awards?","answers":["LeAnn Rimes","Shania Twain","Reba McEntire","Faith Hill"],"correct":1,"source":"tta","difficulty":2},
 {"id":"10fefj5m0e6","cat":"music","text":"Who performed the guitar solo on Michael Jackson's hit \"Beat It\"?","answers":["Steve Vai","Eddie Van Halen","Zakk Wylde","Kirk Hammett"],"correct":1,"source":"opentdb","difficulty":2},
-{"id":"24kdglrx13u","cat":"music","text":"Who was the original drummer for The Beatles?","answers":["Pete Best","Tommy Moore","Ringo Starr","Stuart Sutcliffe"],"correct":1,"source":"opentdb","difficulty":3}
+{"id":"24kdglrx13u","cat":"music","text":"Who was the original drummer for The Beatles?","answers":["Pete Best","Tommy Moore","Ringo Starr","Stuart Sutcliffe"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"1nt9upn80z4","cat":"music","text":"EDM label Monstercat signs tracks instead of artists.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"q3f57y2bux","cat":"music","text":"Iconic cartoon character Mickey Mouse made his onscreen debut in what year?","answers":["1928","1922","1929","1932"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"1317zhenps8","cat":"music","text":"Which of the following is not a studio album by the band Pink Floyd?","answers":["Animals","The Dark Side of the Moon","Wish You Were Here","Moving Pictures"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"12asj8wdr24","cat":"music","text":"In what year was Avril Lavigne’s first studio album, “Let Go”, released?","answers":["2002","2001","2005","2004"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"yt352979c1","cat":"music","text":"In the Rossini opera, what was the name of 'The Barber of Seville'?","answers":["Dave","Angelo","Fernando","Figaro"],"correct":3,"source":"opentdb","difficulty":1}
 ]

@@ -95,5 +95,6 @@
 {"id":"z9lko25xb8","cat":"general","text":"What year was Queen Elizabeth II born?","answers":["1929","1930","1923","1926"],"correct":3,"source":"opentdb","difficulty":3},
 {"id":"n45urpf1o8","cat":"general","text":"What is the most-visited website out of these options?","answers":["Google","YouTube","Wikipedia","Facebook"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"2bzbgm8y24k","cat":"general","text":"What was the soft drink Pepsi originally introduced as?","answers":["Brad's Drink","Pepsin Syrup","Carolina Cola","Pepsin Pop"],"correct":0,"source":"opentdb","difficulty":2},
-{"id":"jd4t23uh9e","cat":"general","text":"How many letters are in the English alphabet?","answers":["30","5","17","26"],"correct":3,"source":"opentdb","difficulty":1}
+{"id":"jd4t23uh9e","cat":"general","text":"How many letters are in the English alphabet?","answers":["30","5","17","26"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"25vrvn4uvhv","cat":"general","text":"What is \"dabbing\"?","answers":["A language","A sport","A medical procedure","A dance"],"correct":3,"source":"opentdb","difficulty":1}
 ]

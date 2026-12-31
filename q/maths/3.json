@@ -109,5 +109,19 @@
 {"id":"1nmz4q9f2m","cat":"maths","text":"What number is CMXLVII in Roman numerals?","answers":["975","984","932","947"],"correct":3,"source":"sums","difficulty":2},
 {"id":"1xnap2td737","cat":"maths","text":"What is 9 × 18?","answers":["162","171","144","172"],"correct":0,"source":"sums","difficulty":1},
 {"id":"1ngvys3z3o7","cat":"maths","text":"What number is DCCXXXVI in Roman numerals?","answers":["736","758","769","689"],"correct":0,"source":"sums","difficulty":2},
-{"id":"yjk8oqlkv6","cat":"maths","text":"What number is CCCLXXXV in Roman numerals?","answers":["409","426","418","385"],"correct":3,"source":"sums","difficulty":2}
+{"id":"yjk8oqlkv6","cat":"maths","text":"What number is CCCLXXXV in Roman numerals?","answers":["409","426","418","385"],"correct":3,"source":"sums","difficulty":2},
+{"id":"1tsq1l2a80i","cat":"maths","text":"What is 17 × 8?","answers":["146","153","136","128"],"correct":2,"source":"sums","difficulty":1},
+{"id":"s0t2400il9","cat":"maths","text":"What is 30% of 380?","answers":["109","114","107","102"],"correct":1,"source":"sums","difficulty":1},
+{"id":"foqslqy8j1","cat":"maths","text":"What number is DCXCI in Roman numerals?","answers":["691","674","707","677"],"correct":0,"source":"sums","difficulty":2},
+{"id":"27zj6nna49r","cat":"maths","text":"What number is MDCXXXIII in Roman numerals?","answers":["1617","1665","1633","1652"],"correct":2,"source":"sums","difficulty":2},
+{"id":"kz1z6qfwce","cat":"maths","text":"What is 8 × 14?","answers":["98","112","120","122"],"correct":1,"source":"sums","difficulty":1},
+{"id":"2exj8qut39p","cat":"maths","text":"What number is DCCXI in Roman numerals?","answers":["723","704","652","711"],"correct":3,"source":"sums","difficulty":2},
+{"id":"1jnwd1pepr2","cat":"maths","text":"What number is XLV in Roman numerals?","answers":["45","43","64","59"],"correct":0,"source":"sums","difficulty":2},
+{"id":"xawrxs4z1o","cat":"maths","text":"What number is CCXXXIV in Roman numerals?","answers":["234","284","282","257"],"correct":0,"source":"sums","difficulty":2},
+{"id":"299lq93xss7","cat":"maths","text":"What is 7 × 18?","answers":["136","108","126","133"],"correct":2,"source":"sums","difficulty":1},
+{"id":"xpr2tv4sbn","cat":"maths","text":"What number is MCXIX in Roman numerals?","answers":["1119","1137","1153","1109"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1f2g02phud0","cat":"maths","text":"What is 10 × 18?","answers":["178","190","162","180"],"correct":3,"source":"sums","difficulty":1},
+{"id":"9v7qvctbfu","cat":"maths","text":"What number is MCXII in Roman numerals?","answers":["1056","1070","1083","1112"],"correct":3,"source":"sums","difficulty":2},
+{"id":"opx98i2pwd","cat":"maths","text":"What number is XCIX in Roman numerals?","answers":["128","76","99","119"],"correct":2,"source":"sums","difficulty":2},
+{"id":"16i9tptq5rd","cat":"maths","text":"What number is MDCXLIX in Roman numerals?","answers":["1704","1618","1597","1649"],"correct":3,"source":"sums","difficulty":2}
 ]
