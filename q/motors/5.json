@@ -136,5 +136,6 @@
 {"id":"1hq3wn12eaf","cat":"motors","text":"Which company made the Lykan HyperSport?","answers":["W Motors","Honda","HWA AG","Jaguar Cars"],"correct":0,"source":"wikidata","difficulty":2},
 {"id":"26tj4889fex","cat":"motors","text":"Which company made the Pontiac GTO?","answers":["Jaguar Cars","Suzuki Motor Corporation","General Motors","Daewoo Motors"],"correct":2,"source":"wikidata","difficulty":2},
 {"id":"a0hmhr84ce","cat":"motors","text":"Which company made the Chevrolet Trailblazer?","answers":["Fiat S.p.A.","General Motors","Fiat","Porsche"],"correct":1,"source":"wikidata","difficulty":2},
-{"id":"2fjp224t39k","cat":"motors","text":"Which company made the Daewoo Leganza?","answers":["Kia","Volkswagen Group","General Motors","Bugatti Automobili"],"correct":2,"source":"wikidata","difficulty":2}
+{"id":"2fjp224t39k","cat":"motors","text":"Which company made the Daewoo Leganza?","answers":["Kia","Volkswagen Group","General Motors","Bugatti Automobili"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"ryf1afci6z","cat":"motors","text":"Which company made the Chevrolet Monte Carlo?","answers":["British Motor Corporation","Ferrari","Mercedes-Benz Group","General Motors"],"correct":3,"source":"wikidata","difficulty":2}
 ]

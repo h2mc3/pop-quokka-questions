@@ -1,0 +1,6 @@
+[
+{"id":"f9u6jyfsvq","cat":"art","text":"Who painted “Pastoral Concert”?","answers":["Carl Bloch","Titian","John Everett Millais","Pierre-Auguste Renoir"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"selhqmz9j","cat":"art","text":"Who painted “Conversion on the Way to Damascus”?","answers":["Kazimir Malevich","Claude Monet","Caravaggio","René Magritte"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"88o8ym0aai","cat":"art","text":"Who painted “Echo and Narcissus”?","answers":["John William Waterhouse","Piero di Cosimo","Jacques-Louis David","Gustav Klimt"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"gck6jlmrkl","cat":"art","text":"Who painted this?","answers":["Jan van Eyck","Jacques-Louis David","Théodore Géricault","Michelangelo"],"correct":1,"source":"wikidata","difficulty":3,"img":"https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Serment%20des%20Horaces%20-%20Jacques-Louis%20David%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%203692%20%3B%20MR%201432.jpg?width=640","fact":"This is The Oath of the Horatii."}
+]

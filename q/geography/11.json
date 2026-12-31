@@ -5,5 +5,21 @@
 {"id":"2eyv3639ols","cat":"geography","text":"Yamoussoukro is the capital of which country?","answers":["Togo","Nigeria","Ivory Coast","Sierra Leone"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"w7kqmj7k9w","cat":"geography","text":"Which of these countries shares a land border with Uganda?","answers":["Mauritius","Kenya","Burundi","Mozambique"],"correct":1,"source":"atlas","difficulty":2},
 {"id":"1g2outmgp8r","cat":"geography","text":"Which of these countries shares a land border with Myanmar?","answers":["Bangladesh","Malaysia","Philippines","Singapore"],"correct":0,"source":"atlas","difficulty":2},
-{"id":"203c8ae6ivu","cat":"geography","text":"Which of these countries shares a land border with Croatia?","answers":["Romania","Montenegro","Bulgaria","Albania"],"correct":1,"source":"atlas","difficulty":2}
+{"id":"203c8ae6ivu","cat":"geography","text":"Which of these countries shares a land border with Croatia?","answers":["Romania","Montenegro","Bulgaria","Albania"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"10an0m8u31o","cat":"geography","text":"Which of these countries shares a land border with Mali?","answers":["Mauritania","Sierra Leone","Nigeria","Guinea-Bissau"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"13zzrnql58g","cat":"geography","text":"Which of these countries shares a land border with Italy?","answers":["Switzerland","Cyprus","Portugal","Spain"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1psv7jvr6a2","cat":"geography","text":"What is the capital of Colorado?","answers":["Chicago","Denver","San Francisco","Philadelphia"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1pbr6k8j40c","cat":"geography","text":"What is the capital city of Madagascar?","answers":["Nicosia","Ngerulmud","Naypyidaw","Antananarivo"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1wuyaj5mve2","cat":"geography","text":"In which country would you find the UNESCO World Heritage site of Agra Fort?","answers":["Vietnam","Germany","Russia","India"],"correct":3,"source":"tta","difficulty":3},
+{"id":"epyg1mrft3","cat":"geography","text":"Naturally, the 400-mile-long Connecticut River forms the boundary between Vermont and which state?","answers":["Maine","New Hampshire","Massachusetts","New York"],"correct":1,"source":"tta","difficulty":3},
+{"id":"d8mhhivrif","cat":"geography","text":"What is the capital city of Bhutan?","answers":["Thimphu","Bamako","Mogadishu","Montevideo"],"correct":0,"source":"tta","difficulty":3},
+{"id":"uop9tewvrl","cat":"geography","text":"What is the smallest Canadian province?","answers":["Quebec","Manitoba","Prince Edward Island","Alberta"],"correct":2,"source":"tta","difficulty":2},
+{"id":"r8hv412b4w","cat":"geography","text":"The country of East Timor is on which continent?","answers":["South America","Asia","Europe","Oceania"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1pmgg6enxws","cat":"geography","text":"What does the flag of Finland look like?","answers":["White with a blue cross extending to the edges.","White with a red and blue yin yang symbol in the center.","Three equal vertical bands of green white and green.","Red with five yellow stars in the top left."],"correct":0,"source":"tta","difficulty":2},
+{"id":"3axxmwx8as","cat":"geography","text":"What is the capital city of Chad?","answers":["Mogadishu","N'Djamena","Ashgabat","Bandar Seri Begawan"],"correct":1,"source":"tta","difficulty":3},
+{"id":"2ecsog1ctha","cat":"geography","text":"What is the world's largest sea?","answers":["Arabian Sea","Caribbean Sea","Philippine Sea","Mediterranean Sea"],"correct":2,"source":"tta","difficulty":2},
+{"id":"14n0iqgl2by","cat":"geography","text":"What is the capital city of Saint Lucia?","answers":["Dili","Kigali","Castries","Tirana"],"correct":2,"source":"tta","difficulty":3},
+{"id":"3qpqrdp53f","cat":"geography","text":"What is the capital city of Tajikistan?","answers":["Antananarivo","Moscow","Vilnius","Dushanbe"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1csu52nisi","cat":"geography","text":"What is the capital city of Hungary?","answers":["Budapest","Vaduz","Reykjavik","Majuro"],"correct":0,"source":"tta","difficulty":2},
+{"id":"10j0t6s0k00","cat":"geography","text":"Which country at the southern tip of the Arabian Peninsula has the port city of Aden?","answers":["Qatar","Kuwait","Saudi Arabia","Yemen"],"correct":3,"source":"tta","difficulty":2}
 ]
