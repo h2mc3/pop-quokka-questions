@@ -179,5 +179,12 @@
 {"id":"m0cgxztqm6","cat":"science","text":"Which element has the symbol Au?","answers":["Nickel","Neon","Molybdenum","Gold"],"correct":3,"source":"wikidata","difficulty":1},
 {"id":"4jnmuts65m","cat":"science","text":"Which element has the symbol Ra?","answers":["Iodine","Radium","Technetium","Mendelevium"],"correct":1,"source":"wikidata","difficulty":1},
 {"id":"2el4uqdj63c","cat":"science","text":"Which element has the symbol Bh?","answers":["Nobelium","Antimony","Bohrium","Argon"],"correct":2,"source":"wikidata","difficulty":2},
-{"id":"e5kdmswx7","cat":"science","text":"Which element has the symbol S?","answers":["Sulfur","Niobium","Mercury","Osmium"],"correct":0,"source":"wikidata","difficulty":1}
+{"id":"e5kdmswx7","cat":"science","text":"Which element has the symbol S?","answers":["Sulfur","Niobium","Mercury","Osmium"],"correct":0,"source":"wikidata","difficulty":1},
+{"id":"tg93cgbxgb","cat":"science","text":"Which gas forms about 78% of the Earth’s atmosphere?","answers":["Oxygen","Argon","Carbon Dioxide","Nitrogen"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"1rf3aexlxni","cat":"science","text":"Which of the following spacecraft never touched the moon?","answers":["Apollo 11","SMART-1","Mariner 4","Luna 2"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"1b97mrsbkpe","cat":"science","text":"Au on the Periodic Table refers to which element?","answers":["Gold","Nickel","Silver","Oxygen"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"2c488ftgf6b","cat":"science","text":"Which element has the symbol Cf?","answers":["Chlorine","Californium","Thulium","Nihonium"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"hrc4y9u56m","cat":"science","text":"What is the chemical symbol for radon?","answers":["H","Ni","Rn","N"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"zn64kw6t1p","cat":"science","text":"Deionized water is water with which of the following removed?","answers":["Hydrogen","Iron","Oxygen","Uncharged atoms"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"hkqh3k35go","cat":"science","text":"How many protons are in an oxygen atom?","answers":["Six","Two","Eight","Four"],"correct":2,"source":"opentdb","difficulty":3}
 ]

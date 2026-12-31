@@ -89,5 +89,11 @@
 {"id":"1kkpxi6gx8m","cat":"motors","text":"Which of these is a model of car made by Renault?","answers":["Focus","Model S","Accord","Espace"],"correct":3,"source":"tta","difficulty":2},
 {"id":"uguhmwk6sy","cat":"motors","text":"Which company made the Chevrolet Caprice?","answers":["Suzuki Motor Corporation","General Motors","Honda","Fiat S.p.A."],"correct":1,"source":"wikidata","difficulty":2},
 {"id":"1medoldy27u","cat":"motors","text":"Which company made the Lada Samara?","answers":["General Motors","Mercedes-Benz Group","AvtoVAZ","Audi AG"],"correct":2,"source":"wikidata","difficulty":2},
-{"id":"ejen0xu3x9","cat":"motors","text":"Which company made the Mercedes-Benz CLK GTR?","answers":["SSC North America","HWA AG","Mazda","Kia"],"correct":1,"source":"wikidata","difficulty":2}
+{"id":"ejen0xu3x9","cat":"motors","text":"Which company made the Mercedes-Benz CLK GTR?","answers":["SSC North America","HWA AG","Mazda","Kia"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1n435v227yr","cat":"motors","text":"Which company made the Yugo?","answers":["Zastava Automobiles","Ferrari","Peugeot","BMW"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2dgznm7e26p","cat":"motors","text":"Which company made the Mini Hatch?","answers":["Jaguar Land Rover","Pagani Automobili","BMW","Stellantis North America"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1jionxc1xtk","cat":"motors","text":"Which company made the Presidential state car?","answers":["HWA AG","Cadillac","Volkswagen Group","Daimler-Benz AG"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2bkurqmmuq7","cat":"motors","text":"Which company made the Toyota 86?","answers":["Peugeot","Škoda Auto","GAZ","Subaru"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1n18onhybuz","cat":"motors","text":"Which company made the Daewoo Nubira?","answers":["Daimler-Benz AG","Cadillac","Subaru","General Motors"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"23vp8ogeswj","cat":"motors","text":"Which company made the Schwimmwagen?","answers":["Fiat S.p.A.","GM Korea","DeLorean Motor Company","Volkswagen Group"],"correct":3,"source":"wikidata","difficulty":2}
 ]

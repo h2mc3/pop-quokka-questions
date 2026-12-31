@@ -195,5 +195,8 @@
 {"id":"qg25wmah5j","cat":"general","text":"Only 9% of US Households owned a television in","answers":["1950","1913","1965","1969"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"18hm9xj3hi2","cat":"general","text":"The average woman is 5 inches / 13 centimeters shorter than the average man.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"p8txfdphm2","cat":"general","text":"What is St Sylvester's Day otherwise known as?","answers":["Easter Monday","New Year's Eve","Shrove Tuesday","Boxing Day"],"correct":1,"source":"tta","difficulty":3},
-{"id":"13shgqccfdb","cat":"general","text":"In which country was the Rubik's Cube invented?","answers":["Hungary","Poland","Austria","Japan"],"correct":0,"source":"tta","difficulty":1}
+{"id":"13shgqccfdb","cat":"general","text":"In which country was the Rubik's Cube invented?","answers":["Hungary","Poland","Austria","Japan"],"correct":0,"source":"tta","difficulty":1},
+{"id":"1bu1xdjkngt","cat":"general","text":"Amsterdam Centraal station is twinned with what station?","answers":["London Liverpool Street","Brussels Midi","Paris Gare du Nord","Frankfurt (Main) Hauptbahnhof"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"qgviufcatr","cat":"general","text":"According to the United States' CDC, one in how many Americans die annually due to smoking?","answers":["Five","Ten","Twenty","One hundred"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"1rkumdu8k9x","cat":"general","text":"Where is Apple Inc. headquartered?","answers":["Cupertino, California","Santa Monica, CA","Redwood City, California","Redmond, Washington"],"correct":0,"source":"opentdb","difficulty":3}
 ]

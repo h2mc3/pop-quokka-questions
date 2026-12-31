@@ -88,5 +88,7 @@
 {"id":"1llf7ur6gg3","cat":"books","text":"In 'Hansel and Gretel', what do the children find the witch's house is made of?","answers":["Leaves","Candy","Stone","Wood"],"correct":1,"source":"tta","difficulty":1},
 {"id":"12ee6hpxaqw","cat":"books","text":"In Harry Potter, what is the name of the magical sport that is played on broomsticks?","answers":["Nimbrod","Quidditch","Rumple Grump","Twizzlesticks"],"correct":1,"source":"tta","difficulty":2},
 {"id":"8cmxvk116g","cat":"books","text":"Which author wrote 'The Bells'?","answers":["Edgar Allan Poe","Mario Puzo","Nathaniel Hawthorne","Stephen King"],"correct":0,"source":"tta","difficulty":3},
-{"id":"pbct75wn6p","cat":"books","text":"Which author wrote 'Evenings on a Farm Near Dikanka'?","answers":["Virginia Woolf","Alexander Pushkin","Nikolai Gogol","Ayn Rand"],"correct":2,"source":"tta","difficulty":3}
+{"id":"pbct75wn6p","cat":"books","text":"Which author wrote 'Evenings on a Farm Near Dikanka'?","answers":["Virginia Woolf","Alexander Pushkin","Nikolai Gogol","Ayn Rand"],"correct":2,"source":"tta","difficulty":3},
+{"id":"1wkzi9zp0dl","cat":"books","text":"Who was the author of the 1954 novel, \"Lord of the Flies\"?","answers":["Stephen King","Hunter Fox","William Golding","F. Scott Fitzgerald"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"zbvygwbadf","cat":"books","text":"Mary Shelley is the author of what classic horror story?","answers":["Frankenstein","Dracula","Strange Case of Dr Jekyll and Mr Hyde","The Legend of Sleepy Hollow"],"correct":0,"source":"opentdb","difficulty":2}
 ]

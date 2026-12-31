@@ -173,5 +173,9 @@
 {"id":"g2novpxy66","cat":"words","text":"Which Chilean author wrote The House of the Spirits?","answers":["Pablo Neruda","Gabriel Garcia Marquez","Isabel Allende","Jorge Luis Borges"],"correct":2,"source":"tta","difficulty":2},
 {"id":"vef1bghlf4","cat":"words","text":"Which of these words means \"to treat someone like a celebrity\"?","answers":["Tigerize","Pantherize","Hyenize","Lionize"],"correct":3,"source":"tta","difficulty":3},
 {"id":"1lg2lbpujco","cat":"words","text":"In which book does 'Alonso Quijano' appear?","answers":["The Neverending Story","Orlando Furioso","The Diary of a Chambermaid","Don Quixote"],"correct":3,"source":"tta","difficulty":3},
-{"id":"1n5svg8y8kw","cat":"words","text":"What was the official language of the Holy Roman Empire?","answers":["Sanskrit","German","Greek","Latin"],"correct":3,"source":"tta","difficulty":2}
+{"id":"1n5svg8y8kw","cat":"words","text":"What was the official language of the Holy Roman Empire?","answers":["Sanskrit","German","Greek","Latin"],"correct":3,"source":"tta","difficulty":2},
+{"id":"ecpj93vcxs","cat":"words","text":"Which Himalayan kingdom's name is thought to derive from a word meaning \"the edge of Tibet\"?","answers":["Myanmar","Bhutan","Bangladesh","Nepal"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1gdfykfpb84","cat":"words","text":"The pasta tagliatelle has what meaning in Italian?","answers":["Little worms","to cut","Little bells","Pens"],"correct":1,"source":"tta","difficulty":3},
+{"id":"1ei2p3wehby","cat":"words","text":"The pasta capellini has what meaning in Italian?","answers":["Twins","Small thimbles","Fine hair","Bibs"],"correct":2,"source":"tta","difficulty":3},
+{"id":"1wcuz2oa4r1","cat":"words","text":"Which pasta's name means 'Butterflies'?","answers":["Orzo","Fusilli","Strozzapreti","Farfalle"],"correct":3,"source":"tta","difficulty":3}
 ]
