@@ -187,5 +187,16 @@
 {"id":"a5zh8v5ioo","cat":"games","text":"In what year did the video game “Far Cry 5” first come out?","answers":["2015","2019","2018","2013"],"correct":2,"source":"wikidata","difficulty":2},
 {"id":"8gzjtyf5yb","cat":"games","text":"In what year did the video game “Halo 3” first come out?","answers":["2010","2011","2012","2007"],"correct":3,"source":"wikidata","difficulty":2},
 {"id":"n7swdbkz68","cat":"games","text":"In what year did the video game “No Man's Sky” first come out?","answers":["2019","2016","2018","2015"],"correct":1,"source":"wikidata","difficulty":2},
-{"id":"1uyzuwuyzih","cat":"games","text":"In what year did the video game “Spider-Man” first come out?","answers":["2023","2018","2021","2024"],"correct":1,"source":"wikidata","difficulty":2}
+{"id":"1uyzuwuyzih","cat":"games","text":"In what year did the video game “Spider-Man” first come out?","answers":["2023","2018","2021","2024"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1uew0a5gaw9","cat":"games","text":"Which of these games was developed by Wizet?","answers":["Metroid","MapleStory","Halo 3","Pokémon Crystal"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"elytgmxvcw","cat":"games","text":"Which of these games was developed by Nintendo Entertainment Analysis & Development?","answers":["Pro Evolution Soccer 2011","Super Mario Bros. 2","Star Wars Jedi: Fallen Order","Need for Speed II"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"b59405x1id","cat":"games","text":"Which of these games was developed by Rogue Entertainment?","answers":["Super Mario Galaxy","American McGee's Alice","Need for Speed: Shift","Pokémon Crystal"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1v40q3jq9fa","cat":"games","text":"Which of these games was developed by Valve Corporation?","answers":["Arkanoid","Half-Life: Alyx","Spacewar!","Donkey Kong Country"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"172uf3c2cji","cat":"games","text":"Which studio developed the video game “FIFA 12”?","answers":["Sulake Corporation","Steve Russell","EA Vancouver","Google"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"jwe0zxaj21","cat":"games","text":"Which studio developed the video game “Super Metroid”?","answers":["Nintendo Research & Development 1","Digital Extremes","Crystal Dynamics","Ubisoft Toronto"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1chxsxgqw0l","cat":"games","text":"What two characters from the game Undertale are never in a relationship or not related?","answers":["Sans & Papyrus","Toriel & Asgore","Frisk & Chara","Alphys & Undyne"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"2f59lxome0t","cat":"games","text":"In what year was the first eSports competition?","answers":["1989","1990","1972","2000"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"1zrqe4lt24g","cat":"games","text":"In the game Warframe, what is the bipedal robot from the Corpus faction called?","answers":["Corpus Tech","Corpus Walker","Crewman","MOA"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"q8c68cw1fh","cat":"games","text":"In The Witcher 3, the Zoltan Chivay Gwent card can be found under the Hanged Man's Tree.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":3},
+{"id":"1g2bhcyw4wp","cat":"games","text":"What are the chances of being dealt a Royal Flush within Poker/Video Poker?","answers":["1 in 499,304","1 in 763,302","1 in 649,740","1 in 311,875,200"],"correct":2,"source":"opentdb","difficulty":3}
 ]

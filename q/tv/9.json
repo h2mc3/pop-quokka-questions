@@ -127,5 +127,12 @@
 {"id":"29w7yjduksl","cat":"tv","text":"The first half-hour CGI cartoon, ReBoot, aired on which year?","answers":["1999","1994","1993","1998"],"correct":1,"source":"opentdb","difficulty":2},
 {"id":"22b2egf7h5d","cat":"tv","text":"In Supernatural, what's is Sam's brothers name?","answers":["Mike","Steve","Dave","Dean"],"correct":3,"source":"opentdb","difficulty":1},
 {"id":"2gh7ylub6ut","cat":"tv","text":"In the TV series \"Person of Interest\", who plays the character \"Harold Finch\"?","answers":["Kevin Chapman","Jim Caviezel","Taraji P. Henson","Michael Emerson"],"correct":3,"source":"opentdb","difficulty":2},
-{"id":"tdlpg5iwyz","cat":"tv","text":"Which channel or service first aired “Cold Case”?","answers":["Investigation Discovery","Syfy","CBS","FX"],"correct":2,"source":"tvmaze","difficulty":3}
+{"id":"tdlpg5iwyz","cat":"tv","text":"Which channel or service first aired “Cold Case”?","answers":["Investigation Discovery","Syfy","CBS","FX"],"correct":2,"source":"tvmaze","difficulty":3},
+{"id":"1d13qqs9vbr","cat":"tv","text":"Which show is this? In his Emmy Award winning series, Anthony Bourdain travels the globe to explore the cities, villages and countries that offer life's truest surprises.","answers":["Make It or Break It","The Glades","My Name Is Earl","Anthony Bourdain: No Reservations"],"correct":3,"source":"tvmaze","difficulty":2},
+{"id":"29993mxekap","cat":"tv","text":"In what year did “The Secret Life of the American Teenager” first air?","answers":["2006","2009","2008","2010"],"correct":2,"source":"tvmaze","difficulty":2},
+{"id":"pi7ms0f5du","cat":"tv","text":"Which channel or service first aired “Antiques Roadshow”?","answers":["BBC One","Quibi","National Geographic Wild","Nickelodeon"],"correct":0,"source":"tvmaze","difficulty":3},
+{"id":"203sgse3qvl","cat":"tv","text":"Which channel or service first aired “The Tonight Show with Jay Leno”?","answers":["NBC","TLC","Cartoon Network","Channel 4"],"correct":0,"source":"tvmaze","difficulty":3},
+{"id":"270isr6hdjo","cat":"tv","text":"Which channel or service first aired “The Practice”?","answers":["U&W","USA Network","ABC","Paramount+ with Showtime"],"correct":2,"source":"tvmaze","difficulty":3},
+{"id":"9n4mtkb9st","cat":"tv","text":"In \"SpongeBob SquarePants\", what is the name of Sandy Cheek's place of residence?","answers":["Sandy's Bubble","\"The Dome\"","Auquatic Reseach Centre","Sandy's Treedome"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"9kzm0n8f8s","cat":"tv","text":"In \"The Amazing World of Gumball\", who is the principal of Elmore Junior High?","answers":["Principal Simeon","Principal Brawn","Principal Brown","Principal Small"],"correct":2,"source":"opentdb","difficulty":2}
 ]

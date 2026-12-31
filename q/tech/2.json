@@ -20,5 +20,6 @@
 {"id":"nya295vqi4","cat":"tech","text":"What was the name of the first Bulgarian personal computer?","answers":["IZOT 1030","Pravetz 82","Pravetz 8D","IMKO-1"],"correct":3,"source":"opentdb","difficulty":3},
 {"id":"20glxmeyxo3","cat":"tech","text":"Whistler was the codename of this Microsoft Operating System.","answers":["Windows 95","Windows 7","Windows 2000","Windows XP"],"correct":3,"source":"opentdb","difficulty":2},
 {"id":"79z48fb4yf","cat":"tech","text":"Which of the following computer components can be built using only NAND gates?","answers":["CPU","ALU","Register","RAM"],"correct":1,"source":"opentdb","difficulty":3},
-{"id":"2cwi396k6m5","cat":"tech","text":"In CSS, which of these values CANNOT be used with the \"position\" property?","answers":["static","absolute","relative","center"],"correct":3,"source":"opentdb","difficulty":2}
+{"id":"2cwi396k6m5","cat":"tech","text":"In CSS, which of these values CANNOT be used with the \"position\" property?","answers":["static","absolute","relative","center"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"2941we83hwu","cat":"tech","text":"What is the most preferred image format used for logos in the Wikimedia database?","answers":[".png",".jpeg",".gif",".svg"],"correct":3,"source":"opentdb","difficulty":1}
 ]

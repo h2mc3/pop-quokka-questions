@@ -65,5 +65,6 @@
 {"id":"2gejwrp9fb2","cat":"sports","text":"Which of these teams has Jaromir Jagr not played for?","answers":["New York Islanders","Calgary Flames","New Jersey Devils","Dallas Stars"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"1eh6cddz8ay","cat":"sports","text":"What is the most common type of pitch thrown by pitchers in baseball?","answers":["Fastball","Slowball","Palmball","Screwball"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"1n9grjvq86s","cat":"sports","text":"Which car manufacturer won the 2017 24 Hours of Le Mans?","answers":["Toyota","Audi","Porsche","Chevrolet"],"correct":2,"source":"opentdb","difficulty":2},
-{"id":"1y268n471u8","cat":"sports","text":"Wilt Chamberlain scored his infamous 100-point-game against the New York Knicks in 1962.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2}
+{"id":"1y268n471u8","cat":"sports","text":"Wilt Chamberlain scored his infamous 100-point-game against the New York Knicks in 1962.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"22cu6rsy1i","cat":"sports","text":"In Rugby League, performing a \"40-20\" is punished by a free kick for the opposing team.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1}
 ]

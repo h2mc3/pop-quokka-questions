@@ -11,5 +11,22 @@
 {"id":"co1l4uj2k6","cat":"science","text":"How many objects are equivalent to one mole?","answers":["6.002 x 10^23","6.022 x 10^22","6.002 x 10^22","6.022 x 10^23"],"correct":3,"source":"opentdb","difficulty":3},
 {"id":"1z72m3x3l4j","cat":"science","text":"How many legs is it biologically impossible for a centipede to have?","answers":["74","50","100","26"],"correct":2,"source":"opentdb","difficulty":3},
 {"id":"1bx4wkih700","cat":"science","text":"How many moons does Pluto have?","answers":["Three","One","Two","Five"],"correct":3,"source":"opentdb","difficulty":1},
-{"id":"1bafwws40k","cat":"science","text":"Hippopotomonstrosesquippedaliophobia is the irrational fear of long words.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2}
+{"id":"1bafwws40k","cat":"science","text":"Hippopotomonstrosesquippedaliophobia is the irrational fear of long words.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"fswkkttsdt","cat":"science","text":"Which chemical element has the lowest boiling point?","answers":["Neon","Nitrogen","Helium","Hydrogen"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"1pwgaiq23b0","cat":"science","text":"What is the atomic number of Uranium","answers":["17","235","92","167"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"m8refjt1rn","cat":"science","text":"The \"Tibia\" is found in which part of the body?","answers":["Hand","Arm","Head","Leg"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"pnyk2cgu2x","cat":"science","text":"Which continent do sweet potatoes originally come from?","answers":["Europe","Africa","South America","Asia"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"g1ys057go2","cat":"science","text":"What is the standard SI unit for luminous intensity?","answers":["Lumen","Candela","Faraday","Coulomb"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"1nwe1ra4k0u","cat":"science","text":"What animal takes part in Schrödinger's most famous thought experiment?","answers":["Cat","Dog","Butterfly","Bat"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"r9mhdx97jv","cat":"science","text":"The medical term for the belly button is which of the following?","answers":["Nevus","Paxillus","Nares","Umbilicus"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"1f016guhds1","cat":"science","text":"On the Beaufort Scale of wind force, what wind name is given to number 8?","answers":["Storm","Gale","Hurricane","Breeze"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"2bwk9cn3g0g","cat":"science","text":"What medication was once commonly used as rat poison?","answers":["Tylenol","Coumadin","Eliquis","Aspirin"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"1ocnnudmf1u","cat":"science","text":"Which of these is a semiconductor amplifying device?","answers":["transistor","tube","diode","P-N junction"],"correct":0,"source":"opentdb","difficulty":3},
+{"id":"1tp0bkyrog","cat":"science","text":"The Sun is considered a star.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"7rxo2x0554","cat":"science","text":"Pneumonoultramicroscopicsilicovolcanoconiosis is a synonym for the disease known as silicosis.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"16598dy9tl7","cat":"science","text":"To the nearest minute, how long does it take for light to travel from the Sun to the Earth?","answers":["12 Minutes","8 Minutes","6 Minutes","2 Minutes"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"eq6q40g15u","cat":"science","text":"Which of the following is a major muscle of the back?","answers":["Triquetrum","Trapezium","Trapezius","Trapezoid"],"correct":2,"source":"opentdb","difficulty":3},
+{"id":"2dtcol2wkq0","cat":"science","text":"In quantum physics, which of these theorised sub-atomic particles has yet to be observed?","answers":["Z boson","Graviton","Gluon","Tau neutrino"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"29jkz4c3dd3","cat":"science","text":"Rhinoplasty is a surgical procedure on what part of the human body?","answers":["Ears","Chin","Nose","Neck"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"1vbbj74bi6e","cat":"science","text":"In the Scoville scale, what is the hottest chemical?","answers":["Tinyatoxin","Resiniferatoxin","Dihydrocapsaicin","Capsaicin"],"correct":1,"source":"opentdb","difficulty":3}
 ]

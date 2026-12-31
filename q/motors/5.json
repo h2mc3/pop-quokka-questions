@@ -100,5 +100,22 @@
 {"id":"zak95jghfs","cat":"motors","text":"Which company made the Morris Minor?","answers":["Stellantis Europe","Dodge","British Motor Corporation","Volkswagen Commercial Vehicles"],"correct":2,"source":"wikidata","difficulty":2},
 {"id":"129dqh3f9dh","cat":"motors","text":"Which company made the UAZ-469?","answers":["Saab Automobile","UAZ","Tesla","Ford of Britain"],"correct":1,"source":"wikidata","difficulty":2},
 {"id":"1n2yl8zgib3","cat":"motors","text":"Which company made the BMW X2?","answers":["SSC North America","Volkswagen Commercial Vehicles","BMW","British Motor Corporation"],"correct":2,"source":"wikidata","difficulty":2},
-{"id":"1swkooecjx1","cat":"motors","text":"Which company made the Moskvich 2141?","answers":["Tesla","Tata Motors Limited","Moskvitch","Volkswagen"],"correct":2,"source":"wikidata","difficulty":2}
+{"id":"1swkooecjx1","cat":"motors","text":"Which company made the Moskvich 2141?","answers":["Tesla","Tata Motors Limited","Moskvitch","Volkswagen"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1jz8gcfmkjz","cat":"motors","text":"Which company made the UAZ-452?","answers":["Suzuki Motor Corporation","Jaguar Land Rover","UAZ","SSC North America"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1hpzmsjc3a4","cat":"motors","text":"Which company made the Saab 900?","answers":["Ferrari","Bentley","Mercedes-Benz Group","General Motors"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"tj5mr8rlcf","cat":"motors","text":"Which company made the Kia Venga?","answers":["Saab Automobile","Ford do Brasil","Kia","Nissan"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"ds6mnfgf6b","cat":"motors","text":"Which company made the Mitsubishi ASX?","answers":["UAZ","Hyundai Motor Company","Renault","Toyota"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"19db2x4roo3","cat":"motors","text":"Which company made the BMW E38?","answers":["Ford of Britain","Renault","Jaguar Cars","BMW"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"n3mryremao","cat":"motors","text":"Which company made the Lada Riva?","answers":["AvtoVAZ","Pagani Automobili","SSC North America","Volvo Cars"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"6pr7e2ffba","cat":"motors","text":"Which company made the LADA Priora?","answers":["Volvo Cars","SEAT","Mercedes-Benz Group","AvtoVAZ"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1ga7w7ci13m","cat":"motors","text":"Which company made the Chevrolet El Camino?","answers":["Aston Martin Lagonda","Toyota","Dacia","General Motors"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"18zjk6nd5hg","cat":"motors","text":"Which company made the Isetta?","answers":["HWA AG","Ford Motor Company","Iso Rivolta","Porsche"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2cpbnfw7vdi","cat":"motors","text":"Which company made the Cadillac Eldorado?","answers":["General Motors","Volkswagen Commercial Vehicles","Maybach","Talbot"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"bscuww9qmq","cat":"motors","text":"Which company made the Chevrolet Volt?","answers":["General Motors","Peugeot","Jaguar Cars","Pagani Automobili"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"6z1m1ehbr5","cat":"motors","text":"Which company made the Lexus GS?","answers":["Škoda Auto","Toyota","Benz & Cie.","Jaguar Land Rover"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2241fdfjm5v","cat":"motors","text":"Which company made the Daewoo Tosca?","answers":["Lotus Cars","Opel","General Motors","smart"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"lltclhhi9q","cat":"motors","text":"Which company made the Chevrolet Equinox?","answers":["Renault","General Motors","Volkswagen Commercial Vehicles","Stellantis Europe"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1etmkva6b0m","cat":"motors","text":"Which company made the BMW 328?","answers":["DeLorean Motor Company","BMW","HWA AG","Audi AG"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"26da8hiwtkx","cat":"motors","text":"Which company made the Chevrolet Trax?","answers":["Subaru","Citroën","Bugatti Automobili","General Motors"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1mo34zq16v4","cat":"motors","text":"Which company made the Holden Commodore?","answers":["Gumpert","General Motors","Cadillac","Dodge"],"correct":1,"source":"wikidata","difficulty":2}
 ]
