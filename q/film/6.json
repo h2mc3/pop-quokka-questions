@@ -79,5 +79,6 @@
 {"id":"16upxfs487g","cat":"film","text":"In which period film did Billy Boyd serve as Russell Crowe's coxswain?","answers":["Master and Commander","Gladiator","The Last Samurai","Pirates of the Caribbean"],"correct":0,"source":"tta","difficulty":2},
 {"id":"a65i10is6e","cat":"film","text":"Which actor played Rhett Butler in the 1939 film Gone with the Wind?","answers":["Cary Grant","Errol Flynn","Clark Gable","Humphrey Bogart"],"correct":2,"source":"tta","difficulty":2},
 {"id":"22dx83y4chq","cat":"film","text":"Which of these quotes is from the '90s film Wayne's World?","answers":["Cowabunga! Cowabunga!","I'll be back","Show me the money!","We're not worthy! We're not worthy!"],"correct":3,"source":"tta","difficulty":3},
-{"id":"4f58dx4kox","cat":"film","text":"Who won the 2020 Academy Award for Best Supporting Actor for playing the role of Fred Hampton in Judas and the Black Messiah?","answers":["Sacha Baron Cohen","Daniel Kaluuya","Paul Raci","Leslie Odom, Jr."],"correct":1,"source":"tta","difficulty":3}
+{"id":"4f58dx4kox","cat":"film","text":"Who won the 2020 Academy Award for Best Supporting Actor for playing the role of Fred Hampton in Judas and the Black Messiah?","answers":["Sacha Baron Cohen","Daniel Kaluuya","Paul Raci","Leslie Odom, Jr."],"correct":1,"source":"tta","difficulty":3},
+{"id":"kck26o2l13","cat":"film","text":"Who voiced the character Draco in the 1996 movie 'DragonHeart'?","answers":["Brian Thompson","Pete Postlethwaite","Dennis Quaid","Sean Connery"],"correct":3,"source":"opentdb","difficulty":2}
 ]

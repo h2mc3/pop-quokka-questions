@@ -172,5 +172,8 @@
 {"id":"1fhx9u06yki","cat":"music","text":"Which singer-songwriter wrote the song 'Woodstock' about the 1969 festival?","answers":["Cher","Annie Lennox","Kate Bush","Joni Mitchell"],"correct":3,"source":"tta","difficulty":2},
 {"id":"idviytkyke","cat":"music","text":"Which bearded drag performer won the Eurovision Song Contest for Austria in 2014?","answers":["Duncan Laurence","Conchita Wurst","Lordi","Netta"],"correct":1,"source":"tta","difficulty":2},
 {"id":"1w3kmc0kkzy","cat":"music","text":"Which Toronto landmark was featured on the cover art of Canadian rapper Drake's 2016 album \"Views\"?","answers":["Union Station","Prince of Wales Theatre","CN Tower","Allan Gardens"],"correct":2,"source":"opentdb","difficulty":2},
-{"id":"2s5roj7ro7","cat":"music","text":"Who won the 1989 Drum Corps International championships?","answers":["The Academy","Santa Clara Vanguard","The Bluecoats","Blue Devils"],"correct":1,"source":"opentdb","difficulty":3}
+{"id":"2s5roj7ro7","cat":"music","text":"Who won the 1989 Drum Corps International championships?","answers":["The Academy","Santa Clara Vanguard","The Bluecoats","Blue Devils"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"25m6746gu7e","cat":"music","text":"Which Norwegian composer wrote 'In the Hall of the Mountain King'?","answers":["Jean Sibelius","Edvard Grieg","Bedřich Smetana","Carl Nielsen"],"correct":1,"source":"tta","difficulty":2},
+{"id":"e2nkouys1c","cat":"music","text":"The band STRFKR was also briefly known as Pyramiddd.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":3},
+{"id":"2gbtdbhw76c","cat":"music","text":"Korean girl group TWICE is under which Entertainment Label?","answers":["MBK","JYP","YG","Stone Music"],"correct":1,"source":"opentdb","difficulty":2}
 ]

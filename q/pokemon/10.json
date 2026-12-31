@@ -21,5 +21,9 @@
 {"id":"24oy4nswfgi","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Skorupi","Electivire","Snover","Rhyperior"],"correct":1,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/466.png","fact":"Electivire is Electric type."},
 {"id":"116xl8apsbr","cat":"pokemon","text":"What type is Electivire?","answers":["Dragon","Fighting","Normal","Electric"],"correct":3,"source":"pokeapi","difficulty":2},
 {"id":"1n5mpkmk8su","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Ninjask","Aron","Shroomish","Nosepass"],"correct":2,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/285.png","fact":"Shroomish is Grass type."},
-{"id":"1jbaoynn1mm","cat":"pokemon","text":"What type is Shroomish?","answers":["Poison","Water","Fairy","Grass"],"correct":3,"source":"pokeapi","difficulty":2}
+{"id":"1jbaoynn1mm","cat":"pokemon","text":"What type is Shroomish?","answers":["Poison","Water","Fairy","Grass"],"correct":3,"source":"pokeapi","difficulty":2},
+{"id":"21m6wjjddgq","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Marowak","Drowzee","Weezing","Hitmonchan"],"correct":2,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png","fact":"Weezing is Poison type."},
+{"id":"1bdg22rzr8v","cat":"pokemon","text":"What type is Weezing?","answers":["Dragon","Fairy","Ice","Poison"],"correct":3,"source":"pokeapi","difficulty":2},
+{"id":"1ddkrwvkapj","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Cetoddle","Brute Bonnet","Great Tusk","Veluza"],"correct":1,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/986.png","fact":"Brute Bonnet is Grass and Dark type."},
+{"id":"ra6otowfym","cat":"pokemon","text":"What type is Brute Bonnet?","answers":["Psychic / Grass","Grass / Dark","Ice / Dark","Flying / Grass"],"correct":1,"source":"pokeapi","difficulty":2}
 ]

@@ -32,5 +32,11 @@
 {"id":"iai8j2xsk0","cat":"geography","text":"What is the capital city of Mauritania?","answers":["Tallinn","Bamako","Mogadishu","Nouakchott"],"correct":3,"source":"tta","difficulty":3},
 {"id":"8pii91z437","cat":"geography","text":"What is the basic unit of currency for Singapore?","answers":["Ringgit","Baht","Pound","Dollar"],"correct":3,"source":"tta","difficulty":2},
 {"id":"eghs8t1z5b","cat":"geography","text":"Which volcanic crater is the world's largest intact caldera?","answers":["Crater Lake","Ngorongoro Crater","Krakatoa","Santorini"],"correct":1,"source":"tta","difficulty":2},
-{"id":"wthywh1tbm","cat":"geography","text":"Which of these statements about Italy is true?","answers":["Its capital is Vienna","It is landlocked","Its main language is French","It borders Switzerland"],"correct":3,"source":"tta","difficulty":1}
+{"id":"wthywh1tbm","cat":"geography","text":"Which of these statements about Italy is true?","answers":["Its capital is Vienna","It is landlocked","Its main language is French","It borders Switzerland"],"correct":3,"source":"tta","difficulty":1},
+{"id":"f2v69s04v2","cat":"geography","text":"What is the official currency of Spain?","answers":["Hungarian forint","Bulgarian lev","Euro","Polish złoty"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"yup0zrggpt","cat":"geography","text":"Which of these countries shares a land border with Azerbaijan?","answers":["Israel","Russia","Kuwait","Jordan"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"11e2sun8k4s","cat":"geography","text":"Which of these countries shares a land border with India?","answers":["Afghanistan","Bangladesh","Iran","Maldives"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"nm85bmzycm","cat":"geography","text":"Which of these countries shares a land border with India?","answers":["Sri Lanka","Iran","Maldives","Bhutan"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"nse0v0m4hw","cat":"geography","text":"Which of these countries shares a land border with Mali?","answers":["Togo","Cape Verde","Senegal","Nigeria"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"24k62kfu049","cat":"geography","text":"Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch is located on which Welsh island?","answers":["Anglesey","Barry","Caldey","Bardsey"],"correct":0,"source":"opentdb","difficulty":3}
 ]
