@@ -1,0 +1,11 @@
+[
+{"id":"liugbo4xg5","cat":"geography","text":"In which country is the city of Shenzhen?","answers":["Philippines","Malaysia","China","Cambodia"],"correct":2,"source":"tta","difficulty":1},
+{"id":"29tv7edodq9","cat":"geography","text":"Which waterfall system sits on the border between Argentina and Brazil?","answers":["Victoria Falls","Niagara Falls","Angel Falls","Iguazu Falls"],"correct":3,"source":"tta","difficulty":2},
+{"id":"2cxpe48mbqj","cat":"geography","text":"The country of Brunei is on which continent?","answers":["Oceania","Asia","Europe","South America"],"correct":1,"source":"tta","difficulty":2},
+{"id":"urpj1skof","cat":"geography","text":"What is the capital city of Argentina?","answers":["Porto-Novo","São Paulo","Córdoba","Buenos Aires"],"correct":3,"source":"tta","difficulty":2},
+{"id":"28z6cqy8qg2","cat":"geography","text":"With which country does France share its largest land border","answers":["Canada","Spain","Brazil","Germany"],"correct":2,"source":"opentdb","difficulty":3},
+{"id":"19s0rlnd2yn","cat":"geography","text":"On which continent/s is the entire country of Spain specifically located when taking into account all of its territory?","answers":["Europe, Africa and Asia","Europe and Asia","Europe and Africa","Europe"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"5l1h8qfa92","cat":"geography","text":"Which is not a country in Africa?","answers":["Guyana","Somalia","Liberia","Senegal"],"correct":0,"source":"opentdb","difficulty":3},
+{"id":"1l6dkdt8pvz","cat":"geography","text":"What is the northernmost human settlement with year round inhabitants?","answers":["McMurdo Station, Antarctica","Honningsvåg, Norway","Nagurskoye, Russia","Alert, Canada"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"cmykp0cmv","cat":"geography","text":"What is the right way to spell the capital of Hungary?","answers":["Budapest","Bhudapest","Boodapest","Budapast"],"correct":0,"source":"opentdb","difficulty":2}
+]

@@ -133,5 +133,16 @@
 {"id":"1b8041c5s3i","cat":"books","text":"Who wrote “Eldest”?","answers":["Jaroslav Hašek","Christopher Paolini","Ian Fleming","Thomas Mann"],"correct":1,"source":"wikidata","difficulty":3},
 {"id":"19grds5znde","cat":"books","text":"Which of these was written by Anna Komnene?","answers":["Michael Strogoff","Gita Govinda","The Black Cat","Alexiad"],"correct":3,"source":"wikidata","difficulty":3},
 {"id":"25bszr48ldj","cat":"books","text":"Which of these was written by Lewis Carroll?","answers":["A Journey to the Centre of the Earth","Vande Mataram","Ben-Hur: A Tale of the Christ","Through the Looking-Glass"],"correct":3,"source":"wikidata","difficulty":2},
-{"id":"1t95c3ottlx","cat":"books","text":"Which of these was written by Philip K. Dick?","answers":["The Murder of Roger Ackroyd","Epistle to the Ephesians","The Divine Comedy","The Man in the High Castle"],"correct":3,"source":"wikidata","difficulty":3}
+{"id":"1t95c3ottlx","cat":"books","text":"Which of these was written by Philip K. Dick?","answers":["The Murder of Roger Ackroyd","Epistle to the Ephesians","The Divine Comedy","The Man in the High Castle"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"luyoekpn2o","cat":"books","text":"Which author wrote 'The Book of Lost Tales'?","answers":["J. R. R. Tolkien","Philip Pullman","G. K. Chesterton","C. S. Lewis"],"correct":0,"source":"tta","difficulty":3},
+{"id":"1b98ql6wzeb","cat":"books","text":"In which book series does 'Frodo Baggins' appear?","answers":["Red Rising","Harry Potter","The Lord of the Rings","The Hunger Games"],"correct":2,"source":"tta","difficulty":1},
+{"id":"hfc3zoxd2h","cat":"books","text":"What type of dance is most likely to accompany the tune of \"Hava Nagila\"?","answers":["Tango","Waltz","Hora","Swing"],"correct":2,"source":"tta","difficulty":2},
+{"id":"mhpvb7srlj","cat":"books","text":"In which book series does 'Sirius Black' appear?","answers":["Sherlock Holmes","Twilight","The Dark Tower","Harry Potter"],"correct":3,"source":"tta","difficulty":2},
+{"id":"1o9qtwg604f","cat":"books","text":"What do the initials \"JK\" stand for in the name \"JK Rowling\", Author of the \"Harry Potter\" books?","answers":["Julia Kathleen","Joanne Kathleen","Julia Katherine","Joanne Katherine"],"correct":1,"source":"tta","difficulty":3},
+{"id":"dvaxm1mzgd","cat":"books","text":"Which author wrote 'Fragile Things'?","answers":["Neil Gaiman","Douglas Adams","Stephen King","H. P. Lovecraft"],"correct":0,"source":"tta","difficulty":3},
+{"id":"bprdub41hw","cat":"books","text":"Which author wrote 'Thunderball' and other James Bond novels?","answers":["George Orwell","Ian Fleming","Agatha Christie","Ernest Hemingway"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1gp3vpdv8js","cat":"books","text":"Which book contains the character 'Arthur 'Boo' Radley'?","answers":["The Wind in the Willows","The Sun Also Rises","To Kill A Mockingbird","The Big Sleep"],"correct":2,"source":"tta","difficulty":2},
+{"id":"2bpyiclzrnv","cat":"books","text":"How many lines are in a sonnet?","answers":["Twelve","Six","Four","Fourteen"],"correct":3,"source":"tta","difficulty":1},
+{"id":"1uj8xh5sl0x","cat":"books","text":"Which author wrote 'Heart of Darkness'?","answers":["Charles Dickens","Henryk Sienkiewicz","Joseph Conrad","Oscar Wilde"],"correct":2,"source":"tta","difficulty":3},
+{"id":"3e6m5sucmj","cat":"books","text":"Which author wrote 'Gulliver's Travels'?","answers":["Mikhail Bulgakov","Søren Kierkegaard","Jonathan Swift","Oscar Wilde"],"correct":2,"source":"tta","difficulty":2}
 ]

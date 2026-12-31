@@ -1,0 +1,7 @@
+[
+{"id":"donlsrk9p4","cat":"pokemon","text":"What type is Orthworm?","answers":["Ground","Flying","Bug","Steel"],"correct":3,"source":"pokeapi","difficulty":2},
+{"id":"mupygmvtv8","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Heatran","Togekiss","Gliscor","Leafeon"],"correct":3,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/470.png","fact":"Leafeon is Grass type."},
+{"id":"zla9ok1b3b","cat":"pokemon","text":"What type is Leafeon?","answers":["Grass","Dark","Fire","Normal"],"correct":0,"source":"pokeapi","difficulty":2},
+{"id":"tk790zrhl8","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Glameow","Bonsly","Mime Jr","Skuntank"],"correct":1,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/438.png","fact":"Bonsly is Rock type."},
+{"id":"2brzh3ozr48","cat":"pokemon","text":"What type is Bonsly?","answers":["Dark","Fire","Rock","Fairy"],"correct":2,"source":"pokeapi","difficulty":2}
+]

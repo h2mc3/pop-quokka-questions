@@ -120,5 +120,6 @@
 {"id":"1mo34zq16v4","cat":"motors","text":"Which company made the Holden Commodore?","answers":["Gumpert","General Motors","Cadillac","Dodge"],"correct":1,"source":"wikidata","difficulty":2},
 {"id":"19i4eisp2nq","cat":"motors","text":"Which company made the Kia Carens?","answers":["Kia","Lamborghini","GM Korea","Volkswagen"],"correct":0,"source":"wikidata","difficulty":2},
 {"id":"1whqsmdlpe4","cat":"motors","text":"Which company made the Daewoo Nexia?","answers":["Mazda","General Motors","GAZ","SEAT"],"correct":1,"source":"wikidata","difficulty":2},
-{"id":"1d1arva52fk","cat":"motors","text":"Which company made the BMW E87?","answers":["Mercedes-Benz Group","McLaren Automotive","BMW","Volkswagen Commercial Vehicles"],"correct":2,"source":"wikidata","difficulty":2}
+{"id":"1d1arva52fk","cat":"motors","text":"Which company made the BMW E87?","answers":["Mercedes-Benz Group","McLaren Automotive","BMW","Volkswagen Commercial Vehicles"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1mmgd1eno9t","cat":"motors","text":"Which company made the Chevrolet Orlando?","answers":["Groupe PSA","Cadillac","Jeep","GM Korea"],"correct":3,"source":"wikidata","difficulty":2}
 ]

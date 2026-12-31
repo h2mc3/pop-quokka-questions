@@ -35,5 +35,6 @@
 {"id":"1sw27cz021o","cat":"science","text":"Deuterium is an isotope of which element?","answers":["Nitrogen","Neon","Helium","Hydrogen"],"correct":3,"source":"opentdb","difficulty":2},
 {"id":"1bj5lhm6f48","cat":"science","text":"Approximately how long is a year on Uranus?","answers":["109 Earth years","62 Earth years","84 Earth years","47 Earth years"],"correct":2,"source":"opentdb","difficulty":2},
 {"id":"1wyvcpa5ln8","cat":"science","text":"What is the Linnean name of the domestic apple tree?","answers":["Malus americana","Malus pumila","Appelus delectica","Pomus domestica"],"correct":1,"source":"opentdb","difficulty":2},
-{"id":"27qepwos4yt","cat":"science","text":"What is the chemical makeup of water?","answers":["H","CO2","C12H6O2","H20"],"correct":3,"source":"opentdb","difficulty":1}
+{"id":"27qepwos4yt","cat":"science","text":"What is the chemical makeup of water?","answers":["H","CO2","C12H6O2","H20"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"15mtsft5g23","cat":"science","text":"What is the official name of the star located closest to the North Celestial Pole?","answers":["Iota Cephei","Polaris","Gamma Cephei","Eridanus"],"correct":1,"source":"opentdb","difficulty":1}
 ]

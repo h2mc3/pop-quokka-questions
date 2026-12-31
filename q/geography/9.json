@@ -184,5 +184,19 @@
 {"id":"1sozqrh6fo5","cat":"geography","text":"In which country is Tallinn located?","answers":["Sweden","Poland","Estonia","Finland"],"correct":2,"source":"opentdb","difficulty":3},
 {"id":"ex54hnok2e","cat":"geography","text":"Bosnia and Herzegovina is a country located in the Baltic region in Europe.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"100j8kh4299","cat":"geography","text":"What was the most populous city in the Americas in 2015?","answers":["Mexico City","New York","São Paulo","Los Angeles"],"correct":2,"source":"opentdb","difficulty":2},
-{"id":"1bu3nmvg0u3","cat":"geography","text":"Where was the ancient city of Pompeii?","answers":["South America","East Africa","Italy","Pompilanus"],"correct":2,"source":"opentdb","difficulty":1}
+{"id":"1bu3nmvg0u3","cat":"geography","text":"Where was the ancient city of Pompeii?","answers":["South America","East Africa","Italy","Pompilanus"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"29pg6k27u87","cat":"geography","text":"Which of these countries shares a land border with Ecuador?","answers":["Uruguay","Colombia","Argentina","Chile"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"25ampc12ar5","cat":"geography","text":"Which of these countries shares a land border with Luxembourg?","answers":["Netherlands","Liechtenstein","Belgium","Monaco"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"i8u5cbtvuc","cat":"geography","text":"What is the official currency of France?","answers":["Euro","Swedish krona","Czech koruna","Albanian lek"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"lpr7d14y49","cat":"geography","text":"Which of these countries shares a land border with Romania?","answers":["North Macedonia","Croatia","Serbia","Albania"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1pxm5np81n4","cat":"geography","text":"What is the official currency of Chad?","answers":["South African rand","Namibian dollar","Algerian dinar","Central African CFA franc"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1emffdsafvw","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Poland","Netherlands","Burundi","Djibouti"],"correct":0,"source":"atlas","difficulty":1,"fact":"Poland covers about 312,679 km²."},
+{"id":"zbepfpmx8c","cat":"geography","text":"Algiers is the capital of which country?","answers":["Morocco","Sudan","Egypt","Algeria"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"952mam7jyz","cat":"geography","text":"Which of these countries shares a land border with Liechtenstein?","answers":["Switzerland","Netherlands","Germany","France"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"130vnv3w0xp","cat":"geography","text":"Which of these countries shares a land border with Guyana?","answers":["Venezuela","Peru","Ecuador","Paraguay"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"16jf2h9xpg2","cat":"geography","text":"Which of these countries shares a land border with Romania?","answers":["Ukraine","Montenegro","Albania","Croatia"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1u1suf45iaz","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Armenia","Vietnam","Slovakia","Thailand"],"correct":3,"source":"atlas","difficulty":1,"fact":"Thailand covers about 513,120 km²."},
+{"id":"xsrw8785cv","cat":"geography","text":"What is the capital of Timor-Leste?","answers":["Dili","Naypyidaw","Singapore","Hanoi"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"c18ac8gmqf","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Italy","Albania","Denmark","Madagascar"],"correct":3,"source":"atlas","difficulty":1,"fact":"Madagascar covers about 587,041 km²."},
+{"id":"167cfx3pcor","cat":"geography","text":"What is the capital city of Barbados?","answers":["Dublin","Bridgetown","Victoria","Kingstown"],"correct":1,"source":"tta","difficulty":3}
 ]

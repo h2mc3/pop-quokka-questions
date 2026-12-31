@@ -149,5 +149,6 @@
 {"id":"23u1ma9vkqe","cat":"food","text":"Which of these dishes would you most expect to find in Guyana?","answers":["Pepperpot","Shawarma","Plov","Cou Cou and Flying Fish"],"correct":0,"source":"tta","difficulty":3},
 {"id":"as2xxoebh4","cat":"food","text":"What is the main fruit ingredient in a Waldorf salad?","answers":["Grapes","Pineapple","Oranges","Apples"],"correct":3,"source":"tta","difficulty":2},
 {"id":"1o7hx6ugrad","cat":"food","text":"What is the name of the Hungarian stew that contains meat and vegetables and is flavored with paprika?","answers":["Borscht","Goulash","Stroganoff","Sauerkraut"],"correct":1,"source":"tta","difficulty":2},
-{"id":"1a7njx8dpy4","cat":"food","text":"Which pasta's name means 'Bibs'?","answers":["Farfalle","Conchiglie","Bavette","Tortellini"],"correct":2,"source":"tta","difficulty":3}
+{"id":"1a7njx8dpy4","cat":"food","text":"Which pasta's name means 'Bibs'?","answers":["Farfalle","Conchiglie","Bavette","Tortellini"],"correct":2,"source":"tta","difficulty":3},
+{"id":"7ybtovoifm","cat":"food","text":"What’s this dish?","answers":["Sledz w Oleju (Polish Herrings)","Garides Saganaki","Ensaimada","Creamy Aji green sauce"],"correct":1,"source":"mealdb","difficulty":2,"img":"https://www.themealdb.com/images/media/meals/wuvryu1468232995.jpg","fact":"It’s made with raw king prawns, olive oil, chopped onion, freshly chopped parsley and more."}
 ]
