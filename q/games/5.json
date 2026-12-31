@@ -156,5 +156,11 @@
 {"id":"15vhq945ly4","cat":"games","text":"In what year was the first \"Mass Effect\" game released?","answers":["2009","2010","2008","2007"],"correct":3,"source":"opentdb","difficulty":1},
 {"id":"10q5gojrbuf","cat":"games","text":"Which popular First Person Shooter (FPS) franchise, got a Real Time Strategy (RTS) game developed based on its universe?","answers":["Halo","Borderlands","Battlefield","Call of Duty"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"m8jagl1mkc","cat":"games","text":"Which artist composed the original soundtrack for \"Watch Dogs 2\"?","answers":["Rustie","Flying Lotus","Machinedrum","Hudson Mohawke"],"correct":3,"source":"opentdb","difficulty":3},
-{"id":"flngbrb9ck","cat":"games","text":"Minecraft can be played with a virtual reality headset.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1}
+{"id":"flngbrb9ck","cat":"games","text":"Minecraft can be played with a virtual reality headset.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"vk3q01pkjo","cat":"games","text":"Which of these games was developed by Square?","answers":["Deus Ex","Kingdom Hearts","Super Smash Bros. Melee","Zelda II: The Adventure of Link"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"12vl2ac6wss","cat":"games","text":"Which of these games was developed by Nintendo Entertainment Analysis & Development?","answers":["Harry Potter and the Philosopher's Stone","Pokémon Yellow","Super Mario Bros.","Medieval II: Total War"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"2e03fc1fmec","cat":"games","text":"Which studio developed the video game “Deltarune”?","answers":["Square","8-4","Blizzard North","Gravity Corporation"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"120hgszii0g","cat":"games","text":"Which of these games was developed by Nintendo Entertainment Analysis & Development?","answers":["Wii Sports","Batman: Arkham Origins","Subway Surfers","Dragon Age: Inquisition"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"ve8guxy72u","cat":"games","text":"In what year did the video game “Civilization” first come out?","answers":["1991","2006","2005","1977"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1ome68ywz9t","cat":"games","text":"Which of these games was developed by EA Vancouver?","answers":["Warcraft III: Reign of Chaos","FIFA 14","Ōkami","Final Fantasy X"],"correct":1,"source":"wikidata","difficulty":2}
 ]

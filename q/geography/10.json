@@ -157,5 +157,12 @@
 {"id":"1usww57utc","cat":"geography","text":"What event led to Liechenstein adding a crown to its flag?","answers":["The 1936 Olympics","Charles VI's decree in 1719","Signing of the 1862 Constitution of Liechtenstein","Coronation of Prince Johann I Joseph in 1805"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"13w9u9wk9x4","cat":"geography","text":"The land of Gotland is located in which European country?","answers":["Denmark","Sweden","Norway","Germany"],"correct":1,"source":"opentdb","difficulty":2},
 {"id":"2twr7zyqpb","cat":"geography","text":"Which country was NOT formerly part of Yugoslavia?","answers":["Albania","Croatia","Serbia","Macedonia"],"correct":0,"source":"opentdb","difficulty":3},
-{"id":"4894egvova","cat":"geography","text":"South Africa has more than one capital city","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1}
+{"id":"4894egvova","cat":"geography","text":"South Africa has more than one capital city","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"1cdxak1ppss","cat":"geography","text":"Which of these countries shares a land border with Malaysia?","answers":["Indonesia","Singapore","Laos","Timor-Leste"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"zw8anzge8q","cat":"geography","text":"Rabat is the capital of which country?","answers":["Algeria","Egypt","Sudan","Morocco"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"w6qcxtt5qm","cat":"geography","text":"Which of these countries shares a land border with Oman?","answers":["Israel","Kuwait","Türkiye","Yemen"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"2b4bqwa42ss","cat":"geography","text":"Which of these countries shares a land border with Venezuela?","answers":["Colombia","Argentina","Suriname","Uruguay"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"201q0tub8mu","cat":"geography","text":"Which of these countries shares a land border with Mexico?","answers":["Brazil","Costa Rica","United States","Uruguay"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"18lmcx8cr0e","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Switzerland","Malawi","Uruguay","Guinea-Bissau"],"correct":2,"source":"atlas","difficulty":1,"fact":"Uruguay covers about 181,034 km²."},
+{"id":"qrq705w0fd","cat":"geography","text":"Which of these is NOT a real tectonic plate?","answers":["North American Plate","Atlantic Plate","Eurasian Plate","Nazca Plate"],"correct":1,"source":"opentdb","difficulty":3}
 ]
