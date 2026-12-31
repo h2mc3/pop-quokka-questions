@@ -89,5 +89,11 @@
 {"id":"xujg41d3b4","cat":"general","text":"What is the name of the Jewish New Year?","answers":["Rosh Hashanah","Succoss","Elul","New Year"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"11bx1jg0jzm","cat":"general","text":"Who founded the Khan Academy?","answers":["Ben Khan","Kitt Khan","Adel Khan","Sal Khan"],"correct":3,"source":"opentdb","difficulty":3},
 {"id":"1gjtepkbdpq","cat":"general","text":"Which skyscraper, once the world's tallest, hangs a 660-tonne steel sphere inside to counter typhoon sway?","answers":["Willis Tower","Taipei 101","Petronas Towers","Shanghai Tower"],"correct":1,"source":"tta","difficulty":2},
-{"id":"kbdt1oyn53","cat":"general","text":"What is the French word for \"hat\"?","answers":["Casque","Chapeau","Écharpe","Bonnet"],"correct":1,"source":"opentdb","difficulty":1}
+{"id":"kbdt1oyn53","cat":"general","text":"What is the French word for \"hat\"?","answers":["Casque","Chapeau","Écharpe","Bonnet"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"2a63q71ohpr","cat":"general","text":"In what year did Halley's Comet, which will not appear again until the year 2061, previously approach Earth?","answers":["1909","1942","1986","2001"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"1t4k2awnja1","cat":"general","text":"What company owns Outlook?","answers":["Yahoo","Apple","Microsoft","Google"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"z9lko25xb8","cat":"general","text":"What year was Queen Elizabeth II born?","answers":["1929","1930","1923","1926"],"correct":3,"source":"opentdb","difficulty":3},
+{"id":"n45urpf1o8","cat":"general","text":"What is the most-visited website out of these options?","answers":["Google","YouTube","Wikipedia","Facebook"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"2bzbgm8y24k","cat":"general","text":"What was the soft drink Pepsi originally introduced as?","answers":["Brad's Drink","Pepsin Syrup","Carolina Cola","Pepsin Pop"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"jd4t23uh9e","cat":"general","text":"How many letters are in the English alphabet?","answers":["30","5","17","26"],"correct":3,"source":"opentdb","difficulty":1}
 ]

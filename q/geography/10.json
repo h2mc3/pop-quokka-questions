@@ -86,5 +86,16 @@
 {"id":"f5cyym43ie","cat":"geography","text":"What is the capital of the American state of Arizona?","answers":["Phoenix","Montgomery","Tallahassee","Raleigh"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"lyq3jtc464","cat":"geography","text":"Which of the following geographic features is a ring-shaped coral reef, island, or series of islets?","answers":["Delta","Atoll","Peninsula","Isthmus"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"24d3fn8rk93","cat":"geography","text":"The prefix Sino- (As in Sino-American) is used to refer to what nationality?","answers":["Chinese","Japanese","Russian","Indian"],"correct":0,"source":"opentdb","difficulty":3},
-{"id":"1xgaxtu6kqe","cat":"geography","text":"\"Mongolia\" was a part of the now non-existent U.S.S.R.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2}
+{"id":"1xgaxtu6kqe","cat":"geography","text":"\"Mongolia\" was a part of the now non-existent U.S.S.R.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"2fk2idzpan8","cat":"geography","text":"Which of these countries shares a land border with Zambia?","answers":["DR Congo","Eritrea","Madagascar","Seychelles"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1cn2f5tbp1w","cat":"geography","text":"Which of these countries shares a land border with the Central African Republic?","answers":["Equatorial Guinea","Gabon","São Tomé and Príncipe","DR Congo"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1hhj5x07s5i","cat":"geography","text":"Which of these countries shares a land border with Peru?","answers":["Suriname","Argentina","Paraguay","Bolivia"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"2a31xkcf19d","cat":"geography","text":"Which of these countries shares a land border with Chad?","answers":["São Tomé and Príncipe","Sudan","Gabon","Equatorial Guinea"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"oam16bq6cr","cat":"geography","text":"What is the official currency of Estonia?","answers":["Romanian leu","Euro","Hungarian forint","Albanian lek"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1y1nf66jtri","cat":"geography","text":"Which of these countries shares a land border with Malawi?","answers":["Somalia","Tanzania","Djibouti","Comoros"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"p00fla2zu9","cat":"geography","text":"Which of these countries shares a land border with Guatemala?","answers":["Belize","Panama","Nicaragua","Costa Rica"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"irq6kom3hu","cat":"geography","text":"Which of these countries shares a land border with Kuwait?","answers":["Israel","Bahrain","Saudi Arabia","Qatar"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"ydd0r87czb","cat":"geography","text":"Which of these countries shares a land border with Mozambique?","answers":["Ethiopia","Djibouti","Malawi","Burundi"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1qci1mg5u95","cat":"geography","text":"Portugal's modern territory was once a part of the Roman Empire.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"13dvqnc57jx","cat":"geography","text":"Nova Scotia is on the east coast of Canada.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1}
 ]

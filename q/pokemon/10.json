@@ -15,5 +15,7 @@
 {"id":"1ubp1zulnos","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Wartortle","Metapod","Arbok","Charizard"],"correct":0,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png","fact":"Wartortle is Water type."},
 {"id":"t45h23q9w7","cat":"pokemon","text":"What type is Wartortle?","answers":["Steel","Poison","Ice","Water"],"correct":3,"source":"pokeapi","difficulty":2},
 {"id":"bh8hd8x0u5","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Fearow","Wartortle","Charizard","Spearow"],"correct":2,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png","fact":"Charizard is Fire and Flying type."},
-{"id":"13ddgb7bahn","cat":"pokemon","text":"What type is Charizard?","answers":["Dragon / Flying","Fire / Flying","Grass / Fire","Normal / Fire"],"correct":1,"source":"pokeapi","difficulty":2}
+{"id":"13ddgb7bahn","cat":"pokemon","text":"What type is Charizard?","answers":["Dragon / Flying","Fire / Flying","Grass / Fire","Normal / Fire"],"correct":1,"source":"pokeapi","difficulty":2},
+{"id":"o5774iuvk6","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Kingdra","Slugma","Corsola","Donphan"],"correct":3,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/232.png","fact":"Donphan is Ground type."},
+{"id":"1ohkzrm7bp0","cat":"pokemon","text":"What type is Donphan?","answers":["Water","Steel","Ground","Flying"],"correct":2,"source":"pokeapi","difficulty":2}
 ]
