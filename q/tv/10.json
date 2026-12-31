@@ -19,5 +19,8 @@
 {"id":"64wk7o9emj","cat":"tv","text":"The author behind the acclaimed novel \"Leaving Las Vegas\" also wrote an episode of Rugrats.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"1kj0qhieg2q","cat":"tv","text":"Klingons once had a period of Democracy in their history, they referred to it as the \"Dark Times\".","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"1kanvstoewa","cat":"tv","text":"In what year did \"The Big Bang Theory\" debut on CBS?","answers":["2009","2007","2006","2008"],"correct":1,"source":"opentdb","difficulty":2},
-{"id":"kbp81sf4kl","cat":"tv","text":"Which channel or service first aired “Play for Today”?","answers":["BBC One","Travel Channel","Adult Swim","E4"],"correct":0,"source":"tvmaze","difficulty":3}
+{"id":"kbp81sf4kl","cat":"tv","text":"Which channel or service first aired “Play for Today”?","answers":["BBC One","Travel Channel","Adult Swim","E4"],"correct":0,"source":"tvmaze","difficulty":3},
+{"id":"oa0rlzw3pu","cat":"tv","text":"In what year did “Play for Today” first air?","answers":["1970","1955","1978","1974"],"correct":0,"source":"tvmaze","difficulty":2},
+{"id":"wjy80a4e2s","cat":"tv","text":"Which show is this? Romance and deceit. Fame and heartbreak.","answers":["The Bachelor","Hellcats","Hollywood Heights","The Bold and the Beautiful"],"correct":2,"source":"tvmaze","difficulty":2},
+{"id":"14yrezwiz6a","cat":"tv","text":"Which channel or service first aired “Sanjay and Craig”?","answers":["Nicktoons","History","TVO","Nickelodeon"],"correct":0,"source":"tvmaze","difficulty":3}
 ]

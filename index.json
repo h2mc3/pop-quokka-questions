@@ -1,7 +1,7 @@
 {
  "v": 1,
- "updated": 1798752258513,
- "total": 30662,
+ "updated": 1798755897901,
+ "total": 30745,
  "cats": {
   "general": {
    "from": 0,
@@ -10,8 +10,8 @@
   },
   "history": {
    "from": 0,
-   "to": 19,
-   "n": 3987
+   "to": 20,
+   "n": 4022
   },
   "science": {
    "from": 0,
@@ -26,7 +26,7 @@
   "nature": {
    "from": 0,
    "to": 10,
-   "n": 2126
+   "n": 2137
   },
   "food": {
    "from": 0,
@@ -41,12 +41,12 @@
   "tv": {
    "from": 0,
    "to": 10,
-   "n": 2021
+   "n": 2024
   },
   "music": {
    "from": 0,
    "to": 7,
-   "n": 1572
+   "n": 1573
   },
   "books": {
    "from": 0,
@@ -56,7 +56,7 @@
   "art": {
    "from": 0,
    "to": 6,
-   "n": 1197
+   "n": 1201
   },
   "sports": {
    "from": 0,
@@ -66,12 +66,12 @@
   "motors": {
    "from": 0,
    "to": 5,
-   "n": 1139
+   "n": 1140
   },
   "games": {
    "from": 0,
    "to": 5,
-   "n": 1187
+   "n": 1190
   },
   "anime": {
    "from": 0,
@@ -121,7 +121,7 @@
   "geography": {
    "from": 0,
    "to": 11,
-   "n": 2223
+   "n": 2234
   },
   "flags": {
    "from": 0,
@@ -131,12 +131,12 @@
   "maths": {
    "from": 0,
    "to": 4,
-   "n": 818
+   "n": 828
   },
   "tunes": {
    "from": 0,
    "to": 4,
-   "n": 814
+   "n": 818
   },
   "news": {
    "from": 0,
@@ -150,48 +150,48 @@
    "name": "Pocket Atlas",
    "site": "github.com/mledoze/countries",
    "licence": "ODbL, flags MIT",
-   "count": 1000,
-   "last": 1798752258513
+   "count": 1005,
+   "last": 1798755897901
   },
   {
    "id": "sums",
    "name": "Number Cruncher",
    "site": "Made by our own script",
    "licence": "Original",
-   "count": 697,
-   "last": 1798752258513
+   "count": 707,
+   "last": 1798755897901
   },
   {
    "id": "opentdb",
    "name": "Open Trivia Database",
    "site": "opentdb.com",
    "licence": "CC BY-SA 4.0",
-   "count": 4603,
-   "last": 1798752258513
+   "count": 4606,
+   "last": 1798755897901
   },
   {
    "id": "tta",
    "name": "The Trivia API",
    "site": "the-trivia-api.com",
    "licence": "CC BY-NC 4.0",
-   "count": 8177,
-   "last": 1798752258513
+   "count": 8183,
+   "last": 1798755897901
   },
   {
    "id": "wikidata",
    "name": "Wikidata",
    "site": "wikidata.org",
    "licence": "CC0",
-   "count": 2837,
-   "last": 1798752258513
+   "count": 2845,
+   "last": 1798755897901
   },
   {
    "id": "otd",
    "name": "Wikipedia: On this day",
    "site": "en.wikipedia.org",
    "licence": "CC BY-SA 4.0",
-   "count": 3002,
-   "last": 1798752258513
+   "count": 3035,
+   "last": 1798755897901
   },
   {
    "id": "trending",
@@ -199,7 +199,7 @@
    "site": "en.wikipedia.org",
    "licence": "CC BY-SA 4.0",
    "count": 113,
-   "last": 1798752258513
+   "last": 1798755897901
   },
   {
    "id": "pokeapi",
@@ -207,7 +207,7 @@
    "site": "pokeapi.co",
    "licence": "Free API",
    "count": 2016,
-   "last": 1798752258513
+   "last": 1798755897901
   },
   {
    "id": "mealdb",
@@ -215,7 +215,7 @@
    "site": "themealdb.com",
    "licence": "Free API",
    "count": 1969,
-   "last": 1798752258513
+   "last": 1798755897901
   },
   {
    "id": "cocktaildb",
@@ -223,23 +223,23 @@
    "site": "thecocktaildb.com",
    "licence": "Free API",
    "count": 1239,
-   "last": 1798752258513
+   "last": 1798755897901
   },
   {
    "id": "tvmaze",
    "name": "TVmaze",
    "site": "tvmaze.com",
    "licence": "CC BY-SA 4.0",
-   "count": 1596,
-   "last": 1798752258513
+   "count": 1599,
+   "last": 1798755897901
   },
   {
    "id": "inat",
    "name": "iNaturalist",
    "site": "inaturalist.org",
    "licence": "Photos CC0 or CC BY",
-   "count": 1444,
-   "last": 1798752258513
+   "count": 1455,
+   "last": 1798755897901
   },
   {
    "id": "jikan",
@@ -255,7 +255,7 @@
    "site": "jolpi.ca",
    "licence": "Free API",
    "count": 877,
-   "last": 1798752258513
+   "last": 1798755897901
   },
   {
    "id": "met",
@@ -271,15 +271,15 @@
    "site": "artic.edu",
    "licence": "CC0",
    "count": 223,
-   "last": 1798752258513
+   "last": 1798755897901
   },
   {
    "id": "itunes",
    "name": "iTunes previews",
    "site": "itunes.apple.com",
    "licence": "Previews courtesy of iTunes",
-   "count": 817,
-   "last": 1798752258513
+   "count": 821,
+   "last": 1798755897901
   },
   {
    "id": "dict",
@@ -300,16 +300,24 @@
  ],
  "latest": [
   {
-   "cat": "nature",
-   "source": "inat"
-  },
-  {
    "cat": "tunes",
    "source": "itunes"
   },
   {
-   "cat": "nature",
-   "source": "inat"
+   "cat": "tv",
+   "source": "tvmaze"
+  },
+  {
+   "cat": "games",
+   "source": "wikidata"
+  },
+  {
+   "cat": "games",
+   "source": "wikidata"
+  },
+  {
+   "cat": "games",
+   "source": "wikidata"
   },
   {
    "cat": "nature",
@@ -320,16 +328,8 @@
    "source": "inat"
   },
   {
-   "cat": "nature",
-   "source": "inat"
-  },
-  {
-   "cat": "history",
-   "source": "otd"
-  },
-  {
-   "cat": "history",
-   "source": "otd"
+   "cat": "tv",
+   "source": "tvmaze"
   },
   {
    "cat": "history",
@@ -349,10 +349,6 @@
   }
  ],
  "log": [
-  [
-   1798667657970,
-   625
-  ],
   [
    1798671194042,
    852
@@ -444,6 +440,10 @@
   [
    1798752258513,
    160
+  ],
+  [
+   1798755897901,
+   83
   ]
  ],
  "daily": 217

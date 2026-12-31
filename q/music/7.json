@@ -171,5 +171,6 @@
 {"id":"27dylj4bf5l","cat":"music","text":"Which Eagles song mentions a mixed drink staring slowly across the sky?","answers":["Gin and Juice","Margaritaville","Whiskey in the Jar","Tequila Sunrise"],"correct":3,"source":"tta","difficulty":3},
 {"id":"1fhx9u06yki","cat":"music","text":"Which singer-songwriter wrote the song 'Woodstock' about the 1969 festival?","answers":["Cher","Annie Lennox","Kate Bush","Joni Mitchell"],"correct":3,"source":"tta","difficulty":2},
 {"id":"idviytkyke","cat":"music","text":"Which bearded drag performer won the Eurovision Song Contest for Austria in 2014?","answers":["Duncan Laurence","Conchita Wurst","Lordi","Netta"],"correct":1,"source":"tta","difficulty":2},
-{"id":"1w3kmc0kkzy","cat":"music","text":"Which Toronto landmark was featured on the cover art of Canadian rapper Drake's 2016 album \"Views\"?","answers":["Union Station","Prince of Wales Theatre","CN Tower","Allan Gardens"],"correct":2,"source":"opentdb","difficulty":2}
+{"id":"1w3kmc0kkzy","cat":"music","text":"Which Toronto landmark was featured on the cover art of Canadian rapper Drake's 2016 album \"Views\"?","answers":["Union Station","Prince of Wales Theatre","CN Tower","Allan Gardens"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"2s5roj7ro7","cat":"music","text":"Who won the 1989 Drum Corps International championships?","answers":["The Academy","Santa Clara Vanguard","The Bluecoats","Blue Devils"],"correct":1,"source":"opentdb","difficulty":3}
 ]
