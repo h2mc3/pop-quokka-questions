@@ -48,5 +48,9 @@
 {"id":"2a79th40i0n","cat":"film","text":"Which film contains the character 'Aurora Greenway'?","answers":["Grease","The Night of the Hunter","Pirates of the Caribbean","Terms of Endearment"],"correct":3,"source":"tta","difficulty":3},
 {"id":"1q7sv7hm235","cat":"film","text":"Which director directed Lucy?","answers":["Woody Allen","Luc Besson","Martin Scorsese","Steven Spielberg"],"correct":1,"source":"tta","difficulty":3},
 {"id":"2bvgv5q1z3t","cat":"film","text":"Name the movie that matches the following plot summary: 'A research team in Antarctica is hunted by a shape-shifting alien.'","answers":["Jurassic Park","Monsters, Inc.","V for Vendetta","The Thing"],"correct":3,"source":"tta","difficulty":2},
-{"id":"2dahzg2if7g","cat":"film","text":"Which actor has starred in both Apollo 13 and X-Men: First Class?","answers":["Anthony Quinn","Kevin Bacon","Richard Harris","Hugo Weaving"],"correct":1,"source":"tta","difficulty":2}
+{"id":"2dahzg2if7g","cat":"film","text":"Which actor has starred in both Apollo 13 and X-Men: First Class?","answers":["Anthony Quinn","Kevin Bacon","Richard Harris","Hugo Weaving"],"correct":1,"source":"tta","difficulty":2},
+{"id":"8xhmd84rym","cat":"film","text":"Who won the 2019 Academy Award for Best Supporting Actor for playing the role of Cliff Booth in Once upon a Time...in Hollywood?","answers":["Tom Hanks","Al Pacino","Brad Pitt","Anthony Hopkins"],"correct":2,"source":"tta","difficulty":2},
+{"id":"4nhs3rse4f","cat":"film","text":"Which actor played the role of Tom Powers in The Public Enemy?","answers":["Bruce Willis","Robert Mitchum","Mel Gibson","James Cagney"],"correct":3,"source":"tta","difficulty":3},
+{"id":"20x646ic01o","cat":"film","text":"Which film contains the character 'The Dude'?","answers":["Fast Times at Ridgemont High","Broadcast News","The Big Lebowski","Caddyshack"],"correct":2,"source":"tta","difficulty":2},
+{"id":"10uj0kp7iuz","cat":"film","text":"In which year was Schindler's List first released in the cinema?","answers":["2001","1993","1989","1997"],"correct":1,"source":"tta","difficulty":2}
 ]

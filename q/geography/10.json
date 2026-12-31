@@ -64,5 +64,13 @@
 {"id":"1ticu9lzruz","cat":"geography","text":"How many countries are larger than Australia?","answers":["5","6","3","4"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"15l86mu3ts4","cat":"geography","text":"What European country is not a part of the EU?","answers":["Norway","Czechia","Ireland","Lithuania"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"hp9e8bimut","cat":"geography","text":"Which is the world's longest river?","answers":["Missouri","Nile","Yangtze","Amazon"],"correct":1,"source":"opentdb","difficulty":2},
-{"id":"2begs6hi6m2","cat":"geography","text":"Which of the following countries banned the use of personal genetic ancestry tests?","answers":["Germany","Canada","Sweden","Austria"],"correct":0,"source":"opentdb","difficulty":2}
+{"id":"2begs6hi6m2","cat":"geography","text":"Which of the following countries banned the use of personal genetic ancestry tests?","answers":["Germany","Canada","Sweden","Austria"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"9yzodvvsou","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Burundi","Solomon Islands","Latvia","Burkina Faso"],"correct":3,"source":"atlas","difficulty":1,"fact":"Burkina Faso covers about 272,967 km²."},
+{"id":"1o3e5wgk36y","cat":"geography","text":"Which of these countries shares a land border with Angola?","answers":["Equatorial Guinea","Chad","Namibia","Gabon"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"a8oqzmmidv","cat":"geography","text":"Which of these countries shares a land border with Oman?","answers":["Azerbaijan","Saudi Arabia","Bahrain","Georgia"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"88cnmp3ij8","cat":"geography","text":"Which of these countries shares a land border with Zimbabwe?","answers":["Ethiopia","Seychelles","Zambia","Malawi"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1l6thheijun","cat":"geography","text":"Which of these countries shares a land border with Mali?","answers":["Cape Verde","Gambia","Guinea","Togo"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"13nr34ahp2","cat":"geography","text":"What is the capital of Austria?","answers":["Prague","Ljubljana","Vienna","Bratislava"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"a6gtn3ydk8","cat":"geography","text":"Kinshasa is the capital of which country?","answers":["Chad","DR Congo","Gabon","Angola"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"10hjv971gkc","cat":"geography","text":"Which of these countries shares a land border with Greece?","answers":["Italy","Albania","Andorra","Malta"],"correct":1,"source":"atlas","difficulty":2}
 ]

@@ -81,5 +81,6 @@
 {"id":"2ej1vze2wf2","cat":"comics","text":"In which year was Toy Story first released in the cinema?","answers":["1995","1999","2003","1991"],"correct":0,"source":"tta","difficulty":2},
 {"id":"gn04caplqp","cat":"comics","text":"Who plays the role of Alexander Pierce in the Marvel Cinematic Universe?","answers":["Anthony Mackie","Jeff Bridges","Jeff Goldblum","Robert Redford"],"correct":3,"source":"tta","difficulty":3},
 {"id":"8un6hnb90b","cat":"comics","text":"Which antihero, whose mask looked like swirling ink, did Jackie Earle Haley portray in 'Watchmen'?","answers":["Venom","Rorschach","The Joker","Lex Luthor"],"correct":1,"source":"tta","difficulty":3},
-{"id":"1tz6laid3bc","cat":"comics","text":"Which actor plays the role of Dr Strange in the Marvel Cinematic Universe?","answers":["J.K. Simmons","Jeff Goldblum","Benedict Cumberbatch","Michael Douglas"],"correct":2,"source":"tta","difficulty":1}
+{"id":"1tz6laid3bc","cat":"comics","text":"Which actor plays the role of Dr Strange in the Marvel Cinematic Universe?","answers":["J.K. Simmons","Jeff Goldblum","Benedict Cumberbatch","Michael Douglas"],"correct":2,"source":"tta","difficulty":1},
+{"id":"1efkfzyv407","cat":"comics","text":"Which Disney song begins with the lyrics: \"Let's get down to business...\"?","answers":["\"I'll Make a Man Out of You\" - Mulan","\"Hero to Zero\" - Hercules","\"The Circle of Life\" - The Lion King","\"Prince Ali\" - Aladdin"],"correct":0,"source":"tta","difficulty":3}
 ]

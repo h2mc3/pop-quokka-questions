@@ -66,5 +66,10 @@
 {"id":"1eh6cddz8ay","cat":"sports","text":"What is the most common type of pitch thrown by pitchers in baseball?","answers":["Fastball","Slowball","Palmball","Screwball"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"1n9grjvq86s","cat":"sports","text":"Which car manufacturer won the 2017 24 Hours of Le Mans?","answers":["Toyota","Audi","Porsche","Chevrolet"],"correct":2,"source":"opentdb","difficulty":2},
 {"id":"1y268n471u8","cat":"sports","text":"Wilt Chamberlain scored his infamous 100-point-game against the New York Knicks in 1962.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
-{"id":"22cu6rsy1i","cat":"sports","text":"In Rugby League, performing a \"40-20\" is punished by a free kick for the opposing team.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1}
+{"id":"22cu6rsy1i","cat":"sports","text":"In Rugby League, performing a \"40-20\" is punished by a free kick for the opposing team.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"19h6qxhei6x","cat":"sports","text":"The US Tennis Open takes place at which venue?","answers":["Flushing Meadows","Philadelphia Cricket Club","Orange Tennis Club","Newport Casino"],"correct":0,"source":"tta","difficulty":2},
+{"id":"62n5hr1irx","cat":"sports","text":"Which Hawaiian swimmer and Olympic medalist helped popularize surfing around the world?","answers":["Greg Noll","Kelly Slater","Laird Hamilton","Duke Kahanamoku"],"correct":3,"source":"tta","difficulty":2},
+{"id":"u2861rmiel","cat":"sports","text":"In a nine-ball pool set what colour is the number 2 ball?","answers":["Yellow","Red","Purple","Blue"],"correct":3,"source":"tta","difficulty":3},
+{"id":"2571e9hyy17","cat":"sports","text":"With which sport is Rod Laver associated?","answers":["Gymnastics","Skiing","Baseball","Tennis"],"correct":3,"source":"tta","difficulty":3},
+{"id":"m9if2839on","cat":"sports","text":"What is the name of the circle just off the baseball diamond where the next batter warms up?","answers":["The on-deck circle","The warning track","The pitcher's mound","The bullpen"],"correct":0,"source":"tta","difficulty":2}
 ]
