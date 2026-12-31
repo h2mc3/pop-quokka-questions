@@ -178,5 +178,19 @@
 {"id":"1u29qz204ya","cat":"maths","text":"What is 40% of 100?","answers":["40","41","48","34"],"correct":0,"source":"sums","difficulty":1},
 {"id":"erew5d7823","cat":"maths","text":"What number is MCMXXXV in Roman numerals?","answers":["1935","1889","1930","1939"],"correct":0,"source":"sums","difficulty":2},
 {"id":"1u188660opa","cat":"maths","text":"What number is CDXXXVII in Roman numerals?","answers":["446","377","488","437"],"correct":3,"source":"sums","difficulty":2},
-{"id":"b3x820p0z3","cat":"maths","text":"What number is MCLVII in Roman numerals?","answers":["1141","1157","1102","1104"],"correct":1,"source":"sums","difficulty":2}
+{"id":"b3x820p0z3","cat":"maths","text":"What number is MCLVII in Roman numerals?","answers":["1141","1157","1102","1104"],"correct":1,"source":"sums","difficulty":2},
+{"id":"1whkz0pzgev","cat":"maths","text":"What number is DXLIV in Roman numerals?","answers":["544","558","586","548"],"correct":0,"source":"sums","difficulty":2},
+{"id":"pxnaacvo2e","cat":"maths","text":"What number is CDXLV in Roman numerals?","answers":["442","445","490","460"],"correct":1,"source":"sums","difficulty":2},
+{"id":"1rekbm9ackr","cat":"maths","text":"What number is DIII in Roman numerals?","answers":["475","503","526","516"],"correct":1,"source":"sums","difficulty":2},
+{"id":"zu6548ahzj","cat":"maths","text":"What number is MCXCVI in Roman numerals?","answers":["1165","1191","1137","1196"],"correct":3,"source":"sums","difficulty":2},
+{"id":"aadp8xkjgb","cat":"maths","text":"What number is MDCCCLVI in Roman numerals?","answers":["1899","1833","1856","1857"],"correct":2,"source":"sums","difficulty":2},
+{"id":"ym9qns560q","cat":"maths","text":"What number is CCVIII in Roman numerals?","answers":["194","196","264","208"],"correct":3,"source":"sums","difficulty":2},
+{"id":"jp6i1gf3la","cat":"maths","text":"What number is MDXXV in Roman numerals?","answers":["1508","1505","1525","1485"],"correct":2,"source":"sums","difficulty":2},
+{"id":"245x34qsg59","cat":"maths","text":"What number is MCMXXX in Roman numerals?","answers":["1940","1930","1922","1981"],"correct":1,"source":"sums","difficulty":2},
+{"id":"drmxxiyp72","cat":"maths","text":"What number is MDCCCLXXXII in Roman numerals?","answers":["1882","1939","1932","1855"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1yjcp3b1ixu","cat":"maths","text":"What number is MLXIII in Roman numerals?","answers":["1101","1092","1057","1063"],"correct":3,"source":"sums","difficulty":2},
+{"id":"5pnaaxw3ik","cat":"maths","text":"What number is MCXLV in Roman numerals?","answers":["1125","1145","1185","1163"],"correct":1,"source":"sums","difficulty":2},
+{"id":"15gwn8g55ae","cat":"maths","text":"What comes next? 1, 6, 11, 16, …","answers":["21","15","20","25"],"correct":0,"source":"sums","difficulty":1},
+{"id":"158bcj4p8jz","cat":"maths","text":"What number is MDCCCI in Roman numerals?","answers":["1799","1842","1840","1801"],"correct":3,"source":"sums","difficulty":2},
+{"id":"4he223f7mz","cat":"maths","text":"What is 75% of 300?","answers":["230","228","225","220"],"correct":2,"source":"sums","difficulty":1}
 ]

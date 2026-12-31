@@ -10,5 +10,10 @@
 {"id":"h5tzltzn3q","cat":"tv","text":"Which channel or service first aired “The Firm”?","answers":["FX","NBC","Channel 4","History"],"correct":1,"source":"tvmaze","difficulty":3},
 {"id":"1sxzr6wwo1u","cat":"tv","text":"In what year did “Eggheads” first air?","answers":["2007","2003","2008","2000"],"correct":1,"source":"tvmaze","difficulty":2},
 {"id":"1rod11ww3ks","cat":"tv","text":"Which channel or service first aired “Dirty Jobs”?","answers":["truTV","Discovery","Investigation Discovery","Oxygen True Crime"],"correct":1,"source":"tvmaze","difficulty":3},
-{"id":"1mo44ov8k34","cat":"tv","text":"Which channel or service first aired “Eggheads”?","answers":["BBC Two","The WB","CTV","BBC One"],"correct":0,"source":"tvmaze","difficulty":3}
+{"id":"1mo44ov8k34","cat":"tv","text":"Which channel or service first aired “Eggheads”?","answers":["BBC Two","The WB","CTV","BBC One"],"correct":0,"source":"tvmaze","difficulty":3},
+{"id":"3q87hs981d","cat":"tv","text":"In which TV series does Rami Malek play Elliot Alderson, a hacker with social anxiety?","answers":["Silicon Valley","Halt and Catch Fire","Black Mirror","Mr. Robot"],"correct":3,"source":"tta","difficulty":2},
+{"id":"1hggb1aas01","cat":"tv","text":"In what year did “Dirty Jobs” first air?","answers":["2003","2005","2009","1998"],"correct":0,"source":"tvmaze","difficulty":2},
+{"id":"botx689ddy","cat":"tv","text":"Which show is this? Television icon Jack Klugman is the crusading and headstrong medical examiner Dr. Quincy, the distinguished role that earned him 4 Emmy nominations.","answers":["Power Rangers","Geordie Shore","Quincy, M.E.","Friday Night Lights"],"correct":2,"source":"tvmaze","difficulty":2},
+{"id":"1pvrz406vfb","cat":"tv","text":"Which show is this? It's up to Eddie and his friends to reform Sibuna in order to stop an ancient curse from being unleashed. But when teachers and even friends are not what they seem, who can be trusted?","answers":["The Inbetweeners","Comedy Bang! Bang!","House of Anubis","Dawson's Creek"],"correct":2,"source":"tvmaze","difficulty":2},
+{"id":"l24z8cg7ds","cat":"tv","text":"In what year did “The Firm” first air?","answers":["2014","2008","2012","2015"],"correct":2,"source":"tvmaze","difficulty":2}
 ]

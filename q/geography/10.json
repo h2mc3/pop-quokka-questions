@@ -193,5 +193,10 @@
 {"id":"rbi38u93x6","cat":"geography","text":"Which of these countries shares a land border with Laos?","answers":["Philippines","Brunei","Thailand","Timor-Leste"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"ljhkhmmhx9","cat":"geography","text":"Which of these countries shares a land border with Chad?","answers":["São Tomé and Príncipe","DR Congo","Nigeria","Republic of the Congo"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"21rj78l3j8t","cat":"geography","text":"Which of these countries shares a land border with Mexico?","answers":["Guatemala","Colombia","Dominican Republic","Bolivia"],"correct":0,"source":"atlas","difficulty":2},
-{"id":"ka01v89495","cat":"geography","text":"Which of these countries shares a land border with Türkiye?","answers":["Bahrain","Georgia","Jordan","Lebanon"],"correct":1,"source":"atlas","difficulty":2}
+{"id":"ka01v89495","cat":"geography","text":"Which of these countries shares a land border with Türkiye?","answers":["Bahrain","Georgia","Jordan","Lebanon"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1dkuezofi44","cat":"geography","text":"Which of these countries shares a land border with Albania?","answers":["Serbia","Romania","Montenegro","Croatia"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"qux9vkheq8","cat":"geography","text":"Which of these countries shares a land border with the Republic of the Congo?","answers":["Equatorial Guinea","South Sudan","São Tomé and Príncipe","Cameroon"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"115hfbbzddh","cat":"geography","text":"Which of these countries shares a land border with Bolivia?","answers":["Ecuador","Paraguay","Suriname","Venezuela"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1yku8av68xf","cat":"geography","text":"Which of these countries shares a land border with India?","answers":["Pakistan","Sri Lanka","Maldives","Afghanistan"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"qtmhlrgcly","cat":"geography","text":"Which of these countries shares a land border with Zambia?","answers":["Ethiopia","Namibia","Uganda","Rwanda"],"correct":1,"source":"atlas","difficulty":2}
 ]

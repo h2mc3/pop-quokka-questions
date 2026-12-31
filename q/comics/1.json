@@ -84,5 +84,9 @@
 {"id":"1tz6laid3bc","cat":"comics","text":"Which actor plays the role of Dr Strange in the Marvel Cinematic Universe?","answers":["J.K. Simmons","Jeff Goldblum","Benedict Cumberbatch","Michael Douglas"],"correct":2,"source":"tta","difficulty":1},
 {"id":"1efkfzyv407","cat":"comics","text":"Which Disney song begins with the lyrics: \"Let's get down to business...\"?","answers":["\"I'll Make a Man Out of You\" - Mulan","\"Hero to Zero\" - Hercules","\"The Circle of Life\" - The Lion King","\"Prince Ali\" - Aladdin"],"correct":0,"source":"tta","difficulty":3},
 {"id":"bz3af7pyl1","cat":"comics","text":"Which magazine has sections titled 'Spy vs. Spy' and 'Steal These Tweets!'?","answers":["National Lampoon","Mad","Cracked","Punch"],"correct":1,"source":"tta","difficulty":3},
-{"id":"1dfrsgykw8t","cat":"comics","text":"Which Batman villain must wear a cryo-suit to survive?","answers":["Clayface","Killer Croc","Mr. Freeze","The Penguin"],"correct":2,"source":"tta","difficulty":2}
+{"id":"1dfrsgykw8t","cat":"comics","text":"Which Batman villain must wear a cryo-suit to survive?","answers":["Clayface","Killer Croc","Mr. Freeze","The Penguin"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1bqofgyyskl","cat":"comics","text":"Which actor has played Jim Morrison, Elvis Presley, and Batman in various films?","answers":["Kevin Spacey","Samuel L. Jackson","Val Kilmer","Tom Cruise"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1iyz3068xpc","cat":"comics","text":"Vin Diesel plays the role of which character in the Marvel Cinematic Universe?","answers":["Ego","Groot","Clint Barton","Drax the Destroyer"],"correct":1,"source":"tta","difficulty":2},
+{"id":"9yp1euuo97","cat":"comics","text":"Which Disney film from 1967 features a tiger trying to eat a man-cub?","answers":["The Lion King","The Jungle Book","Aladdin","Tarzan"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1vrk6d1tfy1","cat":"comics","text":"Which actor plays the role of Ego in the Marvel Cinematic Universe?","answers":["Mickey Rourke","Mark Ruffalo","Kurt Russell","Chiwetel Ejiofor"],"correct":2,"source":"tta","difficulty":2}
 ]
