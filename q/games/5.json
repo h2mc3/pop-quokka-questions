@@ -40,5 +40,11 @@
 {"id":"1ar3v3n814m","cat":"games","text":"In the game \"Fire Emblem: Shadow Dragon\", what is the central protagonist's name?","answers":["Robin","Marth","Roy","Eliwood"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"1iybzpupf0h","cat":"games","text":"On which planet does the game Freedom Planet (2014) take place?","answers":["Freedom","Shang Mu","Avalice","Galaxytrail"],"correct":2,"source":"opentdb","difficulty":2},
 {"id":"zf7ksanonb","cat":"games","text":"Which member of the Velvet Room is not a playable character in Persona 4 Arena Ultimax?","answers":["Theodore","Elizabeth","Marie","Margaret"],"correct":0,"source":"opentdb","difficulty":1},
-{"id":"jdl67rssth","cat":"games","text":"Rincewind from the 1995 Discworld game was voiced by which member of Monty Python?","answers":["Michael Palin","Eric Idle","Terry Gilliam","John Cleese"],"correct":1,"source":"opentdb","difficulty":1}
+{"id":"jdl67rssth","cat":"games","text":"Rincewind from the 1995 Discworld game was voiced by which member of Monty Python?","answers":["Michael Palin","Eric Idle","Terry Gilliam","John Cleese"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"nn0u379czs","cat":"games","text":"Which of these games was developed by Nintendo Entertainment Analysis & Development?","answers":["Super Mario Sunshine","Grand Theft Auto V","FIFA 14","No Man's Sky"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"22885dzlkaf","cat":"games","text":"Which studio developed the video game “Super Smash Bros. Ultimate”?","answers":["Danger Close Games","Treyarch","Sora Ltd.","Warner Bros. Games"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"23yseim7pq8","cat":"games","text":"Which of these games was developed by Square?","answers":["Super Mario Maker","Rise of the Tomb Raider","Batman: Arkham Asylum","Super Mario RPG"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"zvld9phxhu","cat":"games","text":"Which studio developed the video game “The Elder Scrolls: Arena”?","answers":["Quantic Dream","ArenaNet","Bethesda Softworks","Crystal Dynamics"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"2cq3p4ac9gn","cat":"games","text":"Which of these games was developed by Firaxis Games?","answers":["Civilization VI","Dark Souls II","FIFA 17","OGame"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"s2mtyw93g3","cat":"games","text":"Which of these games was developed by Naughty Dog?","answers":["Frogger","Crash Team Racing","Pokémon Legends: Arceus","Silent Hill 4: The Room"],"correct":1,"source":"wikidata","difficulty":2}
 ]

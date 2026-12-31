@@ -47,5 +47,22 @@
 {"id":"fb0hwk66wy","cat":"maths","text":"What comes next? 8, 10, 12, 14, …","answers":["16","14","17","18"],"correct":0,"source":"sums","difficulty":1},
 {"id":"r4sm4b51mk","cat":"maths","text":"What number is CCII in Roman numerals?","answers":["202","246","226","236"],"correct":0,"source":"sums","difficulty":2},
 {"id":"ghql4hd258","cat":"maths","text":"What number is MCDLXV in Roman numerals?","answers":["1455","1483","1465","1442"],"correct":2,"source":"sums","difficulty":2},
-{"id":"2e4he0jrft2","cat":"maths","text":"What is the mathematical term used to describe the shape of a cell in a honeycomb?","answers":["Pentagon","Dodecahedron","Octagon","Hexagon"],"correct":3,"source":"tta","difficulty":2}
+{"id":"2e4he0jrft2","cat":"maths","text":"What is the mathematical term used to describe the shape of a cell in a honeycomb?","answers":["Pentagon","Dodecahedron","Octagon","Hexagon"],"correct":3,"source":"tta","difficulty":2},
+{"id":"18cfokpbd2l","cat":"maths","text":"What is 18 × 8?","answers":["136","154","162","144"],"correct":3,"source":"sums","difficulty":1},
+{"id":"1qxd2jjn9kg","cat":"maths","text":"What number is MDCCXXXVI in Roman numerals?","answers":["1736","1792","1707","1762"],"correct":0,"source":"sums","difficulty":2},
+{"id":"82xy92uhhl","cat":"maths","text":"What number is CDLXXXV in Roman numerals?","answers":["485","530","527","491"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1drwwyein0k","cat":"maths","text":"What is 11 × 12?","answers":["120","132","143","142"],"correct":1,"source":"sums","difficulty":1},
+{"id":"8sa0iohlv","cat":"maths","text":"What number is CXCVII in Roman numerals?","answers":["196","197","256","254"],"correct":1,"source":"sums","difficulty":2},
+{"id":"mc6xe909tr","cat":"maths","text":"What is 7 × 19?","answers":["140","114","143","133"],"correct":3,"source":"sums","difficulty":1},
+{"id":"13cyaxrn14m","cat":"maths","text":"What number is MDCCCLXIV in Roman numerals?","answers":["1886","1899","1864","1885"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1ll54fv5rfn","cat":"maths","text":"What is 11 × 6?","answers":["60","66","76","77"],"correct":1,"source":"sums","difficulty":1},
+{"id":"ir84ikkll6","cat":"maths","text":"What number is DCCC in Roman numerals?","answers":["835","791","800","752"],"correct":2,"source":"sums","difficulty":2},
+{"id":"14nzk62li10","cat":"maths","text":"What number is MCCCLVI in Roman numerals?","answers":["1409","1356","1374","1334"],"correct":1,"source":"sums","difficulty":2},
+{"id":"ilhuorhtyw","cat":"maths","text":"What is 75% of 80?","answers":["57","58","60","54"],"correct":2,"source":"sums","difficulty":1},
+{"id":"9nadn57n2j","cat":"maths","text":"What comes next? 8, 15, 22, 29, …","answers":["33","36","34","45"],"correct":1,"source":"sums","difficulty":1},
+{"id":"rb3lejqc6b","cat":"maths","text":"What number is MDLXXXV in Roman numerals?","answers":["1538","1584","1585","1557"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1s0ayu6m2es","cat":"maths","text":"What number is MCCCLXIV in Roman numerals?","answers":["1364","1380","1366","1327"],"correct":0,"source":"sums","difficulty":2},
+{"id":"st0dipfuk8","cat":"maths","text":"What number is DCXXXIV in Roman numerals?","answers":["634","575","644","639"],"correct":0,"source":"sums","difficulty":2},
+{"id":"698keeftsc","cat":"maths","text":"What number is MCLXVII in Roman numerals?","answers":["1167","1138","1161","1221"],"correct":0,"source":"sums","difficulty":2},
+{"id":"etj7gvomgb","cat":"maths","text":"What number is MCCXII in Roman numerals?","answers":["1178","1187","1186","1212"],"correct":3,"source":"sums","difficulty":2}
 ]

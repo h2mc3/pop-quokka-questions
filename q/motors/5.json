@@ -127,5 +127,8 @@
 {"id":"9b1ahs52lo","cat":"motors","text":"Which company made the BMW Z1?","answers":["Dacia","BMW","smart","Bugatti Automobili"],"correct":1,"source":"wikidata","difficulty":2},
 {"id":"13ffrnn266r","cat":"motors","text":"Which company made the BMW M4?","answers":["Bentley","Lamborghini","Simca","BMW M"],"correct":3,"source":"wikidata","difficulty":2},
 {"id":"twygshsh1y","cat":"motors","text":"Which company made the Simca 1100 Simca 1200?","answers":["Renault","Jaguar Land Rover","Talbot","Stellantis Europe"],"correct":2,"source":"wikidata","difficulty":2},
-{"id":"1mzrpvg19sn","cat":"motors","text":"Which company made the LADA Granta?","answers":["Simca","Zastava Automobiles","GM Korea","AvtoVAZ"],"correct":3,"source":"wikidata","difficulty":2}
+{"id":"1mzrpvg19sn","cat":"motors","text":"Which company made the LADA Granta?","answers":["Simca","Zastava Automobiles","GM Korea","AvtoVAZ"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1xglekz0exm","cat":"motors","text":"Which company made the Lexus IS?","answers":["Lotus Cars","Mercedes-Benz Vans","Ferrari","Toyota"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1cqiz3gov35","cat":"motors","text":"Which company made the Lexus LFA?","answers":["Lancia","Toyota","GM Korea","Gumpert"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1pvqfzmczg0","cat":"motors","text":"Which company made the Hummer H2?","answers":["Stellantis Europe","General Motors","Jeep","Mitsubishi Motors"],"correct":1,"source":"wikidata","difficulty":2}
 ]

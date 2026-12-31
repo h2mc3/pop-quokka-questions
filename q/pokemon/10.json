@@ -9,5 +9,7 @@
 {"id":"pwjtt3zvrk","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Diglett","Kadabra","Gloom","Parasect"],"correct":0,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png","fact":"Diglett is Ground type."},
 {"id":"1f82z686iv3","cat":"pokemon","text":"What type is Diglett?","answers":["Dark","Psychic","Ground","Water"],"correct":2,"source":"pokeapi","difficulty":2},
 {"id":"21ih3q9dcpw","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Unfezant","Drilbur","Roggenrola","Gigalith"],"correct":2,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/524.png","fact":"Roggenrola is Rock type."},
-{"id":"wcp89c9wsr","cat":"pokemon","text":"What type is Roggenrola?","answers":["Normal","Psychic","Rock","Bug"],"correct":2,"source":"pokeapi","difficulty":2}
+{"id":"wcp89c9wsr","cat":"pokemon","text":"What type is Roggenrola?","answers":["Normal","Psychic","Rock","Bug"],"correct":2,"source":"pokeapi","difficulty":2},
+{"id":"2cvc6r913xa","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Charmeleon","Ekans","Sandslash","Beedrill"],"correct":0,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png","fact":"Charmeleon is Fire type."},
+{"id":"19smkllvic2","cat":"pokemon","text":"What type is Charmeleon?","answers":["Electric","Fire","Fighting","Ground"],"correct":1,"source":"pokeapi","difficulty":2}
 ]
