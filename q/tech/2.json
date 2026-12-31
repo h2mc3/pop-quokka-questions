@@ -28,5 +28,11 @@
 {"id":"zebt3rteem","cat":"tech","text":"What does AD stand for in relation to Windows Operating Systems?","answers":["Alternative Drive","Automated Database","Active Department","Active Directory"],"correct":3,"source":"opentdb","difficulty":2},
 {"id":"1967cwcq7tg","cat":"tech","text":"Color model CMYK stands for?","answers":["Cream, Maroon, Yellow, and Black","Cyan, Magenta, Yellow, and Black","Cyan, Magenta, Yellow, and Khaki","Cream, Maroon, Yellow, and Khaki"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"8282y1lyay","cat":"tech","text":"Which Baltic country's developers helped create the video-calling service Skype?","answers":["Finland","Latvia","Estonia","Lithuania"],"correct":2,"source":"tta","difficulty":2},
-{"id":"www5lnmp4c","cat":"tech","text":"In most programming languages, the operator ++ is equivalent to the statement \"+= 1\".","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1}
+{"id":"www5lnmp4c","cat":"tech","text":"In most programming languages, the operator ++ is equivalent to the statement \"+= 1\".","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"wm94t67ium","cat":"tech","text":"America Online (AOL) started out as which of these online service providers?","answers":["CompuServe","GEnie","Prodigy","Quantum Link"],"correct":3,"source":"opentdb","difficulty":3},
+{"id":"14ncjudpwl2","cat":"tech","text":"What is the codename of the eighth generation Intel Core micro-architecture launched in October 2017?","answers":["Skylake","Coffee Lake","Broadwell","Sandy Bridge"],"correct":1,"source":"opentdb","difficulty":3},
+{"id":"6q5x9x5glh","cat":"tech","text":"MacOS is based on Linux.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"j4s4b2tyjp","cat":"tech","text":"What amount of bits commonly equals one byte?","answers":["2","64","1","8"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"4ss5vsi0fz","cat":"tech","text":"What is used by doctors to look inside the body?","answers":["Stethoscope","Oscilloscope","Stroboscope","Endoscope"],"correct":3,"source":"tta","difficulty":2},
+{"id":"u6xnltzqqm","cat":"tech","text":"What is radar primarily used for?","answers":["Detecting objects","Generating electricity","Amplifying sound","Measuring temperature"],"correct":0,"source":"tta","difficulty":1}
 ]

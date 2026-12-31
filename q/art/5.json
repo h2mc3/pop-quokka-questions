@@ -1,0 +1,6 @@
+[
+{"id":"2f4jhwpsb4i","cat":"art","text":"Who painted “Portrait of a Lady”?","answers":["Rogier van der Weyden","Francesco Melzi","Frederic Edwin Church","Jan van Eyck"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"162a75m1ehn","cat":"art","text":"Who painted this?","answers":["Vasily Surikov","Gustave Courbet","Théodore Géricault","Jusepe de Ribera"],"correct":0,"source":"wikidata","difficulty":3,"img":"https://commons.wikimedia.org/wiki/Special:FilePath/Le%20matin%20de%20l%27%20ex%C3%A9cution%20des%20streltsy.jpg?width=640","fact":"This is Morning of the Execution of the Streltsy."},
+{"id":"wdfi2mbr6i","cat":"art","text":"Who painted “The Source”?","answers":["Théodore Géricault","Gerard van Honthorst","Giotto","Gustave Courbet"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"x787btue6z","cat":"art","text":"Who painted “Return of the Prodigal Son”?","answers":["Joaquín Sorolla","Rembrandt","Paul Cézanne","René Magritte"],"correct":1,"source":"wikidata","difficulty":3}
+]

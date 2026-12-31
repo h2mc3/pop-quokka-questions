@@ -37,5 +37,19 @@
 {"id":"1wyvcpa5ln8","cat":"science","text":"What is the Linnean name of the domestic apple tree?","answers":["Malus americana","Malus pumila","Appelus delectica","Pomus domestica"],"correct":1,"source":"opentdb","difficulty":2},
 {"id":"27qepwos4yt","cat":"science","text":"What is the chemical makeup of water?","answers":["H","CO2","C12H6O2","H20"],"correct":3,"source":"opentdb","difficulty":1},
 {"id":"15mtsft5g23","cat":"science","text":"What is the official name of the star located closest to the North Celestial Pole?","answers":["Iota Cephei","Polaris","Gamma Cephei","Eridanus"],"correct":1,"source":"opentdb","difficulty":1},
-{"id":"1isiotvf8kf","cat":"science","text":"What term is best associated with Sigmund Freud?","answers":["Dialectical Behavior Therapy","Theory of Gravity","Psychoanalysis","Cognitive-Behavioral Therapy"],"correct":2,"source":"opentdb","difficulty":2}
+{"id":"1isiotvf8kf","cat":"science","text":"What term is best associated with Sigmund Freud?","answers":["Dialectical Behavior Therapy","Theory of Gravity","Psychoanalysis","Cognitive-Behavioral Therapy"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"on1ura434a","cat":"science","text":"What is the word for a medicine that hastens the emptying of the bowels?","answers":["Analgesic","Anti inflammatory","Antacid","Laxative"],"correct":3,"source":"tta","difficulty":2},
+{"id":"1spfci7b0cx","cat":"science","text":"What is the common name of the chemical compound sodium chloride?","answers":["Sugar","Lemon Juice","Vinegar","Salt"],"correct":3,"source":"tta","difficulty":2},
+{"id":"2dz3ij2mg7j","cat":"science","text":"What is Oneirology the study of?","answers":["drug dosage","the weather","dreams","crop circles"],"correct":2,"source":"tta","difficulty":3},
+{"id":"mmforl5db1","cat":"science","text":"What is the unit of electric resistance?","answers":["Joule","Watt","Volt","Ohm"],"correct":3,"source":"tta","difficulty":3},
+{"id":"b4ic0nki65","cat":"science","text":"What is the common name for the scapula?","answers":["Collar Bone","Kneecap","Ribs","Shoulder blade"],"correct":3,"source":"tta","difficulty":2},
+{"id":"yq84cn87wq","cat":"science","text":"What is the direct cause of Type I Diabetes?","answers":["Not enough insulin","Not enough magnesium","Not enough estrogen","Not enough calcium"],"correct":0,"source":"tta","difficulty":1},
+{"id":"1zdhaoszbxo","cat":"science","text":"What is Radiology the study of?","answers":["Rocks","Radiation, such as X-rays","Radio broadcasting","Rainfall"],"correct":1,"source":"tta","difficulty":2},
+{"id":"20r5dnp62lx","cat":"science","text":"Who devised the periodic table of elements?","answers":["Marie Curie","Dmitri Mendeleev","James Clerk Maxwell","Michael Faraday"],"correct":1,"source":"tta","difficulty":2},
+{"id":"28dcaze5365","cat":"science","text":"Which element makes up about 89% of the mass of a water molecule?","answers":["Hydrogen","Nitrogen","Oxygen","Carbon"],"correct":2,"source":"tta","difficulty":2},
+{"id":"26u6on0p6vo","cat":"science","text":"Which scientist led the Oxford team that turned penicillin into a usable medicine?","answers":["Howard Florey","Alexander Fleming","Louis Pasteur","Robert Koch"],"correct":0,"source":"tta","difficulty":3},
+{"id":"141yxmfqpcw","cat":"science","text":"What type of matter is a positron?","answers":["Dark matter","Matter waves","Antimatter","Fluid matter"],"correct":2,"source":"tta","difficulty":3},
+{"id":"2110r9efgb2","cat":"science","text":"What is the transition from liquid to solid phase?","answers":["Freezing","Melting","Condensation","Boiling"],"correct":0,"source":"tta","difficulty":1},
+{"id":"15zdu5afgpu","cat":"science","text":"Acetylsalicylic acid is more commonly known as what?","answers":["Stomach Bile","Lemon Juice","Wine","Aspirin"],"correct":3,"source":"tta","difficulty":3},
+{"id":"ddzc7qt2jj","cat":"science","text":"On what part of the body is an 'LTK procedure' performed?","answers":["Eyes","Brain","Heart","Lips"],"correct":0,"source":"tta","difficulty":3}
 ]

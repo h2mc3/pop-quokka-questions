@@ -145,5 +145,6 @@
 {"id":"1y61qzjuz0m","cat":"politics","text":"Who became General Secretary of the Soviet Communist Party in March 1985, and would go on to make significant changes to the country?","answers":["Khrushchev","Yeltsin","Gorbachev","Stalin"],"correct":2,"source":"tta","difficulty":3},
 {"id":"1g2lwyqp0hh","cat":"politics","text":"Which US Secretary of State shared the 1973 Nobel Peace Prize?","answers":["Dean Rusk","Madeleine Albright","Cyrus Vance","Henry Kissinger"],"correct":3,"source":"tta","difficulty":2},
 {"id":"95a0h2927j","cat":"politics","text":"Leading to the American War of Independence, what was the incident in which tea was dumped into a harbor?","answers":["Boston Tea Party","New York Tea Rebellion","Virginia Tea Decision","Philadelphia Tea Mutiny"],"correct":0,"source":"tta","difficulty":2},
-{"id":"1savzj7wr21","cat":"politics","text":"Which of these wars was fought to gain independence from Great Britain?","answers":["American Civil War","American Revolutionary War","World War II","World War I"],"correct":1,"source":"tta","difficulty":2}
+{"id":"1savzj7wr21","cat":"politics","text":"Which of these wars was fought to gain independence from Great Britain?","answers":["American Civil War","American Revolutionary War","World War II","World War I"],"correct":1,"source":"tta","difficulty":2},
+{"id":"24gtwfba9hh","cat":"politics","text":"Which author co-wrote 'The Communist Manifesto' with Karl Marx?","answers":["Max Weber","Friedrich Engels","Friedrich Nietzsche","Ferdinand Lassalle"],"correct":1,"source":"tta","difficulty":2}
 ]

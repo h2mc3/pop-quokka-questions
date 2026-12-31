@@ -20,5 +20,22 @@
 {"id":"hpa7uw60ke","cat":"geography","text":"Which of these countries shares a land border with Mauritania?","answers":["Guinea-Bissau","Benin","Senegal","Sierra Leone"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"6xrolq4f1x","cat":"geography","text":"Which of these countries shares a land border with Niger?","answers":["Algeria","Senegal","Togo","Sierra Leone"],"correct":0,"source":"atlas","difficulty":2},
 {"id":"13eaixrjr38","cat":"geography","text":"Which of these countries shares a land border with Egypt?","answers":["Libya","Morocco","Tunisia","Algeria"],"correct":0,"source":"atlas","difficulty":2},
-{"id":"13m42s3iy6h","cat":"geography","text":"Which of these countries is the largest by area?","answers":["United Kingdom","Moldova","Nepal","Netherlands"],"correct":0,"source":"atlas","difficulty":1,"fact":"United Kingdom covers about 242,900 km²."}
+{"id":"13m42s3iy6h","cat":"geography","text":"Which of these countries is the largest by area?","answers":["United Kingdom","Moldova","Nepal","Netherlands"],"correct":0,"source":"atlas","difficulty":1,"fact":"United Kingdom covers about 242,900 km²."},
+{"id":"1hbvsrf6v84","cat":"geography","text":"What is the capital of Costa Rica?","answers":["Tegucigalpa","Managua","San Salvador","San José"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"ha0kxs3llz","cat":"geography","text":"Which of these countries shares a land border with Armenia?","answers":["Oman","Israel","Qatar","Georgia"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"fzyao2ulat","cat":"geography","text":"Vilnius is the capital of which country?","answers":["Iceland","Lithuania","Sweden","Norway"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"24q2u4gnpfy","cat":"geography","text":"Which of these countries shares a land border with Ethiopia?","answers":["Comoros","Mozambique","Kenya","Seychelles"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1ff2bp7o7y","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Lithuania","Eritrea","Latvia","Switzerland"],"correct":1,"source":"atlas","difficulty":1,"fact":"Eritrea covers about 117,600 km²."},
+{"id":"1th6d5s0k19","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Rwanda","Lithuania","Greece","Serbia"],"correct":2,"source":"atlas","difficulty":1,"fact":"Greece covers about 131,990 km²."},
+{"id":"12e8uhb5odv","cat":"geography","text":"What is the capital of Trinidad and Tobago?","answers":["Kingstown","Bridgetown","Roseau","Port of Spain"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"211az63zdsb","cat":"geography","text":"Which of these countries shares a land border with Iran?","answers":["Bangladesh","Nepal","Iraq","Maldives"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"ehromxr7ib","cat":"geography","text":"Which of these countries shares a land border with Malaysia?","answers":["Myanmar","Singapore","Philippines","Thailand"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"4yycmucngh","cat":"geography","text":"Which of these countries shares a land border with Niger?","answers":["Guinea","Sierra Leone","Guinea-Bissau","Benin"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"vfziiit64w","cat":"geography","text":"Which of these countries shares a land border with Rwanda?","answers":["Seychelles","Malawi","Uganda","Eritrea"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1t9c88nh838","cat":"geography","text":"How many countries border Kyrgyzstan?","answers":["3","6","1","4"],"correct":3,"source":"opentdb","difficulty":3},
+{"id":"2cw9hzv1znq","cat":"geography","text":"What is the only nation that borders both Uruguay and Venezuela?","answers":["Mexico","Panama","Chile","Brazil"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"qzujoiaa5b","cat":"geography","text":"California is larger than Japan.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"27zbjpcrpkm","cat":"geography","text":"On which continent does the Andes mountain range lie?","answers":["South America","Asia","Europe","Africa"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"trr9nx4e4b","cat":"geography","text":"The Sonoran Desert is located in eastern Africa.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"1h1b3046cqc","cat":"geography","text":"Vatican City is a country.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1}
 ]

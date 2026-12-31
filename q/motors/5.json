@@ -121,5 +121,11 @@
 {"id":"19i4eisp2nq","cat":"motors","text":"Which company made the Kia Carens?","answers":["Kia","Lamborghini","GM Korea","Volkswagen"],"correct":0,"source":"wikidata","difficulty":2},
 {"id":"1whqsmdlpe4","cat":"motors","text":"Which company made the Daewoo Nexia?","answers":["Mazda","General Motors","GAZ","SEAT"],"correct":1,"source":"wikidata","difficulty":2},
 {"id":"1d1arva52fk","cat":"motors","text":"Which company made the BMW E87?","answers":["Mercedes-Benz Group","McLaren Automotive","BMW","Volkswagen Commercial Vehicles"],"correct":2,"source":"wikidata","difficulty":2},
-{"id":"1mmgd1eno9t","cat":"motors","text":"Which company made the Chevrolet Orlando?","answers":["Groupe PSA","Cadillac","Jeep","GM Korea"],"correct":3,"source":"wikidata","difficulty":2}
+{"id":"1mmgd1eno9t","cat":"motors","text":"Which company made the Chevrolet Orlando?","answers":["Groupe PSA","Cadillac","Jeep","GM Korea"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"m0ch31giy7","cat":"motors","text":"Which company made the SSC Aero?","answers":["Simca","Daihatsu","SSC North America","GAZ"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"13j044m2sdl","cat":"motors","text":"Which company made the BMW E32?","answers":["Zastava Automobiles","BMW","Ford of Europe","Fiat"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"9b1ahs52lo","cat":"motors","text":"Which company made the BMW Z1?","answers":["Dacia","BMW","smart","Bugatti Automobili"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"13ffrnn266r","cat":"motors","text":"Which company made the BMW M4?","answers":["Bentley","Lamborghini","Simca","BMW M"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"twygshsh1y","cat":"motors","text":"Which company made the Simca 1100 Simca 1200?","answers":["Renault","Jaguar Land Rover","Talbot","Stellantis Europe"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1mzrpvg19sn","cat":"motors","text":"Which company made the LADA Granta?","answers":["Simca","Zastava Automobiles","GM Korea","AvtoVAZ"],"correct":3,"source":"wikidata","difficulty":2}
 ]

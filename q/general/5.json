@@ -83,5 +83,8 @@
 {"id":"28gwcz71rzt","cat":"general","text":"Is a dog a mammal?","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"28q5fjahxqj","cat":"general","text":"Which of these banks are NOT authorized to issue currency notes in Hong Kong?","answers":["HSBC","OCBC","Standard Chartered","Bank of China"],"correct":1,"source":"opentdb","difficulty":3},
 {"id":"1vdwu9ku2dn","cat":"general","text":"To which language family does Kazakh belong?","answers":["Uralic","Turkic","Indo-European","Mongolic"],"correct":1,"source":"opentdb","difficulty":3},
-{"id":"j8oilu7tvg","cat":"general","text":"The commercial UK channel ITV stands for \"International Television\".","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2}
+{"id":"j8oilu7tvg","cat":"general","text":"The commercial UK channel ITV stands for \"International Television\".","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"1tlhk219dyy","cat":"general","text":"Who is the founder of \"The Lego Group\"?","answers":["Gerhardt Kirk Christiansen","Kirstine Christiansen","Jens Niels Christiansen","Ole Kirk Christiansen"],"correct":3,"source":"opentdb","difficulty":2},
+{"id":"1d8dn091sja","cat":"general","text":"The sum of all the numbers on a roulette wheel is 666.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"xujg41d3b4","cat":"general","text":"What is the name of the Jewish New Year?","answers":["Rosh Hashanah","Succoss","Elul","New Year"],"correct":0,"source":"opentdb","difficulty":1}
 ]
