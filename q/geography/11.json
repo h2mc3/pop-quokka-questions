@@ -132,5 +132,7 @@
 {"id":"29e6f9pjm8j","cat":"geography","text":"Which one of these archipelagos are NOT a part of the United Kingdom?","answers":["The Channel Islands","Orkney Islands","Isles of Scilly","Shetland Islands"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"1d8u1o6jtu1","cat":"geography","text":"Which of these countries shares a land border with Spain?","answers":["Greece","Malta","Morocco","Italy"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"2f7cqlpaz7u","cat":"geography","text":"Which of these countries shares a land border with Argentina?","answers":["Guyana","Bolivia","Colombia","Suriname"],"correct":1,"source":"atlas","difficulty":2},
-{"id":"y77d27qho2","cat":"geography","text":"Which of these countries shares a land border with Poland?","answers":["Slovenia","Czechia","Hungary","Austria"],"correct":1,"source":"atlas","difficulty":2}
+{"id":"y77d27qho2","cat":"geography","text":"Which of these countries shares a land border with Poland?","answers":["Slovenia","Czechia","Hungary","Austria"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1xgvjvf771k","cat":"geography","text":"Which of these countries shares a land border with Guinea?","answers":["Burkina Faso","Senegal","Gambia","Cape Verde"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"2det4xb8o98","cat":"geography","text":"Which of these countries shares a land border with Kenya?","answers":["Somalia","Burundi","Rwanda","Comoros"],"correct":0,"source":"atlas","difficulty":2}
 ]

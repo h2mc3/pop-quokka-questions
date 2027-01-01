@@ -132,5 +132,6 @@
 {"id":"15b913kbtmj","cat":"games","text":"What is the name of your team in Star Wars: Republic Commando?","answers":["Vader's Fist","Delta Squad","The Commandos","Bravo Six"],"correct":1,"source":"opentdb","difficulty":3},
 {"id":"1aesb2gttr3","cat":"games","text":"Which of these songs does NOT play during the Ruins segments of the 2015 game \"Undertale\"?","answers":["Another Medium","Ruins","Anticipation","Unnecessary Tension"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"21iy5jas8of","cat":"games","text":"What year was Super Mario Bros. released?","answers":["1986","1985","1983","1987"],"correct":1,"source":"opentdb","difficulty":1},
-{"id":"eq9wg7ernk","cat":"games","text":"Which studio developed the video game “Mortal Kombat 11”?","answers":["Konami","NetherRealm Studios","ArenaNet","Bungie"],"correct":1,"source":"wikidata","difficulty":2}
+{"id":"eq9wg7ernk","cat":"games","text":"Which studio developed the video game “Mortal Kombat 11”?","answers":["Konami","NetherRealm Studios","ArenaNet","Bungie"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"c5mik73h1p","cat":"games","text":"Which of these games was developed by Nintendo Entertainment Analysis & Development?","answers":["Kingdom Hearts II","Harry Potter and the Order of the Phoenix","Pokémon Emerald","The Legend of Zelda: A Link to the Past"],"correct":3,"source":"wikidata","difficulty":2}
 ]

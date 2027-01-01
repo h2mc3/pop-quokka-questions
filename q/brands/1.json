@@ -40,5 +40,6 @@
 {"id":"r9m4rxt4q4","cat":"brands","text":"What site sums itself up as \"real people, real reviews\"?","answers":["Yelp.com","Opentable.com","Tripadvisor.com","Angieslist.com"],"correct":0,"source":"tta","difficulty":2},
 {"id":"dhoq74bnt0","cat":"brands","text":"In which country is H&M based?","answers":["Sweden","Germany","Netherlands","Italy"],"correct":0,"source":"wikidata","difficulty":2},
 {"id":"lpfwy9f7ah","cat":"brands","text":"What was the first country to legalize trade unions, in the 19th century?","answers":["The United States","Germany","France","The United Kingdom"],"correct":3,"source":"tta","difficulty":3},
-{"id":"1rgzh67h5ih","cat":"brands","text":"Which British fizzy drink was first sold in 1927 as a recovery aid for people who were ill?","answers":["Lucozade","Tango","Lilt","Irn-Bru"],"correct":0,"source":"tta","difficulty":2}
+{"id":"1rgzh67h5ih","cat":"brands","text":"Which British fizzy drink was first sold in 1927 as a recovery aid for people who were ill?","answers":["Lucozade","Tango","Lilt","Irn-Bru"],"correct":0,"source":"tta","difficulty":2},
+{"id":"22xfiyydx23","cat":"brands","text":"Which Mars-made chocolate bar was named after a favorite horse of the Mars family?","answers":["Snickers","Milky Way","Twix","Bounty"],"correct":0,"source":"tta","difficulty":2}
 ]

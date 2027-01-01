@@ -59,5 +59,7 @@
 {"id":"1760rtj2ta","cat":"words","text":"Which word means this? “Blood colour; red.”","answers":["sanguine","obfuscate","cajole","mellifluous"],"correct":0,"source":"dict","difficulty":2},
 {"id":"1q6uy5sbt6h","cat":"words","text":"Which word means this? “Humorous, amusing or joking.”","answers":["garrulous","bucolic","unctuous","jocular"],"correct":3,"source":"dict","difficulty":2},
 {"id":"16zlq0oklz","cat":"words","text":"Which word means this? “An unbranded range animal.”","answers":["maverick","scrutinize","novice","ubiquitous"],"correct":0,"source":"dict","difficulty":2},
-{"id":"sm99ozmjos","cat":"words","text":"Which word means this? “Something which lasts for a short period of time.”","answers":["ephemeral","lithe","ominous","raconteur"],"correct":0,"source":"dict","difficulty":2}
+{"id":"sm99ozmjos","cat":"words","text":"Which word means this? “Something which lasts for a short period of time.”","answers":["ephemeral","lithe","ominous","raconteur"],"correct":0,"source":"dict","difficulty":2},
+{"id":"1jbur1attkx","cat":"words","text":"Which word means this? “Excessively or tiresomely talkative.”","answers":["petrichor","halcyon","sanguine","garrulous"],"correct":3,"source":"dict","difficulty":2},
+{"id":"21w60q0ler8","cat":"words","text":"Which word means this? “Enthusiastic; high-spirited.”","answers":["lucid","ebullient","quagmire","taciturn"],"correct":1,"source":"dict","difficulty":2}
 ]
