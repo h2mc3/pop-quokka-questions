@@ -95,5 +95,10 @@
 {"id":"13sou24mimw","cat":"geography","text":"Which of these countries shares a land border with Angola?","answers":["Gabon","Central African Republic","Cameroon","DR Congo"],"correct":3,"source":"atlas","difficulty":2},
 {"id":"tpjwlvadpc","cat":"geography","text":"Which of these countries shares a land border with the Republic of the Congo?","answers":["Chad","Central African Republic","Equatorial Guinea","São Tomé and Príncipe"],"correct":1,"source":"atlas","difficulty":2},
 {"id":"1cd0gzditis","cat":"geography","text":"Which of these countries shares a land border with Guinea?","answers":["Mauritania","Liberia","Togo","Nigeria"],"correct":1,"source":"atlas","difficulty":2},
-{"id":"1oq8csnaoyi","cat":"geography","text":"Which of these countries shares a land border with Azerbaijan?","answers":["Iran","Iraq","Saudi Arabia","Israel"],"correct":0,"source":"atlas","difficulty":2}
+{"id":"1oq8csnaoyi","cat":"geography","text":"Which of these countries shares a land border with Azerbaijan?","answers":["Iran","Iraq","Saudi Arabia","Israel"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"np14vvjdu7","cat":"geography","text":"Castries is the capital of which country?","answers":["Dominica","Dominican Republic","Saint Lucia","Trinidad and Tobago"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"2e2ks058nat","cat":"geography","text":"Which of these countries shares a land border with Spain?","answers":["Greece","San Marino","Portugal","Cyprus"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"28l3y03kjfz","cat":"geography","text":"Which of these countries shares a land border with Nicaragua?","answers":["Panama","Guatemala","El Salvador","Costa Rica"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"hnh9d925cz","cat":"geography","text":"Which of these countries shares a land border with Türkiye?","answers":["Lebanon","Kuwait","Bahrain","Armenia"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1ksxb4k1qe0","cat":"geography","text":"What is the administrative centre and largest settlement on the Norwegian archipelago of Svalbard?","answers":["Sveagruva","Ny-Ålesund","Longyearbyen","Barentsburg"],"correct":2,"source":"opentdb","difficulty":3}
 ]

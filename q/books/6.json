@@ -103,5 +103,12 @@
 {"id":"wrmpm1tgw9","cat":"books","text":"Which of these was written by Anonymous (Book of pontiffs)?","answers":["Rigveda","War and Peace","Liber Pontificalis","White Fang"],"correct":2,"source":"wikidata","difficulty":3},
 {"id":"26w05aqnk3n","cat":"books","text":"Which of these was written by Jacopone da Todi?","answers":["The Last Battle","The Final Problem","Stabat Mater","Second Epistle to the Corinthians"],"correct":2,"source":"wikidata","difficulty":3},
 {"id":"6hmsll85t8","cat":"books","text":"Who wrote “Things Fall Apart”?","answers":["Erich Maria Remarque","Ivan Turgenev","Michael Crichton","Chinua Achebe"],"correct":3,"source":"wikidata","difficulty":3},
-{"id":"2f19zzt3dp7","cat":"books","text":"Who wrote “Digital Fortress”?","answers":["Christopher Paolini","Philip K. Dick","Lew Wallace","Dan Brown"],"correct":3,"source":"wikidata","difficulty":3}
+{"id":"2f19zzt3dp7","cat":"books","text":"Who wrote “Digital Fortress”?","answers":["Christopher Paolini","Philip K. Dick","Lew Wallace","Dan Brown"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1ln5ttqa5re","cat":"books","text":"Which of these was written by Edward Gibbon?","answers":["Epistle to the Galatians","Landnámabók","The Final Problem","The History of the Decline and Fall of the Roman Empire"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1fkak44205e","cat":"books","text":"Who wrote “Uncle Tom's Cabin”?","answers":["Harriet Beecher Stowe","Stendhal","Boethius","Herman Melville"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1x9f7gnqdk7","cat":"books","text":"Which of these was written by Victor Hugo?","answers":["Eugene Onegin","Les Misérables","Anna Karenina","Poetic Edda"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"hzwp9ot4mh","cat":"books","text":"Who wrote “Zabur”?","answers":["God in Islam","Mikhail Sholokhov","J. R. R. Tolkien","Orson Scott Card"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"o0lxtsn19z","cat":"books","text":"Which of these was written by Plato?","answers":["Commentarii de Bello Gallico","Aeneid","Allegory of the Cave","Oliver Twist"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1jq8uenmbrp","cat":"books","text":"Which of these was written by J. D. Salinger?","answers":["A Streetcar Named Desire","Charlotte's Web","The Catcher in the Rye","The Stranger"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"5hklvj1ji3","cat":"books","text":"Which of these was written by Stephen King?","answers":["Breakfast at Tiffany's","The Lost Symbol","The Stand","The Diary of a Chambermaid"],"correct":2,"source":"wikidata","difficulty":3}
 ]
