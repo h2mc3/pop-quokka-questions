@@ -59,5 +59,12 @@
 {"id":"n182npux8y","cat":"geography","text":"Which country is home to the Pantanal, the largest tropical wetland area in the world?","answers":["India","Brazil","The USA","The Republic of the Congo"],"correct":1,"source":"tta","difficulty":3},
 {"id":"1qpsrku52nv","cat":"geography","text":"Which of these colors would you find on the flag of Iran?","answers":["Orange","Maroon","Black","Red"],"correct":3,"source":"tta","difficulty":2},
 {"id":"1slfu8ehtbq","cat":"geography","text":"What is the name of the French flag?","answers":["The Union Jack","The Golden Fleece","Tricolor","Red, White, and Blue"],"correct":2,"source":"tta","difficulty":2},
-{"id":"27ef1v3ak1f","cat":"geography","text":"What is the capital city of Czechia?","answers":["Valletta","Manama","Prague","Berlin"],"correct":2,"source":"tta","difficulty":2}
+{"id":"27ef1v3ak1f","cat":"geography","text":"What is the capital city of Czechia?","answers":["Valletta","Manama","Prague","Berlin"],"correct":2,"source":"tta","difficulty":2},
+{"id":"11vcb9f5s7g","cat":"geography","text":"Which of these countries shares a land border with Burundi?","answers":["Zambia","DR Congo","Kenya","Malawi"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"7as9vlr57k","cat":"geography","text":"Which of these countries shares a land border with Saudi Arabia?","answers":["Bahrain","Azerbaijan","Syria","Qatar"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1am86gkrt65","cat":"geography","text":"Which of these countries shares a land border with Finland?","answers":["Lithuania","Iceland","Latvia","Russia"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"66hu39oqnp","cat":"geography","text":"Which of these countries shares a land border with Nepal?","answers":["Bhutan","Iran","China","Maldives"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1t0qicjp4ck","cat":"geography","text":"Which of these countries shares a land border with Sudan?","answers":["Algeria","Tunisia","Morocco","Chad"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"2b9yh7nj9ev","cat":"geography","text":"Which of these countries shares a land border with Bhutan?","answers":["Sri Lanka","Nepal","Iran","India"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1dsm5gmwnib","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Belgium","Bosnia and Herzegovina","Portugal","Equatorial Guinea"],"correct":2,"source":"atlas","difficulty":1,"fact":"Portugal covers about 92,090 km²."}
 ]

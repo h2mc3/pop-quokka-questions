@@ -45,5 +45,14 @@
 {"id":"209xebsd5a2","cat":"maths","text":"What is 19 × 17?","answers":["342","323","306","333"],"correct":1,"source":"sums","difficulty":1},
 {"id":"22x50ruyzsy","cat":"maths","text":"What is 5% of 120?","answers":["6","2","18","7"],"correct":0,"source":"sums","difficulty":1},
 {"id":"7ztn74g0ub","cat":"maths","text":"What number is MXLIX in Roman numerals?","answers":["1012","1047","1057","1049"],"correct":3,"source":"sums","difficulty":2},
-{"id":"vm5u4s5m7t","cat":"maths","text":"What is 10 × 8?","answers":["78","90","72","80"],"correct":3,"source":"sums","difficulty":1}
+{"id":"vm5u4s5m7t","cat":"maths","text":"What is 10 × 8?","answers":["78","90","72","80"],"correct":3,"source":"sums","difficulty":1},
+{"id":"1864ki90ral","cat":"maths","text":"What number is CXLVI in Roman numerals?","answers":["110","163","120","146"],"correct":3,"source":"sums","difficulty":2},
+{"id":"104gvx2u302","cat":"maths","text":"What is 25% of 280?","answers":["80","70","61","75"],"correct":1,"source":"sums","difficulty":1},
+{"id":"z6mcltctce","cat":"maths","text":"What number is MCCXXIV in Roman numerals?","answers":["1275","1276","1241","1224"],"correct":3,"source":"sums","difficulty":2},
+{"id":"102zjwh27q6","cat":"maths","text":"What number is MDCCCXXXVIII in Roman numerals?","answers":["1839","1856","1782","1838"],"correct":3,"source":"sums","difficulty":2},
+{"id":"224m33w3kt7","cat":"maths","text":"What number is MDCCCVII in Roman numerals?","answers":["1829","1788","1807","1776"],"correct":2,"source":"sums","difficulty":2},
+{"id":"15ri66ubl10","cat":"maths","text":"What number is MCDIX in Roman numerals?","answers":["1415","1417","1407","1409"],"correct":3,"source":"sums","difficulty":2},
+{"id":"xy705gpkbu","cat":"maths","text":"What number is MDLXXX in Roman numerals?","answers":["1580","1588","1637","1545"],"correct":0,"source":"sums","difficulty":2},
+{"id":"194us97x6xz","cat":"maths","text":"What is 20% of 40?","answers":["8","15","17","13"],"correct":0,"source":"sums","difficulty":1},
+{"id":"d19ls6cnqk","cat":"maths","text":"What is 18 × 18?","answers":["324","342","306","334"],"correct":0,"source":"sums","difficulty":1}
 ]
