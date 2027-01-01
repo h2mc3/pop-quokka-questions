@@ -90,5 +90,6 @@
 {"id":"9yp1euuo97","cat":"comics","text":"Which Disney film from 1967 features a tiger trying to eat a man-cub?","answers":["The Lion King","The Jungle Book","Aladdin","Tarzan"],"correct":1,"source":"tta","difficulty":2},
 {"id":"1vrk6d1tfy1","cat":"comics","text":"Which actor plays the role of Ego in the Marvel Cinematic Universe?","answers":["Mickey Rourke","Mark Ruffalo","Kurt Russell","Chiwetel Ejiofor"],"correct":2,"source":"tta","difficulty":2},
 {"id":"1oon2yy8dwh","cat":"comics","text":"What is the name of the villain in Beauty and the Beast?","answers":["Maleficent","Gaston","The Evil Queen","Ursula"],"correct":1,"source":"tta","difficulty":2},
-{"id":"1w5mwj97cvc","cat":"comics","text":"Paul Rudd plays the role of which character in the Marvel Cinematic Universe?","answers":["Ant Man","Quentin Beck","The Grandmaster","Karl Mordo"],"correct":0,"source":"tta","difficulty":2}
+{"id":"1w5mwj97cvc","cat":"comics","text":"Paul Rudd plays the role of which character in the Marvel Cinematic Universe?","answers":["Ant Man","Quentin Beck","The Grandmaster","Karl Mordo"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1zie1vkedoe","cat":"comics","text":"Finding Nemo was released in which year?","answers":["2006","1997","2003","2000"],"correct":2,"source":"tta","difficulty":3}
 ]

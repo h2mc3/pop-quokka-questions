@@ -91,5 +91,14 @@
 {"id":"2aowjiaha09","cat":"maths","text":"What number is MXIV in Roman numerals?","answers":["1005","1014","998","956"],"correct":1,"source":"sums","difficulty":2},
 {"id":"bcsf7hicxb","cat":"maths","text":"What number is CLXXXIX in Roman numerals?","answers":["228","142","189","169"],"correct":2,"source":"sums","difficulty":2},
 {"id":"1bigevcvd28","cat":"maths","text":"What is 25% of 40?","answers":["17","10","21","14"],"correct":1,"source":"sums","difficulty":1},
-{"id":"1ulhsau0xhl","cat":"maths","text":"What number is CXCII in Roman numerals?","answers":["192","248","167","205"],"correct":0,"source":"sums","difficulty":2}
+{"id":"1ulhsau0xhl","cat":"maths","text":"What number is CXCII in Roman numerals?","answers":["192","248","167","205"],"correct":0,"source":"sums","difficulty":2},
+{"id":"2csupx9vloh","cat":"maths","text":"What is 13 × 17?","answers":["204","234","231","221"],"correct":3,"source":"sums","difficulty":1},
+{"id":"2flymt5soqt","cat":"maths","text":"What number is MXLVII in Roman numerals?","answers":["1085","1047","1082","1041"],"correct":1,"source":"sums","difficulty":2},
+{"id":"13j9tpftkvs","cat":"maths","text":"What number is MCXCV in Roman numerals?","answers":["1195","1244","1206","1216"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1z3wyaoz4fw","cat":"maths","text":"What number is CMXXXVI in Roman numerals?","answers":["914","950","936","945"],"correct":2,"source":"sums","difficulty":2},
+{"id":"nowxxujd5i","cat":"maths","text":"What number is MDCIX in Roman numerals?","answers":["1617","1609","1565","1625"],"correct":1,"source":"sums","difficulty":2},
+{"id":"1rtr3xqtksj","cat":"maths","text":"What number is MCCLII in Roman numerals?","answers":["1206","1222","1252","1281"],"correct":2,"source":"sums","difficulty":2},
+{"id":"2dcphzoxn9z","cat":"maths","text":"What number is MCLXVI in Roman numerals?","answers":["1142","1116","1185","1166"],"correct":3,"source":"sums","difficulty":2},
+{"id":"2eucea6jz2l","cat":"maths","text":"What is 19 × 18?","answers":["361","352","324","342"],"correct":3,"source":"sums","difficulty":1},
+{"id":"p3p9f717g","cat":"maths","text":"What is 8 × 9?","answers":["72","80","82","63"],"correct":0,"source":"sums","difficulty":1}
 ]

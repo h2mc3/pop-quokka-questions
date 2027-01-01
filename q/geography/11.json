@@ -77,5 +77,12 @@
 {"id":"ca8wbrhmlb","cat":"geography","text":"Which of these countries shares a land border with South Sudan?","answers":["Uganda","Gabon","Republic of the Congo","Chad"],"correct":0,"source":"atlas","difficulty":2},
 {"id":"1896z178pus","cat":"geography","text":"Which of these countries shares a land border with Ivory Coast?","answers":["Burkina Faso","Guinea-Bissau","Nigeria","Benin"],"correct":0,"source":"atlas","difficulty":2},
 {"id":"2e942wxduny","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Albania","Bulgaria","Croatia","United Arab Emirates"],"correct":1,"source":"atlas","difficulty":1,"fact":"Bulgaria covers about 110,879 km²."},
-{"id":"1a4d1lphdrx","cat":"geography","text":"Which of these countries shares a land border with Thailand?","answers":["Myanmar","Brunei","Timor-Leste","Singapore"],"correct":0,"source":"atlas","difficulty":2}
+{"id":"1a4d1lphdrx","cat":"geography","text":"Which of these countries shares a land border with Thailand?","answers":["Myanmar","Brunei","Timor-Leste","Singapore"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"11tjzi5sn4r","cat":"geography","text":"Which of these countries shares a land border with Paraguay?","answers":["Peru","Chile","Bolivia","Uruguay"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1pq4nqz9nb5","cat":"geography","text":"Which of these countries shares a land border with Armenia?","answers":["Kuwait","Iran","Israel","Yemen"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"25lx3xnsi1k","cat":"geography","text":"Which of these countries shares a land border with Eritrea?","answers":["Mozambique","Malawi","Sudan","Zimbabwe"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"pe5eskwfzj","cat":"geography","text":"Which of these countries shares a land border with Montenegro?","answers":["Romania","Bulgaria","Croatia","North Macedonia"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"mnuxz55bsm","cat":"geography","text":"Which of these countries shares a land border with Mauritania?","answers":["Nigeria","Guinea-Bissau","Niger","Mali"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"2awv8yy7rr7","cat":"geography","text":"Which of these countries shares a land border with Latvia?","answers":["Iceland","Ireland","United Kingdom","Estonia"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1zedkte0j71","cat":"geography","text":"Which is the only US state located entirely within the Appalachia region?","answers":["Kentucky","West Virginia","Pennsylvania","Alabama"],"correct":1,"source":"opentdb","difficulty":2}
 ]
