@@ -66,5 +66,14 @@
 {"id":"1ziws1qub18","cat":"science","text":"What is the word for a thread used in surgery to tie a bleeding blood vessel?","answers":["Ligature","Splint","Tourniquet","Cannula"],"correct":0,"source":"tta","difficulty":3},
 {"id":"2c84pjpfo16","cat":"science","text":"Which plant has bright yellow blossoms that turn into round, fluffy seed heads?","answers":["Dandelion","Aster","Lily","Common flax"],"correct":0,"source":"tta","difficulty":2},
 {"id":"jpi6lfp45","cat":"science","text":"What is the chemical sodium chloride often used for?","answers":["It is used in nuclear reactors, as a neutron moderator.","It is used in thermometers, thermostats, barometers","It is used to relieve pain.","It is commonly used as a condiment and food preservative."],"correct":3,"source":"tta","difficulty":2},
-{"id":"o2rl1k50i1","cat":"science","text":"Which element has the symbol Ni?","answers":["Flerovium","Samarium","Lead","Nickel"],"correct":3,"source":"wikidata","difficulty":1}
+{"id":"o2rl1k50i1","cat":"science","text":"Which element has the symbol Ni?","answers":["Flerovium","Samarium","Lead","Nickel"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"1fhjwdgb3g4","cat":"science","text":"In the electomagnetic spectrum, what comes between X-rays and visible light?","answers":["Radio waves","Infrared","Ultraviolet light","Gamma rays"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1wubkabkg42","cat":"science","text":"What is criminology the study of?","answers":["Spiders","Crime","The color red","Human growth"],"correct":1,"source":"tta","difficulty":1},
+{"id":"whj81usqzx","cat":"science","text":"What is molten rock that erupts from a volcano called?","answers":["Pumice","Obsidian","Lava","Ash"],"correct":2,"source":"tta","difficulty":1},
+{"id":"2dy4m2e8sb2","cat":"science","text":"Which 18th-century physicist gave his name to a temperature scale on which water freezes at 32 degrees?","answers":["Daniel Gabriel Fahrenheit","Anders Celsius","Lord Kelvin","William Rankine"],"correct":0,"source":"tta","difficulty":2},
+{"id":"277r1uvshql","cat":"science","text":"What is enigmatology the study of?","answers":["World War II","Disease classification","Puzzles","Life in outer space"],"correct":2,"source":"tta","difficulty":2},
+{"id":"ku0wummsng","cat":"science","text":"What is Organology the study of?","answers":["Embryos","The heart","Stars","Musical instruments"],"correct":3,"source":"tta","difficulty":3},
+{"id":"27xj5vbyd86","cat":"science","text":"Which of these trees is a conifer that bears cones?","answers":["Birch Tree","Maple Tree","Oak Tree","Pine Tree"],"correct":3,"source":"tta","difficulty":2},
+{"id":"s4yhdy4vfy","cat":"science","text":"What chemical has the formula CaCO3?","answers":["Calcium sulphate dihydrate","Iron Oxide","Calcium carbonate","Deuterium Oxide"],"correct":2,"source":"tta","difficulty":3},
+{"id":"mmmjfkrswt","cat":"science","text":"What is the term for rendered fat that is used in making soap or candles?","answers":["Rellow","Millow","Bellow","Tallow"],"correct":3,"source":"tta","difficulty":2}
 ]

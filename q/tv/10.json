@@ -36,5 +36,6 @@
 {"id":"ldbjrprsqv","cat":"tv","text":"The \"Psycho\" series of videos on YouTube was created by which of the following?","answers":["Dan Bell","RiDGiD STUDiOS","VeganGainz","Billy Familia"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"108t7e0wvil","cat":"tv","text":"Which of the following was not an actor/actress on the American television show \"Saturday Night Live\" in Season 42?","answers":["Mikey Day","Tina Fey","Kate McKinnon","Sasheer Zamata"],"correct":1,"source":"opentdb","difficulty":2},
 {"id":"xnj68pwfdd","cat":"tv","text":"Which channel or service first aired “Southern Justice”?","answers":["Syfy","National Geographic","FOX","El Rey Network"],"correct":1,"source":"tvmaze","difficulty":3},
-{"id":"27731551qub","cat":"tv","text":"Which channel or service first aired “Air Warriors”?","answers":["NewsNation","HBO","Paramount+ with Showtime","Smithsonian Channel"],"correct":3,"source":"tvmaze","difficulty":3}
+{"id":"27731551qub","cat":"tv","text":"Which channel or service first aired “Air Warriors”?","answers":["NewsNation","HBO","Paramount+ with Showtime","Smithsonian Channel"],"correct":3,"source":"tvmaze","difficulty":3},
+{"id":"1bz0tov59le","cat":"tv","text":"The White Ranger was the leader of the Power Rangers.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2}
 ]

@@ -94,5 +94,14 @@
 {"id":"1tet18lvmci","cat":"books","text":"Which of these was written by Torquato Tasso?","answers":["Orlando Furioso","Jerusalem Delivered","Landnámabók","Ben-Hur: A Tale of the Christ"],"correct":1,"source":"wikidata","difficulty":3},
 {"id":"263ag14ukdk","cat":"books","text":"Which of these was written by Boethius?","answers":["Catching Fire","The Consolation of Philosophy","Robinson Crusoe","One Day in the Life of Ivan Denisovich"],"correct":1,"source":"wikidata","difficulty":3},
 {"id":"1o00mrsclal","cat":"books","text":"Which of these was written by Isaac Asimov?","answers":["The House of the Dead","The Boy Who Cried Wolf","Golden Legend","I, Robot"],"correct":3,"source":"wikidata","difficulty":3},
-{"id":"29706meme87","cat":"books","text":"Who wrote “Mrs Dalloway”?","answers":["Virginia Woolf","Günter Grass","Leo Tolstoy","Ivo Andrić"],"correct":0,"source":"wikidata","difficulty":3}
+{"id":"29706meme87","cat":"books","text":"Who wrote “Mrs Dalloway”?","answers":["Virginia Woolf","Günter Grass","Leo Tolstoy","Ivo Andrić"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"8amktvmzb8","cat":"books","text":"Which of these was written by Friedrich Nietzsche?","answers":["To the Lighthouse","Rigveda","The Adventures of Pinocchio","Gay Science"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1aggzpqrvq6","cat":"books","text":"Who wrote “The Rime of the Ancient Mariner”?","answers":["Mario Puzo","Nathaniel Hawthorne","Samuel Taylor Coleridge","Kurt Vonnegut"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"20uxwycqz1o","cat":"books","text":"Who wrote “Emile, or On Education”?","answers":["James Fenimore Cooper","Wu Cheng'en","Yann Martel","Jean-Jacques Rousseau"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1ekop0tz0gn","cat":"books","text":"Who wrote “To the Lighthouse”?","answers":["Miguel de Cervantes","Niccolò Machiavelli","Apollonius of Rhodes","Virginia Woolf"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"49axamii7z","cat":"books","text":"Who wrote “Jabberwocky”?","answers":["Miguel de Cervantes","Stieg Larsson","Jack London","Lewis Carroll"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"wrmpm1tgw9","cat":"books","text":"Which of these was written by Anonymous (Book of pontiffs)?","answers":["Rigveda","War and Peace","Liber Pontificalis","White Fang"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"26w05aqnk3n","cat":"books","text":"Which of these was written by Jacopone da Todi?","answers":["The Last Battle","The Final Problem","Stabat Mater","Second Epistle to the Corinthians"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"6hmsll85t8","cat":"books","text":"Who wrote “Things Fall Apart”?","answers":["Erich Maria Remarque","Ivan Turgenev","Michael Crichton","Chinua Achebe"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"2f19zzt3dp7","cat":"books","text":"Who wrote “Digital Fortress”?","answers":["Christopher Paolini","Philip K. Dick","Lew Wallace","Dan Brown"],"correct":3,"source":"wikidata","difficulty":3}
 ]

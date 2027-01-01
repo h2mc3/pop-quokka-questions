@@ -43,5 +43,6 @@
 {"id":"sh63ywuu1f","cat":"space","text":"Which is the densest planet in the Solar System?","answers":["Earth","Neptune","Saturn","Jupiter"],"correct":0,"source":"tta","difficulty":2},
 {"id":"1jwebul4tet","cat":"space","text":"What does the acronym NASA stand for?","answers":["National Aeronautics and Space Administration","National Aerospace and Space Association","National Aerospace and Shuttle Administration","National Astronaut and Shuttle Association"],"correct":0,"source":"tta","difficulty":3},
 {"id":"lvden7zoke","cat":"space","text":"What is Earth's primary source of energy?","answers":["Moon","Sun","Venus","Alpha Centauri"],"correct":1,"source":"tta","difficulty":1},
-{"id":"2epa5r42yl2","cat":"space","text":"As what is Polaris also known?","answers":["Orion's Belt","The North Star","The Sun","Alpha Centauri"],"correct":1,"source":"tta","difficulty":2}
+{"id":"2epa5r42yl2","cat":"space","text":"As what is Polaris also known?","answers":["Orion's Belt","The North Star","The Sun","Alpha Centauri"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1qn0tm87kca","cat":"space","text":"What is a celestial body with a nucleus and tail that orbits the Sun called?","answers":["Satellite","Meteor","Comet","Moon"],"correct":2,"source":"tta","difficulty":2}
 ]
