@@ -139,5 +139,6 @@
 {"id":"1ruijx2oq7q","cat":"geography","text":"Which of these countries shares a land border with Georgia?","answers":["United Arab Emirates","Azerbaijan","Syria","Saudi Arabia"],"correct":1,"source":"atlas","difficulty":2},
 {"id":"2dkwl56w9si","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Armenia","Latvia","Belgium","Equatorial Guinea"],"correct":1,"source":"atlas","difficulty":1,"fact":"Latvia covers about 64,559 km²."},
 {"id":"1so5d6kyp6o","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Equatorial Guinea","Kyrgyzstan","Israel","Moldova"],"correct":1,"source":"atlas","difficulty":1,"fact":"Kyrgyzstan covers about 199,951 km²."},
-{"id":"2a7kawu698r","cat":"geography","text":"Which of these countries shares a land border with Ivory Coast?","answers":["Niger","Mali","Senegal","Nigeria"],"correct":1,"source":"atlas","difficulty":2}
+{"id":"2a7kawu698r","cat":"geography","text":"Which of these countries shares a land border with Ivory Coast?","answers":["Niger","Mali","Senegal","Nigeria"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"w1amxfo3it","cat":"geography","text":"Which of these countries shares a land border with the Republic of the Congo?","answers":["DR Congo","Chad","South Sudan","São Tomé and Príncipe"],"correct":0,"source":"atlas","difficulty":2}
 ]
