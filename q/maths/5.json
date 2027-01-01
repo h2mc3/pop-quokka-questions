@@ -52,5 +52,12 @@
 {"id":"lphzjju4ck","cat":"maths","text":"What number is MDCCCLXXVIII in Roman numerals?","answers":["1932","1878","1857","1910"],"correct":1,"source":"sums","difficulty":2},
 {"id":"9vax3z35zo","cat":"maths","text":"What number is MXCII in Roman numerals?","answers":["1053","1071","1103","1092"],"correct":3,"source":"sums","difficulty":2},
 {"id":"kec25ispra","cat":"maths","text":"What number is MDCXXV in Roman numerals?","answers":["1631","1588","1580","1625"],"correct":3,"source":"sums","difficulty":2},
-{"id":"1zdyho6pfxn","cat":"maths","text":"What number is MCMXXXIII in Roman numerals?","answers":["1988","1933","1876","1883"],"correct":1,"source":"sums","difficulty":2}
+{"id":"1zdyho6pfxn","cat":"maths","text":"What number is MCMXXXIII in Roman numerals?","answers":["1988","1933","1876","1883"],"correct":1,"source":"sums","difficulty":2},
+{"id":"ziwzkmcyu6","cat":"maths","text":"What number is MXCVIII in Roman numerals?","answers":["1085","1101","1098","1090"],"correct":2,"source":"sums","difficulty":2},
+{"id":"11lib8h06ys","cat":"maths","text":"What number is MDCCLXXX in Roman numerals?","answers":["1780","1810","1803","1797"],"correct":0,"source":"sums","difficulty":2},
+{"id":"lx86jos45c","cat":"maths","text":"What number is CMLXXIII in Roman numerals?","answers":["928","943","1025","973"],"correct":3,"source":"sums","difficulty":2},
+{"id":"3m5cgsbd47","cat":"maths","text":"What number is MDCCCXVII in Roman numerals?","answers":["1820","1817","1789","1805"],"correct":1,"source":"sums","difficulty":2},
+{"id":"cftbccgldx","cat":"maths","text":"What number is DXCVII in Roman numerals?","answers":["589","597","595","560"],"correct":1,"source":"sums","difficulty":2},
+{"id":"1b8b14sgm57","cat":"maths","text":"What number is DLII in Roman numerals?","answers":["549","496","552","578"],"correct":2,"source":"sums","difficulty":2},
+{"id":"3sw3gefbs7","cat":"maths","text":"What number is MLXIV in Roman numerals?","answers":["1068","1015","1064","1112"],"correct":2,"source":"sums","difficulty":2}
 ]
