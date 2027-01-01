@@ -84,5 +84,10 @@
 {"id":"pe5eskwfzj","cat":"geography","text":"Which of these countries shares a land border with Montenegro?","answers":["Romania","Bulgaria","Croatia","North Macedonia"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"mnuxz55bsm","cat":"geography","text":"Which of these countries shares a land border with Mauritania?","answers":["Nigeria","Guinea-Bissau","Niger","Mali"],"correct":3,"source":"atlas","difficulty":2},
 {"id":"2awv8yy7rr7","cat":"geography","text":"Which of these countries shares a land border with Latvia?","answers":["Iceland","Ireland","United Kingdom","Estonia"],"correct":3,"source":"atlas","difficulty":2},
-{"id":"1zedkte0j71","cat":"geography","text":"Which is the only US state located entirely within the Appalachia region?","answers":["Kentucky","West Virginia","Pennsylvania","Alabama"],"correct":1,"source":"opentdb","difficulty":2}
+{"id":"1zedkte0j71","cat":"geography","text":"Which is the only US state located entirely within the Appalachia region?","answers":["Kentucky","West Virginia","Pennsylvania","Alabama"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"2950y78iukk","cat":"geography","text":"Which of these countries shares a land border with Greece?","answers":["San Marino","Vatican City","Spain","North Macedonia"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"1r26dprjpmp","cat":"geography","text":"Which of these countries shares a land border with Cambodia?","answers":["Brunei","Myanmar","Laos","Singapore"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"12c0xp6uue1","cat":"geography","text":"Which of these countries shares a land border with Azerbaijan?","answers":["Armenia","Israel","United Arab Emirates","Bahrain"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"2etiqeczwtu","cat":"geography","text":"Which of these countries shares a land border with North Macedonia?","answers":["Montenegro","Greece","Romania","Bosnia and Herzegovina"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"12snrad06nb","cat":"geography","text":"Which of these countries shares a land border with Djibouti?","answers":["Eritrea","Rwanda","Malawi","Mauritius"],"correct":0,"source":"atlas","difficulty":2}
 ]

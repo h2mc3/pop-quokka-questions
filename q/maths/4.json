@@ -100,5 +100,14 @@
 {"id":"1rtr3xqtksj","cat":"maths","text":"What number is MCCLII in Roman numerals?","answers":["1206","1222","1252","1281"],"correct":2,"source":"sums","difficulty":2},
 {"id":"2dcphzoxn9z","cat":"maths","text":"What number is MCLXVI in Roman numerals?","answers":["1142","1116","1185","1166"],"correct":3,"source":"sums","difficulty":2},
 {"id":"2eucea6jz2l","cat":"maths","text":"What is 19 × 18?","answers":["361","352","324","342"],"correct":3,"source":"sums","difficulty":1},
-{"id":"p3p9f717g","cat":"maths","text":"What is 8 × 9?","answers":["72","80","82","63"],"correct":0,"source":"sums","difficulty":1}
+{"id":"p3p9f717g","cat":"maths","text":"What is 8 × 9?","answers":["72","80","82","63"],"correct":0,"source":"sums","difficulty":1},
+{"id":"18ve0fgcs27","cat":"maths","text":"What number is LXXIV in Roman numerals?","answers":["74","84","114","101"],"correct":0,"source":"sums","difficulty":2},
+{"id":"7pmtlf1cp5","cat":"maths","text":"What is 12 × 15?","answers":["190","192","180","165"],"correct":2,"source":"sums","difficulty":1},
+{"id":"19oclgy6ztd","cat":"maths","text":"What number is CLXXVIII in Roman numerals?","answers":["233","232","178","150"],"correct":2,"source":"sums","difficulty":2},
+{"id":"183m29oc9o1","cat":"maths","text":"What number is MDXXIX in Roman numerals?","answers":["1519","1544","1529","1477"],"correct":2,"source":"sums","difficulty":2},
+{"id":"wdwol9wb2m","cat":"maths","text":"What number is DCXCII in Roman numerals?","answers":["692","661","667","747"],"correct":0,"source":"sums","difficulty":2},
+{"id":"7fc4m4iu6z","cat":"maths","text":"What number is MDCCIV in Roman numerals?","answers":["1644","1704","1712","1737"],"correct":1,"source":"sums","difficulty":2},
+{"id":"13csy57ekyz","cat":"maths","text":"What number is MCMXCII in Roman numerals?","answers":["1992","1975","1995","2041"],"correct":0,"source":"sums","difficulty":2},
+{"id":"10i4eqoj6iw","cat":"maths","text":"What comes next? 6, 10, 14, 18, …","answers":["14","22","26","13"],"correct":1,"source":"sums","difficulty":1},
+{"id":"zie4g7pw5d","cat":"maths","text":"What number is DLXVI in Roman numerals?","answers":["513","539","526","566"],"correct":3,"source":"sums","difficulty":2}
 ]

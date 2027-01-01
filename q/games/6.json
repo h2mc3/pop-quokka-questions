@@ -84,5 +84,9 @@
 {"id":"2ganv6o7yxs","cat":"games","text":"In the Half-Life 2 universe, how long did it take for the Combine to take complete control of the earth?","answers":["1 week","24 hours","3 months","7 hours"],"correct":3,"source":"opentdb","difficulty":2},
 {"id":"1rla5a85mqo","cat":"games","text":"Which Dota 1 hero changed gender when ported to Dota 2?","answers":["Keeper of the Light","Templar Assassin","Legion Commander","Axe"],"correct":2,"source":"opentdb","difficulty":2},
 {"id":"1p5asuigbf","cat":"games","text":"Rollercoaster Tycoon 1 and 2 were developed by Chris Sawyer.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":1},
-{"id":"2gd5yv7x832","cat":"games","text":"Which of these is NOT the name of a team leader in Pokémon GO?","answers":["Blanche","Spark","Leif","Candela"],"correct":2,"source":"opentdb","difficulty":2}
+{"id":"2gd5yv7x832","cat":"games","text":"Which of these is NOT the name of a team leader in Pokémon GO?","answers":["Blanche","Spark","Leif","Candela"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"17gn3rzw2px","cat":"games","text":"Which of these games was developed by Sora Ltd.?","answers":["Super Smash Bros. Ultimate","Dragon Age: Inquisition","Postal 2","Civilization"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1ckmsalyld","cat":"games","text":"Which of these games was developed by Feral Interactive?","answers":["Resident Evil 3: Nemesis","Super Mario World 2: Yoshi's Island","Hitman: Blood Money","Contra"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1v41j0tp35p","cat":"games","text":"Which of these games was developed by EA Vancouver?","answers":["FIFA 13","Need for Speed: Most Wanted","Super Mario Bros. 2","Mario Kart 8"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"98mr33f1cg","cat":"games","text":"Which studio developed the video game “FIFA 09”?","answers":["Nintendo","Bungie","EA Vancouver","Wargaming"],"correct":2,"source":"wikidata","difficulty":2}
 ]

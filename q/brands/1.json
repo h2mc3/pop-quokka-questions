@@ -38,5 +38,6 @@
 {"id":"6kt42igkha","cat":"brands","text":"Vegemite, a trademarked vegetable extract used as a food spread, is from which country?","answers":["Australia","Canada","New Zealand","Ireland"],"correct":0,"source":"tta","difficulty":2},
 {"id":"1sklack83ty","cat":"brands","text":"Which chocolate maker was founded in Birmingham, England, by a Quaker in 1824?","answers":["Cadbury","Fry's","Rowntree's","Terry's"],"correct":0,"source":"tta","difficulty":2},
 {"id":"r9m4rxt4q4","cat":"brands","text":"What site sums itself up as \"real people, real reviews\"?","answers":["Yelp.com","Opentable.com","Tripadvisor.com","Angieslist.com"],"correct":0,"source":"tta","difficulty":2},
-{"id":"dhoq74bnt0","cat":"brands","text":"In which country is H&M based?","answers":["Sweden","Germany","Netherlands","Italy"],"correct":0,"source":"wikidata","difficulty":2}
+{"id":"dhoq74bnt0","cat":"brands","text":"In which country is H&M based?","answers":["Sweden","Germany","Netherlands","Italy"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"lpfwy9f7ah","cat":"brands","text":"What was the first country to legalize trade unions, in the 19th century?","answers":["The United States","Germany","France","The United Kingdom"],"correct":3,"source":"tta","difficulty":3}
 ]

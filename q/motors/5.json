@@ -165,5 +165,6 @@
 {"id":"1jz57uf0k87","cat":"motors","text":"Who won the 2026 Qatar Grand Prix in Formula 1?","answers":["Lewis Hamilton","Charles Leclerc","Max Verstappen","Andrea Kimi Antonelli"],"correct":3,"source":"f1","difficulty":3,"fact":"They were driving for Mercedes."},
 {"id":"5rvoyeobeg","cat":"motors","text":"Who won the 2026 Abu Dhabi Grand Prix in Formula 1?","answers":["Max Verstappen","George Russell","Andrea Kimi Antonelli","Charles Leclerc"],"correct":0,"source":"f1","difficulty":3,"fact":"They were driving for Red Bull."},
 {"id":"10woit4tsxz","cat":"motors","text":"Which company made the Buick Regal?","answers":["Lotus Cars","Daihatsu","General Motors","Lamborghini"],"correct":2,"source":"wikidata","difficulty":2},
-{"id":"14m9vmn96os","cat":"motors","text":"Which company made the Daewoo Tacuma?","answers":["SEAT","McLaren Automotive","General Motors","Renault"],"correct":2,"source":"wikidata","difficulty":2}
+{"id":"14m9vmn96os","cat":"motors","text":"Which company made the Daewoo Tacuma?","answers":["SEAT","McLaren Automotive","General Motors","Renault"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"4dkoyhkg5e","cat":"motors","text":"Which company made the Chevrolet Bel Air?","answers":["Honda","Jaguar Cars","General Motors","Kia"],"correct":2,"source":"wikidata","difficulty":2}
 ]
