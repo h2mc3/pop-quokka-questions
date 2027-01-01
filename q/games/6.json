@@ -35,5 +35,10 @@
 {"id":"1t8v69t92t4","cat":"games","text":"Which studio developed the video game “Silent Hill 3”?","answers":["Intelligent Systems","Konami","Harmonix Music Systems","JoWooD Entertainment"],"correct":1,"source":"wikidata","difficulty":2},
 {"id":"jmv44qsuv3","cat":"games","text":"Which of these games was developed by Square?","answers":["Sonic the Hedgehog 2","S.T.A.L.K.E.R.: Clear Sky","Star Wars: Knights of the Old Republic","Final Fantasy VI"],"correct":3,"source":"wikidata","difficulty":2},
 {"id":"26uam3e82ty","cat":"games","text":"Which of these games was developed by Blizzard Entertainment?","answers":["Warcraft III: Reign of Chaos","Super Mario Bros. 3","Street Fighter II","Final Fantasy VII"],"correct":0,"source":"wikidata","difficulty":2},
-{"id":"13h44doodi1","cat":"games","text":"Which studio developed the video game “Battlefield 1”?","answers":["Travian Games","DICE","Hello Games","Playdead"],"correct":1,"source":"wikidata","difficulty":2}
+{"id":"13h44doodi1","cat":"games","text":"Which studio developed the video game “Battlefield 1”?","answers":["Travian Games","DICE","Hello Games","Playdead"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"548qmpdbz3","cat":"games","text":"Which of these games was developed by Bioware?","answers":["Travian","Portal","Baldur's Gate II: Shadows of Amn","God of War: Ghost of Sparta"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"21ryshxjjne","cat":"games","text":"Which of these games was developed by Bioware?","answers":["OGame","Neverwinter Nights","Half-Life: Opposing Force","Silent Hill 4: The Room"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1mhudd03cke","cat":"games","text":"Which of these games was developed by Valve Corporation?","answers":["Hearthstone","Guitar Hero","Portal","Super Mario Odyssey"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"21vivgtaq10","cat":"games","text":"Which of these games was developed by Square?","answers":["Half-Life: Alyx","Final Fantasy V","Mario Kart Wii","Mass Effect 3"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"2d0rojpuajb","cat":"games","text":"Which studio developed the video game “Phoenix Wright: Ace Attorney”?","answers":["Ion Storm","Travian Games","Capcom","Linden Lab"],"correct":2,"source":"wikidata","difficulty":2}
 ]

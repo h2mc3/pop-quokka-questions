@@ -95,5 +95,8 @@
 {"id":"nxdqq8osnd","cat":"film","text":"Which actress played the role of Dorothy Gale in The Wizard of Oz?","answers":["Anne Bancroft","Vivien Leigh","Judy Garland","Olivia Newton-John"],"correct":2,"source":"tta","difficulty":2},
 {"id":"b9qo0mm35r","cat":"film","text":"Where did Jodie Foster keep her Oscars that started to corrode?","answers":["The kitchen","The closet","The bathroom","The living room"],"correct":2,"source":"tta","difficulty":2},
 {"id":"nfx7lk0k1k","cat":"film","text":"Which film contains the character 'Annie Wilkes'?","answers":["Alien","Misery","Network","Wall Street"],"correct":1,"source":"tta","difficulty":3},
-{"id":"2gdduj6t9hu","cat":"film","text":"What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?","answers":["Wilson","Friday","Billy","Jones"],"correct":0,"source":"opentdb","difficulty":1}
+{"id":"2gdduj6t9hu","cat":"film","text":"What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?","answers":["Wilson","Friday","Billy","Jones"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"1m342xz3msc","cat":"film","text":"Which actor has featured in films including Iron Man 3 and Schindler's List?","answers":["Kiefer Sutherland","Josh Brolin","Michael Douglas","Ben Kingsley"],"correct":3,"source":"tta","difficulty":3},
+{"id":"1g5705f8q5k","cat":"film","text":"What is the name of the older brother of Charlie Sheen who made his feature film debut in \"Tex\" at the age of 20?","answers":["Emilio Estevez","Joe Estevez","Christian Slater","Martin Sheen"],"correct":0,"source":"tta","difficulty":3},
+{"id":"1doudsc6txv","cat":"film","text":"Who won the Academy Award for Best Actor for playing Arthur Fleck in Joker?","answers":["Leonardo DiCaprio","Joaquin Phoenix","Adam Driver","Antonio Banderas"],"correct":1,"source":"tta","difficulty":2}
 ]
