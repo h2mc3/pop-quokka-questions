@@ -66,5 +66,14 @@
 {"id":"66hu39oqnp","cat":"geography","text":"Which of these countries shares a land border with Nepal?","answers":["Bhutan","Iran","China","Maldives"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"1t0qicjp4ck","cat":"geography","text":"Which of these countries shares a land border with Sudan?","answers":["Algeria","Tunisia","Morocco","Chad"],"correct":3,"source":"atlas","difficulty":2},
 {"id":"2b9yh7nj9ev","cat":"geography","text":"Which of these countries shares a land border with Bhutan?","answers":["Sri Lanka","Nepal","Iran","India"],"correct":3,"source":"atlas","difficulty":2},
-{"id":"1dsm5gmwnib","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Belgium","Bosnia and Herzegovina","Portugal","Equatorial Guinea"],"correct":2,"source":"atlas","difficulty":1,"fact":"Portugal covers about 92,090 km²."}
+{"id":"1dsm5gmwnib","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Belgium","Bosnia and Herzegovina","Portugal","Equatorial Guinea"],"correct":2,"source":"atlas","difficulty":1,"fact":"Portugal covers about 92,090 km²."},
+{"id":"1tmoqr5zo5r","cat":"geography","text":"Which of these countries shares a land border with Burkina Faso?","answers":["Gambia","Nigeria","Niger","Guinea-Bissau"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"29bltx9gvkc","cat":"geography","text":"Which of these countries shares a land border with Mali?","answers":["Togo","Ivory Coast","Cape Verde","Liberia"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1gcipdb18qt","cat":"geography","text":"What is the capital of Tanzania?","answers":["Harare","Port Louis","Dodoma","Addis Ababa"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"qlw64td0ou","cat":"geography","text":"St. George's is the capital of which country?","answers":["Dominica","Jamaica","Grenada","Saint Lucia"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1hasta8e2vq","cat":"geography","text":"Which of these countries shares a land border with Norway?","answers":["Lithuania","Russia","Ireland","Estonia"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1l7gdahrib9","cat":"geography","text":"Which of these countries shares a land border with Lithuania?","answers":["Iceland","Denmark","Belarus","Finland"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"mo0k37lofy","cat":"geography","text":"Which of these countries shares a land border with Panama?","answers":["Guatemala","Belize","Costa Rica","Honduras"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"ca8wbrhmlb","cat":"geography","text":"Which of these countries shares a land border with South Sudan?","answers":["Uganda","Gabon","Republic of the Congo","Chad"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1896z178pus","cat":"geography","text":"Which of these countries shares a land border with Ivory Coast?","answers":["Burkina Faso","Guinea-Bissau","Nigeria","Benin"],"correct":0,"source":"atlas","difficulty":2}
 ]

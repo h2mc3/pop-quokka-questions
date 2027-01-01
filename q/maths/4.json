@@ -54,5 +54,13 @@
 {"id":"15ri66ubl10","cat":"maths","text":"What number is MCDIX in Roman numerals?","answers":["1415","1417","1407","1409"],"correct":3,"source":"sums","difficulty":2},
 {"id":"xy705gpkbu","cat":"maths","text":"What number is MDLXXX in Roman numerals?","answers":["1580","1588","1637","1545"],"correct":0,"source":"sums","difficulty":2},
 {"id":"194us97x6xz","cat":"maths","text":"What is 20% of 40?","answers":["8","15","17","13"],"correct":0,"source":"sums","difficulty":1},
-{"id":"d19ls6cnqk","cat":"maths","text":"What is 18 × 18?","answers":["324","342","306","334"],"correct":0,"source":"sums","difficulty":1}
+{"id":"d19ls6cnqk","cat":"maths","text":"What is 18 × 18?","answers":["324","342","306","334"],"correct":0,"source":"sums","difficulty":1},
+{"id":"182h9e33ykd","cat":"maths","text":"What number is MCMXIX in Roman numerals?","answers":["1906","1920","1919","1895"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1viqcr9qkfr","cat":"maths","text":"What number is MCCCVI in Roman numerals?","answers":["1326","1305","1306","1329"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1aqret0o4xw","cat":"maths","text":"What number is DCCCXLVIII in Roman numerals?","answers":["797","899","848","902"],"correct":2,"source":"sums","difficulty":2},
+{"id":"3c6hmekp4p","cat":"maths","text":"What is 40% of 300?","answers":["131","133","120","106"],"correct":2,"source":"sums","difficulty":1},
+{"id":"1ko573tprgt","cat":"maths","text":"What number is DCCLXIV in Roman numerals?","answers":["803","782","764","762"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1yj1ayr5kmu","cat":"maths","text":"What number is MDCCXVII in Roman numerals?","answers":["1717","1663","1741","1668"],"correct":0,"source":"sums","difficulty":2},
+{"id":"am9o9rifpr","cat":"maths","text":"What is 18 × 14?","answers":["238","262","270","252"],"correct":3,"source":"sums","difficulty":1},
+{"id":"2c5rzmx6ijq","cat":"maths","text":"What number is LXXXVI in Roman numerals?","answers":["57","54","86","92"],"correct":2,"source":"sums","difficulty":2}
 ]

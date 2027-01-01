@@ -106,5 +106,6 @@
 {"id":"sy94rijvm3","cat":"general","text":"What is the name of the extra pedal on a manual or standard transmission car?","answers":["Clutch","Parking Brake","Booster","Shifter"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"12md0eh1qiu","cat":"general","text":"Which product did Nokia, the telecommunications company, originally sell?","answers":["Processors","Paper","Phones","Computers"],"correct":1,"source":"opentdb","difficulty":3},
 {"id":"q0nb8af0q5","cat":"general","text":"What is the defining characteristic of someone who is described as hirsute?","answers":["Hairy","Rude","Funny","Tall"],"correct":0,"source":"opentdb","difficulty":2},
-{"id":"37aejvzsua","cat":"general","text":"Computer manufacturer Compaq was acquired for $25 billion dollars in 2002 by which company?","answers":["Hewlett-Packard","Dell","Toshiba","Asus"],"correct":0,"source":"opentdb","difficulty":2}
+{"id":"37aejvzsua","cat":"general","text":"Computer manufacturer Compaq was acquired for $25 billion dollars in 2002 by which company?","answers":["Hewlett-Packard","Dell","Toshiba","Asus"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"1ltur7556xk","cat":"general","text":"Which of these holidays is NOT usually celebrated in the month of December?","answers":["Thanksgiving","Christmas","Hanukkah","Kwanzaa"],"correct":0,"source":"opentdb","difficulty":1}
 ]

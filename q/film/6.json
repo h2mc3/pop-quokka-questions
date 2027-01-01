@@ -94,5 +94,6 @@
 {"id":"7jx2w6toca","cat":"film","text":"Which actor has featured in both The Big Lebowski and Transformers?","answers":["John Turturro","Russell Crowe","Jean-Claude Van Damme","Pierce Brosnan"],"correct":0,"source":"tta","difficulty":3},
 {"id":"nxdqq8osnd","cat":"film","text":"Which actress played the role of Dorothy Gale in The Wizard of Oz?","answers":["Anne Bancroft","Vivien Leigh","Judy Garland","Olivia Newton-John"],"correct":2,"source":"tta","difficulty":2},
 {"id":"b9qo0mm35r","cat":"film","text":"Where did Jodie Foster keep her Oscars that started to corrode?","answers":["The kitchen","The closet","The bathroom","The living room"],"correct":2,"source":"tta","difficulty":2},
-{"id":"nfx7lk0k1k","cat":"film","text":"Which film contains the character 'Annie Wilkes'?","answers":["Alien","Misery","Network","Wall Street"],"correct":1,"source":"tta","difficulty":3}
+{"id":"nfx7lk0k1k","cat":"film","text":"Which film contains the character 'Annie Wilkes'?","answers":["Alien","Misery","Network","Wall Street"],"correct":1,"source":"tta","difficulty":3},
+{"id":"2gdduj6t9hu","cat":"film","text":"What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?","answers":["Wilson","Friday","Billy","Jones"],"correct":0,"source":"opentdb","difficulty":1}
 ]
