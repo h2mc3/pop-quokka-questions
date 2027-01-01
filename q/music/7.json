@@ -195,5 +195,6 @@
 {"id":"cnf8kvwuh3","cat":"music","text":"How many semitones are in an octave?","answers":["7","11","14","12"],"correct":3,"source":"opentdb","difficulty":2},
 {"id":"fgucsnog8n","cat":"music","text":"What is the name of Finnish DJ Darude's hit single released in October 1999?","answers":["Sirocco","Sandstorm","Khamsin","Dust Devil"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"cldwh1pist","cat":"music","text":"What is the English title of the vaporwave track \"リサフランク420 / 現代のコンピュー\" by Macintosh Plus (Vektroid)?","answers":["It's All In Your Head 420 / Understand","Lisa Frank 420 / Modern Computing","Make Your Move 420 / My Mind","Smoke Weed 420 / Everyday"],"correct":1,"source":"opentdb","difficulty":3},
-{"id":"1vrg52e5rmh","cat":"music","text":"Swedish DJ Tim Bergling, who produced songs such as \"Levels\" and \"Wake Me Up\", is better known under what alias?","answers":["deadmau5","Alesso","Avicii","Skrillex"],"correct":2,"source":"opentdb","difficulty":1}
+{"id":"1vrg52e5rmh","cat":"music","text":"Swedish DJ Tim Bergling, who produced songs such as \"Levels\" and \"Wake Me Up\", is better known under what alias?","answers":["deadmau5","Alesso","Avicii","Skrillex"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"2cqvfbtl69","cat":"music","text":"Which rocker released the disco-fied hit 'Da Ya Think I'm Sexy?' in 1978?","answers":["Bruce Springsteen","David Bowie","Elton John","Rod Stewart"],"correct":3,"source":"tta","difficulty":3}
 ]

@@ -129,5 +129,8 @@
 {"id":"10t5ily6g2h","cat":"geography","text":"Which of these countries shares a land border with Jordan?","answers":["Syria","Georgia","Lebanon","Oman"],"correct":0,"source":"atlas","difficulty":2},
 {"id":"getpusc46z","cat":"geography","text":"Which of these countries shares a land border with Argentina?","answers":["Paraguay","Peru","Suriname","Guyana"],"correct":0,"source":"atlas","difficulty":2},
 {"id":"1ab2a6zs6r5","cat":"geography","text":"Which of these countries is the largest by area?","answers":["North Macedonia","Ireland","Cuba","Togo"],"correct":2,"source":"atlas","difficulty":1,"fact":"Cuba covers about 109,884 km²."},
-{"id":"29e6f9pjm8j","cat":"geography","text":"Which one of these archipelagos are NOT a part of the United Kingdom?","answers":["The Channel Islands","Orkney Islands","Isles of Scilly","Shetland Islands"],"correct":0,"source":"opentdb","difficulty":2}
+{"id":"29e6f9pjm8j","cat":"geography","text":"Which one of these archipelagos are NOT a part of the United Kingdom?","answers":["The Channel Islands","Orkney Islands","Isles of Scilly","Shetland Islands"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"1d8u1o6jtu1","cat":"geography","text":"Which of these countries shares a land border with Spain?","answers":["Greece","Malta","Morocco","Italy"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"2f7cqlpaz7u","cat":"geography","text":"Which of these countries shares a land border with Argentina?","answers":["Guyana","Bolivia","Colombia","Suriname"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"y77d27qho2","cat":"geography","text":"Which of these countries shares a land border with Poland?","answers":["Slovenia","Czechia","Hungary","Austria"],"correct":1,"source":"atlas","difficulty":2}
 ]

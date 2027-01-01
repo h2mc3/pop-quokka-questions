@@ -50,5 +50,14 @@
 {"id":"1vqqiixc0w6","cat":"words","text":"Which word means this? “Possessing or acting with the desire to do noble and romantic deeds, without thought of realism and practicality; exceedingly idealistic.”","answers":["quixotic","obfuscate","banal","discombobulate"],"correct":0,"source":"dict","difficulty":2},
 {"id":"2avo9vws3uz","cat":"words","text":"Which word means this? “A spontaneous or unposed photograph.”","answers":["candid","banal","nonchalant","quixotic"],"correct":0,"source":"dict","difficulty":2},
 {"id":"8wtfml8jxq","cat":"words","text":"Which word means this? “A disorderly outburst, disturbance, commotion, or tumult.”","answers":["zenith","halcyon","kerfuffle","wanton"],"correct":2,"source":"dict","difficulty":2},
-{"id":"1k8w2fuq7zk","cat":"words","text":"Which word means this? “Impulsive and unpredictable; determined by chance, impulse, or whim”","answers":["haughty","capricious","discombobulate","gauche"],"correct":1,"source":"dict","difficulty":2}
+{"id":"1k8w2fuq7zk","cat":"words","text":"Which word means this? “Impulsive and unpredictable; determined by chance, impulse, or whim”","answers":["haughty","capricious","discombobulate","gauche"],"correct":1,"source":"dict","difficulty":2},
+{"id":"1m2lby1y7rd","cat":"words","text":"Which word means this? “Silent; temperamentally untalkative; disinclined to speak.”","answers":["gauche","raconteur","flabbergast","taciturn"],"correct":3,"source":"dict","difficulty":2},
+{"id":"pfv4jcm7mh","cat":"words","text":"Which word means this? “To go.”","answers":["obfuscate","diligent","lithe","petrichor"],"correct":2,"source":"dict","difficulty":2},
+{"id":"r7d2w81c2x","cat":"words","text":"Which word means this? “Lacking enthusiasm, energy, or strength; drooping or flagging from weakness, fatigue, or lack of energy”","answers":["yearning","meander","languid","gregarious"],"correct":2,"source":"dict","difficulty":2},
+{"id":"27kp8gtgeiy","cat":"words","text":"Which word means this? “Perfect, without faults, flaws or errors”","answers":["impeccable","mundane","opulent","maverick"],"correct":0,"source":"dict","difficulty":2},
+{"id":"ah4bbsi4tr","cat":"words","text":"Which word means this? “To place side by side, especially for contrast or comparison.”","answers":["juxtapose","mellifluous","halcyon","eloquent"],"correct":0,"source":"dict","difficulty":2},
+{"id":"1760rtj2ta","cat":"words","text":"Which word means this? “Blood colour; red.”","answers":["sanguine","obfuscate","cajole","mellifluous"],"correct":0,"source":"dict","difficulty":2},
+{"id":"1q6uy5sbt6h","cat":"words","text":"Which word means this? “Humorous, amusing or joking.”","answers":["garrulous","bucolic","unctuous","jocular"],"correct":3,"source":"dict","difficulty":2},
+{"id":"16zlq0oklz","cat":"words","text":"Which word means this? “An unbranded range animal.”","answers":["maverick","scrutinize","novice","ubiquitous"],"correct":0,"source":"dict","difficulty":2},
+{"id":"sm99ozmjos","cat":"words","text":"Which word means this? “Something which lasts for a short period of time.”","answers":["ephemeral","lithe","ominous","raconteur"],"correct":0,"source":"dict","difficulty":2}
 ]
