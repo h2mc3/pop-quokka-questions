@@ -165,5 +165,12 @@
 {"id":"3ed45zoxcg","cat":"maths","text":"What number is MCDIII in Roman numerals?","answers":["1353","1454","1403","1413"],"correct":2,"source":"sums","difficulty":2},
 {"id":"r9u36xg6jr","cat":"maths","text":"What number is MCML in Roman numerals?","answers":["1950","1966","1938","1922"],"correct":0,"source":"sums","difficulty":2},
 {"id":"2fzwqh6e0tu","cat":"maths","text":"What number is MDCCCII in Roman numerals?","answers":["1744","1747","1808","1802"],"correct":3,"source":"sums","difficulty":2},
-{"id":"65h60wf34j","cat":"maths","text":"What number is MDCXIII in Roman numerals?","answers":["1630","1581","1657","1613"],"correct":3,"source":"sums","difficulty":2}
+{"id":"65h60wf34j","cat":"maths","text":"What number is MDCXIII in Roman numerals?","answers":["1630","1581","1657","1613"],"correct":3,"source":"sums","difficulty":2},
+{"id":"d6vxfvx62e","cat":"maths","text":"What number is DCLXIII in Roman numerals?","answers":["653","663","607","702"],"correct":1,"source":"sums","difficulty":2},
+{"id":"j4p1nuup6i","cat":"maths","text":"What number is CCCLXXVII in Roman numerals?","answers":["363","429","414","377"],"correct":3,"source":"sums","difficulty":2},
+{"id":"957k39qo02","cat":"maths","text":"What number is MDCCCXXVIII in Roman numerals?","answers":["1792","1818","1828","1886"],"correct":2,"source":"sums","difficulty":2},
+{"id":"19voowhfgj5","cat":"maths","text":"What is 11 × 13?","answers":["143","154","153","130"],"correct":0,"source":"sums","difficulty":1},
+{"id":"24bd92if73s","cat":"maths","text":"What number is MDCCXVIII in Roman numerals?","answers":["1767","1693","1718","1684"],"correct":2,"source":"sums","difficulty":2},
+{"id":"534h7ezciw","cat":"maths","text":"What number is LXXXV in Roman numerals?","answers":["85","121","102","90"],"correct":0,"source":"sums","difficulty":2},
+{"id":"e02c29kwfg","cat":"maths","text":"What number is CXXXIII in Roman numerals?","answers":["133","147","165","148"],"correct":0,"source":"sums","difficulty":2}
 ]

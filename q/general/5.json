@@ -111,5 +111,6 @@
 {"id":"xpkng4jkjf","cat":"general","text":"What does the 'S' stand for in the abbreviation SIM, as in SIM card?","answers":["Single","Solid","Secure","Subscriber"],"correct":3,"source":"opentdb","difficulty":1},
 {"id":"19kz386y76x","cat":"general","text":"In the English language, what is the name of the \"&\" character?","answers":["Obelus","Ampersand","Eightslash","And Sign"],"correct":1,"source":"opentdb","difficulty":1},
 {"id":"icgfo453b2","cat":"general","text":"If someone said \"you are olid\", what would they mean?","answers":["Your appearance is repulsive.","You smell extremely unpleasant.","You are incomprehensible/an idiot.","You are out of shape/weak."],"correct":1,"source":"opentdb","difficulty":3},
-{"id":"1qimrvdogwq","cat":"general","text":"What year was Apple Inc. founded?","answers":["1974","1980","1976","1978"],"correct":2,"source":"opentdb","difficulty":2}
+{"id":"1qimrvdogwq","cat":"general","text":"What year was Apple Inc. founded?","answers":["1974","1980","1976","1978"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"1swh4xgr526","cat":"general","text":"What is Cynophobia the fear of?","answers":["Flying","Birds","Dogs","Germs"],"correct":2,"source":"opentdb","difficulty":1}
 ]

@@ -106,5 +106,6 @@
 {"id":"1nj328rfmhd","cat":"geography","text":"Which of these countries shares a land border with Afghanistan?","answers":["Bangladesh","Pakistan","India","Sri Lanka"],"correct":1,"source":"atlas","difficulty":2},
 {"id":"i1wmt1cyei","cat":"geography","text":"Which of these countries shares a land border with Poland?","answers":["Slovenia","Hungary","Lithuania","Austria"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"653o252jkq","cat":"geography","text":"Which of these countries shares a land border with Sudan?","answers":["Algeria","Morocco","South Sudan","Tunisia"],"correct":2,"source":"atlas","difficulty":2},
-{"id":"4x67vita4t","cat":"geography","text":"Which of these countries shares a land border with Azerbaijan?","answers":["Bahrain","Lebanon","United Arab Emirates","Georgia"],"correct":3,"source":"atlas","difficulty":2}
+{"id":"4x67vita4t","cat":"geography","text":"Which of these countries shares a land border with Azerbaijan?","answers":["Bahrain","Lebanon","United Arab Emirates","Georgia"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"2girz1etz34","cat":"geography","text":"Which of these countries shares a land border with Switzerland?","answers":["Netherlands","Monaco","Luxembourg","Germany"],"correct":3,"source":"atlas","difficulty":2}
 ]
