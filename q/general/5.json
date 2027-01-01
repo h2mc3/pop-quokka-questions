@@ -109,5 +109,6 @@
 {"id":"37aejvzsua","cat":"general","text":"Computer manufacturer Compaq was acquired for $25 billion dollars in 2002 by which company?","answers":["Hewlett-Packard","Dell","Toshiba","Asus"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"1ltur7556xk","cat":"general","text":"Which of these holidays is NOT usually celebrated in the month of December?","answers":["Thanksgiving","Christmas","Hanukkah","Kwanzaa"],"correct":0,"source":"opentdb","difficulty":1},
 {"id":"xpkng4jkjf","cat":"general","text":"What does the 'S' stand for in the abbreviation SIM, as in SIM card?","answers":["Single","Solid","Secure","Subscriber"],"correct":3,"source":"opentdb","difficulty":1},
-{"id":"19kz386y76x","cat":"general","text":"In the English language, what is the name of the \"&\" character?","answers":["Obelus","Ampersand","Eightslash","And Sign"],"correct":1,"source":"opentdb","difficulty":1}
+{"id":"19kz386y76x","cat":"general","text":"In the English language, what is the name of the \"&\" character?","answers":["Obelus","Ampersand","Eightslash","And Sign"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"icgfo453b2","cat":"general","text":"If someone said \"you are olid\", what would they mean?","answers":["Your appearance is repulsive.","You smell extremely unpleasant.","You are incomprehensible/an idiot.","You are out of shape/weak."],"correct":1,"source":"opentdb","difficulty":3}
 ]

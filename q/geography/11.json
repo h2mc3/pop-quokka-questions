@@ -101,5 +101,8 @@
 {"id":"28l3y03kjfz","cat":"geography","text":"Which of these countries shares a land border with Nicaragua?","answers":["Panama","Guatemala","El Salvador","Costa Rica"],"correct":3,"source":"atlas","difficulty":2},
 {"id":"hnh9d925cz","cat":"geography","text":"Which of these countries shares a land border with Türkiye?","answers":["Lebanon","Kuwait","Bahrain","Armenia"],"correct":3,"source":"atlas","difficulty":2},
 {"id":"1ksxb4k1qe0","cat":"geography","text":"What is the administrative centre and largest settlement on the Norwegian archipelago of Svalbard?","answers":["Sveagruva","Ny-Ålesund","Longyearbyen","Barentsburg"],"correct":2,"source":"opentdb","difficulty":3},
-{"id":"bedf9pupe4","cat":"geography","text":"Which of these countries shares a land border with Latvia?","answers":["Finland","Norway","Iceland","Lithuania"],"correct":3,"source":"atlas","difficulty":2}
+{"id":"bedf9pupe4","cat":"geography","text":"Which of these countries shares a land border with Latvia?","answers":["Finland","Norway","Iceland","Lithuania"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"pa4m8zvrd6","cat":"geography","text":"Which of these countries shares a land border with Egypt?","answers":["Israel","Morocco","Algeria","Tunisia"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1nj328rfmhd","cat":"geography","text":"Which of these countries shares a land border with Afghanistan?","answers":["Bangladesh","Pakistan","India","Sri Lanka"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"i1wmt1cyei","cat":"geography","text":"Which of these countries shares a land border with Poland?","answers":["Slovenia","Hungary","Lithuania","Austria"],"correct":2,"source":"atlas","difficulty":2}
 ]

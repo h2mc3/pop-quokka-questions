@@ -149,5 +149,16 @@
 {"id":"1d2ln30d0lf","cat":"maths","text":"What number is MCCLX in Roman numerals?","answers":["1251","1260","1290","1233"],"correct":1,"source":"sums","difficulty":2},
 {"id":"1qnb88i8ns9","cat":"maths","text":"What number is MCLXXIV in Roman numerals?","answers":["1174","1170","1118","1145"],"correct":0,"source":"sums","difficulty":2},
 {"id":"fvsqb58z3q","cat":"maths","text":"What number is MCCCXV in Roman numerals?","answers":["1323","1315","1272","1353"],"correct":1,"source":"sums","difficulty":2},
-{"id":"146cp1x0u0r","cat":"maths","text":"What number is MXXII in Roman numerals?","answers":["1037","987","1076","1022"],"correct":3,"source":"sums","difficulty":2}
+{"id":"146cp1x0u0r","cat":"maths","text":"What number is MXXII in Roman numerals?","answers":["1037","987","1076","1022"],"correct":3,"source":"sums","difficulty":2},
+{"id":"9j0d1xm1vy","cat":"maths","text":"What number is MCCIII in Roman numerals?","answers":["1151","1170","1203","1191"],"correct":2,"source":"sums","difficulty":2},
+{"id":"ychlvxp1ri","cat":"maths","text":"What number is CCXCI in Roman numerals?","answers":["291","285","311","270"],"correct":0,"source":"sums","difficulty":2},
+{"id":"8oxii7mp5","cat":"maths","text":"What number is MCCCXVI in Roman numerals?","answers":["1317","1316","1325","1312"],"correct":1,"source":"sums","difficulty":2},
+{"id":"1n6a5ym5i8n","cat":"maths","text":"What number is CDLIV in Roman numerals?","answers":["454","467","474","486"],"correct":0,"source":"sums","difficulty":2},
+{"id":"lt9z2w11ia","cat":"maths","text":"What is 20% of 340?","answers":["67","61","68","72"],"correct":2,"source":"sums","difficulty":1},
+{"id":"px6llf6muz","cat":"maths","text":"What number is MCMVII in Roman numerals?","answers":["1932","1907","1873","1928"],"correct":1,"source":"sums","difficulty":2},
+{"id":"3pojgphf7h","cat":"maths","text":"What number is MCLXXXI in Roman numerals?","answers":["1221","1236","1181","1229"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1atf60scun2","cat":"maths","text":"What number is DCCCLXXXII in Roman numerals?","answers":["911","882","854","873"],"correct":1,"source":"sums","difficulty":2},
+{"id":"1caivuiasnm","cat":"maths","text":"What number is MCCXL in Roman numerals?","answers":["1240","1228","1278","1285"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1fbveps6aj0","cat":"maths","text":"What is 8 × 17?","answers":["136","146","144","119"],"correct":0,"source":"sums","difficulty":1},
+{"id":"gp9xtfupby","cat":"maths","text":"What number is MLX in Roman numerals?","answers":["1104","1071","1060","1015"],"correct":2,"source":"sums","difficulty":2}
 ]
