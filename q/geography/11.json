@@ -107,5 +107,21 @@
 {"id":"i1wmt1cyei","cat":"geography","text":"Which of these countries shares a land border with Poland?","answers":["Slovenia","Hungary","Lithuania","Austria"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"653o252jkq","cat":"geography","text":"Which of these countries shares a land border with Sudan?","answers":["Algeria","Morocco","South Sudan","Tunisia"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"4x67vita4t","cat":"geography","text":"Which of these countries shares a land border with Azerbaijan?","answers":["Bahrain","Lebanon","United Arab Emirates","Georgia"],"correct":3,"source":"atlas","difficulty":2},
-{"id":"2girz1etz34","cat":"geography","text":"Which of these countries shares a land border with Switzerland?","answers":["Netherlands","Monaco","Luxembourg","Germany"],"correct":3,"source":"atlas","difficulty":2}
+{"id":"2girz1etz34","cat":"geography","text":"Which of these countries shares a land border with Switzerland?","answers":["Netherlands","Monaco","Luxembourg","Germany"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"hu5epwqlfi","cat":"geography","text":"Which island nation's name means \"Sunday\", and is located just south of Guadeloupe?","answers":["Dominica","Grenada","Saint Lucia","Antigua and Barbuda"],"correct":0,"source":"tta","difficulty":1},
+{"id":"1lj3mwq4eb2","cat":"geography","text":"Which of these cities is in China?","answers":["Yokohama","Shanghai","Osaka","Brisbane"],"correct":1,"source":"tta","difficulty":1},
+{"id":"1njx1vomjsy","cat":"geography","text":"Which British overseas territory, famous for its rock, sits at the southern tip of Spain?","answers":["Gibraltar","Menorca","Andorra","Malta"],"correct":0,"source":"tta","difficulty":2},
+{"id":"dz7pmtjf63","cat":"geography","text":"Which country has the oldest continuously used national flag?","answers":["France","China","Denmark","Greece"],"correct":2,"source":"tta","difficulty":2},
+{"id":"2g6ho0omuj7","cat":"geography","text":"Which of these cities is in New Zealand?","answers":["Christchurch","Hobart","Bendigo","Ballarat"],"correct":0,"source":"tta","difficulty":2},
+{"id":"apu4ebqcz3","cat":"geography","text":"What two US states are rectangular?","answers":["Florida and Georgia","Maine and Nevada","Colorado and Wyoming","Texas and Illinois"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1386t49zh6a","cat":"geography","text":"What is the capital city of Azerbaijan?","answers":["Monrovia","Palikir","Valletta","Baku"],"correct":3,"source":"tta","difficulty":3},
+{"id":"4z29tnred4","cat":"geography","text":"The Hagia Sophia is an iconic structure in what city?","answers":["Rome","Athens","Istanbul","Moscow"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1fctty1pmql","cat":"geography","text":"Which of these cities is in India?","answers":["Yokohama","Taipei","Sydney","Mumbai"],"correct":3,"source":"tta","difficulty":1},
+{"id":"2f4iq5qi4j5","cat":"geography","text":"Which country's flag can be described as 'Red with a green five-pointed star in the center.'?","answers":["Czechia","Morocco","Iraq","Kazakhstan"],"correct":1,"source":"tta","difficulty":2},
+{"id":"gq4nrfhpan","cat":"geography","text":"Which of these cities is in South Africa?","answers":["Port Harcourt","Douala","Nairobi","Cape Town"],"correct":3,"source":"tta","difficulty":1},
+{"id":"bgyk7nkja4","cat":"geography","text":"Which region of the world uses '.so' at the end of its web addresses?","answers":["Lesotho","Solomon Islands","Somalia","Burkina Faso"],"correct":2,"source":"tta","difficulty":3},
+{"id":"2amyqnotsf","cat":"geography","text":"Which country celebrates Suez National Day?","answers":["Morocco","Egypt","Tunisia","Algeria"],"correct":1,"source":"tta","difficulty":2},
+{"id":"13hjtrvpxx0","cat":"geography","text":"Which of these Russian cities is not located in European Russia?","answers":["Vladivostok","Nizhny Novgorod","Saint Petersburg","Moscow"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1i1txr25x1l","cat":"geography","text":"What is the capital city of Bangladesh?","answers":["Lusaka","Vilnius","Dhaka","Rabat"],"correct":2,"source":"tta","difficulty":3},
+{"id":"1fy0emn457p","cat":"geography","text":"The country of Liechtenstein is on which continent?","answers":["Europe","Oceania","Asia","South America"],"correct":0,"source":"tta","difficulty":2}
 ]
