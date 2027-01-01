@@ -73,5 +73,6 @@
 {"id":"2571e9hyy17","cat":"sports","text":"With which sport is Rod Laver associated?","answers":["Gymnastics","Skiing","Baseball","Tennis"],"correct":3,"source":"tta","difficulty":3},
 {"id":"m9if2839on","cat":"sports","text":"What is the name of the circle just off the baseball diamond where the next batter warms up?","answers":["The on-deck circle","The warning track","The pitcher's mound","The bullpen"],"correct":0,"source":"tta","difficulty":2},
 {"id":"17hs3mp8wrg","cat":"sports","text":"Which team was the 2015-2016 NBA Champions?","answers":["Golden State Warriors","Cleveland Cavaliers","Oklahoma City Thunders","Toronto Raptors"],"correct":1,"source":"opentdb","difficulty":2},
-{"id":"tvmwut8mff","cat":"sports","text":"What is the home ground of Athletic Bilbao?","answers":["Giuseppe Meazza Stadium","Waldstadion","Stadio Luigi Ferraris","San Mamés Stadium"],"correct":3,"source":"wikidata","difficulty":1}
+{"id":"tvmwut8mff","cat":"sports","text":"What is the home ground of Athletic Bilbao?","answers":["Giuseppe Meazza Stadium","Waldstadion","Stadio Luigi Ferraris","San Mamés Stadium"],"correct":3,"source":"wikidata","difficulty":1},
+{"id":"6ls2tubfc6","cat":"sports","text":"Which football club plays home games at San Mamés Stadium?","answers":["SS Lazio","Athletic Bilbao","Sporting CP","S.L. Benfica"],"correct":1,"source":"wikidata","difficulty":1}
 ]

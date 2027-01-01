@@ -106,5 +106,8 @@
 {"id":"2yzttscwfd","cat":"words","text":"Which word means this? “(transitive) To calm; to bring peace to; to influence someone who was furious to the point that they become content or at least no longer irate.”","answers":["kerfuffle","placate","meander","unctuous"],"correct":1,"source":"dict","difficulty":2},
 {"id":"mo0ov4uxil","cat":"words","text":"Which word means this? “Of a person or animal, or their body functions: flagging from weakness, or inactive or weak, especially due to illness or tiredness; faint, listless.”","answers":["resilient","nonchalant","astute","languid"],"correct":3,"source":"dict","difficulty":2},
 {"id":"1grxadq97nq","cat":"words","text":"Which word means this? “Impartial and free from prejudice.”","answers":["lithe","candid","placate","zealous"],"correct":1,"source":"dict","difficulty":2},
-{"id":"18r9ce8yfys","cat":"words","text":"Which word means this? “(transitive) To place side by side, especially for contrast or comparison.”","answers":["bucolic","quixotic","juxtapose","nonchalant"],"correct":2,"source":"dict","difficulty":2}
+{"id":"18r9ce8yfys","cat":"words","text":"Which word means this? “(transitive) To place side by side, especially for contrast or comparison.”","answers":["bucolic","quixotic","juxtapose","nonchalant"],"correct":2,"source":"dict","difficulty":2},
+{"id":"1bc09ebt065","cat":"words","text":"Which word means this? “(uncountable) Self-confidence; poise; composure.”","answers":["idyllic","aplomb","discombobulate","verbose"],"correct":1,"source":"dict","difficulty":2},
+{"id":"2amk7d3p19r","cat":"words","text":"Which city of Florida got its name from Creek words meaning 'old town'?","answers":["Tallahassee","Miami","Orlando","Jacksonville"],"correct":0,"source":"tta","difficulty":3},
+{"id":"18pd1xkj1zl","cat":"words","text":"What is the Latin name for Wales?","answers":["Cambria","Hibernia","Caledonia","Gallia"],"correct":0,"source":"tta","difficulty":3}
 ]

@@ -39,5 +39,6 @@
 {"id":"27731551qub","cat":"tv","text":"Which channel or service first aired “Air Warriors”?","answers":["NewsNation","HBO","Paramount+ with Showtime","Smithsonian Channel"],"correct":3,"source":"tvmaze","difficulty":3},
 {"id":"1bz0tov59le","cat":"tv","text":"The White Ranger was the leader of the Power Rangers.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"ebik33izvb","cat":"tv","text":"Which channel or service first aired “The Carbonaro Effect”?","answers":["NRK1","truTV","XBOX Live","Nicktoons"],"correct":1,"source":"tvmaze","difficulty":3},
-{"id":"17nf7zd8dwl","cat":"tv","text":"Which channel or service first aired “Who's the Boss?”?","answers":["CBS","Paramount+ with Showtime","ABC","FX"],"correct":2,"source":"tvmaze","difficulty":3}
+{"id":"17nf7zd8dwl","cat":"tv","text":"Which channel or service first aired “Who's the Boss?”?","answers":["CBS","Paramount+ with Showtime","ABC","FX"],"correct":2,"source":"tvmaze","difficulty":3},
+{"id":"18g1plbw9vj","cat":"tv","text":"In what year did “Who's the Boss?” first air?","answers":["1986","1977","1984","1997"],"correct":2,"source":"tvmaze","difficulty":2}
 ]

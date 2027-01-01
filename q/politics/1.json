@@ -159,5 +159,7 @@
 {"id":"21mqel1qy0g","cat":"politics","text":"Which US President was forced to resign in 1974?","answers":["Richard Nixon","Ronald Reagan","John F Kennedy","Abraham Lincoln"],"correct":0,"source":"tta","difficulty":2},
 {"id":"27yiljslc9y","cat":"politics","text":"In which year did the Tiananmen Square protests and the military crackdown that ended them take place?","answers":["1966","1976","1989","1997"],"correct":2,"source":"tta","difficulty":3},
 {"id":"2evfsaji1td","cat":"politics","text":"Who was the mayor of New York City from 1978 to 1989?","answers":["Michael Bloomberg","Bill de Blasio","Rudy Giuliani","Ed Koch"],"correct":3,"source":"tta","difficulty":3},
-{"id":"14sejzfh2cv","cat":"politics","text":"Who was crowned Tsar of Russia in 1896?","answers":["Nicholas II","Alexander III","Ivan IV","Peter III"],"correct":0,"source":"tta","difficulty":2}
+{"id":"14sejzfh2cv","cat":"politics","text":"Who was crowned Tsar of Russia in 1896?","answers":["Nicholas II","Alexander III","Ivan IV","Peter III"],"correct":0,"source":"tta","difficulty":2},
+{"id":"10zzsom0tkx","cat":"politics","text":"Which 1959 treaty signed by twelve nations bans military activity south of 60 degrees south latitude?","answers":["Antarctic Treaty","Outer Space Treaty","Kyoto Protocol","Treaty of Versailles"],"correct":0,"source":"tta","difficulty":3},
+{"id":"2e87z9ivv6l","cat":"politics","text":"Which US president said 'government of the people, by the people, for the people' in his Gettysburg Address?","answers":["John F Kennedy","Martin Luther King Jr","Abraham Lincoln","Winston Churchill"],"correct":2,"source":"tta","difficulty":2}
 ]

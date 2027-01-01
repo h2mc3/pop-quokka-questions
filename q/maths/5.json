@@ -47,5 +47,10 @@
 {"id":"2af2rwd6f5","cat":"maths","text":"What number is MCMXC in Roman numerals?","answers":["1990","1947","1962","1939"],"correct":0,"source":"sums","difficulty":2},
 {"id":"yvutemnsz6","cat":"maths","text":"What is 30% of 200?","answers":["58","61","60","54"],"correct":2,"source":"sums","difficulty":1},
 {"id":"241b2zqdptl","cat":"maths","text":"What number is MCDXXXIV in Roman numerals?","answers":["1392","1434","1406","1422"],"correct":1,"source":"sums","difficulty":2},
-{"id":"hz640010ho","cat":"maths","text":"What number is CCXLVI in Roman numerals?","answers":["248","246","240","203"],"correct":1,"source":"sums","difficulty":2}
+{"id":"hz640010ho","cat":"maths","text":"What number is CCXLVI in Roman numerals?","answers":["248","246","240","203"],"correct":1,"source":"sums","difficulty":2},
+{"id":"wfolwh5qbk","cat":"maths","text":"What number is MCDVIII in Roman numerals?","answers":["1408","1455","1443","1419"],"correct":0,"source":"sums","difficulty":2},
+{"id":"lphzjju4ck","cat":"maths","text":"What number is MDCCCLXXVIII in Roman numerals?","answers":["1932","1878","1857","1910"],"correct":1,"source":"sums","difficulty":2},
+{"id":"9vax3z35zo","cat":"maths","text":"What number is MXCII in Roman numerals?","answers":["1053","1071","1103","1092"],"correct":3,"source":"sums","difficulty":2},
+{"id":"kec25ispra","cat":"maths","text":"What number is MDCXXV in Roman numerals?","answers":["1631","1588","1580","1625"],"correct":3,"source":"sums","difficulty":2},
+{"id":"1zdyho6pfxn","cat":"maths","text":"What number is MCMXXXIII in Roman numerals?","answers":["1988","1933","1876","1883"],"correct":1,"source":"sums","difficulty":2}
 ]
