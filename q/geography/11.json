@@ -100,5 +100,6 @@
 {"id":"2e2ks058nat","cat":"geography","text":"Which of these countries shares a land border with Spain?","answers":["Greece","San Marino","Portugal","Cyprus"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"28l3y03kjfz","cat":"geography","text":"Which of these countries shares a land border with Nicaragua?","answers":["Panama","Guatemala","El Salvador","Costa Rica"],"correct":3,"source":"atlas","difficulty":2},
 {"id":"hnh9d925cz","cat":"geography","text":"Which of these countries shares a land border with Türkiye?","answers":["Lebanon","Kuwait","Bahrain","Armenia"],"correct":3,"source":"atlas","difficulty":2},
-{"id":"1ksxb4k1qe0","cat":"geography","text":"What is the administrative centre and largest settlement on the Norwegian archipelago of Svalbard?","answers":["Sveagruva","Ny-Ålesund","Longyearbyen","Barentsburg"],"correct":2,"source":"opentdb","difficulty":3}
+{"id":"1ksxb4k1qe0","cat":"geography","text":"What is the administrative centre and largest settlement on the Norwegian archipelago of Svalbard?","answers":["Sveagruva","Ny-Ålesund","Longyearbyen","Barentsburg"],"correct":2,"source":"opentdb","difficulty":3},
+{"id":"bedf9pupe4","cat":"geography","text":"Which of these countries shares a land border with Latvia?","answers":["Finland","Norway","Iceland","Lithuania"],"correct":3,"source":"atlas","difficulty":2}
 ]

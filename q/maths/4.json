@@ -144,5 +144,10 @@
 {"id":"v4inpslxeu","cat":"maths","text":"What number is CDXCI in Roman numerals?","answers":["495","512","534","491"],"correct":3,"source":"sums","difficulty":2},
 {"id":"2bze52u7w89","cat":"maths","text":"What comes next? 2, 7, 12, 17, …","answers":["22","26","20","14"],"correct":0,"source":"sums","difficulty":1},
 {"id":"1wb6vklfrqu","cat":"maths","text":"What number is CCCLXIV in Roman numerals?","answers":["364","348","385","378"],"correct":0,"source":"sums","difficulty":2},
-{"id":"1l86e28rep3","cat":"maths","text":"What is 12 × 7?","answers":["94","77","96","84"],"correct":3,"source":"sums","difficulty":1}
+{"id":"1l86e28rep3","cat":"maths","text":"What is 12 × 7?","answers":["94","77","96","84"],"correct":3,"source":"sums","difficulty":1},
+{"id":"1d6bjh9e6ej","cat":"maths","text":"What number is MDCVI in Roman numerals?","answers":["1606","1610","1645","1624"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1d2ln30d0lf","cat":"maths","text":"What number is MCCLX in Roman numerals?","answers":["1251","1260","1290","1233"],"correct":1,"source":"sums","difficulty":2},
+{"id":"1qnb88i8ns9","cat":"maths","text":"What number is MCLXXIV in Roman numerals?","answers":["1174","1170","1118","1145"],"correct":0,"source":"sums","difficulty":2},
+{"id":"fvsqb58z3q","cat":"maths","text":"What number is MCCCXV in Roman numerals?","answers":["1323","1315","1272","1353"],"correct":1,"source":"sums","difficulty":2},
+{"id":"146cp1x0u0r","cat":"maths","text":"What number is MXXII in Roman numerals?","answers":["1037","987","1076","1022"],"correct":3,"source":"sums","difficulty":2}
 ]
