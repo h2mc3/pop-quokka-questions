@@ -22,5 +22,16 @@
 {"id":"2c6cqr1cjgd","cat":"maths","text":"What number is MDCCLXII in Roman numerals?","answers":["1747","1762","1706","1811"],"correct":1,"source":"sums","difficulty":2},
 {"id":"1j46hgfbxmu","cat":"maths","text":"What number is MCCLXXII in Roman numerals?","answers":["1245","1280","1272","1303"],"correct":2,"source":"sums","difficulty":2},
 {"id":"1f615d2ebki","cat":"maths","text":"What number is DCCCXC in Roman numerals?","answers":["890","906","866","931"],"correct":0,"source":"sums","difficulty":2},
-{"id":"o6w3ucumwc","cat":"maths","text":"What number is MCCVIII in Roman numerals?","answers":["1152","1208","1224","1220"],"correct":1,"source":"sums","difficulty":2}
+{"id":"o6w3ucumwc","cat":"maths","text":"What number is MCCVIII in Roman numerals?","answers":["1152","1208","1224","1220"],"correct":1,"source":"sums","difficulty":2},
+{"id":"1j1tpnkuk81","cat":"maths","text":"What is 12 × 18?","answers":["228","198","216","226"],"correct":2,"source":"sums","difficulty":1},
+{"id":"1prne2q1ni7","cat":"maths","text":"What number is MDCLXXXI in Roman numerals?","answers":["1688","1738","1704","1681"],"correct":3,"source":"sums","difficulty":2},
+{"id":"ukgshtplws","cat":"maths","text":"What number is MDCCLXI in Roman numerals?","answers":["1812","1761","1790","1735"],"correct":1,"source":"sums","difficulty":2},
+{"id":"18ejycjf67x","cat":"maths","text":"What comes next? 8, 17, 26, 35, …","answers":["42","44","49","39"],"correct":1,"source":"sums","difficulty":1},
+{"id":"1oxbb55cq2q","cat":"maths","text":"What number is CXLI in Roman numerals?","answers":["93","96","141","132"],"correct":2,"source":"sums","difficulty":2},
+{"id":"syxzoc73i4","cat":"maths","text":"What number is DXXXVI in Roman numerals?","answers":["482","536","527","501"],"correct":1,"source":"sums","difficulty":2},
+{"id":"23g6lhurnkf","cat":"maths","text":"What number is MLXX in Roman numerals?","answers":["1125","1070","1071","1107"],"correct":1,"source":"sums","difficulty":2},
+{"id":"19yzwc2v5xk","cat":"maths","text":"What number is DLXXVII in Roman numerals?","answers":["577","594","606","591"],"correct":0,"source":"sums","difficulty":2},
+{"id":"4d0xnu3yfo","cat":"maths","text":"What number is MDV in Roman numerals?","answers":["1527","1526","1522","1505"],"correct":3,"source":"sums","difficulty":2},
+{"id":"ixit1ecpo2","cat":"maths","text":"What number is MDCCXV in Roman numerals?","answers":["1715","1764","1708","1707"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1rx0gcfh7lq","cat":"maths","text":"What number is DXVII in Roman numerals?","answers":["464","499","557","517"],"correct":3,"source":"sums","difficulty":2}
 ]
