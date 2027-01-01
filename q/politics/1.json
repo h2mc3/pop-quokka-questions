@@ -152,5 +152,11 @@
 {"id":"14jn437xing","cat":"politics","text":"Who shot President James Garfield?","answers":["Gavrilo Princip","Charlotte Corday","Charles Guiteau","John Wilkes Booth"],"correct":2,"source":"tta","difficulty":3},
 {"id":"23hxm6d411n","cat":"politics","text":"Which French king was overthrown during the French Revolution?","answers":["Henry IV","Louis XIV","Louis XV","Louis XVI"],"correct":3,"source":"tta","difficulty":2},
 {"id":"sk5q5eam37","cat":"politics","text":"Which country was declared a socialist nation by its prime minister on May Day, 1961?","answers":["China","North Korea","Cuba","Russia"],"correct":2,"source":"tta","difficulty":2},
-{"id":"1k3hq5kcglo","cat":"politics","text":"Who was the first president to be impeached?","answers":["Thomas Jefferson","James Madison","Andrew Johnson","John Adams"],"correct":2,"source":"tta","difficulty":3}
+{"id":"1k3hq5kcglo","cat":"politics","text":"Who was the first president to be impeached?","answers":["Thomas Jefferson","James Madison","Andrew Johnson","John Adams"],"correct":2,"source":"tta","difficulty":3},
+{"id":"ry6wre0klb","cat":"politics","text":"Which country was Kurt Waldheim, the former Secretary-General of the United Nations, from?","answers":["The United States","Belgium","Argentina","Austria"],"correct":3,"source":"tta","difficulty":3},
+{"id":"8nu6wr8cic","cat":"politics","text":"Which president signed the Civil Rights Act of 1964?","answers":["John F. Kennedy","Richard Nixon","Lyndon B. Johnson","Jimmy Carter"],"correct":2,"source":"tta","difficulty":3},
+{"id":"291qpo93qu3","cat":"politics","text":"Which English king wore two shirts to his execution so that he would not shiver and appear afraid?","answers":["Edward II","Charles I","Richard II","James II"],"correct":1,"source":"tta","difficulty":3},
+{"id":"21mqel1qy0g","cat":"politics","text":"Which US President was forced to resign in 1974?","answers":["Richard Nixon","Ronald Reagan","John F Kennedy","Abraham Lincoln"],"correct":0,"source":"tta","difficulty":2},
+{"id":"27yiljslc9y","cat":"politics","text":"In which year did the Tiananmen Square protests and the military crackdown that ended them take place?","answers":["1966","1976","1989","1997"],"correct":2,"source":"tta","difficulty":3},
+{"id":"2evfsaji1td","cat":"politics","text":"Who was the mayor of New York City from 1978 to 1989?","answers":["Michael Bloomberg","Bill de Blasio","Rudy Giuliani","Ed Koch"],"correct":3,"source":"tta","difficulty":3}
 ]

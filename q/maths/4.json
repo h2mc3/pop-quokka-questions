@@ -37,5 +37,13 @@
 {"id":"yx6ivy11wb","cat":"maths","text":"What number is LV in Roman numerals?","answers":["55","34","76","35"],"correct":0,"source":"sums","difficulty":2},
 {"id":"1m9txep3pt0","cat":"maths","text":"What number is MDLXI in Roman numerals?","answers":["1594","1509","1561","1591"],"correct":2,"source":"sums","difficulty":2},
 {"id":"23fhjav0ua0","cat":"maths","text":"What is 7 × 12?","answers":["94","91","84","72"],"correct":2,"source":"sums","difficulty":1},
-{"id":"10ik2bb1bqn","cat":"maths","text":"What number is MCCCLIV in Roman numerals?","answers":["1354","1324","1340","1318"],"correct":0,"source":"sums","difficulty":2}
+{"id":"10ik2bb1bqn","cat":"maths","text":"What number is MCCCLIV in Roman numerals?","answers":["1354","1324","1340","1318"],"correct":0,"source":"sums","difficulty":2},
+{"id":"su25lyin4m","cat":"maths","text":"What number is MCDLXXV in Roman numerals?","answers":["1475","1454","1460","1419"],"correct":0,"source":"sums","difficulty":2},
+{"id":"tygacmgjon","cat":"maths","text":"What number is CDXI in Roman numerals?","answers":["411","388","390","356"],"correct":0,"source":"sums","difficulty":2},
+{"id":"2f1b8plvogp","cat":"maths","text":"What is 40% of 80?","answers":["32","40","19","31"],"correct":0,"source":"sums","difficulty":1},
+{"id":"1vkr93of0zk","cat":"maths","text":"What number is MDCCXXII in Roman numerals?","answers":["1702","1729","1722","1736"],"correct":2,"source":"sums","difficulty":2},
+{"id":"209xebsd5a2","cat":"maths","text":"What is 19 × 17?","answers":["342","323","306","333"],"correct":1,"source":"sums","difficulty":1},
+{"id":"22x50ruyzsy","cat":"maths","text":"What is 5% of 120?","answers":["6","2","18","7"],"correct":0,"source":"sums","difficulty":1},
+{"id":"7ztn74g0ub","cat":"maths","text":"What number is MXLIX in Roman numerals?","answers":["1012","1047","1057","1049"],"correct":3,"source":"sums","difficulty":2},
+{"id":"vm5u4s5m7t","cat":"maths","text":"What is 10 × 8?","answers":["78","90","72","80"],"correct":3,"source":"sums","difficulty":1}
 ]

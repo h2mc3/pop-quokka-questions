@@ -175,5 +175,18 @@
 {"id":"2s5roj7ro7","cat":"music","text":"Who won the 1989 Drum Corps International championships?","answers":["The Academy","Santa Clara Vanguard","The Bluecoats","Blue Devils"],"correct":1,"source":"opentdb","difficulty":3},
 {"id":"25m6746gu7e","cat":"music","text":"Which Norwegian composer wrote 'In the Hall of the Mountain King'?","answers":["Jean Sibelius","Edvard Grieg","Bedřich Smetana","Carl Nielsen"],"correct":1,"source":"tta","difficulty":2},
 {"id":"e2nkouys1c","cat":"music","text":"The band STRFKR was also briefly known as Pyramiddd.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":3},
-{"id":"2gbtdbhw76c","cat":"music","text":"Korean girl group TWICE is under which Entertainment Label?","answers":["MBK","JYP","YG","Stone Music"],"correct":1,"source":"opentdb","difficulty":2}
+{"id":"2gbtdbhw76c","cat":"music","text":"Korean girl group TWICE is under which Entertainment Label?","answers":["MBK","JYP","YG","Stone Music"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"563z3yw814","cat":"music","text":"How many crotchets are there in a minim?","answers":["2","1/2","4","8"],"correct":0,"source":"tta","difficulty":2},
+{"id":"y6anfez7sh","cat":"music","text":"Which British band released the studio album 'Mylo Xyloto'?","answers":["Keane","Coldplay","Snow Patrol","Travis"],"correct":1,"source":"tta","difficulty":3},
+{"id":"202hhkzejeq","cat":"music","text":"Which band had a 1996 hit with 'Don't Look Back in Anger'?","answers":["Blur","Suede","Oasis","Pulp"],"correct":2,"source":"tta","difficulty":1},
+{"id":"1ck7ioeb7ov","cat":"music","text":"Which song was a 1982 hit for A Flock of Seagulls?","answers":["Girls on Film","Come On Eileen","Mad World","I Ran (So Far Away)"],"correct":3,"source":"tta","difficulty":3},
+{"id":"rbx5urq248","cat":"music","text":"Which singer released the song 'Pon de Replay'?","answers":["Alicia Keys","Beyoncé","Rihanna","Ciara"],"correct":2,"source":"tta","difficulty":2},
+{"id":"1i9mwbxtx2p","cat":"music","text":"'Somebody's Watching Me' was a one hit wonder in 1984 by which artist?","answers":["Rockwell","Big Country","The Verve","Deee-Lite"],"correct":0,"source":"tta","difficulty":3},
+{"id":"1bnf3ovspmv","cat":"music","text":"Which American rock band released the studio album 'Music from Another Dimension!'?","answers":["Poison","Mötley Crüe","Aerosmith","Def Leppard"],"correct":2,"source":"tta","difficulty":3},
+{"id":"1jxjf54nhb6","cat":"music","text":"Which 1960s rock band took its name from a book by Aldous Huxley?","answers":["Grateful Dead","The Doors","Jefferson Airplane","The Byrds"],"correct":1,"source":"tta","difficulty":2},
+{"id":"112iz2srz8m","cat":"music","text":"Which band was Emma Bunton a member of?","answers":["Pussycat Dolls","Spice Girls","ABBA","Girls Aloud"],"correct":1,"source":"tta","difficulty":2},
+{"id":"1ufivzhg9mm","cat":"music","text":"Which English rock band released the studio album 'Animals'?","answers":["Pink Floyd","Rudimental","Wings","The Alan Parsons Project"],"correct":0,"source":"tta","difficulty":3},
+{"id":"2293m56m6om","cat":"music","text":"Which British rock band released the album 'A Kind of Magic'?","answers":["Led Zeppelin","Queen","Pink Floyd","The Who"],"correct":1,"source":"tta","difficulty":3},
+{"id":"12kiatjhks9","cat":"music","text":"Which song begins with the lyrics: \"Let's go girls!\"?","answers":["\"Gangsta's Paradise\" by Coolio feat. L.V.","\"Man! I Feel Like a Woman!\" by Shania Twain","\"Immigrant Song\" by Led Zeppelin","\"Fergalicious\" by Fergie and will.i.am."],"correct":1,"source":"tta","difficulty":2},
+{"id":"1v76ug6kivv","cat":"music","text":"Which band had a 1983 hit with 'Is There Something I Should Know?'","answers":["Spandau Ballet","The Human League","Duran Duran","Culture Club"],"correct":2,"source":"tta","difficulty":3}
 ]
