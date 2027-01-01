@@ -185,5 +185,18 @@
 {"id":"dc43espi01","cat":"words","text":"Which pop group took their name from the Arabic word for black?","answers":["Salar","Aswad","Jawab","Abrah"],"correct":1,"source":"tta","difficulty":3},
 {"id":"1pidk2941fm","cat":"words","text":"Which Chilean poet won the Nobel Prize in Literature in 1971?","answers":["Jorge Luis Borges","Octavio Paz","Gabriela Mistral","Pablo Neruda"],"correct":3,"source":"tta","difficulty":3},
 {"id":"12w3e0axqzx","cat":"words","text":"The language 'Hausa' belongs to which language family?","answers":["Afroasiatic","Austronesian","Niger–Congo","Sino-Tibetan"],"correct":0,"source":"tta","difficulty":3},
-{"id":"avuioz5o6","cat":"words","text":"Which book contains the character 'Aureliano Buendia'?","answers":["One Hundred Years of Solitude","The English Patient","The Sound and the Fury","Under the Volcano"],"correct":0,"source":"tta","difficulty":3}
+{"id":"avuioz5o6","cat":"words","text":"Which book contains the character 'Aureliano Buendia'?","answers":["One Hundred Years of Solitude","The English Patient","The Sound and the Fury","Under the Volcano"],"correct":0,"source":"tta","difficulty":3},
+{"id":"qywsxnfwtd","cat":"words","text":"Which word means this? “(of hair) Uncombed; dishevelled.”","answers":["rambunctious","unkempt","whimsical","capricious"],"correct":1,"source":"dict","difficulty":2},
+{"id":"1qx0ur10si9","cat":"words","text":"Which word means this? “Given to or marked by an ill-tempered nature; ill-tempered, cranky, surly, crabby.”","answers":["abscond","juxtapose","cantankerous","imbibe"],"correct":2,"source":"dict","difficulty":2},
+{"id":"lpiafy6y1i","cat":"words","text":"Which word means this? “Making or characterized by a noisy outcry; clamorous.”","answers":["vex","placate","vociferous","rambunctious"],"correct":2,"source":"dict","difficulty":2},
+{"id":"vic6us0esk","cat":"words","text":"Which word means this? “(of a liquid or substance) Oily or greasy.”","answers":["capricious","lithe","unctuous","impeccable"],"correct":2,"source":"dict","difficulty":2},
+{"id":"giku2i0q6s","cat":"words","text":"Which word means this? “Casually calm and relaxed.”","answers":["nonchalant","furtive","aplomb","opulent"],"correct":0,"source":"dict","difficulty":2},
+{"id":"1vuzizdw4i9","cat":"words","text":"Which word means this? “A felt-tipped permanent marker.”","answers":["ephemeral","vivid","brusque","furtive"],"correct":1,"source":"dict","difficulty":2},
+{"id":"sut4ch91qq","cat":"words","text":"Which word means this? “Clinging to an object or surface; adhesive.”","answers":["banal","meander","tenacious","xenial"],"correct":2,"source":"dict","difficulty":2},
+{"id":"1u3tvbz9zys","cat":"words","text":"Which word means this? “Cruel or savage.”","answers":["banal","capricious","truculent","idyllic"],"correct":2,"source":"dict","difficulty":2},
+{"id":"himp79z76i","cat":"words","text":"Which word means this? “A period or condition when food is rare and hence expensive; famine.”","answers":["dearth","whimsical","languid","quagmire"],"correct":0,"source":"dict","difficulty":2},
+{"id":"bpb58bcffu","cat":"words","text":"Which word means this? “To calm; to bring peace to; to influence someone who was furious to the point that they become content or at least no longer irate.”","answers":["banal","placate","tranquil","truculent"],"correct":1,"source":"dict","difficulty":2},
+{"id":"27vedle8mu3","cat":"words","text":"Which word means this? “Quickly and critically discerning.”","answers":["flabbergast","verbose","vociferous","astute"],"correct":3,"source":"dict","difficulty":2},
+{"id":"25s5b13t5za","cat":"words","text":"Which word means this? “Self-confidence; poise; composure.”","answers":["discombobulate","tenacious","sanguine","aplomb"],"correct":3,"source":"dict","difficulty":2},
+{"id":"2a8xmgpv5dt","cat":"words","text":"Which word means this? “In a state of elation.”","answers":["jubilant","halcyon","quagmire","placate"],"correct":0,"source":"dict","difficulty":2}
 ]

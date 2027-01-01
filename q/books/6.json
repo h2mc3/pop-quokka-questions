@@ -136,5 +136,9 @@
 {"id":"2cum6crehdu","cat":"books","text":"Which of these was written by Michael Ende?","answers":["Things Fall Apart","The Neverending Story","Gitanjali","Epistle to Titus"],"correct":1,"source":"wikidata","difficulty":3},
 {"id":"l94dy2yly2","cat":"books","text":"Who wrote “The Heart of a Dog”?","answers":["Stephen King","Mikhail Bulgakov","Jacopone da Todi","Vātsyāyana"],"correct":1,"source":"wikidata","difficulty":3},
 {"id":"269wpki0wvy","cat":"books","text":"Which of these was written by Agatha Christie?","answers":["Sirach","Murder on the Orient Express","Second Epistle to Timothy","The Caves of Steel"],"correct":1,"source":"wikidata","difficulty":3},
-{"id":"1ecg6o9rgf3","cat":"books","text":"Which of these was written by Kim Pusik?","answers":["Samguk sagi","The Divine Comedy","Harry Potter and the Goblet of Fire","The Name of the Rose"],"correct":0,"source":"wikidata","difficulty":3}
+{"id":"1ecg6o9rgf3","cat":"books","text":"Which of these was written by Kim Pusik?","answers":["Samguk sagi","The Divine Comedy","Harry Potter and the Goblet of Fire","The Name of the Rose"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1eut4yskh9s","cat":"books","text":"Which of these was written by Arthur Conan Doyle?","answers":["A Scandal in Bohemia","The History of the Kings of Britain","Murder on the Orient Express","Les Fleurs du mal"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"hul0mzdbzm","cat":"books","text":"Which of these was written by John Boyne?","answers":["The Little Mermaid","The History of the Decline and Fall of the Roman Empire","Analects","The Boy in the Striped Pyjamas"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"qw50kqbxrs","cat":"books","text":"Which of these was written by Julius Caesar?","answers":["Ecclesiastical History of the English People","The Magic Mountain","Augustan History","Commentarii de Bello Civili"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"27xd1pkxt2z","cat":"books","text":"Who wrote “The Phantom of the Opera”?","answers":["Kenneth Grahame","Fernando de Rojas","Gaston Leroux","Edward Gibbon"],"correct":2,"source":"wikidata","difficulty":3}
 ]

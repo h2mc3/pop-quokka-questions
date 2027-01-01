@@ -123,5 +123,11 @@
 {"id":"2amyqnotsf","cat":"geography","text":"Which country celebrates Suez National Day?","answers":["Morocco","Egypt","Tunisia","Algeria"],"correct":1,"source":"tta","difficulty":2},
 {"id":"13hjtrvpxx0","cat":"geography","text":"Which of these Russian cities is not located in European Russia?","answers":["Vladivostok","Nizhny Novgorod","Saint Petersburg","Moscow"],"correct":0,"source":"tta","difficulty":2},
 {"id":"1i1txr25x1l","cat":"geography","text":"What is the capital city of Bangladesh?","answers":["Lusaka","Vilnius","Dhaka","Rabat"],"correct":2,"source":"tta","difficulty":3},
-{"id":"1fy0emn457p","cat":"geography","text":"The country of Liechtenstein is on which continent?","answers":["Europe","Oceania","Asia","South America"],"correct":0,"source":"tta","difficulty":2}
+{"id":"1fy0emn457p","cat":"geography","text":"The country of Liechtenstein is on which continent?","answers":["Europe","Oceania","Asia","South America"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1z7y6cr4cy0","cat":"geography","text":"Which of these countries shares a land border with Burkina Faso?","answers":["Ivory Coast","Liberia","Nigeria","Senegal"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1xlcea7iwgl","cat":"geography","text":"Bishkek is the capital of which country?","answers":["Kazakhstan","Turkmenistan","Kyrgyzstan","Tajikistan"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"10t5ily6g2h","cat":"geography","text":"Which of these countries shares a land border with Jordan?","answers":["Syria","Georgia","Lebanon","Oman"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"getpusc46z","cat":"geography","text":"Which of these countries shares a land border with Argentina?","answers":["Paraguay","Peru","Suriname","Guyana"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1ab2a6zs6r5","cat":"geography","text":"Which of these countries is the largest by area?","answers":["North Macedonia","Ireland","Cuba","Togo"],"correct":2,"source":"atlas","difficulty":1,"fact":"Cuba covers about 109,884 km²."},
+{"id":"29e6f9pjm8j","cat":"geography","text":"Which one of these archipelagos are NOT a part of the United Kingdom?","answers":["The Channel Islands","Orkney Islands","Isles of Scilly","Shetland Islands"],"correct":0,"source":"opentdb","difficulty":2}
 ]
