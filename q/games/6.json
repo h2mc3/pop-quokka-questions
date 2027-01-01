@@ -110,5 +110,8 @@
 {"id":"c27u3te0uz","cat":"games","text":"Which of these games was developed by 8-4?","answers":["Undertale","New Super Mario Bros. Wii","Tekken 7","The Walking Dead: Season One"],"correct":0,"source":"wikidata","difficulty":1},
 {"id":"24veanmpw8y","cat":"games","text":"Which of these games was developed by Nintendo Entertainment Analysis & Development?","answers":["45","Fallout: New Vegas","New Super Mario Bros. Wii","World of Tanks"],"correct":2,"source":"wikidata","difficulty":2},
 {"id":"1altuwkmaz8","cat":"games","text":"Which studio developed the video game “Paper Mario”?","answers":["Bandai Namco Entertainment","Creative Assembly","Criterion Games","Intelligent Systems"],"correct":3,"source":"wikidata","difficulty":2},
-{"id":"7w9mzls7y6","cat":"games","text":"Which of these games was developed by EA Vancouver?","answers":["Far Cry 6","FIFA 08","Spore","Grand Theft Auto V"],"correct":1,"source":"wikidata","difficulty":2}
+{"id":"7w9mzls7y6","cat":"games","text":"Which of these games was developed by EA Vancouver?","answers":["Far Cry 6","FIFA 08","Spore","Grand Theft Auto V"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1k3fbfiwony","cat":"games","text":"Which of these games was developed by FromSoftware?","answers":["Battlefield 4","Postal 2","Dark Souls II","Prototype"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"d4lyu2dofh","cat":"games","text":"Which of these games was developed by GSC Game World?","answers":["S.T.A.L.K.E.R.: Call of Pripyat","Battlefield 4","Kingdom Hearts III","Galaga"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"184y7628htd","cat":"games","text":"Which of these games was developed by Capcom?","answers":["Phoenix Wright: Ace Attorney","Mario Kart: Double Dash","League of Legends","Mass Effect 3"],"correct":0,"source":"wikidata","difficulty":2}
 ]
