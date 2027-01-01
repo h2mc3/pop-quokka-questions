@@ -140,5 +140,11 @@
 {"id":"2dkwl56w9si","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Armenia","Latvia","Belgium","Equatorial Guinea"],"correct":1,"source":"atlas","difficulty":1,"fact":"Latvia covers about 64,559 km²."},
 {"id":"1so5d6kyp6o","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Equatorial Guinea","Kyrgyzstan","Israel","Moldova"],"correct":1,"source":"atlas","difficulty":1,"fact":"Kyrgyzstan covers about 199,951 km²."},
 {"id":"2a7kawu698r","cat":"geography","text":"Which of these countries shares a land border with Ivory Coast?","answers":["Niger","Mali","Senegal","Nigeria"],"correct":1,"source":"atlas","difficulty":2},
-{"id":"w1amxfo3it","cat":"geography","text":"Which of these countries shares a land border with the Republic of the Congo?","answers":["DR Congo","Chad","South Sudan","São Tomé and Príncipe"],"correct":0,"source":"atlas","difficulty":2}
+{"id":"w1amxfo3it","cat":"geography","text":"Which of these countries shares a land border with the Republic of the Congo?","answers":["DR Congo","Chad","South Sudan","São Tomé and Príncipe"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1i8azy5ophh","cat":"geography","text":"Which of these countries shares a land border with Niger?","answers":["Senegal","Ivory Coast","Ghana","Burkina Faso"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"9gjnva3brl","cat":"geography","text":"Which of these countries shares a land border with Montenegro?","answers":["North Macedonia","Romania","Serbia","Bulgaria"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"2a8bb317v5h","cat":"geography","text":"Which of these countries shares a land border with Colombia?","answers":["Bolivia","Ecuador","Uruguay","Chile"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"2aiq03ca740","cat":"geography","text":"Which of these countries shares a land border with Zambia?","answers":["Kenya","Botswana","Comoros","Rwanda"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1pelxfsmivl","cat":"geography","text":"Which of these countries shares a land border with Saudi Arabia?","answers":["Georgia","Iraq","Lebanon","Syria"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"v90i1fglyz","cat":"geography","text":"Which of these countries shares a land border with Egypt?","answers":["Sudan","Algeria","Tunisia","Morocco"],"correct":0,"source":"atlas","difficulty":2}
 ]

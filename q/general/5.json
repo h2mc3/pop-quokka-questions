@@ -114,5 +114,7 @@
 {"id":"1qimrvdogwq","cat":"general","text":"What year was Apple Inc. founded?","answers":["1974","1980","1976","1978"],"correct":2,"source":"opentdb","difficulty":2},
 {"id":"1swh4xgr526","cat":"general","text":"What is Cynophobia the fear of?","answers":["Flying","Birds","Dogs","Germs"],"correct":2,"source":"opentdb","difficulty":1},
 {"id":"kgudtmboq2","cat":"general","text":"The Great Wall of China is visible from the moon.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1},
-{"id":"28p0wetxmrw","cat":"general","text":"Who invented the first ever chocolate bar, in 1847?","answers":["Andrew Johnson","John Cadbury","John Tyler","Joseph Fry"],"correct":3,"source":"opentdb","difficulty":1}
+{"id":"28p0wetxmrw","cat":"general","text":"Who invented the first ever chocolate bar, in 1847?","answers":["Andrew Johnson","John Cadbury","John Tyler","Joseph Fry"],"correct":3,"source":"opentdb","difficulty":1},
+{"id":"1kq3q78qgrb","cat":"general","text":"How many colors are there in a rainbow?","answers":["10","8","7","9"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"1smac9hro5n","cat":"general","text":"In the MMO RPG \"Realm of the Mad God\", what dungeon is widely considered to be the most difficult?","answers":["The Puppet Master's Theater","The Shatter's","The Tomb of the Acient's","Snake Pit"],"correct":1,"source":"opentdb","difficulty":3}
 ]

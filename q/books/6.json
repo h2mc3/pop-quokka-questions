@@ -191,5 +191,12 @@
 {"id":"18hklrlg9v5","cat":"books","text":"Who wrote “Resurrection”?","answers":["James Fenimore Cooper","Agatha Christie","Carlo Collodi","Leo Tolstoy"],"correct":3,"source":"wikidata","difficulty":3},
 {"id":"2392dw59nq2","cat":"books","text":"Which of these was written by Tacitus?","answers":["The Wonderful Adventures of Nils","Quo Vadis","Germania","Dick Sand, A Captain at Fifteen"],"correct":2,"source":"wikidata","difficulty":3},
 {"id":"17ng2dkybrf","cat":"books","text":"Who wrote “Norwegian Wood”?","answers":["Margaret Atwood","Haruki Murakami","Snorri Sturluson","L. Frank Baum"],"correct":1,"source":"wikidata","difficulty":3},
-{"id":"1afjma5p100","cat":"books","text":"Which of these was written by Aesop?","answers":["Thumbelina","Through the Looking-Glass","Cat on a Hot Tin Roof","The Fox and the Grapes"],"correct":3,"source":"wikidata","difficulty":3}
+{"id":"1afjma5p100","cat":"books","text":"Which of these was written by Aesop?","answers":["Thumbelina","Through the Looking-Glass","Cat on a Hot Tin Roof","The Fox and the Grapes"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"25t7abb9wlm","cat":"books","text":"Who wrote “Primary Chronicle”?","answers":["Nestor the Chronicler","Jules Verne","Jean-Jacques Rousseau","Kazuo Ishiguro"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"slpi2qyj7e","cat":"books","text":"Who wrote “The Tin Drum”?","answers":["Astrid Lindgren","Günter Grass","Michael Crichton","Nathaniel Hawthorne"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"6odkom36ci","cat":"books","text":"Which of these was written by Nikolai Gogol?","answers":["al-Muwaṭṭaʼ","Taras Bulba","The Unbearable Lightness of Being","The Divine Comedy"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1e8vmsuh1v5","cat":"books","text":"Who wrote “Prince Caspian”?","answers":["C. S. Lewis","Giovanni Boccaccio","Mikhail Sholokhov","Mark Twain"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"y69ftypm9w","cat":"books","text":"Which of these was written by Johann Wolfgang von Goethe?","answers":["The Sorrows of Young Werther","Poetic Edda","The Government Inspector","Arthashastra"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1dgs2a74apd","cat":"books","text":"Who wrote “Ecclesiastical History of the English People”?","answers":["Gaston Leroux","Bede","Titus Livius","Valmiki"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"pkdrst2eih","cat":"books","text":"Which of these was written by Bharata Muni?","answers":["Theogony","Confessions","Natya Shastra","De Administrando Imperio"],"correct":2,"source":"wikidata","difficulty":3}
 ]

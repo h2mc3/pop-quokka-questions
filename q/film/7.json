@@ -1,0 +1,13 @@
+[
+{"id":"58of40lwj2","cat":"film","text":"Who composed the music for the film “Schindler's List”?","answers":["Victor Young","Giorgio Moroder","John Williams","Alexandre Desplat"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"227tjxn8f0f","cat":"film","text":"Who composed the music for the film “Sicario”?","answers":["Franz Schubert","Heinz Eric Roemheld","Jóhann Jóhannsson","Tan Dun"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2v6sttzc76","cat":"film","text":"Who composed the music for the film “All About My Mother”?","answers":["Alberto Iglesias","Ludovico Einaudi","Charlie Chaplin","Carter Burwell"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1ux12rhx54m","cat":"film","text":"Who composed the music for the film “A Streetcar Named Desire”?","answers":["Alex North","Danny Elfman","Clint Mansell","Rolfe Kent"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"y87t0r9679","cat":"film","text":"Who composed the music for the film “Zodiac”?","answers":["John Carpenter","Nino Rota","David Shire","Dave Grusin"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1qo4x5le4wt","cat":"film","text":"Who composed the music for the film “American Gangster”?","answers":["Brian Tyler","Gabriel Yared","Dimitri Tiomkin","Marc Streitenfeld"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1ln2vx8bn1y","cat":"film","text":"Who composed the music for the film “The Crow”?","answers":["Lalo Schifrin","Elliot Goldenthal","John Powell","Graeme Revell"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"frjq1qiho8","cat":"film","text":"Who composed the music for the film “Beetlejuice”?","answers":["Danny Elfman","Alexandre Desplat","Tom Tykwer","Antonio Pinto"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1zb21xy8qa3","cat":"film","text":"Who composed the music for the film “The Piano”?","answers":["Michael Nyman","Klaus Doldinger","Harald Kloser","William Axt"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1dz032tmds3","cat":"film","text":"Who composed the music for the film “Ran”?","answers":["Stig Anderson","Christopher Young","Michael Nyman","Tōru Takemitsu"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"8nuccowkp3","cat":"film","text":"Who composed the music for the film “Desperado”?","answers":["Walter Murphy","BT","Tito Larriva","Maurice Jarre"],"correct":2,"source":"wikidata","difficulty":2}
+]

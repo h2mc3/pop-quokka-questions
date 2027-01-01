@@ -196,5 +196,7 @@
 {"id":"1myyjcn76gf","cat":"film","text":"Which of these films was directed by Alex Proyas?","answers":["Dr. No","North by Northwest","The Crow","Downfall"],"correct":2,"source":"wikidata","difficulty":2},
 {"id":"18mkvr7zpxb","cat":"film","text":"Who directed the film “The Village”?","answers":["M. Night Shyamalan","Sanjay Leela Bhansali","Bernardo Bertolucci","Andrew Davis"],"correct":0,"source":"wikidata","difficulty":2},
 {"id":"6hk9mnxlp5","cat":"film","text":"Which of these films was directed by Michael Patrick King?","answers":["Fantastic Four","Crouching Tiger, Hidden Dragon","Spartacus","Sex and the City"],"correct":3,"source":"wikidata","difficulty":2},
-{"id":"uv0o0feqny","cat":"film","text":"Which of these films was directed by George Lucas?","answers":["Eyes Wide Shut","American Graffiti","Grand Hotel","The Treasure of the Sierra Madre"],"correct":1,"source":"wikidata","difficulty":2}
+{"id":"uv0o0feqny","cat":"film","text":"Which of these films was directed by George Lucas?","answers":["Eyes Wide Shut","American Graffiti","Grand Hotel","The Treasure of the Sierra Madre"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1y4kvmm8wu8","cat":"film","text":"Who composed the music for the film “The Bourne Supremacy”?","answers":["Robbie Robertson","Basil Poledouris","Burt Bacharach","John Powell"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2892sssvbfk","cat":"film","text":"Who composed the music for the film “The Searchers”?","answers":["Leonard Bernstein","Heinz Eric Roemheld","George Gershwin","Max Steiner"],"correct":3,"source":"wikidata","difficulty":2}
 ]

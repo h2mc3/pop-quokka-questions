@@ -1,0 +1,6 @@
+[
+{"id":"1q320qeh68l","cat":"books","text":"Who wrote “Hunger”?","answers":["Ivo Andrić","Knut Hamsun","Herman Melville","Octave Mirbeau"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"xfusq7cw28","cat":"books","text":"Which of these was written by Bertolt Brecht?","answers":["Mother Courage and Her Children","Diary of Anne Frank","The Green Book","The Divine Comedy"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"20u5u58i3cw","cat":"books","text":"Which of these was written by Fyodor Dostoyevsky?","answers":["Around the Moon","Fantastic Beasts and Where to Find Them","Anna Karenina","Poor Folk"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"csn08tvzsv","cat":"books","text":"Who wrote “The Lord of the Rings”?","answers":["Scriptores Historiae Augustae","D. H. Lawrence","J. R. R. Tolkien","Robert A. Heinlein"],"correct":2,"source":"wikidata","difficulty":1}
+]
