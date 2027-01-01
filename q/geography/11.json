@@ -89,5 +89,7 @@
 {"id":"1r26dprjpmp","cat":"geography","text":"Which of these countries shares a land border with Cambodia?","answers":["Brunei","Myanmar","Laos","Singapore"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"12c0xp6uue1","cat":"geography","text":"Which of these countries shares a land border with Azerbaijan?","answers":["Armenia","Israel","United Arab Emirates","Bahrain"],"correct":0,"source":"atlas","difficulty":2},
 {"id":"2etiqeczwtu","cat":"geography","text":"Which of these countries shares a land border with North Macedonia?","answers":["Montenegro","Greece","Romania","Bosnia and Herzegovina"],"correct":1,"source":"atlas","difficulty":2},
-{"id":"12snrad06nb","cat":"geography","text":"Which of these countries shares a land border with Djibouti?","answers":["Eritrea","Rwanda","Malawi","Mauritius"],"correct":0,"source":"atlas","difficulty":2}
+{"id":"12snrad06nb","cat":"geography","text":"Which of these countries shares a land border with Djibouti?","answers":["Eritrea","Rwanda","Malawi","Mauritius"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1apd9od89lp","cat":"geography","text":"Which of these countries shares a land border with Burundi?","answers":["Kenya","Rwanda","Malawi","Eritrea"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1krxxtpzp8t","cat":"geography","text":"Which of these countries shares a land border with South Sudan?","answers":["Equatorial Guinea","Angola","Chad","Ethiopia"],"correct":3,"source":"atlas","difficulty":2}
 ]

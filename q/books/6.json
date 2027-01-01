@@ -87,5 +87,12 @@
 {"id":"2w17gw7ae8","cat":"books","text":"Which of these was written by Hans Christian Andersen?","answers":["Anne of Green Gables","Nausea","The Snow Queen","The Divine Comedy"],"correct":2,"source":"wikidata","difficulty":2},
 {"id":"kqhiwdzsh1","cat":"books","text":"Which of these was written by Friedrich Hayek?","answers":["In Search of the Castaways","The Road to Serfdom","Kalevala","The Last of the Mohicans"],"correct":1,"source":"wikidata","difficulty":3},
 {"id":"1eeqpy48qos","cat":"books","text":"Who wrote “The Wonderful Adventures of Nils”?","answers":["Selma Lagerlöf","Louis-Ferdinand Céline","Khaled Hosseini","L. L. Zamenhof"],"correct":0,"source":"wikidata","difficulty":3},
-{"id":"143pxnng2xf","cat":"books","text":"Which of these was written by Alessandro Manzoni?","answers":["A Hero of Our Time","Angels & Demons","Doctor Zhivago","The Betrothed"],"correct":3,"source":"wikidata","difficulty":3}
+{"id":"143pxnng2xf","cat":"books","text":"Which of these was written by Alessandro Manzoni?","answers":["A Hero of Our Time","Angels & Demons","Doctor Zhivago","The Betrothed"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"sfhujfgjyv","cat":"books","text":"Which of these was written by Suzanne Collins?","answers":["Anne of Green Gables","Mockingjay","First Epistle of Clement","Works and Days"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"27ygyg3m8b7","cat":"books","text":"Who wrote “Metamorphoses”?","answers":["Ovid","Astrid Lindgren","Tacitus","Plutarch"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"24ibdbla13c","cat":"books","text":"Who wrote “Candide”?","answers":["Voltaire","J. D. Salinger","Thomas à Kempis","Charles Perrault"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1tet18lvmci","cat":"books","text":"Which of these was written by Torquato Tasso?","answers":["Orlando Furioso","Jerusalem Delivered","Landnámabók","Ben-Hur: A Tale of the Christ"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"263ag14ukdk","cat":"books","text":"Which of these was written by Boethius?","answers":["Catching Fire","The Consolation of Philosophy","Robinson Crusoe","One Day in the Life of Ivan Denisovich"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1o00mrsclal","cat":"books","text":"Which of these was written by Isaac Asimov?","answers":["The House of the Dead","The Boy Who Cried Wolf","Golden Legend","I, Robot"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"29706meme87","cat":"books","text":"Who wrote “Mrs Dalloway”?","answers":["Virginia Woolf","Günter Grass","Leo Tolstoy","Ivo Andrić"],"correct":0,"source":"wikidata","difficulty":3}
 ]
