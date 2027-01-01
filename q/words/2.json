@@ -61,5 +61,6 @@
 {"id":"16zlq0oklz","cat":"words","text":"Which word means this? “An unbranded range animal.”","answers":["maverick","scrutinize","novice","ubiquitous"],"correct":0,"source":"dict","difficulty":2},
 {"id":"sm99ozmjos","cat":"words","text":"Which word means this? “Something which lasts for a short period of time.”","answers":["ephemeral","lithe","ominous","raconteur"],"correct":0,"source":"dict","difficulty":2},
 {"id":"1jbur1attkx","cat":"words","text":"Which word means this? “Excessively or tiresomely talkative.”","answers":["petrichor","halcyon","sanguine","garrulous"],"correct":3,"source":"dict","difficulty":2},
-{"id":"21w60q0ler8","cat":"words","text":"Which word means this? “Enthusiastic; high-spirited.”","answers":["lucid","ebullient","quagmire","taciturn"],"correct":1,"source":"dict","difficulty":2}
+{"id":"21w60q0ler8","cat":"words","text":"Which word means this? “Enthusiastic; high-spirited.”","answers":["lucid","ebullient","quagmire","taciturn"],"correct":1,"source":"dict","difficulty":2},
+{"id":"13rtzeq801i","cat":"words","text":"Which word means this? “To throw into a state of confusion; to befuddle or perplex.”","answers":["discombobulate","banal","debonair","umbrage"],"correct":0,"source":"dict","difficulty":2}
 ]

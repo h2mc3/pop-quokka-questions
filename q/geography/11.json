@@ -134,5 +134,8 @@
 {"id":"2f7cqlpaz7u","cat":"geography","text":"Which of these countries shares a land border with Argentina?","answers":["Guyana","Bolivia","Colombia","Suriname"],"correct":1,"source":"atlas","difficulty":2},
 {"id":"y77d27qho2","cat":"geography","text":"Which of these countries shares a land border with Poland?","answers":["Slovenia","Czechia","Hungary","Austria"],"correct":1,"source":"atlas","difficulty":2},
 {"id":"1xgvjvf771k","cat":"geography","text":"Which of these countries shares a land border with Guinea?","answers":["Burkina Faso","Senegal","Gambia","Cape Verde"],"correct":1,"source":"atlas","difficulty":2},
-{"id":"2det4xb8o98","cat":"geography","text":"Which of these countries shares a land border with Kenya?","answers":["Somalia","Burundi","Rwanda","Comoros"],"correct":0,"source":"atlas","difficulty":2}
+{"id":"2det4xb8o98","cat":"geography","text":"Which of these countries shares a land border with Kenya?","answers":["Somalia","Burundi","Rwanda","Comoros"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1dt289mwveq","cat":"geography","text":"Which of these countries shares a land border with the Central African Republic?","answers":["Chad","Equatorial Guinea","São Tomé and Príncipe","Angola"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1ruijx2oq7q","cat":"geography","text":"Which of these countries shares a land border with Georgia?","answers":["United Arab Emirates","Azerbaijan","Syria","Saudi Arabia"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"2dkwl56w9si","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Armenia","Latvia","Belgium","Equatorial Guinea"],"correct":1,"source":"atlas","difficulty":1,"fact":"Latvia covers about 64,559 km²."}
 ]
