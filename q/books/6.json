@@ -41,5 +41,18 @@
 {"id":"1ssws1ymia6","cat":"books","text":"Which of these was written by Isaac Asimov?","answers":["Prayer of Manasseh","Homage to Catalonia","The Caves of Steel","The Picture of Dorian Gray"],"correct":2,"source":"wikidata","difficulty":3},
 {"id":"2cpht42t44q","cat":"books","text":"Which of these was written by Jules Verne?","answers":["The Tale of Genji","Harry Potter and the Prisoner of Azkaban","Around the World in Eighty Days","Moby-Dick"],"correct":2,"source":"wikidata","difficulty":2},
 {"id":"22bc1i0yx4h","cat":"books","text":"Who wrote “Lolita”?","answers":["Brothers Grimm","Vladimir Nabokov","Roald Dahl","Marcus Aurelius"],"correct":1,"source":"wikidata","difficulty":2},
-{"id":"1fac8xizubr","cat":"books","text":"Which of these was written by George Orwell?","answers":["Yongle Encyclopedia","The Kite Runner","Nineteen Eighty-Four","Lazarillo de Tormes"],"correct":2,"source":"wikidata","difficulty":1}
+{"id":"1fac8xizubr","cat":"books","text":"Which of these was written by George Orwell?","answers":["Yongle Encyclopedia","The Kite Runner","Nineteen Eighty-Four","Lazarillo de Tormes"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"2m3qhzpsg2","cat":"books","text":"Who wrote “Quidditch Through the Ages”?","answers":["Kahlil Gibran","Mikhail Lermontov","J. K. Rowling","Rumi"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1kvcr452b51","cat":"books","text":"Who wrote “The Pillow Book”?","answers":["Luke the Evangelist","Orhan Pamuk","Sei Shōnagon","Ari Þorgilsson"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"11k4aaelmjr","cat":"books","text":"Who wrote “Common Sense”?","answers":["Margaret Atwood","Alexander Pushkin","C. S. Lewis","Thomas Paine"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"7jqt3tddhi","cat":"books","text":"Which of these was written by Elias Lönnrot?","answers":["Kalevala","Argonautica","The Ugly Duckling","The Secret Garden"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"15vb201fz1a","cat":"books","text":"Who wrote “East of Eden”?","answers":["Pseudo-Apollodorus","John Steinbeck","Octave Mirbeau","Yann Martel"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"qgll5ve8pe","cat":"books","text":"Who wrote “The Valley of Fear”?","answers":["Harriet Beecher Stowe","Jostein Gaarder","Arthur Conan Doyle","William Shakespeare"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"efuhuidq6d","cat":"books","text":"Who wrote “The Caves of Steel”?","answers":["Isaac Asimov","Kurt Vonnegut","Shota Rustaveli","Michael Crichton"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"zge3405f9g","cat":"books","text":"Who wrote “Les Liaisons dangereuses”?","answers":["Samuel Taylor Coleridge","Pierre Choderlos de Laclos","Milan Kundera","rawah al-jamaa"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"242a4k04fya","cat":"books","text":"Who wrote “In Search of the Castaways”?","answers":["James Fenimore Cooper","Michael Crichton","Jules Verne","H. G. Wells"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"ymlvafh646","cat":"books","text":"Which of these was written by Ian Fleming?","answers":["Heimskringla","Unua Libro","Casino Royale","On the Road"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"i2s2pj9g1x","cat":"books","text":"Which of these was written by various authors?","answers":["Mortal Engines","Almagest","Jātaka","The Great Gatsby"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"24smmxx34ts","cat":"books","text":"Which of these was written by Edgar Allan Poe?","answers":["3 Maccabees","Alice's Adventures in Wonderland","Metamorphoses","The Black Cat"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"2ebknnfpo43","cat":"books","text":"Who wrote “Cat on a Hot Tin Roof”?","answers":["Tennessee Williams","Mao Zedong","Daniel Keyes","Robert Louis Stevenson"],"correct":0,"source":"wikidata","difficulty":3}
 ]

@@ -28,5 +28,6 @@
 {"id":"15dfzxtckpt","cat":"tv","text":"In what year did “The Carbonaro Effect” first air?","answers":["2010","2015","2020","2014"],"correct":3,"source":"tvmaze","difficulty":2},
 {"id":"1qmzi3nt0hr","cat":"tv","text":"Which channel or service first aired “Dig”?","answers":["Freeform","USA Network","BBC One","Channel 4"],"correct":1,"source":"tvmaze","difficulty":3},
 {"id":"1p64szrgr3q","cat":"tv","text":"What was the name of Norm's wife on Cheers?","answers":["Vera","Shea","Daphne","Mary"],"correct":0,"source":"tta","difficulty":2},
-{"id":"1ttnmg4kxvt","cat":"tv","text":"What does the 'T' in Captain James T. Kirk stand for?","answers":["Theodore","Tiberius","Titus","Thomas"],"correct":1,"source":"tta","difficulty":2}
+{"id":"1ttnmg4kxvt","cat":"tv","text":"What does the 'T' in Captain James T. Kirk stand for?","answers":["Theodore","Tiberius","Titus","Thomas"],"correct":1,"source":"tta","difficulty":2},
+{"id":"2du9ny2kupy","cat":"tv","text":"In what year did “Southern Justice” first air?","answers":["2009","2011","2018","2014"],"correct":3,"source":"tvmaze","difficulty":2}
 ]
