@@ -11,5 +11,6 @@
 {"id":"72mbs2dzu","cat":"games","text":"Which of the following is not a real Pokémon?","answers":["Luminid","Mandibuzz","Dragalge","Araquanid"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"2o6tyjz0yi","cat":"games","text":"Who published the 1998 video game Half-Life?","answers":["Sierra On-Line","Valve","EA","Blizzard"],"correct":0,"source":"opentdb","difficulty":2},
 {"id":"wtxnmyxp56","cat":"games","text":"Who is credited with having created the world's first video game Easter Egg?","answers":["Will Crowther","Julius Smith","Warren Robinett","Don Woods"],"correct":2,"source":"opentdb","difficulty":2},
-{"id":"vaqxrt2ffn","cat":"games","text":"Which of these games was developed by EA Vancouver?","answers":["Halo 3","Metal Gear Solid 3: Snake Eater","FIFA 19","Final Fantasy XII"],"correct":2,"source":"wikidata","difficulty":2}
+{"id":"vaqxrt2ffn","cat":"games","text":"Which of these games was developed by EA Vancouver?","answers":["Halo 3","Metal Gear Solid 3: Snake Eater","FIFA 19","Final Fantasy XII"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"22c896hyh9m","cat":"games","text":"Which of these games was developed by Bandai Namco Entertainment?","answers":["The Legend of Zelda: Phantom Hourglass","Sonic the Hedgehog 2","Tekken 6","League of Legends"],"correct":2,"source":"wikidata","difficulty":2}
 ]

@@ -22,5 +22,7 @@
 {"id":"1yz5c60w77s","cat":"books","text":"Who wrote “Gone with the Wind”?","answers":["Margaret Mitchell","Titus Livius","Mikhail Lermontov","Arthur Miller"],"correct":0,"source":"wikidata","difficulty":2},
 {"id":"1xxwqahy6df","cat":"books","text":"Who wrote “De rerum natura”?","answers":["Mikhail Bulgakov","Lucretius","John Milton","Kahlil Gibran"],"correct":1,"source":"wikidata","difficulty":3},
 {"id":"1h444q5ga9d","cat":"books","text":"Which of these was written by Aesop?","answers":["Fundamento de Esperanto","The Ants and the Grasshopper","Go, Dog. Go!","The God of Small Things"],"correct":1,"source":"wikidata","difficulty":3},
-{"id":"kq68l8h3w7","cat":"books","text":"Who wrote “The Stand”?","answers":["Stephen King","Daniel Keyes","Ibn al-Muqaffa'","Vātsyāyana"],"correct":0,"source":"wikidata","difficulty":3}
+{"id":"kq68l8h3w7","cat":"books","text":"Who wrote “The Stand”?","answers":["Stephen King","Daniel Keyes","Ibn al-Muqaffa'","Vātsyāyana"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"5e3dq0w55x","cat":"books","text":"Who wrote “Parallel Lives”?","answers":["Elias Lönnrot","Plutarch","Bharata Muni","Aristotle"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"2dodzbm89cv","cat":"books","text":"Which of these was written by Stephenie Meyer?","answers":["Rigveda","Breaking Dawn","Sir Gawain and the Green Knight","Madame Bovary"],"correct":1,"source":"wikidata","difficulty":3}
 ]
