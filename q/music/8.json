@@ -31,5 +31,6 @@
 {"id":"2djfpuzh1wa","cat":"music","text":"Which of these musicians was a member of NWA?","answers":["Ice Cube","Eminem","Snoop Dogg","50 Cent"],"correct":0,"source":"tta","difficulty":2},
 {"id":"ngq0o5hvas","cat":"music","text":"What is the real name of American rapper Pitbull?","answers":["Ramón Luis Ayala Rodríguez","Benito Antonio Martinez Ocasio","Armando Christian Pérez","Belcalis Marlenis Almánzar"],"correct":2,"source":"opentdb","difficulty":2},
 {"id":"106dx78v9dw","cat":"music","text":"Which one of these artists appears in the album Deltron 3030?","answers":["Lamarr Kendrick","Dan the Automater","Danger Mouse","CeeLo Green"],"correct":1,"source":"opentdb","difficulty":2},
-{"id":"23tqi90tk8s","cat":"music","text":"The song \"Mystery Train\" was released by artist \"Little Junior's Blue Flames\" in 1953.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":3}
+{"id":"23tqi90tk8s","cat":"music","text":"The song \"Mystery Train\" was released by artist \"Little Junior's Blue Flames\" in 1953.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":3},
+{"id":"sevfnzeayg","cat":"music","text":"Which American family band had a 1986 top 10 hit with the song 'Crush On You'?","answers":["The Jets","The Cover Girls","DeBarge","The Jacksons"],"correct":0,"source":"opentdb","difficulty":2}
 ]
