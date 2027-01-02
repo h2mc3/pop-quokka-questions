@@ -9,5 +9,17 @@
 {"id":"frjq1qiho8","cat":"film","text":"Who composed the music for the film “Beetlejuice”?","answers":["Danny Elfman","Alexandre Desplat","Tom Tykwer","Antonio Pinto"],"correct":0,"source":"wikidata","difficulty":2},
 {"id":"1zb21xy8qa3","cat":"film","text":"Who composed the music for the film “The Piano”?","answers":["Michael Nyman","Klaus Doldinger","Harald Kloser","William Axt"],"correct":0,"source":"wikidata","difficulty":2},
 {"id":"1dz032tmds3","cat":"film","text":"Who composed the music for the film “Ran”?","answers":["Stig Anderson","Christopher Young","Michael Nyman","Tōru Takemitsu"],"correct":3,"source":"wikidata","difficulty":2},
-{"id":"8nuccowkp3","cat":"film","text":"Who composed the music for the film “Desperado”?","answers":["Walter Murphy","BT","Tito Larriva","Maurice Jarre"],"correct":2,"source":"wikidata","difficulty":2}
+{"id":"8nuccowkp3","cat":"film","text":"Who composed the music for the film “Desperado”?","answers":["Walter Murphy","BT","Tito Larriva","Maurice Jarre"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2edl1sb9xjp","cat":"film","text":"Who directed the film “Nights of Cabiria”?","answers":["Federico Fellini","Franklin J. Schaffner","Jan de Bont","Michael Bay"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"25u2wica1g8","cat":"film","text":"Which of these films was directed by Michael Mann?","answers":["The Last Samurai","Walk the Line","The Fighter","The Last of the Mohicans"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"7o0eu4hbe1","cat":"film","text":"Who directed the film “It's a Wonderful Life”?","answers":["Frank Lloyd","Alan Crosland","Frank Capra","Werner Herzog"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1de4dccb5xb","cat":"film","text":"Which of these films was directed by Laurence Olivier?","answers":["Fantastic Four: Rise of the Silver Surfer","World War Z","Hamlet","As Good as It Gets"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"2a7u66d1gv1","cat":"film","text":"Who directed the film “Training Day”?","answers":["Harald Zwart","Tony Kaye","Antoine Fuqua","Michael Bay"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"1l8a13wnaup","cat":"film","text":"Who directed the film “Dirty Harry”?","answers":["Jean-Luc Godard","John Woo","Gary Winick","Don Siegel"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"2ba2ohuzbda","cat":"film","text":"Who directed the film “King Arthur”?","answers":["Jim Gillespie","Joseph L. Mankiewicz","Jane Campion","Antoine Fuqua"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"g0m6l09wdj","cat":"film","text":"Who directed the film “Spider-Man”?","answers":["Sergio Leone","Catherine Hardwicke","Sam Raimi","Mel Gibson"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"1lz2q28mnpi","cat":"film","text":"Which of these films was directed by Steven Spielberg?","answers":["Jerry Maguire","Resident Evil: Afterlife","2001: A Space Odyssey","War of the Worlds"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"d9evknz2bh","cat":"film","text":"Who directed the film “Watchmen”?","answers":["Julie Taymor","J. A. Bayona","Zack Snyder","Mark Steven Johnson"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"19lwvzk5jbe","cat":"film","text":"Who directed the film “The Jazz Singer”?","answers":["Ridley Scott","Alan Crosland","Michael Bay","Zack Snyder"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"1sjo05mha31","cat":"film","text":"Who directed the film “Yojimbo”?","answers":["Akira Kurosawa","Rob Cohen","Nicholas Meyer","Antoine Fuqua"],"correct":0,"source":"wikidata","difficulty":2}
 ]
