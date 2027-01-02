@@ -150,5 +150,11 @@
 {"id":"1eop3ps4lvf","cat":"maths","text":"What is 10 × 10?","answers":["100","90","110","98"],"correct":0,"source":"sums","difficulty":1},
 {"id":"19tt7avgia0","cat":"maths","text":"What number is DXCVIII in Roman numerals?","answers":["603","540","652","598"],"correct":3,"source":"sums","difficulty":2},
 {"id":"1urpmq2m28f","cat":"maths","text":"What number is CCCLXX in Roman numerals?","answers":["401","356","335","370"],"correct":3,"source":"sums","difficulty":2},
-{"id":"vmv8vzrjt3","cat":"maths","text":"What number is MCCCLXIX in Roman numerals?","answers":["1326","1369","1424","1310"],"correct":1,"source":"sums","difficulty":2}
+{"id":"vmv8vzrjt3","cat":"maths","text":"What number is MCCCLXIX in Roman numerals?","answers":["1326","1369","1424","1310"],"correct":1,"source":"sums","difficulty":2},
+{"id":"shpirsaron","cat":"maths","text":"What number is MDCXXXIX in Roman numerals?","answers":["1693","1682","1696","1639"],"correct":3,"source":"sums","difficulty":2},
+{"id":"arbf1fwynw","cat":"maths","text":"What number is MCDLXXVII in Roman numerals?","answers":["1447","1477","1521","1495"],"correct":1,"source":"sums","difficulty":2},
+{"id":"tyzd1xly6q","cat":"maths","text":"What number is CDLXII in Roman numerals?","answers":["402","446","462","433"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1c48xzo810p","cat":"maths","text":"What is 11 × 19?","answers":["220","219","190","209"],"correct":3,"source":"sums","difficulty":1},
+{"id":"escak6sd0h","cat":"maths","text":"What number is DCCLXXVIII in Roman numerals?","answers":["778","753","829","771"],"correct":0,"source":"sums","difficulty":2},
+{"id":"1p15989db91","cat":"maths","text":"What number is MCMLX in Roman numerals?","answers":["1960","2010","1977","1910"],"correct":0,"source":"sums","difficulty":2}
 ]

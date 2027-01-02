@@ -18,5 +18,18 @@
 {"id":"vpawf0aa8j","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Panama","Malawi","Sri Lanka","Solomon Islands"],"correct":1,"source":"atlas","difficulty":1,"fact":"Malawi covers about 118,484 km²."},
 {"id":"sy2wddkxk3","cat":"geography","text":"Which of these countries shares a land border with El Salvador?","answers":["Panama","Nicaragua","Guatemala","Costa Rica"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"bpsp094psg","cat":"geography","text":"Which of these countries shares a land border with Iraq?","answers":["Georgia","Israel","Jordan","Bahrain"],"correct":2,"source":"atlas","difficulty":2},
-{"id":"1b8az6jc681","cat":"geography","text":"Which of these countries shares a land border with Ethiopia?","answers":["Zambia","Djibouti","Seychelles","Burundi"],"correct":1,"source":"atlas","difficulty":2}
+{"id":"1b8az6jc681","cat":"geography","text":"Which of these countries shares a land border with Ethiopia?","answers":["Zambia","Djibouti","Seychelles","Burundi"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"ex8pqba00o","cat":"geography","text":"Which of these countries shares a land border with Liberia?","answers":["Guinea","Guinea-Bissau","Mali","Cape Verde"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1pa2jhl55b3","cat":"geography","text":"Which of these countries shares a land border with Angola?","answers":["Cameroon","South Sudan","Republic of the Congo","Chad"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1yrmjd5zw9k","cat":"geography","text":"In which US state can we find Yellowstone National Park?","answers":["Michigan","Wyoming","Texas","Kansas"],"correct":1,"source":"tta","difficulty":2},
+{"id":"xdgdgasocd","cat":"geography","text":"Which of these cities is in Sweden?","answers":["Madrid","Barcelona","Malmö","Vienna"],"correct":2,"source":"tta","difficulty":2},
+{"id":"274yzfkaoxx","cat":"geography","text":"Which of these cities is in Nigeria?","answers":["Lagos","Luanda","Khartoum","Casablanca"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1inwvvz9fcw","cat":"geography","text":"Which US city is home to the shopping district known as the Magnificent Mile?","answers":["Los Angeles","New York City","San Francisco","Chicago"],"correct":3,"source":"tta","difficulty":3},
+{"id":"jwnlqiiknf","cat":"geography","text":"Which of these colors is included on the flag of Cambodia?","answers":["Gold","Green","Red","Yellow"],"correct":2,"source":"tta","difficulty":3},
+{"id":"iryynbmvzd","cat":"geography","text":"In which country is the city of Cali?","answers":["Colombia","Honduras","Panama","Guatemala"],"correct":0,"source":"tta","difficulty":3},
+{"id":"4w9byqcktq","cat":"geography","text":"In which country is the city of Auckland?","answers":["Canada","Ireland","New Zealand","Australia"],"correct":2,"source":"tta","difficulty":1},
+{"id":"2576qbps2a9","cat":"geography","text":"What is the capital of the Canadian province of Manitoba?","answers":["Toronto","Montreal","Winnipeg","Vancouver"],"correct":2,"source":"tta","difficulty":3},
+{"id":"op86gla7rw","cat":"geography","text":"Which European country is home to the Sonian Forest and the towns of Tervuren and Waterloo?","answers":["Belgium","Italy","Spain","Finland"],"correct":0,"source":"tta","difficulty":2},
+{"id":"1xsp93up4ua","cat":"geography","text":"Which Asian city is home to the Wat Traimit temple, which houses a 5 1/2-ton solid gold Buddha statue?","answers":["Beijing","Shanghai","Bangkok","Tokyo"],"correct":2,"source":"tta","difficulty":3},
+{"id":"1pgszgf7i3w","cat":"geography","text":"Which Antarctic research station recorded the lowest temperature ever measured on Earth, about -89 degrees Celsius?","answers":["McMurdo Station","Halley Station","Vostok Station","Amundsen-Scott Station"],"correct":2,"source":"tta","difficulty":3}
 ]
