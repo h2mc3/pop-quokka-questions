@@ -110,5 +110,6 @@
 {"id":"1bc09ebt065","cat":"words","text":"Which word means this? “(uncountable) Self-confidence; poise; composure.”","answers":["idyllic","aplomb","discombobulate","verbose"],"correct":1,"source":"dict","difficulty":2},
 {"id":"2amk7d3p19r","cat":"words","text":"Which city of Florida got its name from Creek words meaning 'old town'?","answers":["Tallahassee","Miami","Orlando","Jacksonville"],"correct":0,"source":"tta","difficulty":3},
 {"id":"18pd1xkj1zl","cat":"words","text":"What is the Latin name for Wales?","answers":["Cambria","Hibernia","Caledonia","Gallia"],"correct":0,"source":"tta","difficulty":3},
-{"id":"1fi7b1f202j","cat":"words","text":"Which word means this? “(literary) Having the colour of blood; blood red.”","answers":["sanguine","taciturn","garrulous","resilient"],"correct":0,"source":"dict","difficulty":2}
+{"id":"1fi7b1f202j","cat":"words","text":"Which word means this? “(literary) Having the colour of blood; blood red.”","answers":["sanguine","taciturn","garrulous","resilient"],"correct":0,"source":"dict","difficulty":2},
+{"id":"1dijejqxuhb","cat":"words","text":"Which country has a name that literally means 'lower lands'?","answers":["Lesotho","Bangladesh","Thailand","Netherlands"],"correct":3,"source":"tta","difficulty":2}
 ]

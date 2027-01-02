@@ -31,5 +31,8 @@
 {"id":"2576qbps2a9","cat":"geography","text":"What is the capital of the Canadian province of Manitoba?","answers":["Toronto","Montreal","Winnipeg","Vancouver"],"correct":2,"source":"tta","difficulty":3},
 {"id":"op86gla7rw","cat":"geography","text":"Which European country is home to the Sonian Forest and the towns of Tervuren and Waterloo?","answers":["Belgium","Italy","Spain","Finland"],"correct":0,"source":"tta","difficulty":2},
 {"id":"1xsp93up4ua","cat":"geography","text":"Which Asian city is home to the Wat Traimit temple, which houses a 5 1/2-ton solid gold Buddha statue?","answers":["Beijing","Shanghai","Bangkok","Tokyo"],"correct":2,"source":"tta","difficulty":3},
-{"id":"1pgszgf7i3w","cat":"geography","text":"Which Antarctic research station recorded the lowest temperature ever measured on Earth, about -89 degrees Celsius?","answers":["McMurdo Station","Halley Station","Vostok Station","Amundsen-Scott Station"],"correct":2,"source":"tta","difficulty":3}
+{"id":"1pgszgf7i3w","cat":"geography","text":"Which Antarctic research station recorded the lowest temperature ever measured on Earth, about -89 degrees Celsius?","answers":["McMurdo Station","Halley Station","Vostok Station","Amundsen-Scott Station"],"correct":2,"source":"tta","difficulty":3},
+{"id":"gxng9dfii5","cat":"geography","text":"Which of these countries shares a land border with Zambia?","answers":["Somalia","Seychelles","Comoros","Angola"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"fdgsfkuysq","cat":"geography","text":"Which of these countries shares a land border with North Macedonia?","answers":["Romania","Bosnia and Herzegovina","Serbia","Croatia"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1wzo8w75zp3","cat":"geography","text":"In which country would you find the Pyramids of Giza?","answers":["Mexico","Indonesia","Peru","Egypt"],"correct":3,"source":"tta","difficulty":1}
 ]
