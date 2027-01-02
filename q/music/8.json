@@ -29,5 +29,7 @@
 {"id":"bl40s6qser","cat":"music","text":"The Weather Girls had a one hit wonder in 1983 with which song?","answers":["Hot Child in the City","It Takes Two","Relax","It's Raining Men"],"correct":3,"source":"tta","difficulty":2},
 {"id":"zgswu0typ2","cat":"music","text":"Which English band released the album 'Violator'?","answers":["Radiohead","Depeche Mode","Dead or Alive","Level 42"],"correct":1,"source":"tta","difficulty":3},
 {"id":"2djfpuzh1wa","cat":"music","text":"Which of these musicians was a member of NWA?","answers":["Ice Cube","Eminem","Snoop Dogg","50 Cent"],"correct":0,"source":"tta","difficulty":2},
-{"id":"ngq0o5hvas","cat":"music","text":"What is the real name of American rapper Pitbull?","answers":["Ramón Luis Ayala Rodríguez","Benito Antonio Martinez Ocasio","Armando Christian Pérez","Belcalis Marlenis Almánzar"],"correct":2,"source":"opentdb","difficulty":2}
+{"id":"ngq0o5hvas","cat":"music","text":"What is the real name of American rapper Pitbull?","answers":["Ramón Luis Ayala Rodríguez","Benito Antonio Martinez Ocasio","Armando Christian Pérez","Belcalis Marlenis Almánzar"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"106dx78v9dw","cat":"music","text":"Which one of these artists appears in the album Deltron 3030?","answers":["Lamarr Kendrick","Dan the Automater","Danger Mouse","CeeLo Green"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"23tqi90tk8s","cat":"music","text":"The song \"Mystery Train\" was released by artist \"Little Junior's Blue Flames\" in 1953.","answers":["True","False"],"correct":0,"source":"opentdb","difficulty":3}
 ]

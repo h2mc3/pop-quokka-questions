@@ -4,5 +4,8 @@
 {"id":"2f5idt3mlxf","cat":"geography","text":"The country of Palau is on which continent?","answers":["South America","Asia","Europe","Oceania"],"correct":3,"source":"tta","difficulty":3},
 {"id":"jra3rkfh35","cat":"geography","text":"Which of these countries shares a land border with Eritrea?","answers":["Burundi","Mozambique","Rwanda","Djibouti"],"correct":3,"source":"atlas","difficulty":2},
 {"id":"15b5bh97bu","cat":"geography","text":"Which of these countries shares a land border with Bosnia and Herzegovina?","answers":["Montenegro","Romania","Bulgaria","North Macedonia"],"correct":0,"source":"atlas","difficulty":2},
-{"id":"5g9b2jgakn","cat":"geography","text":"The Republic of Malta is the smallest microstate worldwide.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1}
+{"id":"5g9b2jgakn","cat":"geography","text":"The Republic of Malta is the smallest microstate worldwide.","answers":["True","False"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"22dit2mxf06","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Slovenia","Bhutan","Dominican Republic","North Macedonia"],"correct":2,"source":"atlas","difficulty":1,"fact":"Dominican Republic covers about 48,671 km²."},
+{"id":"1twogr4bus2","cat":"geography","text":"Which of these countries shares a land border with Italy?","answers":["Andorra","France","Greece","Portugal"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"1jnoy0doudv","cat":"geography","text":"Which of these African countries displays a gun on their flag?","answers":["Uganda","Nigeria","Ethiopia","Mozambique"],"correct":3,"source":"opentdb","difficulty":3}
 ]
