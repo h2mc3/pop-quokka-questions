@@ -191,5 +191,7 @@
 {"id":"17rcs10cf7m","cat":"geography","text":"Which Brazilian city was built from scratch in the late 1950s to become the national capital?","answers":["Rio de Janeiro","São Paulo","Salvador","Brasília"],"correct":3,"source":"tta","difficulty":2},
 {"id":"y8i8wp2db4","cat":"geography","text":"What is the capital city of Trinidad and Tobago?","answers":["Mogadishu","Port of Spain","Maseru","Dili"],"correct":1,"source":"tta","difficulty":3},
 {"id":"uwo757bpux","cat":"geography","text":"Which of these cities is in Austria?","answers":["Stuttgart","Linz","Lisbon","Warsaw"],"correct":1,"source":"tta","difficulty":2},
-{"id":"1xo7vtsrt9i","cat":"geography","text":"Which of these countries shares a land border with Laos?","answers":["Malaysia","Singapore","Cambodia","Indonesia"],"correct":2,"source":"atlas","difficulty":2}
+{"id":"1xo7vtsrt9i","cat":"geography","text":"Which of these countries shares a land border with Laos?","answers":["Malaysia","Singapore","Cambodia","Indonesia"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1l05lubfg35","cat":"geography","text":"Which of these countries shares a land border with Vietnam?","answers":["Cambodia","Singapore","Thailand","Philippines"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"1gk600j5a55","cat":"geography","text":"Which of these countries shares a land border with Equatorial Guinea?","answers":["DR Congo","Gabon","Central African Republic","São Tomé and Príncipe"],"correct":1,"source":"atlas","difficulty":2}
 ]
