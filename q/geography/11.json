@@ -194,5 +194,9 @@
 {"id":"1xo7vtsrt9i","cat":"geography","text":"Which of these countries shares a land border with Laos?","answers":["Malaysia","Singapore","Cambodia","Indonesia"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"1l05lubfg35","cat":"geography","text":"Which of these countries shares a land border with Vietnam?","answers":["Cambodia","Singapore","Thailand","Philippines"],"correct":0,"source":"atlas","difficulty":2},
 {"id":"1gk600j5a55","cat":"geography","text":"Which of these countries shares a land border with Equatorial Guinea?","answers":["DR Congo","Gabon","Central African Republic","São Tomé and Príncipe"],"correct":1,"source":"atlas","difficulty":2},
-{"id":"2fo8qrdeye3","cat":"geography","text":"Bangui is the capital of which country?","answers":["Central African Republic","Equatorial Guinea","Cameroon","Angola"],"correct":0,"source":"atlas","difficulty":2}
+{"id":"2fo8qrdeye3","cat":"geography","text":"Bangui is the capital of which country?","answers":["Central African Republic","Equatorial Guinea","Cameroon","Angola"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"14n7vy2mgni","cat":"geography","text":"Which of these countries shares a land border with Colombia?","answers":["Uruguay","Venezuela","Bolivia","Chile"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"29siyzuzscu","cat":"geography","text":"Which of these countries shares a land border with Ivory Coast?","answers":["Sierra Leone","Nigeria","Benin","Ghana"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"26huw7ziq6o","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Benin","Sri Lanka","Moldova","Djibouti"],"correct":0,"source":"atlas","difficulty":1,"fact":"Benin covers about 112,622 km²."},
+{"id":"203xir9msw2","cat":"geography","text":"Which of these countries shares a land border with Croatia?","answers":["Romania","North Macedonia","Hungary","Bulgaria"],"correct":2,"source":"atlas","difficulty":2}
 ]

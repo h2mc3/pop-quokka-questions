@@ -1,3 +1,15 @@
 [
-{"id":"o70ztutd48","cat":"games","text":"Which of these games was developed by Rocksteady Studios?","answers":["Crash Bandicoot: Warped","Batman: Arkham Asylum","Sekiro: Shadows Die Twice","Super Mario Bros.: The Lost Levels"],"correct":1,"source":"wikidata","difficulty":2}
+{"id":"o70ztutd48","cat":"games","text":"Which of these games was developed by Rocksteady Studios?","answers":["Crash Bandicoot: Warped","Batman: Arkham Asylum","Sekiro: Shadows Die Twice","Super Mario Bros.: The Lost Levels"],"correct":1,"source":"wikidata","difficulty":2},
+{"id":"dqoevav07u","cat":"games","text":"Who is the main antagonist of Silent Hill 4?","answers":["Walter Sullivan","Alessa Gillespie","Claudia Wolf","Pyramid Head"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"1wuxuq59n7s","cat":"games","text":"What is the first weapon you acquire in Half-Life?","answers":["A pistol","A crowbar","Your fists","The H.E.V suit"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"2aptsudt9u3","cat":"games","text":"In the \"Hitman\" series, what is the name of the main character?","answers":["Agent Smith","Agent 47","Agent 27","Agent 67"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"i9wgb3peb7","cat":"games","text":"Which character from the Mega Man series made a small cameo on Volt Catfish's introduction scene in CD versions of Mega Man X3?","answers":["Rush","Eddie","Auto","Tango"],"correct":2,"source":"opentdb","difficulty":3},
+{"id":"1n96vopij3w","cat":"games","text":"In \"Overwatch\", Coalescence is the name for the ultimate of which hero?","answers":["Torbjorn","Symmetra","Moira","Zenyatta"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"1tv4fe1wowi","cat":"games","text":"Who's the voice actor for Thrall in the Warcraft game series?","answers":["Jason Derulo","Chris Metzen","Jim Carrey","Ben Affleck"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"mfxvjlggz5","cat":"games","text":"Which of these is not a DLC vehicle in \"Mario Kart 8\"?","answers":["300 SL Roadster","Wild Wiggler","Bone Rattler","B Dasher"],"correct":1,"source":"opentdb","difficulty":2},
+{"id":"1bts653dycf","cat":"games","text":"How many carbon cars are there in Burnout Paradise?","answers":["6","4","3","5"],"correct":0,"source":"opentdb","difficulty":1},
+{"id":"72mbs2dzu","cat":"games","text":"Which of the following is not a real Pokémon?","answers":["Luminid","Mandibuzz","Dragalge","Araquanid"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"2o6tyjz0yi","cat":"games","text":"Who published the 1998 video game Half-Life?","answers":["Sierra On-Line","Valve","EA","Blizzard"],"correct":0,"source":"opentdb","difficulty":2},
+{"id":"wtxnmyxp56","cat":"games","text":"Who is credited with having created the world's first video game Easter Egg?","answers":["Will Crowther","Julius Smith","Warren Robinett","Don Woods"],"correct":2,"source":"opentdb","difficulty":2},
+{"id":"vaqxrt2ffn","cat":"games","text":"Which of these games was developed by EA Vancouver?","answers":["Halo 3","Metal Gear Solid 3: Snake Eater","FIFA 19","Final Fantasy XII"],"correct":2,"source":"wikidata","difficulty":2}
 ]

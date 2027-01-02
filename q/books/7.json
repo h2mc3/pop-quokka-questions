@@ -15,5 +15,12 @@
 {"id":"1q6qf1a405r","cat":"books","text":"Which of these was written by http://www.wikidata.org/.well-known/genid/723d98ff8797f193c45edfc7ac6a67be?","answers":["Digital Fortress","Les Liaisons dangereuses","3 Maccabees","Prayer of Manasseh"],"correct":2,"source":"wikidata","difficulty":3},
 {"id":"1jsu7fdzpz","cat":"books","text":"Who wrote “The Scarlet Letter”?","answers":["Truman Capote","Kahlil Gibran","Nathaniel Hawthorne","Johanna Spyri"],"correct":2,"source":"wikidata","difficulty":3},
 {"id":"1w6qpqdumu2","cat":"books","text":"Which of these was written by Émile Zola?","answers":["The Princess and the Pea","Germinal","Jerusalem Delivered","The Knight in the Panther's Skin"],"correct":1,"source":"wikidata","difficulty":3},
-{"id":"cdxnudc776","cat":"books","text":"Which of these was written by Thomas Mann?","answers":["De Administrando Imperio","Eragon","Islamic holy books","The Magic Mountain"],"correct":3,"source":"wikidata","difficulty":3}
+{"id":"cdxnudc776","cat":"books","text":"Which of these was written by Thomas Mann?","answers":["De Administrando Imperio","Eragon","Islamic holy books","The Magic Mountain"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1y0trei5x8z","cat":"books","text":"Who wrote “Bibliotheca”?","answers":["Bharata Muni","Pseudo-Apollodorus","Astrid Lindgren","Samuel Beckett"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"2nden98yjv","cat":"books","text":"Which of these was written by Mikhail Lermontov?","answers":["A Hero of Our Time","Kalevala","Lady Chatterley's Lover","Gospel of Luke"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"n55tn6qsc8","cat":"books","text":"Who wrote “The Murder at the Vicarage”?","answers":["Harper Lee","Oscar Wilde","Agatha Christie","Jean-Jacques Rousseau"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1yz5c60w77s","cat":"books","text":"Who wrote “Gone with the Wind”?","answers":["Margaret Mitchell","Titus Livius","Mikhail Lermontov","Arthur Miller"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"1xxwqahy6df","cat":"books","text":"Who wrote “De rerum natura”?","answers":["Mikhail Bulgakov","Lucretius","John Milton","Kahlil Gibran"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1h444q5ga9d","cat":"books","text":"Which of these was written by Aesop?","answers":["Fundamento de Esperanto","The Ants and the Grasshopper","Go, Dog. Go!","The God of Small Things"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"kq68l8h3w7","cat":"books","text":"Who wrote “The Stand”?","answers":["Stephen King","Daniel Keyes","Ibn al-Muqaffa'","Vātsyāyana"],"correct":0,"source":"wikidata","difficulty":3}
 ]
