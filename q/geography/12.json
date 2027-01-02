@@ -38,5 +38,6 @@
 {"id":"1ag8keglcg3","cat":"geography","text":"Which of these countries shares a land border with Switzerland?","answers":["Liechtenstein","Monaco","Netherlands","Luxembourg"],"correct":0,"source":"atlas","difficulty":2},
 {"id":"gqmtohulos","cat":"geography","text":"Which of these countries shares a land border with India?","answers":["Afghanistan","China","Maldives","Iran"],"correct":1,"source":"atlas","difficulty":2},
 {"id":"8hwanknphp","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Bangladesh","Bosnia and Herzegovina","Slovakia","El Salvador"],"correct":0,"source":"atlas","difficulty":1,"fact":"Bangladesh covers about 147,570 km²."},
-{"id":"2bm655wvdn6","cat":"geography","text":"Which of these countries shares a land border with Laos?","answers":["Malaysia","Singapore","China","Brunei"],"correct":2,"source":"atlas","difficulty":2}
+{"id":"2bm655wvdn6","cat":"geography","text":"Which of these countries shares a land border with Laos?","answers":["Malaysia","Singapore","China","Brunei"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"y09lnkfvpp","cat":"geography","text":"Which of these countries shares a land border with Cameroon?","answers":["South Sudan","DR Congo","Angola","Republic of the Congo"],"correct":3,"source":"atlas","difficulty":2}
 ]

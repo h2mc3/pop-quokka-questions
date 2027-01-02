@@ -1,7 +1,7 @@
 {
  "v": 1,
- "updated": 1798895090995,
- "total": 33860,
+ "updated": 1798898239454,
+ "total": 33912,
  "cats": {
   "general": {
    "from": 0,
@@ -26,7 +26,7 @@
   "nature": {
    "from": 0,
    "to": 12,
-   "n": 2511
+   "n": 2521
   },
   "food": {
    "from": 0,
@@ -36,12 +36,12 @@
   "film": {
    "from": 0,
    "to": 7,
-   "n": 1457
+   "n": 1472
   },
   "tv": {
    "from": 0,
    "to": 10,
-   "n": 2045
+   "n": 2046
   },
   "music": {
    "from": 0,
@@ -51,12 +51,12 @@
   "books": {
    "from": 0,
    "to": 7,
-   "n": 1457
+   "n": 1466
   },
   "art": {
    "from": 0,
    "to": 7,
-   "n": 1427
+   "n": 1431
   },
   "sports": {
    "from": 0,
@@ -121,7 +121,7 @@
   "geography": {
    "from": 0,
    "to": 12,
-   "n": 2440
+   "n": 2441
   },
   "flags": {
    "from": 0,
@@ -131,12 +131,12 @@
   "maths": {
    "from": 0,
    "to": 5,
-   "n": 1181
+   "n": 1185
   },
   "tunes": {
    "from": 0,
    "to": 4,
-   "n": 978
+   "n": 986
   },
   "news": {
    "from": 0,
@@ -150,16 +150,16 @@
    "name": "Pocket Atlas",
    "site": "github.com/mledoze/countries",
    "licence": "ODbL, flags MIT",
-   "count": 1112,
-   "last": 1798895090995
+   "count": 1113,
+   "last": 1798898239454
   },
   {
    "id": "sums",
    "name": "Number Cruncher",
    "site": "Made by our own script",
    "licence": "Original",
-   "count": 1057,
-   "last": 1798895090995
+   "count": 1061,
+   "last": 1798898239454
   },
   {
    "id": "opentdb",
@@ -167,23 +167,23 @@
    "site": "opentdb.com",
    "licence": "CC BY-SA 4.0",
    "count": 4870,
-   "last": 1798895090995
+   "last": 1798898239454
   },
   {
    "id": "tta",
    "name": "The Trivia API",
    "site": "the-trivia-api.com",
    "licence": "CC BY-NC 4.0",
-   "count": 8436,
-   "last": 1798895090995
+   "count": 8437,
+   "last": 1798898239454
   },
   {
    "id": "wikidata",
    "name": "Wikidata",
    "site": "wikidata.org",
    "licence": "CC0",
-   "count": 3501,
-   "last": 1798895090995
+   "count": 3529,
+   "last": 1798898239454
   },
   {
    "id": "otd",
@@ -191,7 +191,7 @@
    "site": "en.wikipedia.org",
    "licence": "CC BY-SA 4.0",
    "count": 3795,
-   "last": 1798895090995
+   "last": 1798898239454
   },
   {
    "id": "trending",
@@ -199,7 +199,7 @@
    "site": "en.wikipedia.org",
    "licence": "CC BY-SA 4.0",
    "count": 137,
-   "last": 1798895090995
+   "last": 1798898239454
   },
   {
    "id": "pokeapi",
@@ -207,7 +207,7 @@
    "site": "pokeapi.co",
    "licence": "Free API",
    "count": 2036,
-   "last": 1798895090995
+   "last": 1798898239454
   },
   {
    "id": "mealdb",
@@ -215,7 +215,7 @@
    "site": "themealdb.com",
    "licence": "Free API",
    "count": 1969,
-   "last": 1798895090995
+   "last": 1798898239454
   },
   {
    "id": "cocktaildb",
@@ -223,7 +223,7 @@
    "site": "thecocktaildb.com",
    "licence": "Free API",
    "count": 1239,
-   "last": 1798895090995
+   "last": 1798898239454
   },
   {
    "id": "tvmaze",
@@ -231,15 +231,15 @@
    "site": "tvmaze.com",
    "licence": "CC BY-SA 4.0",
    "count": 1609,
-   "last": 1798895090995
+   "last": 1798898239454
   },
   {
    "id": "inat",
    "name": "iNaturalist",
    "site": "inaturalist.org",
    "licence": "Photos CC0 or CC BY",
-   "count": 1819,
-   "last": 1798895090995
+   "count": 1829,
+   "last": 1798898239454
   },
   {
    "id": "jikan",
@@ -255,7 +255,7 @@
    "site": "jolpi.ca",
    "licence": "Free API",
    "count": 901,
-   "last": 1798895090995
+   "last": 1798898239454
   },
   {
    "id": "met",
@@ -271,15 +271,15 @@
    "site": "artic.edu",
    "licence": "CC0",
    "count": 223,
-   "last": 1798895090995
+   "last": 1798898239454
   },
   {
    "id": "itunes",
    "name": "iTunes previews",
    "site": "itunes.apple.com",
    "licence": "Previews courtesy of iTunes",
-   "count": 981,
-   "last": 1798895090995
+   "count": 989,
+   "last": 1798898239454
   },
   {
    "id": "dict",
@@ -287,7 +287,7 @@
    "site": "dictionaryapi.dev",
    "licence": "CC BY-SA 3.0, from Wiktionary",
    "count": 123,
-   "last": 1798895090995
+   "last": 1798898239454
   },
   {
    "id": "sportsdb",
@@ -300,52 +300,52 @@
  ],
  "latest": [
   {
-   "cat": "nature",
-   "source": "inat"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "books",
+   "source": "wikidata"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "film",
+   "source": "wikidata"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "film",
+   "source": "wikidata"
   },
   {
-   "cat": "history",
-   "source": "otd"
+   "cat": "film",
+   "source": "wikidata"
   }
  ],
  "log": [
@@ -452,6 +452,10 @@
   [
    1798895090995,
    55
+  ],
+  [
+   1798898239454,
+   52
   ]
  ],
  "daily": 217

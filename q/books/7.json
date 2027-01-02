@@ -55,5 +55,14 @@
 {"id":"1juw68gu3a9","cat":"books","text":"Who wrote “The Green Book”?","answers":["Muammar Gaddafi","Sigmund Freud","Khaled Hosseini","Truman Capote"],"correct":0,"source":"wikidata","difficulty":3},
 {"id":"167t6fmp8u1","cat":"books","text":"Which of these was written by Mary Shelley?","answers":["Frankenstein; or, The Modern Prometheus","The Tale of Genji","Alice's Adventures in Wonderland","Natya Shastra"],"correct":0,"source":"wikidata","difficulty":2},
 {"id":"2e2benvh7av","cat":"books","text":"Who wrote “A Hero of Our Time”?","answers":["Cormac McCarthy","Mikhail Lermontov","Ray Bradbury","H. Rider Haggard"],"correct":1,"source":"wikidata","difficulty":3},
-{"id":"1z5r3k3xfgw","cat":"books","text":"Who wrote “The Ants and the Grasshopper”?","answers":["Aesop","Boethius","Arthur Miller","F. Scott Fitzgerald"],"correct":0,"source":"wikidata","difficulty":3}
+{"id":"1z5r3k3xfgw","cat":"books","text":"Who wrote “The Ants and the Grasshopper”?","answers":["Aesop","Boethius","Arthur Miller","F. Scott Fitzgerald"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1vkh2jdh24t","cat":"books","text":"Which of these was written by Lew Wallace?","answers":["The Horse and His Boy","East of Eden","Ben-Hur: A Tale of the Christ","Alice's Adventures in Wonderland"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"1bsbb92blxa","cat":"books","text":"Which of these was written by Margaret Atwood?","answers":["The Lightning Thief","The Girl with the Dragon Tattoo","Life of Pi","The Handmaid's Tale"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"2bm8a8oafh7","cat":"books","text":"Which of these was written by J. K. Rowling?","answers":["Nineteen Eighty-Four","The Fountainhead","Harry Potter and the Order of the Phoenix","White Fang"],"correct":2,"source":"wikidata","difficulty":2},
+{"id":"24dj27t1o0c","cat":"books","text":"Who wrote “Fifty Shades of Grey”?","answers":["Ivan Turgenev","E. L. James","Johann Wolfgang von Goethe","Ari Þorgilsson"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"2fba94sxag","cat":"books","text":"Who wrote “The Left Hand of Darkness”?","answers":["Ursula K. Le Guin","Jules Verne","Jacopone da Todi","E. B. White"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1u9g4m2ublj","cat":"books","text":"Which of these was written by Henry David Thoreau?","answers":["The Egyptian","Gitanjali","Père Goriot","Walden"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1dhw12g51l6","cat":"books","text":"Who wrote “Les Misérables”?","answers":["Victor Hugo","Robert Louis Stevenson","Gustave Flaubert","Johanna Spyri"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"vfpva792zw","cat":"books","text":"Who wrote “Samguk sagi”?","answers":["Mary Shelley","Kim Pusik","Yann Martel","Ray Bradbury"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"8x2ka55zsh","cat":"books","text":"Which of these was written by P. D. Eastman?","answers":["Things Fall Apart","Go, Dog. Go!","Catch-22","Gospel of Mark"],"correct":1,"source":"wikidata","difficulty":3}
 ]
