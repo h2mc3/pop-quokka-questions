@@ -36,5 +36,7 @@
 {"id":"fdgsfkuysq","cat":"geography","text":"Which of these countries shares a land border with North Macedonia?","answers":["Romania","Bosnia and Herzegovina","Serbia","Croatia"],"correct":2,"source":"atlas","difficulty":2},
 {"id":"1wzo8w75zp3","cat":"geography","text":"In which country would you find the Pyramids of Giza?","answers":["Mexico","Indonesia","Peru","Egypt"],"correct":3,"source":"tta","difficulty":1},
 {"id":"1ag8keglcg3","cat":"geography","text":"Which of these countries shares a land border with Switzerland?","answers":["Liechtenstein","Monaco","Netherlands","Luxembourg"],"correct":0,"source":"atlas","difficulty":2},
-{"id":"gqmtohulos","cat":"geography","text":"Which of these countries shares a land border with India?","answers":["Afghanistan","China","Maldives","Iran"],"correct":1,"source":"atlas","difficulty":2}
+{"id":"gqmtohulos","cat":"geography","text":"Which of these countries shares a land border with India?","answers":["Afghanistan","China","Maldives","Iran"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"8hwanknphp","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Bangladesh","Bosnia and Herzegovina","Slovakia","El Salvador"],"correct":0,"source":"atlas","difficulty":1,"fact":"Bangladesh covers about 147,570 km²."},
+{"id":"2bm655wvdn6","cat":"geography","text":"Which of these countries shares a land border with Laos?","answers":["Malaysia","Singapore","China","Brunei"],"correct":2,"source":"atlas","difficulty":2}
 ]
