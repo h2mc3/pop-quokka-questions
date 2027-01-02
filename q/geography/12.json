@@ -11,5 +11,6 @@
 {"id":"196214z7lus","cat":"geography","text":"Which of these countries shares a land border with Norway?","answers":["Ireland","Sweden","United Kingdom","Latvia"],"correct":1,"source":"atlas","difficulty":2},
 {"id":"2d9l8b3uecu","cat":"geography","text":"Which of these countries shares a land border with Bangladesh?","answers":["Maldives","India","Afghanistan","Sri Lanka"],"correct":1,"source":"atlas","difficulty":2},
 {"id":"92ub2xeuev","cat":"geography","text":"Which of these countries shares a land border with Uganda?","answers":["South Sudan","Seychelles","Somalia","Comoros"],"correct":0,"source":"atlas","difficulty":2},
-{"id":"1pipq51irug","cat":"geography","text":"Which of these countries shares a land border with Niger?","answers":["Guinea-Bissau","Senegal","Mali","Guinea"],"correct":2,"source":"atlas","difficulty":2}
+{"id":"1pipq51irug","cat":"geography","text":"Which of these countries shares a land border with Niger?","answers":["Guinea-Bissau","Senegal","Mali","Guinea"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"gyd2omowwy","cat":"geography","text":"Which of these countries shares a land border with Slovenia?","answers":["Slovakia","Poland","Czechia","Austria"],"correct":3,"source":"atlas","difficulty":2}
 ]
