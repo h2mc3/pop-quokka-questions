@@ -17,5 +17,6 @@
 {"id":"177wdlpm1mf","cat":"geography","text":"Which of these countries shares a land border with Montenegro?","answers":["Albania","Romania","Bulgaria","North Macedonia"],"correct":0,"source":"atlas","difficulty":2},
 {"id":"vpawf0aa8j","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Panama","Malawi","Sri Lanka","Solomon Islands"],"correct":1,"source":"atlas","difficulty":1,"fact":"Malawi covers about 118,484 km²."},
 {"id":"sy2wddkxk3","cat":"geography","text":"Which of these countries shares a land border with El Salvador?","answers":["Panama","Nicaragua","Guatemala","Costa Rica"],"correct":2,"source":"atlas","difficulty":2},
-{"id":"bpsp094psg","cat":"geography","text":"Which of these countries shares a land border with Iraq?","answers":["Georgia","Israel","Jordan","Bahrain"],"correct":2,"source":"atlas","difficulty":2}
+{"id":"bpsp094psg","cat":"geography","text":"Which of these countries shares a land border with Iraq?","answers":["Georgia","Israel","Jordan","Bahrain"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"1b8az6jc681","cat":"geography","text":"Which of these countries shares a land border with Ethiopia?","answers":["Zambia","Djibouti","Seychelles","Burundi"],"correct":1,"source":"atlas","difficulty":2}
 ]
