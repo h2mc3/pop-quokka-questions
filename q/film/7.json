@@ -41,5 +41,6 @@
 {"id":"1c0rfrf8m3p","cat":"film","text":"Who directed the film “Highlander”?","answers":["Simon West","Roman Polanski","Russell Mulcahy","Rian Johnson"],"correct":2,"source":"wikidata","difficulty":2},
 {"id":"1z41wbn0doh","cat":"film","text":"Who directed the film “Resident Evil: Extinction”?","answers":["Sam Raimi","Lars von Trier","Lewis Gilbert","Russell Mulcahy"],"correct":3,"source":"wikidata","difficulty":2},
 {"id":"1c9gtxvwnjg","cat":"film","text":"Who directed the film “Vicky Cristina Barcelona”?","answers":["Tim Story","Sean Penn","Woody Allen","Bill Condon"],"correct":2,"source":"wikidata","difficulty":2},
-{"id":"1uviqm00iiq","cat":"film","text":"Who directed the film “A Knight's Tale”?","answers":["Akira Kurosawa","Marc Forster","Raja Gosnell","Brian Helgeland"],"correct":3,"source":"wikidata","difficulty":2}
+{"id":"1uviqm00iiq","cat":"film","text":"Who directed the film “A Knight's Tale”?","answers":["Akira Kurosawa","Marc Forster","Raja Gosnell","Brian Helgeland"],"correct":3,"source":"wikidata","difficulty":2},
+{"id":"1oqcl2mt6pc","cat":"film","text":"When does \"Rogue One: A Star Wars Story\" take place chronologically in the series?","answers":["Before Episode 1","Between Episode 3 and 4","After Episode 6","Between Episode 4 and 5"],"correct":1,"source":"opentdb","difficulty":1}
 ]

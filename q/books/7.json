@@ -24,5 +24,8 @@
 {"id":"1h444q5ga9d","cat":"books","text":"Which of these was written by Aesop?","answers":["Fundamento de Esperanto","The Ants and the Grasshopper","Go, Dog. Go!","The God of Small Things"],"correct":1,"source":"wikidata","difficulty":3},
 {"id":"kq68l8h3w7","cat":"books","text":"Who wrote “The Stand”?","answers":["Stephen King","Daniel Keyes","Ibn al-Muqaffa'","Vātsyāyana"],"correct":0,"source":"wikidata","difficulty":3},
 {"id":"5e3dq0w55x","cat":"books","text":"Who wrote “Parallel Lives”?","answers":["Elias Lönnrot","Plutarch","Bharata Muni","Aristotle"],"correct":1,"source":"wikidata","difficulty":3},
-{"id":"2dodzbm89cv","cat":"books","text":"Which of these was written by Stephenie Meyer?","answers":["Rigveda","Breaking Dawn","Sir Gawain and the Green Knight","Madame Bovary"],"correct":1,"source":"wikidata","difficulty":3}
+{"id":"2dodzbm89cv","cat":"books","text":"Which of these was written by Stephenie Meyer?","answers":["Rigveda","Breaking Dawn","Sir Gawain and the Green Knight","Madame Bovary"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"80jk3egcyc","cat":"books","text":"Which of these was written by H. G. Wells?","answers":["The Invisible Man","The Count of Monte Cristo","Theogony","Geography"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1qgut6bghkp","cat":"books","text":"Which of these was written by Dan Brown?","answers":["Augustan History","Islamic holy books","Inferno","The Gambler"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"26oxgdyn1yq","cat":"books","text":"Which of these was written by Apuleius?","answers":["Prince Caspian","The Golden Ass","In Search of the Castaways","The Adventures of Tom Sawyer"],"correct":1,"source":"wikidata","difficulty":3}
 ]
