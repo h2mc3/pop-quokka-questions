@@ -33,5 +33,7 @@
 {"id":"jw6knblwal","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Ogerpon","Arctibax","Okidogi","Roaring Moon"],"correct":2,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1014.png","fact":"Okidogi is Poison and Fighting type."},
 {"id":"26dugby8yl4","cat":"pokemon","text":"What type is Okidogi?","answers":["Steel / Fighting","Normal / Poison","Poison / Fighting","Grass / Poison"],"correct":2,"source":"pokeapi","difficulty":2},
 {"id":"1bhjl40srnc","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Okidogi","Baxcalibur","Ogerpon","Koraidon"],"correct":2,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1017.png","fact":"Ogerpon is Grass type."},
-{"id":"1bnvwxtp7uy","cat":"pokemon","text":"What type is Ogerpon?","answers":["Grass","Electric","Fire","Rock"],"correct":0,"source":"pokeapi","difficulty":2}
+{"id":"1bnvwxtp7uy","cat":"pokemon","text":"What type is Ogerpon?","answers":["Grass","Electric","Fire","Rock"],"correct":0,"source":"pokeapi","difficulty":2},
+{"id":"1cw2w4s226e","cat":"pokemon","text":"Who’s this Pokémon?","answers":["Squirtle","Caterpie","Kakuna","Pidgey"],"correct":0,"source":"pokeapi","difficulty":2,"img":"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png","fact":"Squirtle is Water type."},
+{"id":"1qi0ilo70k3","cat":"pokemon","text":"What type is Squirtle?","answers":["Fighting","Dragon","Ice","Water"],"correct":3,"source":"pokeapi","difficulty":2}
 ]

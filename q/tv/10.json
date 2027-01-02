@@ -42,5 +42,6 @@
 {"id":"17nf7zd8dwl","cat":"tv","text":"Which channel or service first aired “Who's the Boss?”?","answers":["CBS","Paramount+ with Showtime","ABC","FX"],"correct":2,"source":"tvmaze","difficulty":3},
 {"id":"18g1plbw9vj","cat":"tv","text":"In what year did “Who's the Boss?” first air?","answers":["1986","1977","1984","1997"],"correct":2,"source":"tvmaze","difficulty":2},
 {"id":"1ouuqbihejo","cat":"tv","text":"How many seasons did the Sci-Fi television show \"Stargate Atlantis\" have?","answers":["5","2","7","10"],"correct":0,"source":"opentdb","difficulty":1},
-{"id":"1849mtx8gd0","cat":"tv","text":"In the Star Trek universe, what color is Vulcan blood?","answers":["Blue","Red","Green","Purple"],"correct":2,"source":"opentdb","difficulty":1}
+{"id":"1849mtx8gd0","cat":"tv","text":"In the Star Trek universe, what color is Vulcan blood?","answers":["Blue","Red","Green","Purple"],"correct":2,"source":"opentdb","difficulty":1},
+{"id":"216nae5zaxm","cat":"tv","text":"In what year did “Eat: The Story of Food” first air?","answers":["2014","2018","2017","2011"],"correct":0,"source":"tvmaze","difficulty":2}
 ]
