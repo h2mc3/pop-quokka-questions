@@ -125,5 +125,12 @@
 {"id":"1thuve27n24","cat":"maths","text":"What number is MDCCXLI in Roman numerals?","answers":["1700","1778","1734","1741"],"correct":3,"source":"sums","difficulty":2},
 {"id":"19086jqbfzr","cat":"maths","text":"What number is MDCCCLXXI in Roman numerals?","answers":["1883","1871","1864","1834"],"correct":1,"source":"sums","difficulty":2},
 {"id":"wppb9n4ecc","cat":"maths","text":"What number is MDCCCLXXXVII in Roman numerals?","answers":["1831","1853","1887","1922"],"correct":2,"source":"sums","difficulty":2},
-{"id":"yz0yjwjtol","cat":"maths","text":"What number is CDLXX in Roman numerals?","answers":["448","442","470","475"],"correct":2,"source":"sums","difficulty":2}
+{"id":"yz0yjwjtol","cat":"maths","text":"What number is CDLXX in Roman numerals?","answers":["448","442","470","475"],"correct":2,"source":"sums","difficulty":2},
+{"id":"1twpx2p1385","cat":"maths","text":"What number is MDCCLXX in Roman numerals?","answers":["1753","1724","1770","1747"],"correct":2,"source":"sums","difficulty":2},
+{"id":"2ga9x0943oz","cat":"maths","text":"What number is MDCXLVI in Roman numerals?","answers":["1642","1691","1635","1646"],"correct":3,"source":"sums","difficulty":2},
+{"id":"61o9u0cxz8","cat":"maths","text":"What number is DCCCXIV in Roman numerals?","answers":["869","814","766","781"],"correct":1,"source":"sums","difficulty":2},
+{"id":"h8d5ereuko","cat":"maths","text":"What number is MCCLXVII in Roman numerals?","answers":["1322","1304","1258","1267"],"correct":3,"source":"sums","difficulty":2},
+{"id":"14ttmint6ln","cat":"maths","text":"What number is CDXLVIII in Roman numerals?","answers":["446","448","447","485"],"correct":1,"source":"sums","difficulty":2},
+{"id":"6q1wcmfuv8","cat":"maths","text":"What number is CLVIII in Roman numerals?","answers":["158","176","188","186"],"correct":0,"source":"sums","difficulty":2},
+{"id":"sbtg4w86zl","cat":"maths","text":"What number is CMLXXXII in Roman numerals?","answers":["1011","955","1003","982"],"correct":3,"source":"sums","difficulty":2}
 ]

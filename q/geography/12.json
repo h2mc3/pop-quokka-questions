@@ -12,5 +12,10 @@
 {"id":"2d9l8b3uecu","cat":"geography","text":"Which of these countries shares a land border with Bangladesh?","answers":["Maldives","India","Afghanistan","Sri Lanka"],"correct":1,"source":"atlas","difficulty":2},
 {"id":"92ub2xeuev","cat":"geography","text":"Which of these countries shares a land border with Uganda?","answers":["South Sudan","Seychelles","Somalia","Comoros"],"correct":0,"source":"atlas","difficulty":2},
 {"id":"1pipq51irug","cat":"geography","text":"Which of these countries shares a land border with Niger?","answers":["Guinea-Bissau","Senegal","Mali","Guinea"],"correct":2,"source":"atlas","difficulty":2},
-{"id":"gyd2omowwy","cat":"geography","text":"Which of these countries shares a land border with Slovenia?","answers":["Slovakia","Poland","Czechia","Austria"],"correct":3,"source":"atlas","difficulty":2}
+{"id":"gyd2omowwy","cat":"geography","text":"Which of these countries shares a land border with Slovenia?","answers":["Slovakia","Poland","Czechia","Austria"],"correct":3,"source":"atlas","difficulty":2},
+{"id":"a1pzfmbmrh","cat":"geography","text":"Which of these countries shares a land border with Sudan?","answers":["Morocco","Central African Republic","Tunisia","Algeria"],"correct":1,"source":"atlas","difficulty":2},
+{"id":"177wdlpm1mf","cat":"geography","text":"Which of these countries shares a land border with Montenegro?","answers":["Albania","Romania","Bulgaria","North Macedonia"],"correct":0,"source":"atlas","difficulty":2},
+{"id":"vpawf0aa8j","cat":"geography","text":"Which of these countries is the largest by area?","answers":["Panama","Malawi","Sri Lanka","Solomon Islands"],"correct":1,"source":"atlas","difficulty":1,"fact":"Malawi covers about 118,484 km²."},
+{"id":"sy2wddkxk3","cat":"geography","text":"Which of these countries shares a land border with El Salvador?","answers":["Panama","Nicaragua","Guatemala","Costa Rica"],"correct":2,"source":"atlas","difficulty":2},
+{"id":"bpsp094psg","cat":"geography","text":"Which of these countries shares a land border with Iraq?","answers":["Georgia","Israel","Jordan","Bahrain"],"correct":2,"source":"atlas","difficulty":2}
 ]
