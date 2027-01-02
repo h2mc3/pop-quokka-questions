@@ -46,5 +46,14 @@
 {"id":"1axqnpezf41","cat":"books","text":"Who wrote “Canticle of the Sun”?","answers":["Vātsyāyana","Francis of Assisi","J. D. Salinger","Virginia Woolf"],"correct":1,"source":"wikidata","difficulty":3},
 {"id":"1k8a9tezv94","cat":"books","text":"Which of these was written by Martin Niemöller?","answers":["The Ugly Duckling","The Fellowship of the Ring","The Mysterious Affair at Styles","First they came…"],"correct":3,"source":"wikidata","difficulty":3},
 {"id":"ymd7xit22x","cat":"books","text":"Who wrote “The Remains of the Day”?","answers":["Alexander Pushkin","Erasmus","Kazuo Ishiguro","Philip K. Dick"],"correct":2,"source":"wikidata","difficulty":3},
-{"id":"1x207hexgk9","cat":"books","text":"Which of these was written by Thomas Mann?","answers":["The Horse and His Boy","Didache","Death in Venice","Anne of Green Gables"],"correct":2,"source":"wikidata","difficulty":3}
+{"id":"1x207hexgk9","cat":"books","text":"Which of these was written by Thomas Mann?","answers":["The Horse and His Boy","Didache","Death in Venice","Anne of Green Gables"],"correct":2,"source":"wikidata","difficulty":3},
+{"id":"5sgh66k89r","cat":"books","text":"Who wrote “The History of the Kings of Britain”?","answers":["Geoffrey of Monmouth","Pearl poet","Lanling Xiaoxiao Sheng","Selma Lagerlöf"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"161jk1fgs6k","cat":"books","text":"Which of these was written by Richard Adams?","answers":["Watership Down","White Fang","Homage to Catalonia","The Fellowship of the Ring"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"1quk8uyuon7","cat":"books","text":"Which of these was written by Agatha Christie?","answers":["Anna Karenina","Proverbs","The Plague","The Mousetrap"],"correct":3,"source":"wikidata","difficulty":3},
+{"id":"1ar8v8uu40r","cat":"books","text":"Which of these was written by Fyodor Dostoyevsky?","answers":["Lord of the Flies","The Three Musketeers","Crime and Punishment","Antiquities of the Jews"],"correct":2,"source":"wikidata","difficulty":1},
+{"id":"ozizf356qu","cat":"books","text":"Who wrote “Fundamento de Esperanto”?","answers":["Suzanne Collins","L. L. Zamenhof","Ray Bradbury","Shota Rustaveli"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1juw68gu3a9","cat":"books","text":"Who wrote “The Green Book”?","answers":["Muammar Gaddafi","Sigmund Freud","Khaled Hosseini","Truman Capote"],"correct":0,"source":"wikidata","difficulty":3},
+{"id":"167t6fmp8u1","cat":"books","text":"Which of these was written by Mary Shelley?","answers":["Frankenstein; or, The Modern Prometheus","The Tale of Genji","Alice's Adventures in Wonderland","Natya Shastra"],"correct":0,"source":"wikidata","difficulty":2},
+{"id":"2e2benvh7av","cat":"books","text":"Who wrote “A Hero of Our Time”?","answers":["Cormac McCarthy","Mikhail Lermontov","Ray Bradbury","H. Rider Haggard"],"correct":1,"source":"wikidata","difficulty":3},
+{"id":"1z5r3k3xfgw","cat":"books","text":"Who wrote “The Ants and the Grasshopper”?","answers":["Aesop","Boethius","Arthur Miller","F. Scott Fitzgerald"],"correct":0,"source":"wikidata","difficulty":3}
 ]

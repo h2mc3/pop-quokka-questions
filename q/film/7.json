@@ -42,5 +42,7 @@
 {"id":"1z41wbn0doh","cat":"film","text":"Who directed the film “Resident Evil: Extinction”?","answers":["Sam Raimi","Lars von Trier","Lewis Gilbert","Russell Mulcahy"],"correct":3,"source":"wikidata","difficulty":2},
 {"id":"1c9gtxvwnjg","cat":"film","text":"Who directed the film “Vicky Cristina Barcelona”?","answers":["Tim Story","Sean Penn","Woody Allen","Bill Condon"],"correct":2,"source":"wikidata","difficulty":2},
 {"id":"1uviqm00iiq","cat":"film","text":"Who directed the film “A Knight's Tale”?","answers":["Akira Kurosawa","Marc Forster","Raja Gosnell","Brian Helgeland"],"correct":3,"source":"wikidata","difficulty":2},
-{"id":"1oqcl2mt6pc","cat":"film","text":"When does \"Rogue One: A Star Wars Story\" take place chronologically in the series?","answers":["Before Episode 1","Between Episode 3 and 4","After Episode 6","Between Episode 4 and 5"],"correct":1,"source":"opentdb","difficulty":1}
+{"id":"1oqcl2mt6pc","cat":"film","text":"When does \"Rogue One: A Star Wars Story\" take place chronologically in the series?","answers":["Before Episode 1","Between Episode 3 and 4","After Episode 6","Between Episode 4 and 5"],"correct":1,"source":"opentdb","difficulty":1},
+{"id":"r0h7q1nvv7","cat":"film","text":"In which iconic '90s film did Tom Cruise play the role of Ethan Hunt?","answers":["Jerry Maguire","Mission: Impossible","Top Gun","The Firm"],"correct":1,"source":"tta","difficulty":2},
+{"id":"jm7x88dbqz","cat":"film","text":"Which film won the Academy Award for Best Picture at the ceremony held in 2010?","answers":["The Hurt Locker","District 9","Avatar","The Blind Side"],"correct":0,"source":"tta","difficulty":3}
 ]
